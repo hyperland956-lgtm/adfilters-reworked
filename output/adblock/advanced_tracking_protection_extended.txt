@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Extended)
 ! Description: Maximum coverage: Complete + DDG Social/Embedded/Badge, Ghostery Social/Customer Interaction, Disconnect FingerprintingGeneral/Social/Email, and lighter Privacy Badger filtering.
-! Version: 2026-12-07T07:57:04Z
+! Version: 2026-12-07T14:18:01Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 541,717
+! Rules: 541,719
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -392728,6 +392728,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||beget.com/p$image,3p
 ||begging.vintageaksesuar.com^
 ||beginnerpancake.com^
+||begoniaflora.com^
 ||begun.ru^
 ||beha.ksmobile.com^
 ||behance.net/log
@@ -530917,6 +530918,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||u.fordprotectplans.com^
 ||u.getevo.ai^
 ||u.getgoose.com^
+||u.gh-proxy.com^
 ||u.heatmap.it^$3p
 ||u.kirkify.co^
 ||u.knuffelwuff.at^

@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-07T07:57:04Z
+# Version: 2026-12-07T14:18:01Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 149,856
+# Domains: 149,858
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -15558,6 +15558,7 @@
 0.0.0.0 beflzxyw.frangarciacars.com
 0.0.0.0 begging.vintageaksesuar.com
 0.0.0.0 beginnerpancake.com
+0.0.0.0 begoniaflora.com
 0.0.0.0 begun.ru
 0.0.0.0 beha.ksmobile.com
 0.0.0.0 behave.noen.at
@@ -140750,6 +140751,7 @@
 0.0.0.0 u.fordprotectplans.com
 0.0.0.0 u.getevo.ai
 0.0.0.0 u.getgoose.com
+0.0.0.0 u.gh-proxy.com
 0.0.0.0 u.heatmap.it
 0.0.0.0 u.kirkify.co
 0.0.0.0 u.knuffelwuff.at

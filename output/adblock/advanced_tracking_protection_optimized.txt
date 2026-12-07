@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Optimized)
 ! Description: Compact & low-breakage: AdGuard Tracking (optimized, webmail $image pixels stripped), EasyPrivacy (optimized), AdGuard URL Tracking (optimized), DDG TDS (safe categories, >=1% prevalence). Built for mobile, routers, and DNS.
-! Version: 2026-12-07T07:57:04Z
+! Version: 2026-12-07T14:18:01Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 144,177
+! Rules: 144,179
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -17389,6 +17389,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||beget.com/p$image,3p
 ||begging.vintageaksesuar.com^
 ||beginnerpancake.com^
+||begoniaflora.com^
 ||beha.ksmobile.com^
 ||behance.net/v2/logs
 ||behave.noen.at^
@@ -135756,6 +135757,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||u.btserve.com^
 ||u.fordprotectplans.com^
 ||u.getevo.ai^
+||u.gh-proxy.com^
 ||u.kirkify.co^
 ||u.knuffelwuff.at^
 ||u.knuffelwuff.dk^

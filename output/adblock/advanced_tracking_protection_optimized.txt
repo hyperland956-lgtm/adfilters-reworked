@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Optimized)
 ! Description: Compact & low-breakage: AdGuard Tracking (optimized, webmail $image pixels stripped), EasyPrivacy (optimized), AdGuard URL Tracking (optimized), DDG TDS (safe categories, >=1% prevalence). Built for mobile, routers, and DNS.
-! Version: 2026-12-07T07:32:54Z
+! Version: 2026-12-07T07:57:04Z
 ! Expires: 1 day (update frequency)
-! Homepage: https://github.com/YOUR_USERNAME/adfilters-reworked
+! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
 ! Rules: 144,177
 !

@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: AdGuard Base Filter - Without EasyList (Optimized)
 ! Description: AdGuard-authored rules from AdGuard Base (without EasyList), preserving all network rules and optimized cosmetic rules. Use alongside EasyList.
-! Version: 2026-12-07T07:52:14Z
+! Version: 2026-12-07T07:57:04Z
 ! Expires: 1 day (update frequency)
-! Homepage: https://github.com/YOUR_USERNAME/adfilters-reworked
+! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
 ! Rules: 35,696
 !

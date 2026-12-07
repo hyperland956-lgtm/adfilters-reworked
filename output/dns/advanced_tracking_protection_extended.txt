@@ -1,6 +1,6 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-07T07:32:54Z
-# Homepage: https://github.com/YOUR_USERNAME/adfilters-reworked
+# Version: 2026-12-07T07:57:04Z
+# Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
 # Domains: 149,856
 #

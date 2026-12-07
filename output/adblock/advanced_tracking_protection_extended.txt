@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Extended)
 ! Description: Maximum coverage: Complete + DDG Social/Embedded/Badge, Ghostery Social/Customer Interaction, Disconnect FingerprintingGeneral/Social/Email, and lighter Privacy Badger filtering.
-! Version: 2026-12-07T07:32:54Z
+! Version: 2026-12-07T07:57:04Z
 ! Expires: 1 day (update frequency)
-! Homepage: https://github.com/YOUR_USERNAME/adfilters-reworked
+! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
 ! Rules: 541,717
 !

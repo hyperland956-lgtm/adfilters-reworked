@@ -1,0 +1,69 @@
+name: Build Filter Lists
+
+on:
+  # Manual trigger anytime from the Actions tab
+  workflow_dispatch:
+
+  # Daily automated rebuild at 04:00 UTC
+  schedule:
+    - cron: "0 4 * * *"
+
+  # Rebuild whenever config, source code, or tests change
+  push:
+    branches:
+      - main
+    paths:
+      - "config.yml"
+      - "src/**"
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/build.yml"
+
+# Prevent overlapping scheduled/manual/push runs from racing on git push
+concurrency:
+  group: build-filter-lists-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit & safety tests
+        run: PYTHONPATH=src pytest -v
+
+      - name: Build and validate filter lists
+        run: PYTHONPATH=src python3 scripts/build.py --strict
+
+      - name: Commit and push updated outputs
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if git diff --cached --quiet; then
+            echo "No rule changes detected; skipping commit."
+          else
+            git commit -m "chore: rebuild filter lists $(date -u +%Y-%m-%d)"
+            # Rebase safely in case another commit landed on main during the build
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}"
+            git push origin "HEAD:${GITHUB_REF_NAME:-main}"
+          fi

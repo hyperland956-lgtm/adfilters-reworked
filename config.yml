@@ -1,0 +1,204 @@
+# adfilters-reworked configuration
+# Every key in this file is actively enforced by src/adfilters/ — no dead config.
+
+metadata:
+  author: "adfilters-reworked"
+  homepage: "https://github.com/YOUR_USERNAME/adfilters-reworked"
+  license: "MIT"
+  expires: "1 day"
+
+http:
+  timeout_seconds: 60
+  max_retries: 3
+  backoff_base_seconds: 2.0
+  user_agent: "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
+
+outputs:
+  adblock_dir: "output/adblock"
+  dns_dir: "output/dns"
+
+sources:
+  # AdGuard Base Filter (uBO flavor)
+  adg_base_optimized: "https://filters.adtidy.org/extension/ublock/filters/2_optimized.txt"
+  adg_base_without_easylist: "https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt"
+
+  # AdGuard Tracking Protection (filter 3, uBO flavor)
+  adg_tracking: "https://filters.adtidy.org/extension/ublock/filters/3.txt"
+  adg_tracking_optimized: "https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt"
+
+  # AdGuard URL Tracking Protection (filter 17, uBO flavor — $removeparam rules)
+  adg_url_tracking: "https://filters.adtidy.org/extension/ublock/filters/17.txt"
+  adg_url_tracking_optimized: "https://filters.adtidy.org/extension/ublock/filters/17_optimized.txt"
+
+  # AdGuard Mail Tracking Protection (filter 25, uBO flavor)
+  adg_mail: "https://filters.adtidy.org/extension/ublock/filters/25.txt"
+  adg_mail_optimized: "https://filters.adtidy.org/extension/ublock/filters/25_optimized.txt"
+
+  # EasyPrivacy (AdGuard uBO mirror, filter 118)
+  easyprivacy: "https://filters.adtidy.org/extension/ublock/filters/118.txt"
+  easyprivacy_optimized: "https://filters.adtidy.org/extension/ublock/filters/118_optimized.txt"
+
+  # Annoyances & EasyList targets
+  adg_annoyances_122_optimized: "https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt"
+  easylist_social: "https://github.com/uBlockOrigin/uAssets/raw/refs/heads/master/thirdparties/easylist/easylist-social.txt"
+  easylist_cookies: "https://github.com/uBlockOrigin/uAssets/raw/refs/heads/master/thirdparties/easylist/easylist-cookies.txt"
+  easylist_chat: "https://github.com/uBlockOrigin/uAssets/raw/refs/heads/master/thirdparties/easylist/easylist-chat.txt"
+  easylist_notifications: "https://github.com/uBlockOrigin/uAssets/raw/refs/heads/master/thirdparties/easylist/easylist-notifications.txt"
+  easylist_newsletters: "https://github.com/uBlockOrigin/uAssets/raw/refs/heads/master/thirdparties/easylist/easylist-newsletters.txt"
+
+  # DuckDuckGo Tracker Data Set (compiled v6 extension TDS)
+  ddg_tds_url: "https://staticcdn.duckduckgo.com/trackerblocking/v6/current/extension-tds.json"
+
+  # EFF Privacy Badger seed & config
+  privacy_badger_seed: "https://raw.githubusercontent.com/EFForg/privacybadger/master/src/data/seed.json"
+  privacy_badger_config: "https://raw.githubusercontent.com/EFForg/privacybadger/master/src/data/pbconfig.json"
+
+  # Ghostery Tracker DB
+  ghostery_trackerdb_url: "https://github.com/ghostery/trackerdb/releases/latest/download/trackerdb.txt"
+
+  # Disconnect.me Tracker List
+  disconnect_plaintext_url: "https://services.disconnect.me/disconnect-plaintext.json"
+
+# ── Critical Safe Domains (NEVER root-domain blocked by third-party aggregators) ──
+# Path-specific rules (e.g. ||youtube.com/api/stats/ads?) are still allowed.
+critical_safe_domains:
+  - "google.com"
+  - "googleapis.com"
+  - "gstatic.com"
+  - "googleusercontent.com"
+  - "youtube.com"
+  - "youtu.be"
+  - "ytimg.com"
+  - "googlevideo.com"
+  - "github.com"
+  - "githubusercontent.com"
+  - "cloudflare.com"
+  - "cdnjs.cloudflare.com"
+  - "jsdelivr.net"
+  - "unpkg.com"
+  - "amazonaws.com"
+  - "cloudfront.net"
+  - "akamaized.net"
+  - "fastly.net"
+  - "azurefd.net"
+  - "microsoft.com"
+  - "apple.com"
+  - "icloud.com"
+  - "wikipedia.org"
+  - "wikimedia.org"
+  - "stripe.com"
+  - "paypal.com"
+  - "hcaptcha.com"
+  - "recaptcha.net"
+  - "challenges.cloudflare.com"
+
+# ── DuckDuckGo TDS Category Configuration (exact v6 category names) ────────────
+ddg:
+  # Always excluded from root-domain blocking in ALL modes (causes severe web breakage)
+  hard_excluded_categories:
+    - "Content Delivery"
+    - "Online Payment"
+    - "SSO"
+    - "Federated Login"
+    - "Support Chat Widget"
+
+  # Additionally excluded in Complete & Optimized modes (preserves embeds, social login, share/comment widgets)
+  complete_excluded_categories:
+    - "Embedded Content"
+    - "Social Network"
+    - "Social - Share"
+    - "Social - Comment"
+    - "Badge"
+
+  # Pure tracking categories allowed in Complete, Extended, and Optimized
+  tracking_categories:
+    - "Ad Motivated Tracking"
+    - "Advertising"
+    - "Analytics"
+    - "Third-Party Analytics Marketing"
+    - "Audience Measurement"
+    - "Action Pixels"
+    - "Ad Fraud"
+    - "Session Replay"
+    - "Tag Manager"
+    - "Obscure Ownership"
+    - "Malware"
+    - "Unknown High Risk Behavior"
+
+  # Extra categories allowed in Extended mode
+  extended_extra_categories:
+    - "Embedded Content"
+    - "Social Network"
+    - "Social - Share"
+    - "Social - Comment"
+    - "Badge"
+
+  # Minimum prevalence (0.01 = 1% of crawled sites) enforced in Optimized mode
+  optimized_prevalence_threshold: 0.01
+
+# ── EFF Privacy Badger Configuration ───────────────────────────────────────────
+privacy_badger:
+  # Domain suffixes/substrings always excluded (CDNs, cloud infra, core platform APIs)
+  risky_domain_patterns:
+    - ".azurefd.net"
+    - ".cloudfront.net"
+    - ".akamaized.net"
+    - ".fastly.net"
+    - ".fastlylb.net"
+    - ".edgekey.net"
+    - ".edgesuite.net"
+    - "spotify.com"
+    - "dropbox.com"
+    - "twitch.tv"
+    - "pinterest.com"
+    - "alicdn.com"
+    - "aliyuncs.com"
+    - "amazonaws.com"
+    - "azure.com"
+    - "azurewebsites.net"
+    - "windows.net"
+
+  # Additional patterns excluded in Complete mode only (borderline risky)
+  complete_extra_excluded_patterns:
+    - "eventim.com"
+    - "appconsent.io"
+    - "api."
+    - "accounts."
+
+# ── Ghostery Tracker DB Configuration ──────────────────────────────────────────
+# Never included: hosting, audio_video_player, consent, utilities, misc, extensions
+ghostery:
+  complete_categories:
+    - "advertising"
+    - "site_analytics"
+    - "pornvertising"
+  extended_extra_categories:
+    - "customer_interaction"
+    - "social_media"
+
+# ── Disconnect.me Configuration ────────────────────────────────────────────────
+# Never included: Content (fonts/payments/CDNs), Anti-fraud (CAPTCHAs), EmailAggressive
+disconnect:
+  complete_categories:
+    - "Advertising"
+    - "Analytics"
+    - "FingerprintingInvasive"
+    - "Cryptomining"
+    - "Disconnect"
+  extended_extra_categories:
+    - "FingerprintingGeneral"
+    - "Social"
+    - "Email"
+
+# ── Circuit-Breaker Validation Thresholds ──────────────────────────────────────
+validation:
+  min_rules:
+    advanced_tracking_protection: 100000
+    advanced_tracking_protection_extended: 100000
+    advanced_tracking_protection_optimized: 50000
+    2_without_easylist_optimized: 10000
+    easylist_social_optimized: 50
+    easylist_cookies_optimized: 500
+    easylist_chat_optimized: 50
+    easylist_notifications_optimized: 50
+    easylist_newsletters_optimized: 100

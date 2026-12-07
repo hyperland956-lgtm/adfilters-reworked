@@ -192,6 +192,18 @@ def build_all(
                 rules,
             )
 
+
+    # 6. Malwarebytes Scams & Malware (from latest Mozilla AMO .xpi)
+    if should_run("mb_scams"):
+        logger.info("=== Target: mb_scams ===")
+        rules, mb_version = registry.fetch_mb_scams_rules()
+        emit(
+            "mb_scams",
+            "Malwarebytes Scams & Malware",
+            f"Readable scam domains, malware domains, and cloud-hosted malware/phishing URLs extracted automatically from Malwarebytes Browser Guard v{mb_version} (Mozilla AMO).",
+            rules,
+        )
+
     if all_errors and not strict:
         logger.warning("Completed with %d validation warning(s).", len(all_errors))
 

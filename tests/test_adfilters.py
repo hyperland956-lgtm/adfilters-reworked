@@ -236,3 +236,84 @@ def test_extract_dns_domains():
         "||sister.example.com^$third-party,domain=~main.example.com",
     ])
     assert domains == ["ads.example.com", "trk.example.com"]
+
+
+def test_mb_scams_extraction():
+    import io
+    import json
+    import zipfile
+    import zstandard as zstd
+
+    cfg = _base_cfg()
+    cctx = zstd.ZstdCompressor()
+
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as zf:
+        scams = [{"trigger": {"if-domain": ["*scam-test.example", "*google.com", "*wormtest.malwarebytes.com"]}}]
+        zf.writestr("db/mbgc.db.scams.json.2", cctx.compress(json.dumps(scams).encode("utf-8")))
+        mal = [{"trigger": {"if-domain": ["*evil-mal.example"]}}]
+        zf.writestr("db/mbgc.db.malware.json.2", cctx.compress(json.dumps(mal).encode("utf-8")))
+        mv3 = [{"condition": {"urlFilter": "||seed2.getsession.org^"}}, {"condition": {"urlFilter": "||new-bad.example^"}}]
+        zf.writestr("db/mbgc.mv3.malware_1.json", json.dumps(mv3).encode("utf-8"))
+        urls = ["evil-mal.example/redundant.exe", "s3.amazonaws.com/bad-bucket/payload.zip"]
+        zf.writestr("db/mbgc.db.malware.urls.2", cctx.compress(json.dumps(urls).encode("utf-8")))
+
+    class MbFakeFetcher(FakeFetcher):
+        def fetch_bytes(self, url: str) -> bytes:
+            return buf.getvalue()
+
+    amo_resp = {"current_version": {"version": "3.3.99", "file": {"url": "https://addons.mozilla.org/test.xpi"}}}
+    fetcher = MbFakeFetcher(jsons={cfg["sources"]["mb_amo_api_url"]: amo_resp})
+    reg = SourceRegistry(fetcher, cfg)
+    rules, ver = reg.fetch_mb_scams_rules()
+
+    assert ver == "3.3.99"
+    assert "||scam-test.example^" in rules
+    assert "||evil-mal.example^" in rules
+    assert "||new-bad.example^" in rules
+    assert "||s3.amazonaws.com/bad-bucket/payload.zip" in rules
+    # Critical safe domains, skip domains, and redundant URLs covered by domain rules must be excluded
+    assert "||google.com^" not in rules
+    assert "||wormtest.malwarebytes.com^" not in rules
+    assert "||seed2.getsession.org^" not in rules
+    assert "||evil-mal.example/redundant.exe" not in rules
+
+
+def test_mb_scams_edge_cases_streamed_zstd_and_schemes():
+    import io
+    import json
+    import zipfile
+    import zstandard as zstd
+
+    cfg = _base_cfg()
+    # Stream-compress WITHOUT content size header (would crash plain decompress())
+    cctx = zstd.ZstdCompressor()
+    def stream_compress(payload: bytes) -> bytes:
+        out = io.BytesIO()
+        with cctx.stream_writer(out, closefd=False) as w:
+            w.write(payload)
+        return out.getvalue()
+
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as zf:
+        zf.writestr("db/mbgc.db.scams.json.2", stream_compress(json.dumps([]).encode("utf-8")))
+        urls = [
+            "https://s3.amazonaws.com/bad-bucket/stealer.zip",
+            "http://bare-bad-host.example",
+            "google.com",
+        ]
+        zf.writestr("db/mbgc.db.malware.urls.2", stream_compress(json.dumps(urls).encode("utf-8")))
+
+    class MbFakeFetcher(FakeFetcher):
+        def fetch_bytes(self, url: str) -> bytes:
+            return buf.getvalue()
+
+    amo_resp = {"current_version": {"version": "3.4.0", "file": {"url": "https://addons.mozilla.org/test.xpi"}}}
+    fetcher = MbFakeFetcher(jsons={cfg["sources"]["mb_amo_api_url"]: amo_resp})
+    reg = SourceRegistry(fetcher, cfg)
+    rules, ver = reg.fetch_mb_scams_rules()
+
+    assert ver == "3.4.0"
+    assert "||s3.amazonaws.com/bad-bucket/stealer.zip" in rules
+    assert "||bare-bad-host.example^" in rules
+    assert "||google.com^" not in rules

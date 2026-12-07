@@ -14,6 +14,7 @@ on:
       - main
     paths:
       - "config.yml"
+      - "requirements.txt"
       - "src/**"
       - "scripts/**"
       - "tests/**"
@@ -63,7 +64,16 @@ jobs:
             echo "No rule changes detected; skipping commit."
           else
             git commit -m "chore: rebuild filter lists $(date -u +%Y-%m-%d)"
-            # Rebase safely in case another commit landed on main during the build
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}"
-            git push origin "HEAD:${GITHUB_REF_NAME:-main}"
+            # Retry rebase+push up to 3 times; -X theirs ensures freshly built output/ wins on conflict
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs --autostash origin "${GITHUB_REF_NAME:-main}"
+              if git push origin "HEAD:${GITHUB_REF_NAME:-main}"; then
+                break
+              fi
+              echo "Push failed on attempt ${attempt}; retrying..."
+              sleep $((attempt * 3))
+              if [ "$attempt" -eq 3 ]; then
+                exit 1
+              fi
+            done
           fi

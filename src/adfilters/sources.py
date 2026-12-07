@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import io
+import json
 import logging
 import re
+import zipfile
 from typing import Any
 
 from .domains import (
@@ -361,3 +364,102 @@ class SourceRegistry:
 
         logger.info("Disconnect [%s]: %s", mode, stats)
         return rules
+
+    def fetch_mb_scams_rules(self) -> tuple[set[str], str]:
+        """
+        Fetch the latest Malwarebytes Browser Guard .xpi from Mozilla AMO,
+        decompress its readable scam & malware databases (zstd JSON/text),
+        and return (rules, extension_version).
+        """
+        import zstandard as zstd
+
+        amo_url = self.cfg["sources"]["mb_amo_api_url"]
+        amo_meta = self.fetcher.fetch_json(amo_url)
+        cur_ver = amo_meta.get("current_version") or {}
+        version = str(cur_ver.get("version") or "unknown")
+        xpi_url = (cur_ver.get("file") or {}).get("url")
+        if not xpi_url:
+            raise RuntimeError(f"Mozilla AMO response missing current_version.file.url: {amo_url}")
+
+        logger.info("Fetching Malwarebytes Browser Guard v%s from AMO: %s", version, xpi_url)
+        xpi_bytes = self.fetcher.fetch_bytes(xpi_url)
+
+        critical_safe = {normalize_domain(d) for d in self.cfg.get("critical_safe_domains", [])}
+        skip_domains = {normalize_domain(d) for d in self.cfg.get("mb_scams_skip_domains", [])}
+        dctx = zstd.ZstdDecompressor()
+
+        max_decomp_bytes = 100_000_000
+
+        def load_db(zf: zipfile.ZipFile, name: str) -> Any:
+            raw = zf.read(name)
+            if raw[:4] == b"\x28\xb5\x2f\xfd":
+                chunks: list[bytes] = []
+                total_len = 0
+                with dctx.stream_reader(io.BytesIO(raw)) as reader:
+                    while True:
+                        chunk = reader.read(65536)
+                        if not chunk:
+                            break
+                        total_len += len(chunk)
+                        if total_len > max_decomp_bytes:
+                            raise RuntimeError(f"Decompressed {name} exceeded {max_decomp_bytes} bytes")
+                        chunks.append(chunk)
+                raw = b"".join(chunks)
+            return json.loads(raw.decode("utf-8", errors="replace"))
+
+        domain_rules: set[str] = set()
+        url_rules: set[str] = set()
+
+        with zipfile.ZipFile(io.BytesIO(xpi_bytes), "r") as zf:
+            names = set(zf.namelist())
+            for db_name in ("db/mbgc.db.scams.json.2", "db/mbgc.db.malware.json.2"):
+                if db_name not in names:
+                    continue
+                for batch in load_db(zf, db_name):
+                    for raw_d in (batch.get("trigger") or {}).get("if-domain") or []:
+                        dom = normalize_domain(raw_d)
+                        if not is_valid_hostname(dom):
+                            continue
+                        if dom in skip_domains or matches_domain_set(dom, critical_safe):
+                            continue
+                        domain_rules.add(f"||{dom}^")
+
+            if "db/mbgc.mv3.malware_1.json" in names:
+                for entry in load_db(zf, "db/mbgc.mv3.malware_1.json"):
+                    uf = (entry.get("condition") or {}).get("urlFilter", "")
+                    dom = normalize_domain(uf.strip("|^*"))
+                    if not is_valid_hostname(dom):
+                        continue
+                    if dom in skip_domains or matches_domain_set(dom, critical_safe):
+                        continue
+                    domain_rules.add(f"||{dom}^")
+
+            if "db/mbgc.db.malware.urls.2" in names:
+                for raw_u in load_db(zf, "db/mbgc.db.malware.urls.2"):
+                    u = re.sub(r"^https?://", "", str(raw_u).strip(), flags=re.I).lstrip("|")
+                    if not u or " " in u:
+                        continue
+                    host = normalize_domain(u.split("/")[0].split(":")[0])
+                    if not is_valid_hostname(host):
+                        continue
+                    if host in skip_domains:
+                        continue
+                    if f"||{host}^" in domain_rules:
+                        continue
+                    # If no path segment exists, anchor with '^' and enforce critical_safe guard
+                    if "/" not in u:
+                        if matches_domain_set(host, critical_safe):
+                            continue
+                        domain_rules.add(f"||{host}^")
+                    else:
+                        url_rules.add(f"||{u}")
+
+        total = domain_rules | url_rules
+        logger.info(
+            "Malwarebytes [v%s]: %d domain rules + %d URL rules = %d total",
+            version,
+            len(domain_rules),
+            len(url_rules),
+            len(total),
+        )
+        return total, version

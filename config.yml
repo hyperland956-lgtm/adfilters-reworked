@@ -59,6 +59,9 @@ sources:
   # Disconnect.me Tracker List
   disconnect_plaintext_url: "https://services.disconnect.me/disconnect-plaintext.json"
 
+  # Malwarebytes Browser Guard (official Mozilla AMO API -> latest .xpi)
+  mb_amo_api_url: "https://addons.mozilla.org/api/v5/addons/addon/malwarebytes/"
+
 # ── Critical Safe Domains (NEVER root-domain blocked by third-party aggregators) ──
 # Path-specific rules (e.g. ||youtube.com/api/stats/ads?) are still allowed.
 critical_safe_domains:
@@ -191,8 +194,17 @@ disconnect:
     - "Email"
 
 # ── Circuit-Breaker Validation Thresholds ──────────────────────────────────────
+mb_scams_skip_domains:
+  - "wormtest.malwarebytes.com"
+  - "exploittest.malwarebytes.com"
+  - "wormtest.threatdown.com"
+  - "seed2.getsession.org"
+  - "seed3.getsession.org"
+  - "amtso.org"
+
 validation:
   min_rules:
+    mb_scams: 20000
     advanced_tracking_protection: 100000
     advanced_tracking_protection_extended: 100000
     advanced_tracking_protection_optimized: 50000

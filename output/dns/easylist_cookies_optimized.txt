@@ -1,8 +1,8 @@
 # Title: EasyList Cookie List (Optimized) (DNS/hosts format)
-# Version: 2026-12-07T07:57:04Z
+# Version: 2026-12-08T15:07:36Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 316
+# Domains: 317
 #
 0.0.0.0 9jdq2a.poco.de
 0.0.0.0 acconsento.click
@@ -204,6 +204,7 @@
 0.0.0.0 falconcookie.de
 0.0.0.0 fastcmp.com
 0.0.0.0 fc.vodafone.de
+0.0.0.0 flaxstar.mobi
 0.0.0.0 flookie.elfgenpick.net
 0.0.0.0 freeprivacypolicy.com
 0.0.0.0 fundingchoicesmessages.google.com

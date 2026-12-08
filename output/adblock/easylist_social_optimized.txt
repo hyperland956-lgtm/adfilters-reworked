@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-07T14:18:01Z
+! Version: 2026-12-08T15:07:36Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,634
+! Rules: 1,631
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -524,7 +524,6 @@ _social_footer_
 aa.com.tr##.ustBar-sosyal
 aajtak.in,businesstoday.in##.whatsapp_channel
 aajtak.in,gnttv.com,indiatoday.in,indiatodayne.in##.share-social-icons
-abc.com.py##.whatsapp-button-container
 abc.net.au##.FixedHeader_shareBtn__yNush
 abc.net.au##.ShareBanner_container__OX63I
 abc.net.au##div[data-component="ShareUtility"]
@@ -564,7 +563,6 @@ aif.ru##.sharing_item
 aimp.ru###footer_counter
 aimp.ru##.news_story > div
 ain.ua,guildwars2.com#@#.post-social
-airandspaceforces.com###footer-social
 aiseesoft.com###share-list
 al-ain.com,al-sharq.com,cartacapital.com.br,cellulare-magazine.it,ocafezinho.com,ringsidenews.com,tv100.com##.google-news
 al.com,cleveland.com,lehighvalleylive.com,masslive.com,mlive.com,newyorkupstate.com,nj.com,oregonlive.com,pennlive.com,silive.com,syracuse.com##.sharebarBetaWrapper
@@ -716,7 +714,6 @@ centrometeoitaliano.it,leggo.it###box-social
 cgdirector.com##.cgd-social-wrapper
 cgtn.com##.news-share-wrapper
 cgtn.com,citynews.ca##.share-icon
-channelnewsasia.com##.button--google-preferred
 checkyourmath.com,techonthenet.com##.article_footer
 cheezburger.com##.chz-no-shrink
 cheezburger.com##.chz-round.chz-icon-btn
@@ -1430,6 +1427,7 @@ vk.com#@#.share_link
 vtvgujarati.com#@#.sharing-box
 w3schools.com##.ws-share
 wapa.pe##.container_shared--internal
+washingtonexaminer.com##.meta-row
 watchhentai.net##.ep-share-toggle
 wattpad.com##[aria-label="Social media links"]
 wccftech.com###google_preferred_source_box
@@ -1455,7 +1453,6 @@ wired.com##div[class^="StickyBoxWrapper"]
 wired.it#@#.sharebox
 wnep.com##.article__sharing
 wpolityce.pl#@#.icon-facebook-official
-www.channelnewsasia.com##.google-preferred__button-wrapper
 www.opera.com##.footer__follow-label
 www.opera.com##.footer__social-icons
 xbiz.com##.tool-list

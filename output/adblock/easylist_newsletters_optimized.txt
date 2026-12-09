@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-08T15:07:36Z
+! Version: 2026-12-09T17:35:13Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,007
+! Rules: 1,008
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -766,6 +766,7 @@ tastemade.com##+js(set-local-storage-item, hide-cookbook-modal-0, true)
 tastesbetterfromscratch.com##.block-meal-plan
 tastesbetterfromscratch.com##.wprm-custom-cta
 techcrunch.com##.wp-block-techcrunch-newsletter-signup-compact
+technobezz.com###tb-newsletter
 technologynetworks.com##.base_subscribe_footer
 techrepublic.com##.ta-campaign-widget__popup-wrapper
 tecmint.com###custom_html-12

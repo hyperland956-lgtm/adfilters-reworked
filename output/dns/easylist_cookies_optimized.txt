@@ -1,8 +1,8 @@
 # Title: EasyList Cookie List (Optimized) (DNS/hosts format)
-# Version: 2026-12-08T15:07:36Z
+# Version: 2026-12-09T17:35:13Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 317
+# Domains: 318
 #
 0.0.0.0 9jdq2a.poco.de
 0.0.0.0 acconsento.click
@@ -172,6 +172,7 @@
 0.0.0.0 cookies.jeugdjournaal.nl
 0.0.0.0 cookies.leadplace.fr
 0.0.0.0 cookies.leavening.com
+0.0.0.0 cookies.lenus.io
 0.0.0.0 cookies.lmt.lv
 0.0.0.0 cookies.nos.nl
 0.0.0.0 cookies.ptj.de

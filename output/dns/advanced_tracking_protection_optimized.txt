@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-08T15:07:36Z
+# Version: 2026-12-09T17:35:13Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 130,294
+# Domains: 130,299
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -369,7 +369,6 @@
 0.0.0.0 20search.edge46.testandtarget.omniture.com
 0.0.0.0 21fhq0t574p.talentkit.io
 0.0.0.0 21udflra4wd.app-dev.cainthus.com
-0.0.0.0 2222.ro
 0.0.0.0 24.mrb-bd.com
 0.0.0.0 24counter.com
 0.0.0.0 24log.com
@@ -2611,7 +2610,6 @@
 0.0.0.0 abkdae.namshi.com
 0.0.0.0 abkobh.chobirich.com
 0.0.0.0 ablage.heytoki.de
-0.0.0.0 ablyft.com
 0.0.0.0 abm.kvant.co
 0.0.0.0 abmce.texas-standard.com
 0.0.0.0 abmeldung.information.o2.de
@@ -4268,6 +4266,7 @@
 0.0.0.0 ahzkn.manduka.com
 0.0.0.0 ahzqgr.au-sonpo.co.jp
 0.0.0.0 ahzygy.thesteelshop.com
+0.0.0.0 ai.idg.se
 0.0.0.0 ai.mist.com
 0.0.0.0 ai.net.anwalt.de
 0.0.0.0 ai.thermo.com
@@ -4644,7 +4643,6 @@
 0.0.0.0 aline.institutoalinepinho.com
 0.0.0.0 aliveachiever.com
 0.0.0.0 aljdbnno.sportadventure.pl
-0.0.0.0 alketech.eu
 0.0.0.0 alkhkw.jul7me.com
 0.0.0.0 alkiss.softsan.de
 0.0.0.0 alkwxn.kalkifashion.com
@@ -8267,6 +8265,7 @@
 0.0.0.0 api.tortamanoodontologia.com.br
 0.0.0.0 api.toyboxdiversoes.com.br
 0.0.0.0 api.trabalhedeondequiser.com.br
+0.0.0.0 api.trackship.shipengine.com
 0.0.0.0 api.trafegocomhamilton.com.br
 0.0.0.0 api.treinoproporcional.website
 0.0.0.0 api.tricotstore.com.br
@@ -8570,7 +8569,6 @@
 0.0.0.0 app.dr-machon.de
 0.0.0.0 app.drprecoce.com
 0.0.0.0 app.dtlphx.net
-0.0.0.0 app.dub.co
 0.0.0.0 app.e.dowjones.com
 0.0.0.0 app.e.gettyimages.com
 0.0.0.0 app.ecupirates.com
@@ -8986,7 +8984,6 @@
 0.0.0.0 app03.ikk-classic.de
 0.0.0.0 app1.silkify.nl
 0.0.0.0 app2.rottne.com
-0.0.0.0 appanalysis.banggood.com
 0.0.0.0 appboycdn.com
 0.0.0.0 appcast.io
 0.0.0.0 appcpi.net
@@ -10580,7 +10577,6 @@
 0.0.0.0 beacon.joinlede.com
 0.0.0.0 beacon.klm.com
 0.0.0.0 beacon.kmi-us.com
-0.0.0.0 beacon.logging.zozo.com
 0.0.0.0 beacon.lycos.com
 0.0.0.0 beacon.nc-net.or.jp
 0.0.0.0 beacon.necotracks.jp
@@ -14410,6 +14406,7 @@
 0.0.0.0 clarium.io
 0.0.0.0 clarivoy.com
 0.0.0.0 classicnotebook.com
+0.0.0.0 classify-app-in.allawnos.com
 0.0.0.0 claudio.pkfinder.ch
 0.0.0.0 claudio.treintastudios.com
 0.0.0.0 clavecin.taokids.be
@@ -14484,6 +14481,7 @@
 0.0.0.0 click.jasmin.com
 0.0.0.0 click.kataweb.it
 0.0.0.0 click.lenovo.com
+0.0.0.0 click.linkadx.com
 0.0.0.0 click.mensclinicalreview.com
 0.0.0.0 click.misstomrsbox.com
 0.0.0.0 click.mmotoplay.com
@@ -16726,6 +16724,7 @@
 0.0.0.0 crykue.muckbootcompany.co.uk
 0.0.0.0 cryo.socialblade.com
 0.0.0.0 crypticgenius.com
+0.0.0.0 crypto-loot.com
 0.0.0.0 cryptonow.algomoneo.com
 0.0.0.0 crystalboulevard.com
 0.0.0.0 crystaldewfarm.com
@@ -25774,6 +25773,7 @@
 0.0.0.0 dm.costarrosaclub.com
 0.0.0.0 dm.danessamyricksbeauty.eu
 0.0.0.0 dm.pstatp.com
+0.0.0.0 dm.slim01.jp
 0.0.0.0 dm.smasfleet.jp
 0.0.0.0 dm.smfl.jp
 0.0.0.0 dm.syntelli.com
@@ -25838,7 +25838,6 @@
 0.0.0.0 dmz.rottne.com
 0.0.0.0 dmzls.safe-installation.com
 0.0.0.0 dmztm.varley.com
-0.0.0.0 dn-analytics.alketech.eu
 0.0.0.0 dn.cydno.co.uk
 0.0.0.0 dn.dailyneed.org
 0.0.0.0 dn34cbtcv9mef.cloudfront.net
@@ -31195,6 +31194,7 @@
 0.0.0.0 fishersfinds.com
 0.0.0.0 fishhoo.com
 0.0.0.0 fishing.bucketbro.com.au
+0.0.0.0 fishingheart.com
 0.0.0.0 fishingrodsgalore.com
 0.0.0.0 fishspies.com
 0.0.0.0 fit.bedrijfsfitnessnederland.nl
@@ -41881,11 +41881,13 @@
 0.0.0.0 hostmaster.undiaenlausj.com
 0.0.0.0 hot-count.com
 0.0.0.0 hotel-marketing.hrs.com
+0.0.0.0 hotelcloset.com
 0.0.0.0 hotjar.com
 0.0.0.0 hotjar.io
 0.0.0.0 hotlog.ru
 0.0.0.0 hotpotato.karmawellnesskitchen.com
 0.0.0.0 hotrank.com.tw
+0.0.0.0 houseahoy.com
 0.0.0.0 housewheels.com
 0.0.0.0 houston.advgo.net
 0.0.0.0 hoverfly.cdengine.co.uk
@@ -42691,6 +42693,7 @@
 0.0.0.0 igtgh.rejuvia.co
 0.0.0.0 igtuh.nosignalloss.com
 0.0.0.0 iguana.delbaoliveira.com
+0.0.0.0 iguanaowners.com
 0.0.0.0 iguazu.doordash.com
 0.0.0.0 igvjd.cousinssubs.com
 0.0.0.0 igxqyi.iese.edu
@@ -43824,7 +43827,6 @@
 0.0.0.0 info.edm.heartsonfire.com
 0.0.0.0 info.edriving.com
 0.0.0.0 info.edtrainingcenter.com
-0.0.0.0 info.eecoonline.com
 0.0.0.0 info.eedinc.com
 0.0.0.0 info.election-america.com
 0.0.0.0 info.elliemae.com
@@ -47686,6 +47688,7 @@
 0.0.0.0 landingtelecentro.mkt.telecentro.com.ar
 0.0.0.0 landkarts.com
 0.0.0.0 landlordspy.com
+0.0.0.0 landsizes.com
 0.0.0.0 landsnail.brownfield.dev
 0.0.0.0 landsnail.garasjeport1.no
 0.0.0.0 landsnail.motin.eu
@@ -48063,6 +48066,7 @@
 0.0.0.0 letsgo.amuseyourday.com
 0.0.0.0 letsgo.bobiotics.nl
 0.0.0.0 letsgo.purebob.com
+0.0.0.0 letsruminate.com
 0.0.0.0 lettuce.farmtopeople.com
 0.0.0.0 leurg.ritualzeroproof.com
 0.0.0.0 levexis.com
@@ -55866,6 +55870,7 @@
 0.0.0.0 logging.je-apps.com
 0.0.0.0 logging.prefixbox.com
 0.0.0.0 logging.pw.adn.cloud
+0.0.0.0 logging.zozo.com
 0.0.0.0 loggingapi.spingo.com
 0.0.0.0 loggly.cheatsheet.com
 0.0.0.0 loggly.com
@@ -55957,7 +55962,6 @@
 0.0.0.0 logsink.zedge.net
 0.0.0.0 logsk.glomancloud.gr
 0.0.0.0 logssug.ucweb.com
-0.0.0.0 logstash-3.radio-canada.ca
 0.0.0.0 logtake.weidian.com
 0.0.0.0 logua.com
 0.0.0.0 logupdate.avlyun.sec.miui.com
@@ -57121,6 +57125,7 @@
 0.0.0.0 mapp.peacocks.co.uk
 0.0.0.0 mapp.yesstyle.com
 0.0.0.0 mapscu.fmservice.com
+0.0.0.0 maptensor.com
 0.0.0.0 mapvaa.reloj.es
 0.0.0.0 mapvl.getinvestors.net
 0.0.0.0 mar.englishkaku.com
@@ -57578,7 +57583,6 @@
 0.0.0.0 marketing.devilslakend.com
 0.0.0.0 marketing.dialysisiq.com
 0.0.0.0 marketing.dienerlaw.net
-0.0.0.0 marketing.digitaledge.marketing
 0.0.0.0 marketing.digitalvega.com
 0.0.0.0 marketing.digitalwarehouse.com
 0.0.0.0 marketing.diningalliance.com
@@ -58408,7 +58412,6 @@
 0.0.0.0 marketing.revivedental.com
 0.0.0.0 marketing.revparts.com
 0.0.0.0 marketing.revrecreationgroup.com
-0.0.0.0 marketing.revrvgroup.com
 0.0.0.0 marketing.rfactr.com
 0.0.0.0 marketing.rfl.uk.com
 0.0.0.0 marketing.rhinofoods.com
@@ -67673,6 +67676,7 @@
 0.0.0.0 obsidiangems.com
 0.0.0.0 obtfhl.bellemaison.jp
 0.0.0.0 obtqre.contactlensking.com
+0.0.0.0 obus-conf-in.heytapmobile.com
 0.0.0.0 obus-in.dc.heytapmobile.com
 0.0.0.0 obutl.4patriots.com
 0.0.0.0 obvio.vetanatomia.com.br
@@ -74259,6 +74263,7 @@
 0.0.0.0 researchnow.co.uk
 0.0.0.0 researchnow.com
 0.0.0.0 reset.net.home24.fr
+0.0.0.0 resjscdn.com
 0.0.0.0 resolver.gslb.mi-idc.com
 0.0.0.0 resolver.msg.global.xiaomi.net.iberostar.com
 0.0.0.0 reson8.com
@@ -74330,7 +74335,6 @@
 0.0.0.0 response.ingrammicrocloud.com
 0.0.0.0 response.iqpc.com
 0.0.0.0 response.kadient.com
-0.0.0.0 response.littletikescommercial.com
 0.0.0.0 response.marketone.com
 0.0.0.0 response.miracle-recreation.com
 0.0.0.0 response.operative.com
@@ -79799,6 +79803,7 @@
 0.0.0.0 server.furnberry.com
 0.0.0.0 server.furniturecity.sg
 0.0.0.0 server.furnituredepot.sg
+0.0.0.0 server.fuse.analytics-engine.com
 0.0.0.0 server.fusionarena.ch
 0.0.0.0 server.fusiondripbd.com
 0.0.0.0 server.fusionlivinginterior.com
@@ -86274,7 +86279,6 @@
 0.0.0.0 siprxt.velez.com.co
 0.0.0.0 siqjzh.incenza.com
 0.0.0.0 siqkut.doctorshoes.com.br
-0.0.0.0 sirdata.eu
 0.0.0.0 sis8.premieremoisson.com
 0.0.0.0 sisag.piquetea.com
 0.0.0.0 sisdtb.climatempo.com.br
@@ -111910,7 +111914,6 @@
 0.0.0.0 swa.millesima.net
 0.0.0.0 swa.millesima.pt
 0.0.0.0 swa.monabanq.com
-0.0.0.0 swa.nexive.it
 0.0.0.0 swa.personalcreations.com
 0.0.0.0 swa.proflowers.com
 0.0.0.0 swa.proplants.com
@@ -113598,7 +113601,6 @@
 0.0.0.0 tagging.bourbon-sleeckx.com
 0.0.0.0 tagging.chartrequest.com
 0.0.0.0 tagging.chefstable.restaurant
-0.0.0.0 tagging.conde.digital
 0.0.0.0 tagging.debontewever.nl
 0.0.0.0 tagging.dekeij.nl
 0.0.0.0 tagging.depresenteerschool.nl
@@ -119219,6 +119221,7 @@
 0.0.0.0 tracking-api-4lasu2nlcq-ew.a.run.app
 0.0.0.0 tracking-api.g2.com
 0.0.0.0 tracking-api.hotmart.com
+0.0.0.0 tracking-api.mangopulse.net
 0.0.0.0 tracking-api.passeidireto.com
 0.0.0.0 tracking-api.razor.media
 0.0.0.0 tracking-api.sub100.com.br
@@ -119339,7 +119342,9 @@
 0.0.0.0 tracking.axis-kobetsu.jp
 0.0.0.0 tracking.axis.onl
 0.0.0.0 tracking.azimutyachts.com
+0.0.0.0 tracking.b-cdn.net
 0.0.0.0 tracking.b2x.bet.br
+0.0.0.0 tracking.bababam.com
 0.0.0.0 tracking.backdropsource.com
 0.0.0.0 tracking.bagpacxi.com
 0.0.0.0 tracking.ballarena.com
@@ -123283,7 +123288,6 @@
 0.0.0.0 umami.trackiq.com
 0.0.0.0 umami.trapilot.ai
 0.0.0.0 umami.vidcore.net
-0.0.0.0 umami.vidfast.pro
 0.0.0.0 umami.vidfast.vc
 0.0.0.0 umami.vidup.to
 0.0.0.0 umami2.devliang.xyz
@@ -130000,6 +130004,7 @@
 0.0.0.0 zokpt.purityproducts.com
 0.0.0.0 zonegroove.com
 0.0.0.0 zonewedgeshaft.com
+0.0.0.0 zononi.com
 0.0.0.0 zoomanalytics.co
 0.0.0.0 zoomdv241sbc.net.mydays.de
 0.0.0.0 zoomdvc214mmr.net.mydays.de

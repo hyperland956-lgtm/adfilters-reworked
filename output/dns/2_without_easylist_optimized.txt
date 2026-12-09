@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-08T15:07:36Z
+# Version: 2026-12-09T17:35:13Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,574
+# Domains: 14,575
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -7070,6 +7070,7 @@
 0.0.0.0 inspiradonapalavra.go-static.info
 0.0.0.0 installp.com
 0.0.0.0 instaread-ads.s3.amazonaws.com
+0.0.0.0 intel.thehub.ca
 0.0.0.0 interlinecustomroofingllc.com
 0.0.0.0 internal-api.tbllreg.com
 0.0.0.0 internal-ui.central.go-static.info

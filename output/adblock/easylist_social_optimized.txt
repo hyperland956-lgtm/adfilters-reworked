@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-08T15:07:36Z
+! Version: 2026-12-09T17:35:13Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -587,6 +587,7 @@ andreagaleazzi.com##.mercatino-toggle
 andreagaleazzi.com##.social-bookmarks
 androidheadlines.com##.push-notification
 androidheadlines.com##.widget-ahcount
+androidheadlines.com,bitcoinworld.co.in,bukvy.org,digitalinformationworld.com,douglasnow.com,earthsky.org,energy-reporters.com,gidhaur.com,san.com,watchinamerica.com##.post-share
 androidpolice.com###sharingButtonPopup
 androidpolice.com##.btn-linkedIn
 androidpolice.com##.btn-reddit
@@ -614,6 +615,8 @@ archaeology.org##.site-socials
 archifacile.fr,atomic-robo.com,autobelle.it,bollywoodhungama.com,chnetwork.org,classicreload.com,donnahay.com.au,fotografidigitali.it,gamingonlinux.com,joburg.org.za,lavoro.gov.it,ledpros.ca,meteovista.be,navigaweb.net,nexto.pl,phoronix.com,rasom.it,sfr.fr,telesatellite.com,ucl.ac.uk,weeronline.nl,whtop.com,zookeys.pensoft.net###social
 archiveofourown.org#@##social_media
 artnews.com,deadline.com,goldderby.com,hollywoodreporter.com,robbreport.com,rollingstone.com,sheknows.com,sportico.com,vibe.com,wwd.com##.o-google-preferred-button
+arynews.tv##.google-share-wrapper
+arynews.tv##.header-social
 as.com##.sh-bar
 asahi.com##.SnsName
 asahi.com##.SnsUtilityArea
@@ -682,7 +685,6 @@ bulawayo24.com,canalarte1.uol.com.br,cleartechnology.nl,dbknews.com,designtaxi.c
 bulawayo24.com,cnr.cn,foodbeast.com,forbes.ru,iol.pt,levantenews.it,twistedfood.co.uk##.shares
 burgosconecta.es,diariosur.es,diariovasco.com,elcomercio.es,elcorreo.com,eldiariomontanes.es,elnortedecastilla.es,hoy.es,ideal.es,larioja.com,lasprovincias.es,laverdad.es,lavozdigital.es,leonoticias.com,salamancahoy.es,todoalicante.es##.v-btn--2
 business-standard.com##.MetaPost_flwggle__kFKIT
-business-standard.com##.prefsourcebtn
 business-standard.com##.whtsclick
 businessday.ng##.join-whatsapp
 businessinsider.com##.brands-social
@@ -814,6 +816,7 @@ dw.com##[data-tracking-name="footer-section-social-media"]
 dw.com##[data-tracking-name^="sharing-icons-"]
 ea.com##ea-social-links
 eadaily.com##.feed
+earthsky.org##.connect-2
 ebc.com.br##.redes-sociais-header
 ecohustler.com##.zine-share-sidebar
 elcolombiano.com##.contenedor-google-noticias
@@ -841,6 +844,7 @@ estadiodeportivo.com##.boton-share
 ettoday.net###et_sticky_pc
 ettoday.net##.et_social_2
 eurointegration.com.ua##.post__social
+euromaidanpress.com##.cs-meta-google-news
 euronews.com##.js-c-article-partage-commentaire-share
 europapress.es###subnavegacionFixed
 eurovisionworld.com##.social_a
@@ -910,7 +914,6 @@ gamingbolt.com##.tag-social-media
 gastrojournal.ch,myanimelist.net##.footer-social-media
 gazetawroclawska.pl##.atomsArticleFoot__socialMedia
 geki-cine.jp,heiwa-9inday.jp,hypnosismic-anime.com,idolmaster-official.jp,mamodan-plus.clony.co.jp,monsterhunternow.belugacpn.jp,ranking.sanrio.co.jp,ufret.jp#@#a[href^="https://twitter.com/intent/tweet?"]
-genbeta.com,vidaextra.com,xataka.com.mx##.menu-follow
 genius.com##div[class^="ShareButtons_"]
 getcomics.org##.post-footer-shr
 gfinityesports.com,stealthoptional.com##.article-float-buttons
@@ -1133,7 +1136,6 @@ ndtv.com##.vj_copy-i
 needlenthread.com#@#.pinterest1
 neowin.net##.footer-top-col:has(> .footer-social)
 neowin.net##.nav-social-alt
-neowin.net##.twitter-link
 nerdist.com##.nerdist-social-share
 nerdist.com#@#.social-share-box
 newrepublic.com##.footer__middleRow
@@ -1235,7 +1237,6 @@ pravda.com.ua##.footer_social
 pravda.com.ua##.post_social_item
 presseportal.de##.story-sharing
 psychologytoday.com##.social-links-bottom
-publichealthpolicyjournal.com,theonion.com##.wp-block-outermost-social-sharing
 publico.pt##.social-tools
 qiita.com##[class^="style-"] > [class^="style-"] > div[class^="style-"]:has(> button[aria-label][title][aria-describedby] + p[id][role="tooltip"])
 qiita.com##[href^="https://b.hatena.ne.jp/entry/"]
@@ -1334,6 +1335,8 @@ techcrunch.com##.wp-block-tc23-author-card-social
 techcrunch.com##.wp-block-techcrunch-social-share
 technastic.com##.post__share-div
 technastic.com##.social-share-mobile__wrap
+technobezz.com##.google-news-source-section
+technobezz.com##.tb-ps-follow
 technologyreview.com##div[class^="socialList_"]
 techpartner.news##.badge-light
 techradar.com##.facebook-icon
@@ -1358,8 +1361,6 @@ thedirect.com##.follow-bar
 thedirect.com##.share-bar-2
 theepochtimes.com###article_top_right_share_btn
 thefitcareerist.com,thewalrus.ca##.dpsp-network-list-item
-thefreedictionary.com###fixedBlock
-thefreedictionary.com##.fb-share
 theguardian.com##div > gu-island[name="ShareButton"]
 thehackernews.com##.float-share
 thehackernews.com##.follow-box
@@ -1400,7 +1401,6 @@ tweaktown.com##.tt-preferred-sources
 tweetgen.com#@##tweetContainer
 twitch.tv##.social-media-link
 ubitennis.com##.piede-social
-unionesarda.it##.socials-link
 united24media.com##.gtm-bottom-popup-article
 univ-journal.jp##.snsSpace
 unsw.edu.au##.uds-social-follow

@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-08T15:07:36Z
+! Version: 2026-12-09T17:35:13Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -291,6 +291,7 @@ makerworld.com##body:style(overflow: auto !important; position: initial !importa
 me-qr.com##.modal-apps
 mega.nz#@#.notification-button
 mercari.com###getTheAppFooter
+metar-taf.com##.download-info
 mobi24.net#@#a[href^="http://www.mobi24.net/"]
 mobi24.net#@#a[href^="https://www.mobi24.net/"]
 moneycontrol.com##.get_app_sticky_btn
@@ -362,7 +363,6 @@ sportskeeda.com##.sidebar-app-download
 sunday-webry.com##.app-read-content
 swisscows.com##.home-link-instruction
 szeretlekmagyarorszag.hu##.modal-app-promo
-tbsnews.net###___tbspushdiv
 techwalla.com##.component-push-notification
 temu.com##div[style="height:0.66rem"]
 tenor.com##.LanguageBanner

@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (DNS/hosts format)
-# Version: 2026-12-08T15:07:36Z
+# Version: 2026-12-09T17:35:13Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 150,292
+# Domains: 150,305
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -5305,7 +5305,6 @@
 0.0.0.0 ablinksuni.a.grubhub.com
 0.0.0.0 ablinksuni.a.seamless.com
 0.0.0.0 ablsrv.com
-0.0.0.0 ablyft.com
 0.0.0.0 abm.kvant.co
 0.0.0.0 abmail.info.amaro.com
 0.0.0.0 abmail.peak.net
@@ -12118,6 +12117,7 @@
 0.0.0.0 api.tortamanoodontologia.com.br
 0.0.0.0 api.toyboxdiversoes.com.br
 0.0.0.0 api.trabalhedeondequiser.com.br
+0.0.0.0 api.trackship.shipengine.com
 0.0.0.0 api.trafegocomhamilton.com.br
 0.0.0.0 api.treinoproporcional.website
 0.0.0.0 api.tricotstore.com.br
@@ -15425,7 +15425,6 @@
 0.0.0.0 beacon.klm.com
 0.0.0.0 beacon.kmi-us.com
 0.0.0.0 beacon.krxd.net
-0.0.0.0 beacon.logging.zozo.com
 0.0.0.0 beacon.lycos.com
 0.0.0.0 beacon.nc-net.or.jp
 0.0.0.0 beacon.necotracks.jp
@@ -20206,6 +20205,7 @@
 0.0.0.0 clarivoy.com
 0.0.0.0 claruscommerce.actonservice.com
 0.0.0.0 classicnotebook.com
+0.0.0.0 classify-app-in.allawnos.com
 0.0.0.0 classistatic.de
 0.0.0.0 classroominc.actonservice.com
 0.0.0.0 claudio.pkfinder.ch
@@ -20329,6 +20329,7 @@
 0.0.0.0 click.jasmin.com
 0.0.0.0 click.kataweb.it
 0.0.0.0 click.lenovo.com
+0.0.0.0 click.linkadx.com
 0.0.0.0 click.lmbcustomersupport.com
 0.0.0.0 click.mail.carousell.com
 0.0.0.0 click.mail.thecarousell.com
@@ -32838,6 +32839,7 @@
 0.0.0.0 dm.costarrosaclub.com
 0.0.0.0 dm.danessamyricksbeauty.eu
 0.0.0.0 dm.pstatp.com
+0.0.0.0 dm.slim01.jp
 0.0.0.0 dm.smasfleet.jp
 0.0.0.0 dm.smfl.jp
 0.0.0.0 dm.syntelli.com
@@ -39238,6 +39240,7 @@
 0.0.0.0 fishhoo.com
 0.0.0.0 fishing.bucketbro.com.au
 0.0.0.0 fishing.daigostudio.com
+0.0.0.0 fishingheart.com
 0.0.0.0 fishingrodsgalore.com
 0.0.0.0 fishrobotflower.com
 0.0.0.0 fishspies.com
@@ -51237,6 +51240,7 @@
 0.0.0.0 hot-india.com
 0.0.0.0 hotel-marketing.hrs.com
 0.0.0.0 hotelchamp.com
+0.0.0.0 hotelcloset.com
 0.0.0.0 hotjar.com
 0.0.0.0 hotjar.io
 0.0.0.0 hotlog.ru
@@ -51246,6 +51250,7 @@
 0.0.0.0 hottraffic.nl
 0.0.0.0 hotwords.com
 0.0.0.0 hotwords.es
+0.0.0.0 houseahoy.com
 0.0.0.0 housewheels.com
 0.0.0.0 houston-content.cresa.com
 0.0.0.0 houston.advgo.net
@@ -52215,6 +52220,7 @@
 0.0.0.0 igtgh.rejuvia.co
 0.0.0.0 igtuh.nosignalloss.com
 0.0.0.0 iguana.delbaoliveira.com
+0.0.0.0 iguanaowners.com
 0.0.0.0 iguazu.doordash.com
 0.0.0.0 igvjd.cousinssubs.com
 0.0.0.0 igxqyi.iese.edu
@@ -58284,6 +58290,7 @@
 0.0.0.0 landkarts.com
 0.0.0.0 landlordspy.com
 0.0.0.0 landrykling.actonservice.com
+0.0.0.0 landsizes.com
 0.0.0.0 landsnail.brownfield.dev
 0.0.0.0 landsnail.garasjeport1.no
 0.0.0.0 landsnail.motin.eu
@@ -58766,6 +58773,7 @@
 0.0.0.0 letsgo.purebob.com
 0.0.0.0 letslinc.com
 0.0.0.0 letsporn.com
+0.0.0.0 letsruminate.com
 0.0.0.0 letterbox-path.com
 0.0.0.0 letterboxtrail.com
 0.0.0.0 letterrecoveryunplanted.com
@@ -67540,6 +67548,7 @@
 0.0.0.0 logging.je-apps.com
 0.0.0.0 logging.prefixbox.com
 0.0.0.0 logging.pw.adn.cloud
+0.0.0.0 logging.zozo.com
 0.0.0.0 loggingapi.spingo.com
 0.0.0.0 loggly.cheatsheet.com
 0.0.0.0 loggly.com
@@ -69020,6 +69029,7 @@
 0.0.0.0 mapp.peacocks.co.uk
 0.0.0.0 mapp.yesstyle.com
 0.0.0.0 mapscu.fmservice.com
+0.0.0.0 maptensor.com
 0.0.0.0 maptiler.com
 0.0.0.0 mapvaa.reloj.es
 0.0.0.0 mapvl.getinvestors.net
@@ -80903,6 +80913,7 @@
 0.0.0.0 obsidiangems.com
 0.0.0.0 obtfhl.bellemaison.jp
 0.0.0.0 obtqre.contactlensking.com
+0.0.0.0 obus-conf-in.heytapmobile.com
 0.0.0.0 obus-in.dc.heytapmobile.com
 0.0.0.0 obutl.4patriots.com
 0.0.0.0 obvio.vetanatomia.com.br
@@ -88814,6 +88825,7 @@
 0.0.0.0 resetpassword.surepetcare.io
 0.0.0.0 resetsrv.com
 0.0.0.0 reshin.de
+0.0.0.0 resjscdn.com
 0.0.0.0 resmeter.respublica.al
 0.0.0.0 resolution.taxdefensenetwork.com
 0.0.0.0 resolutionmedia.com
@@ -95241,6 +95253,7 @@
 0.0.0.0 server.furnberry.com
 0.0.0.0 server.furniturecity.sg
 0.0.0.0 server.furnituredepot.sg
+0.0.0.0 server.fuse.analytics-engine.com
 0.0.0.0 server.fusionarena.ch
 0.0.0.0 server.fusiondripbd.com
 0.0.0.0 server.fusionlivinginterior.com

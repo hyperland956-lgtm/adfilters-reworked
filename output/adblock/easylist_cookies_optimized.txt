@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Cookie List (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Cookie List, preserving all network rules.
-! Version: 2026-12-08T15:07:36Z
+! Version: 2026-12-09T17:35:13Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 5,907
+! Rules: 5,912
 !
 -consent-banner-
 -consent-banner.
@@ -1704,6 +1704,7 @@ ameliconnect.ameli.fr###pageConsentement
 americanexpress.ch,cashback-cards.ch,swisscard.ch##+js(set-cookie, sc-privacy-settings, true)
 amiga-life.com,arctic.de,baer-schuhe.at,baer-schuhe.ch,baer-schuhe.de,baer-shoes.co.uk,baer-shoes.com,bikebox-shop.de,blumixx.de,buss-wohnen.de,cafe-royal.com,catolet-world.com,catoletworld.com,electropapa.com,gefu.com,graf-dichtungen.de,jawoll.de,jerry-s.com,keimling.ch,keimling.de,kineco-shop.de,klwshop.de,licefa-eyewear.com,licefa.de,maksyna.com,mline.com,moebel-as.de,moses-verlag.de,naturbaustoffcentrum.de,par71.de,pro-biomarkt.de,roesle.com,sperli.de,studio-ausruestung.de,vosker.shop##body,html:style(overflow: auto !important; position: initial !important;)
 amigosmuseoreinasofia.org##+js(set-cookie, consentcookies_Esenciales, OK)
+amiunique.org,armegoszto.hu,kaidee.com,rewardlink.io,smaxi.vgn.de,stellarium-web.org##.v-snack__wrapper
 amnesty.nl##+js(set-cookie, amnesty-cookies, 000)
 amosbld.co.il,billiard.co.il,brandsonsale.co.il,cameracity.co.il,carmelpc.co.il,ceramicdepot.co.il,depot365.co.il,dror-tools.co.il,drummer.co.il,dynamica.co.il,dyo-ink.co.il,electro-buy.co.il,eline.co.il,elitaieb.co.il,espressobar.com,foxhead.co.il,freedio.co.il,grillmaster.co.il,hacontainer.co.il,hotbuy.co.il,iwtools.co.il,j-sale.co.il,kafu.co.il,kfar.co.il,kilombo.co.il,knaani.co.il,ktech.co.il,laserline.co.il,lcdeal.co.il,levhabait.co.il,mabudi.co.il,mai-art.co.il,mnmltd.co.il,motoline.co.il,msport.co.il,mugrabi.co.il,musicol-shop.co.il,musicworld.co.il,orpc.co.il,out-of-the-box.co.il,owlmarket.co.il,pascale.co.il,pokito.co.il,pro-safety.co.il,selaram.co.il,speedio.co.il,sportcenter.co.il,studioland.co.il,sulemastore.co.il,taflaya.co.il,tapro.co.il,technoshlomo.co.il,totalsport.co.il,toysandmore.co.il,victor-arizot.co.il,video.org.il,voltstreet.co.il,welovecoffee.co.il,wineandmore.co.il,workimhi.co.il##div[class^="cookiesPopup"]
 amp-lasexta-com.cdn.ampproject.org,amp.cnn.com#@#amp-consent
@@ -3359,6 +3360,7 @@ iol.co.za##[data-dialog="true"]
 ionmobile.es##+js(set-cookie, policyDirective, rejected)
 iqoo.com,vivo.com###vcm-v-consent-sdk
 iqoption.com##+js(set-local-storage-item, cookie_usage_accepted, 1)
+irbank.net###ib-consent
 is1c.ru##.cookies-block-wrap
 isarradweg.de,lilcat.com##+js(set-cookie, cookie-consent, accepted, , reload, 1)
 iscc-system.org##+js(set-session-storage-item, aesirx-analytics-rejected, true)
@@ -4664,6 +4666,7 @@ stroga-festival.de##+js(set-cookie, third-party, required, , reload, 1)
 strom-germering.de#@##cookie-note
 stromnetz.berlin##+js(set-cookie, cookieAgree, true)
 stromnetz.berlin##+js(set-cookie, cookieSelection, required)
+studentagency.cz##div[aria-labelledby="cookiesTitle"]
 studentapan.se##+js(set-cookie, accepted_cookie_policy, true)
 studienwahl.de##+js(set-cookie, mrm_gdpr, 1)
 studienwahl.de##+js(set-cookie, necessary_consent, accepted)
@@ -4735,6 +4738,7 @@ tattoodo.com##+js(set-local-storage-item, accepted_cookie, true)
 tcm.com##.universal-footer__ribbon
 teams.live.com###GATHER_COOKIE_BANNER
 teamtailor.com##+js(set-local-storage-item, CookieConsent--hideCookieConsent, true)
+tecconcursos.com.br###tec-cookie-banner
 techbang.com##.notify_stickie
 techmot24.pl##+js(set-cookie, RodoPopup, 0)
 technikmuseum.berlin##+js(set-local-storage-item, technikmuseum-required-enabled, true)
@@ -5486,6 +5490,7 @@ zwembaddekouter.be##+js(set-cookie, allowCookies, 1, , reload, 1)
 ||cookies.jeugdjournaal.nl^
 ||cookies.leadplace.fr^
 ||cookies.leavening.com^
+||cookies.lenus.io^
 ||cookies.lmt.lv^
 ||cookies.nos.nl^
 ||cookies.ptj.de^

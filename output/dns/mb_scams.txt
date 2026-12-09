@@ -1,8 +1,8 @@
 # Title: Malwarebytes Scams & Malware (DNS/hosts format)
-# Version: 2026-12-07T14:18:01Z
+# Version: 2026-12-09T17:35:13Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 33,160
+# Domains: 33,159
 #
 0.0.0.0 0-0-----------------------------------------------------------0.com
 0.0.0.0 0-google.com
@@ -1356,6 +1356,7 @@
 0.0.0.0 acvforhealth.com
 0.0.0.0 acwergt4h5y67imjtnhrb3r2ecwdedef.weebly.com
 0.0.0.0 ad-content-not-following-community-st.netlify.app
+0.0.0.0 ad-track.live
 0.0.0.0 ad1qrtv.duckdns.org
 0.0.0.0 ad2up.com
 0.0.0.0 adaccountsupporter.firebaseapp.com
@@ -1447,6 +1448,7 @@
 0.0.0.0 adsmanager.my.id
 0.0.0.0 adspheremedia.com
 0.0.0.0 adstarget.net
+0.0.0.0 adsways.com
 0.0.0.0 adudubai.com
 0.0.0.0 aduld.click
 0.0.0.0 adulterygreetimpostor.com
@@ -2089,6 +2091,7 @@
 0.0.0.0 alpienenet.live
 0.0.0.0 alpinashop.bg
 0.0.0.0 alpinevalleyticketoffice.org
+0.0.0.0 alquimiarquitectura.es
 0.0.0.0 alrbyr910.wixsite.com
 0.0.0.0 alsstartpagina.nl
 0.0.0.0 alstrome9riya10.com
@@ -7018,7 +7021,6 @@
 0.0.0.0 cudgeletc.com
 0.0.0.0 cue.bwk.mybluehost.me
 0.0.0.0 cueinboseprol.godaddysites.com
-0.0.0.0 cuentanexoenlineaus.z5.web.core.windows.net
 0.0.0.0 cug.sckxppzdm.com
 0.0.0.0 cuisine1.pages.dev
 0.0.0.0 cuisineenvoyadvertise.com
@@ -9938,7 +9940,6 @@
 0.0.0.0 filestrue.com
 0.0.0.0 filesyncer.net
 0.0.0.0 filetrking.com
-0.0.0.0 fileupdates.blob.core.windows.net
 0.0.0.0 filev2.getsession.org
 0.0.0.0 filex2project.pages.dev
 0.0.0.0 fillplay.com
@@ -13397,7 +13398,6 @@
 0.0.0.0 intentionscommunity.com
 0.0.0.0 interac.ca.order.487856.jktv.live
 0.0.0.0 interaccionusa.com
-0.0.0.0 interbempresas.z5.web.core.windows.net
 0.0.0.0 interdisciplinarygalleryintermedia.com
 0.0.0.0 interfaceventos.com.br
 0.0.0.0 intergo.mx
@@ -30283,7 +30283,6 @@
 0.0.0.0 ussgdkmycl.top
 0.0.0.0 ussj.gqdbmpnl.top
 0.0.0.0 usss.vercel.app
-0.0.0.0 ustar3rqxgnskzgnwkgpofgtvxevm6cx3lxdbwt4mndtveqyaohid.onion
 0.0.0.0 ustert.net
 0.0.0.0 usuallyformal.com
 0.0.0.0 usuh.zszdjg.top

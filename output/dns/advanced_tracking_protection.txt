@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (DNS/hosts format)
-# Version: 2026-12-09T17:35:13Z
+# Version: 2026-12-10T19:09:46Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 150,305
+# Domains: 150,315
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -20770,6 +20770,7 @@
 0.0.0.0 club.skilletsrestaurants.com
 0.0.0.0 clubcollector.com
 0.0.0.0 cluep.com
+0.0.0.0 clumsy.xhamster.com
 0.0.0.0 clumsycar.com
 0.0.0.0 cluster.criare.realizaambientes.com.br
 0.0.0.0 cluster.gralhaimoveis.com.br
@@ -31530,6 +31531,7 @@
 0.0.0.0 dd.ukko.hu
 0.0.0.0 dd.vanharvey.com
 0.0.0.0 dd.viator.com
+0.0.0.0 dd.vinted.lt
 0.0.0.0 dd6zx4ibq538k.cloudfront.net
 0.0.0.0 ddb.dirtydogbeautyclub.com
 0.0.0.0 ddc.statefarm.com
@@ -38452,6 +38454,7 @@
 0.0.0.0 fastenfather.com
 0.0.0.0 fasterfineart.com
 0.0.0.0 fasterjson.com
+0.0.0.0 fastertrain.com
 0.0.0.0 fastfinch.co
 0.0.0.0 fastgull.io
 0.0.0.0 fastly-analytics.com
@@ -56809,6 +56812,7 @@
 0.0.0.0 k7j2w9.filmnadvd.cz
 0.0.0.0 k7m2xq9p4v.juvel-5.com
 0.0.0.0 k7mq2.originals-shop.co.uk
+0.0.0.0 k7v3q2.vinted.com
 0.0.0.0 k7vq2mx9pa.moebel-jack.de
 0.0.0.0 k864.orovillemr.com
 0.0.0.0 k8s-int.net.mydays.de
@@ -58557,6 +58561,7 @@
 0.0.0.0 leadintelligence.co.uk
 0.0.0.0 leadium.com
 0.0.0.0 leadlab.click
+0.0.0.0 leadlatte.com
 0.0.0.0 leadmanagement.leads360.com
 0.0.0.0 leadmanagement.velocify.com
 0.0.0.0 leadmanagerfx.com
@@ -58727,6 +58732,7 @@
 0.0.0.0 lens.rayvics.com
 0.0.0.0 lentainform.com
 0.0.0.0 lenua.de
+0.0.0.0 leo-common.hepsiburada.com
 0.0.0.0 leo.goplay.be
 0.0.0.0 leo.hepsiburada.com
 0.0.0.0 leo.play.tv
@@ -58952,6 +58958,7 @@
 0.0.0.0 lifterpopup.com
 0.0.0.0 ligatus.de
 0.0.0.0 light.analytics.memail.com
+0.0.0.0 lighteatery.com
 0.0.0.0 lightenafterthought.com
 0.0.0.0 lighterthinnerstronger.fiber-line.com
 0.0.0.0 lighthouse.edoinc.com
@@ -59000,6 +59007,7 @@
 0.0.0.0 limitowl.com
 0.0.0.0 limk.com
 0.0.0.0 limone.iltrovatore.it
+0.0.0.0 limotrolley.com
 0.0.0.0 limpet.pioneerlandscapingllc.com
 0.0.0.0 lincoln-financial.lfd.com
 0.0.0.0 lincolnfinancialgroup.lfg.com
@@ -80188,6 +80196,7 @@
 0.0.0.0 notix.io
 0.0.0.0 notmining.org
 0.0.0.0 notolytix.com
+0.0.0.0 notoneline.com
 0.0.0.0 notot.macomaboutique.com
 0.0.0.0 notrealcat.com
 0.0.0.0 noundictionary.com
@@ -82498,6 +82507,7 @@
 0.0.0.0 ouro.leilatebet.art.br
 0.0.0.0 oursprivacy.com
 0.0.0.0 ourstats.de
+0.0.0.0 oursustainable.com
 0.0.0.0 out-there-media.com
 0.0.0.0 out.information.maileva.com
 0.0.0.0 out.velpa.pl

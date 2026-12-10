@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-09T17:35:13Z
+# Version: 2026-12-10T19:09:46Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 130,299
+# Domains: 130,313
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -13296,7 +13296,6 @@
 0.0.0.0 capture.condenastdigital.com
 0.0.0.0 capture.mysnapface.com
 0.0.0.0 capture.pixverse.ai
-0.0.0.0 capturly.com
 0.0.0.0 capybara.civicsoftwarefoundation.org
 0.0.0.0 capybara.randyhamiltonelectric.com
 0.0.0.0 capyrd.yochika.com
@@ -14782,6 +14781,7 @@
 0.0.0.0 cltxxq.united.wthsites.com
 0.0.0.0 club.skilletsrestaurants.com
 0.0.0.0 clubcollector.com
+0.0.0.0 clumsy.xhamster.com
 0.0.0.0 clumsycar.com
 0.0.0.0 cluster.criare.realizaambientes.com.br
 0.0.0.0 cluster.gralhaimoveis.com.br
@@ -16134,7 +16134,6 @@
 0.0.0.0 conversionsapigateway.com
 0.0.0.0 conversoes.guiapatagonia.com.br
 0.0.0.0 convertbatch.com
-0.0.0.0 convertcart.com
 0.0.0.0 convertegtm.anunciojuridico.com.br
 0.0.0.0 convertexperiments.com
 0.0.0.0 convertglobal.com
@@ -17330,6 +17329,7 @@
 0.0.0.0 cutechin.com
 0.0.0.0 cutie.kidsmagictree.com
 0.0.0.0 cutld.kahootsfeedandpet.com
+0.0.0.0 cutopals.com
 0.0.0.0 cutqsq.winningappliances.com.au
 0.0.0.0 cutsmarter.net
 0.0.0.0 cutzl.authorsuccess.com
@@ -22575,6 +22575,7 @@
 0.0.0.0 data.janvanderleek.nl
 0.0.0.0 data.janvanderstorm.de
 0.0.0.0 data.jarvileasing.fi
+0.0.0.0 data.jaytuckwell.com
 0.0.0.0 data.jetstream-marketing.com
 0.0.0.0 data.jims.be
 0.0.0.0 data.jims.lu
@@ -24781,6 +24782,7 @@
 0.0.0.0 dd.tamazi.shop
 0.0.0.0 dd.ukko.hu
 0.0.0.0 dd.vanharvey.com
+0.0.0.0 dd.vinted.lt
 0.0.0.0 dd6zx4ibq538k.cloudfront.net
 0.0.0.0 ddb.dirtydogbeautyclub.com
 0.0.0.0 ddc.statefarm.com
@@ -30495,6 +30497,7 @@
 0.0.0.0 fastenfather.com
 0.0.0.0 fasterfineart.com
 0.0.0.0 fasterjson.com
+0.0.0.0 fastertrain.com
 0.0.0.0 fastly-analytics.com
 0.0.0.0 fastly-insights.com
 0.0.0.0 faststart.ru
@@ -31687,6 +31690,7 @@
 0.0.0.0 foxtinfo.foxt.com
 0.0.0.0 foysal.desishad.com
 0.0.0.0 fp-cdn.azureedge.net
+0.0.0.0 fp-flame.vercel.app
 0.0.0.0 fp-it.fengkongcloud.com
 0.0.0.0 fp-sa-it.fengkongcloud.com
 0.0.0.0 fp.artoflivingretreatcenter.org
@@ -41258,6 +41262,7 @@
 0.0.0.0 hearob.klix.ba
 0.0.0.0 heart.kuddl.com
 0.0.0.0 heart.naturalheartdoctor.com
+0.0.0.0 heartbeat-pearl.vercel.app
 0.0.0.0 heartbeat.crackle.com
 0.0.0.0 heartbeat.pmd.444.hu
 0.0.0.0 heartbeats.prd.data.s.joyn.de
@@ -44370,7 +44375,6 @@
 0.0.0.0 info.telstra.com.au
 0.0.0.0 info.terracesatcloverwood.org
 0.0.0.0 info.terradatum.com
-0.0.0.0 info.tetravx.com
 0.0.0.0 info.theaba.org
 0.0.0.0 info.theamgteam.com
 0.0.0.0 info.thecentennial.aleragroup.com
@@ -45071,6 +45075,7 @@
 0.0.0.0 ip2phrase.com
 0.0.0.0 ip3x4.deplay.nl
 0.0.0.0 ip3x4.deplaykindertablet.de
+0.0.0.0 ip7prksb2muxvmmh25t6rxl2te0tfulc.lambda-url.eu-west-1.on.aws
 0.0.0.0 ip84.net.home24.fr
 0.0.0.0 ipaddresslabs.com
 0.0.0.0 ipaemula.mcb.dk
@@ -46466,6 +46471,7 @@
 0.0.0.0 k7j2w9.filmnadvd.cz
 0.0.0.0 k7m2xq9p4v.juvel-5.com
 0.0.0.0 k7mq2.originals-shop.co.uk
+0.0.0.0 k7v3q2.vinted.com
 0.0.0.0 k7vq2mx9pa.moebel-jack.de
 0.0.0.0 k864.orovillemr.com
 0.0.0.0 k8s-int.net.mydays.de
@@ -47525,7 +47531,6 @@
 0.0.0.0 l.namjai.cc
 0.0.0.0 l.nassy.jp
 0.0.0.0 l.naturum.ne.jp
-0.0.0.0 l.nicematin.com
 0.0.0.0 l.niiblo.jp
 0.0.0.0 l.noramba.net
 0.0.0.0 l.ooyala.com
@@ -47905,6 +47910,7 @@
 0.0.0.0 leadintelligence.co.uk
 0.0.0.0 leadium.com
 0.0.0.0 leadlab.click
+0.0.0.0 leadlatte.com
 0.0.0.0 leadmanagement.leads360.com
 0.0.0.0 leadmanagement.velocify.com
 0.0.0.0 leadmanagerfx.com
@@ -48032,6 +48038,7 @@
 0.0.0.0 lens.naveeria.com
 0.0.0.0 lens.rayvics.com
 0.0.0.0 lentainform.com
+0.0.0.0 leo-common.hepsiburada.com
 0.0.0.0 leo.goplay.be
 0.0.0.0 leo.hepsiburada.com
 0.0.0.0 leo.play.tv
@@ -48221,6 +48228,7 @@
 0.0.0.0 liftedknowledge.com
 0.0.0.0 lifterpopup.com
 0.0.0.0 light.analytics.memail.com
+0.0.0.0 lighteatery.com
 0.0.0.0 lightenafterthought.com
 0.0.0.0 lighterthinnerstronger.fiber-line.com
 0.0.0.0 lighthouse.edoinc.com
@@ -48262,6 +48270,7 @@
 0.0.0.0 limepeal.com
 0.0.0.0 limitowl.com
 0.0.0.0 limone.iltrovatore.it
+0.0.0.0 limotrolley.com
 0.0.0.0 limpet.pioneerlandscapingllc.com
 0.0.0.0 line1-log.biligame.net
 0.0.0.0 lineartechnik.item24.de
@@ -66004,7 +66013,6 @@
 0.0.0.0 navilytics.com
 0.0.0.0 navrcholu.cz
 0.0.0.0 navvy.media.net
-0.0.0.0 naxos.lastampausa.com
 0.0.0.0 naya.hightouchshop.com
 0.0.0.0 nayeem.knsbizlab.com
 0.0.0.0 naytev.com
@@ -66871,6 +66879,7 @@
 0.0.0.0 nlvnht.miror.jp
 0.0.0.0 nlvuh.longtermdenial.com
 0.0.0.0 nlxkzo.friopecas.com.br
+0.0.0.0 nlytcs.idfnet.net
 0.0.0.0 nm.kaezomulher.com.br
 0.0.0.0 nm.nandamac.com
 0.0.0.0 nm.naturemetrics.com
@@ -67037,6 +67046,7 @@
 0.0.0.0 notifyglass.com
 0.0.0.0 notifyvisitors.com
 0.0.0.0 notix.io
+0.0.0.0 notoneline.com
 0.0.0.0 notot.macomaboutique.com
 0.0.0.0 notrealcat.com
 0.0.0.0 noundictionary.com
@@ -68990,6 +69000,7 @@
 0.0.0.0 ournet-analytics.com
 0.0.0.0 ouro.leilatebet.art.br
 0.0.0.0 ourstats.de
+0.0.0.0 oursustainable.com
 0.0.0.0 out.velpa.pl
 0.0.0.0 outbrain.com
 0.0.0.0 outbrainimg.com
@@ -73776,7 +73787,6 @@
 0.0.0.0 readingguilt.com
 0.0.0.0 readnotify.com
 0.0.0.0 readourminds.com
-0.0.0.0 readtargeting.com
 0.0.0.0 ready.capitalbankgroup.com
 0.0.0.0 ready.curriculumassociates.com
 0.0.0.0 readymoon.com
@@ -76485,7 +76495,6 @@
 0.0.0.0 s46849916.sc.origins.en25.com
 0.0.0.0 s4e8.cascades.com
 0.0.0.0 s4utm.skirting4u.co.uk
-0.0.0.0 s4vrsde.www.arturia.com
 0.0.0.0 s615419487.sc.origins.en25.com
 0.0.0.0 s762.pressenterprise.com
 0.0.0.0 s811.ketv.com
@@ -108599,6 +108608,7 @@
 0.0.0.0 stat.taxvisions.nl
 0.0.0.0 stat.tech.euronews.com
 0.0.0.0 stat.teleport.media
+0.0.0.0 stat.testme.cloud
 0.0.0.0 stat.thestartmagazine.com
 0.0.0.0 stat.tiara.daum.net
 0.0.0.0 stat.tiara.kakao.com
@@ -109031,6 +109041,7 @@
 0.0.0.0 stats.callawaygolf.com
 0.0.0.0 stats.callawaygolfpreowned.com
 0.0.0.0 stats.calldorado.com
+0.0.0.0 stats.callnowbutton.com
 0.0.0.0 stats.calrecipes.com
 0.0.0.0 stats.campaignlive.co.uk
 0.0.0.0 stats.canadapost-postescanada.ca
@@ -113446,6 +113457,7 @@
 0.0.0.0 tag.dec-connect.decsuite.com
 0.0.0.0 tag.decentriq.com
 0.0.0.0 tag.dejuistemix.nl
+0.0.0.0 tag.digops.sincro.io
 0.0.0.0 tag.dipua.com.br
 0.0.0.0 tag.discoverkidult.com
 0.0.0.0 tag.eisa.mercari.com
@@ -117760,6 +117772,7 @@
 0.0.0.0 track-abroad.ostad.app
 0.0.0.0 track-acton.healthengine.com.au
 0.0.0.0 track-aws.notsy.io
+0.0.0.0 track-dark-bz.b-cdn.net
 0.0.0.0 track-darm.valentinkirchmann.de
 0.0.0.0 track-e.cypress.com
 0.0.0.0 track-e.infineon.com
@@ -117990,6 +118003,7 @@
 0.0.0.0 track.concur.se
 0.0.0.0 track.conesulacademy.com
 0.0.0.0 track.contently.com
+0.0.0.0 track.convertfox.com
 0.0.0.0 track.copenhagencalm.dk
 0.0.0.0 track.coravin.at
 0.0.0.0 track.coravin.ca

@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-09T17:35:13Z
+# Version: 2026-12-10T19:09:46Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,575
+# Domains: 14,576
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -11201,6 +11201,7 @@
 0.0.0.0 sudoku25.rumbleapp.gg
 0.0.0.0 sudoku30.rumbleapp.gg
 0.0.0.0 sudoku34.rumbleapp.gg
+0.0.0.0 sufae.com
 0.0.0.0 suita-kyokai.goaserv.com
 0.0.0.0 sunnyreception.com
 0.0.0.0 suntcontent.se

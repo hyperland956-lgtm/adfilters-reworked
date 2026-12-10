@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-09T17:35:13Z
+! Version: 2026-12-10T19:09:46Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,631
+! Rules: 1,626
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -524,6 +524,7 @@ _social_footer_
 aa.com.tr##.ustBar-sosyal
 aajtak.in,businesstoday.in##.whatsapp_channel
 aajtak.in,gnttv.com,indiatoday.in,indiatodayne.in##.share-social-icons
+abc.com.py##.whatsapp-button-container
 abc.net.au##.FixedHeader_shareBtn__yNush
 abc.net.au##.ShareBanner_container__OX63I
 abc.net.au##div[data-component="ShareUtility"]
@@ -626,7 +627,6 @@ askubuntu.com,mathoverflow.net,nhl.com,petri.com,serverfault.com,stackexchange.c
 askubuntu.com,mathoverflow.net,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.bottom-share-links
 atlanticcouncil.org##.gta-hover-share-container
 atptour.com##.icon-email
-atribuna.com.br,ebc.com.br,engeplus.com.br,forbes.com.br##.compartilhamento
 auction.co.kr##.sare-sns
 autonocion.com###an-gfollow-wrap
 autonocion.com##.mn-share
@@ -873,6 +873,7 @@ firstpost.com##.so-ics
 firstpost.com##.social-ic-wrap
 firstpost.com##.yt-ch
 flugzeugbilder.de#@#.fb-footer
+flyfrontier.com##.foot-nav__social
 fnn.jp##.--share
 fnn.jp##.footer-social
 focus.de##.socFbLikeShare
@@ -944,7 +945,6 @@ hdblog.it,hdmotori.it,time.is,tudocelular.com##.social_buttons
 health.clevelandclinic.org##.flex.gap-rem24px
 healthline.com##.button-wrapper
 healthshots.com##.stickySocial
-heart.org##.c-hero-card__social
 heise.de#@#.article-footer__sharing
 heise.de#@#.article-sharing
 hindustantimes.com##.artShare
@@ -974,6 +974,7 @@ imgflip.com###findUs
 index.hu,totalcar.hu,velvet.hu##.megoszt
 indianexpress.com##.G-folow-button
 indianexpress.com##.ie-ie-share
+indianweekender.co.nz##.iw-post-social-sharing
 indiatoday.in##.Story_whatsapp_channel__6xdtB
 indiatoday.in##.footer__socialshare
 indiatoday.in##.whtspp_share
@@ -1026,9 +1027,6 @@ la7.it##.socialBtn
 labex.io###tutorial-detail-sidebar > .mb-10
 lacronacadiravenna.it,livesicilia.it,portoravennanews.com,sportoutdoor.tv,ubitennis.com##.condividi
 lastampa.it#@##shareBar
-lastampausa.com##.Footer-module__SfUiJG__footer-social
-lastampausa.com##.HeaderToolbar-module__ofzsGq__socials
-lastampausa.com##.Share-module__8Fg7qW__share
 latimes.com##.page-actions
 latimes.com##[data-element="google-preferred-sources"]
 lawandcrime.com##.c-article-foot__site
@@ -1125,8 +1123,6 @@ navigaweb.net###like
 navigaweb.net###social3
 nbcnews.com##.article-social-share-top
 nbcnews.com#@#.article_share
-ndmais.com.br###single-whatsapp-action
-ndmais.com.br##.cta-discover
 ndr.de##.meta
 ndtv.com##.FtrScl
 ndtv.com##.SSR_drp
@@ -1236,6 +1232,7 @@ pornhub.com#@#.share-link-container
 pravda.com.ua##.footer_social
 pravda.com.ua##.post_social_item
 presseportal.de##.story-sharing
+presstv.co.uk##.in-sidebar
 psychologytoday.com##.social-links-bottom
 publico.pt##.social-tools
 qiita.com##[class^="style-"] > [class^="style-"] > div[class^="style-"]:has(> button[aria-label][title][aria-describedby] + p[id][role="tooltip"])
@@ -1436,8 +1433,6 @@ wccftech.com##.post-google
 wccftech.com##.story-share-bottom
 web.de##.content__share
 welt.de##.c-social-bar
-whats-on-netflix.com##.widget_won_google_preferred_widget
-whats-on-netflix.com##.won-rec-tags-strip--social
 whispersinthecorridors.in##.wh-share
 wikihow.com###preferred_source_btn
 wikihow.com###sf

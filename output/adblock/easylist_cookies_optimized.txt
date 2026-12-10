@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Cookie List (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Cookie List, preserving all network rules.
-! Version: 2026-12-09T17:35:13Z
+! Version: 2026-12-10T19:09:46Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 5,912
+! Rules: 5,916
 !
 -consent-banner-
 -consent-banner.
@@ -1597,7 +1597,6 @@ agvillagecamarguais.com,allokebab-pau.fr,artech-sellerie.com,az-renovation.fr,bi
 aha-music.com##+js(set-local-storage-item, aha_cookie_consent, declined)
 aha.or.at##+js(set-cookie, cookieConsent_marketing, false)
 aha.or.at##+js(set-cookie, cookieConsent_required, true, , reload, 1)
-ahjucaf.org,apf-francophonie.org,arp.pl,banquedeluxembourg.com,bayonne.port.fr,bourgogne-wines.com,burgundy-tourism.com,campusfrance.org,chablis-wines.com,chartediversite.lu,chequeenergie.gouv.fr,coldwellbanker.fr,competence.lu,cottagesincanada.com,cyprus-weather.com,diplomatie.gouv.fr,dupuis.com,emrlocal.com,fgirl.ch,forvia.com,guy-hoquet.com,havas.com,his-izz.be,infogreen.lu,inria.fr,ip-paris.fr,kameleoon.com,klepierre.it,klimabuendnis.lu,lassuranceretraite.fr,lechegaza.com,notre-dame-de-paris.culture.gouv.fr,openedition.org,palais.mc,plazario2.com,pompes-direct.com,portrevel.com,rosenbauer.com,rsf.org,sante.fr,scoop.it,smeg.mc,space-eye.ch,sprecher-automation.com,tenet.ac.za,tuttonatale.it,uclouvain.be###tarteaucitronRoot
 ahorn24.de##+js(set-cookie, accept_cookies2, true, , reload, 1)
 ahrtal-klinik.de,alte-sennerei.com,art-harder.de,baldauf-oberstdorf.de,breitachklamm.com,buehler-segelfreunde.de,dach-bau.info,erholung-oberstdorf.de,ferienwohnungen-rotzler.de,fewo-heides-haus.de,gaestehaus-schlegel.de,gasthof-riefenkopf.de,golfschwung.com,haus-bergbluemle.de,hoermann-kleinwalsertal.de,kornau.de,kueren.de,landhaus-thaumiller.de,landurlaub-allgaeu.de,lingg-oberstdorf.de,marktbaehnle.de,neumann-grafik.de,oberstdorf-buchen.de,oberstdorf.de,ok-bergbahnen.com,reifenservice-oberstdorf.de,schraudolf-oberstdorf.de,steinbockhuette.de,zipfelbund.de##+js(set-cookie, Consent, 0)
 aibbricherasio.com,ajaxfanzone.nl,apollon.com.cy,apotheke-drvetter.de,aquarius-divingtenerife.com,asimakopoulou.gr,benefit-plus.eu,bessahotel.com,blackvoicenews.com,bluebird.hu,brnodaily.com,cosasdeeducacion.es,czyodebrac.pl,demokracija.si,denia.com,ekassir.com,factsd.com,funghimagazine.it,g4vigilanza.it,gildavenezia.it,greatplacetowork.co.id,greatplacetowork.com.ph,jobspin.cz,leidenamateurvoetbal.nl,mallorcasunshineradio.com,management30.com,messinamagazine.it,mizunogolf.com,modo21.it,moneris.pt,newfies-dialer.org,omaggiomania.com,orionsafetystation.com,progrentis.com,radioclub91.net,radiosilver.it,redondela.gal,somme.fr,stscasu.com,suso-apotheke.de,tusairways.com,umbriasettegiorni.it,ushio-staging.ewag.nl,videntetarotesmeralda.com##body,html:style(overflow: auto !important; position: initial !important;)
@@ -1740,6 +1739,7 @@ anv.to,demilked.com,runtimewire.com##[aria-label="Cookie notice"]
 ao.com###aoMessageHolder
 ao.com##+js(set-cookie, AOCookiebannerConsent, declined)
 ao.com##+js(set-cookie, MKT_AOCookiebannerGDPRV2, declined)
+aoc.com,bigolive.tv,huaweicloud.com##.privacy-popup
 aosom.*##.cookies-cons
 aosom.*##.cookies-es-container
 aphorisma-verlag.eu,aphorisma.de,aphorisma.org##+js(set-cookie, alertCookie, true)
@@ -1940,6 +1940,7 @@ banco.bradesco##+js(set-cookie, cookieFunction, false)
 banco.bradesco##+js(set-cookie, cookieMarketing, false)
 banco.bradesco##+js(set-cookie, cookiePerformance, false)
 banco.bradesco##+js(set-cookie, lgpd, true, , reload, 1)
+band.com.br##app-opt-in
 band.uol.com.br,voxus.com.br##.opt-in
 bandcamp.com##.corp-banners
 bankinform.ru###bisCookieCompliance
@@ -2483,6 +2484,7 @@ dacapopress.com,hachettebookgroup.com##+js(set-cookie, cookie__newsletter_popup,
 dacapopress.com,hachettebookgroup.com##+js(set-cookie, cookie__privacy_policy, 1)
 dagbladet.no,elbil24.no,kk.no,seher.no,sol.no###am-branding
 dagrasso.pl,freedomtreks.co.uk,hiveon.com,hiveon.net,krepling.com,kritikos-sm.gr,skisafari.com,watch.plex.tv##div[class^="CookieBar"]
+dahag.de##.dah-consent-manager-overlay
 dahuasecurity.com##.top_tip_wrap
 dailymotion.com##+js(set-cookie, cookie_policy_closed, 1, , reload, 1)
 dailyrevs.com,dsworks.ru##+js(set-local-storage-item, acceptCookies, true)
@@ -2535,6 +2537,7 @@ depop.com##+js(set-cookie, gdpr__facebook__social, false)
 depop.com##+js(set-cookie, gdpr__google__analytics, false)
 deps.dev##+js(set-cookie, cookie_policy_acknowledgement, true)
 derscharfemaxx.com##+js(set-cookie, scharfer-maxx-che-cookie-categories, essential)
+designbycreative.co.uk,gateshead.gov.uk,isitpatched.com,lagerkoning.nl,mezzabarba.com,motsesim.co.il,parks.org.il###cookie-overlay
 designmynight.com,sudoku.coach##+js(set-cookie, consent, 0)
 designs.ai,globe.com.ph,parcfrontenac.com,protipster.com,riverterracegardens.com,star.com.tr,tvbs.com.tw,viber.com##.policy
 destatis.de,gardengirls.de#@#div.cookiebanner
@@ -2869,6 +2872,7 @@ faphouse.com,faphouse.tv,faphouse1.com,faphouse2.com,fhaccess.com,fhcontent.com,
 farmacja.pl#@#.rodo-modal
 farmaline.be,redcare.it,shop-apotheke.at,shop-apotheke.com##+js(set-session-storage-item, sae-conversational-consent-msg-closed, true)
 farmer.pl##+js(aopw, FrodoPV)
+farmina.com###cookieslayer
 farmmedia.com#@#.gdpr-warning
 fatalmodel.com##+js(set-session-storage-item, CookieTerm18, true)
 faucetcrypto.com##+js(set-local-storage-item, cookieconsent, true)
@@ -2981,7 +2985,6 @@ foxtrail.fjallraven.com##+js(set-cookie, fjallravenCookie, 1)
 frag.jetzt#@#app-cookies
 francetravail.fr,francetravail.org##pe-cookies
 frankonia.de##.fr-c-message
-fredericks.com,reebok.com,rvca.com###site-cb-footer
 freemake.com###bottombar
 freemans.com,kaleidoscope.co.uk##+js(set-cookie, firstPartyDataPrefSet, true)
 freewebsitetemplates.com,wilderssecurity.com##.Notices
@@ -3209,7 +3212,6 @@ hertz.at,hertz.co.uk,hertz.de,hertz.es,hertz.fi,hertz.fr,hertz.ie,hertz.it,hertz
 hetwkz.nl,payworks.ca,powerball.com,tiskarik.cz,tlaciarik.sk,umcutrecht.nl##+js(set-cookie, .AspNet.Consent, no, , , reload, 1)
 hetzner.com##+js(set-cookie, __Secure-HO_Cookie_Consent_Declined, 1)
 heysummit.com##+js(set-cookie, hs_cookieconsent, true)
-hh.ru,zarplata.ru###bottom-cookies-policy-informer
 hiermitherz.de##+js(set-cookie, cookie_alert, true)
 hife.es##+js(set-cookie, hife_eu_cookie_consent, 1)
 hifi-punkten.se,larsbengtsson.se,ljudmakarn.se##+js(set-cookie, cookie_consent_v2_0_functional_third_party, 1)
@@ -3576,6 +3578,7 @@ lenta.news,lenta.ru##.trusted-sources-notification
 leo-pharma.*##+js(set-cookie, isCookiePolicySet, false)
 lepetitchevrier.ch##+js(set-cookie, le-petit-chevrier-che-cookie-categories, essential)
 lesa.ch##+js(set-cookie, lesa-che-cookie-categories, essential)
+lesschwab.com,tirerack.com###meru-cc--main
 levi.pt##+js(set-cookie, cookie_status, 1, , reload, 1)
 lg.com##.dimmed
 lg.com##body:style(overflow: auto !important; position: initial !important;)
@@ -4590,6 +4593,7 @@ sp32bb.pl##+js(set-cookie, cookie_acceptance, 1)
 speedof.me##.cc-consent-toast
 speisekarte24.de###dasu
 sponsr.ru##.cookie-site-alert
+sport-express.net###se-cookie-popup
 sport.ua###policy-accept
 sportboerse-shop.de##+js(set-cookie, biloba-open-ai-dsgvo-consent, , declined)
 sportbooking.info##+js(set-local-storage-item, cookies-pref, [])

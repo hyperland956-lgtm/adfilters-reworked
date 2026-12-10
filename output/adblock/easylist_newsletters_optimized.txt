@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-09T17:35:13Z
+! Version: 2026-12-10T19:09:46Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,008
+! Rules: 1,004
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -240,7 +240,6 @@ cinemablend.com,tomsguide.com##.widget-membership-signup-popup-2
 cio.com,computerworld.com,csoonline.com,networkworld.com##.newsletter-subscription-small
 cityandstateny.com##+js(rc, interstitial, aside, stay)
 citybeach.com,worldwidevoltage.com##.newsletter-block
-clarin.com,github.blog,governing.com,govtech.com,who.com.au##.Newsletter
 clevercreations.org##+js(set-cookie, mailerlite:forms:shown:109925949413262377, 1)
 cloudflare.com##.mt6.ph2.bg-blue4
 clubic.com##.eFAwfk.sc-a0d67cb1-0
@@ -507,7 +506,6 @@ law.justia.com,supreme.justia.com##.notification-banner
 lawandcrime.com##.o-callout__newsletter
 leadership.ng,openculture.com##.mailster-form
 lefigaro.fr##.fig-newsletter-box
-legit.ng##.c-footer-subscribe
 lematin.ma##.newsletterPopupBtn
 letsencrypt.org##.footer-newsletter-col
 libhunt.com##.bottom-wrapper
@@ -586,8 +584,6 @@ nationalgeographic.com##body:style(overflow: auto !important; position: initial 
 natlawreview.com###spb-block-popup-newsletter
 natlawreview.com##body,html:style(overflow: auto !important; position: initial !important;)
 nature.com##div.c-site-messages
-ncronline.org##.block-ncr-api-emailmarketing
-ndmais.com.br###ndmais-newsletter-widget
 nebraskapublicmedia.org##.newsletter-callout__container
 neh.gov##.newsletter-subscribe-block-container
 nejm.org##.pb-house-message
@@ -681,6 +677,7 @@ railsnotes.xyz##+js(set-cookie, exit-intent, true)
 ransomnews.com##.rn-scp
 rawstory.com###piano-infobar-container
 reason.com##.single-post-signup-box
+refurbed.at,refurbed.de,refurbed.dk,refurbed.fr,refurbed.ie,refurbed.it,refurbed.nl,refurbed.se##.bg-refurbed-blue
 remindmagazine.com###query-modal
 responsiblestatecraft.org##.highlight-wrapper--newsletter
 restofworld.org##+js(rc, blocking-signup, html, stay)
@@ -882,7 +879,6 @@ wellplated.com##.block-join
 wellplated.com##.cpro-overlay
 wellplated.com##.mz-signup-block
 welt.de##.c-oembed
-whats-on-netflix.com##.won-email-signup
 whispersinthecorridors.in##.wh-share-box
 whitehouse.gov##.bottomcta-wrapper
 whitehouse.gov##.wp-block-whitehouse-newsletter

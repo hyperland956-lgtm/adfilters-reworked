@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-10T19:09:46Z
+# Version: 2026-12-11T20:24:37Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,576
+# Domains: 14,579
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -2553,6 +2553,7 @@
 0.0.0.0 aigneloa.com
 0.0.0.0 aikhiwnpdff.com
 0.0.0.0 air2s.com
+0.0.0.0 aixczpyxgcbiu.space
 0.0.0.0 aixmqgygvui.com
 0.0.0.0 aj2204.online
 0.0.0.0 ajs.allnestinfinite.com
@@ -2688,6 +2689,7 @@
 0.0.0.0 apionloadmedia.com
 0.0.0.0 apitiny.net
 0.0.0.0 app.189tutors.com
+0.0.0.0 app.mirozen.com
 0.0.0.0 app.noviclick.com
 0.0.0.0 app.phimvu.app
 0.0.0.0 app.rtnews.pro
@@ -8227,6 +8229,7 @@
 0.0.0.0 mouse.seekingtv.com
 0.0.0.0 mouzuqiuxiazhuzucaixitongzhengzhanyuanma.go-static.info
 0.0.0.0 moviesflix4k.work
+0.0.0.0 mowell.tech
 0.0.0.0 mp2y3.sm20j.xyz
 0.0.0.0 mpnz.3lp5jbwp4ep5oh9x.cfd
 0.0.0.0 mpp.go-static.info

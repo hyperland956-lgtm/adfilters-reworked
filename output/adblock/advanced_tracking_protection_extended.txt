@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Extended)
 ! Description: Maximum coverage: Complete + DDG Social/Embedded/Badge, Ghostery Social/Customer Interaction, Disconnect FingerprintingGeneral/Social/Email, and lighter Privacy Badger filtering.
-! Version: 2026-12-10T19:09:46Z
+! Version: 2026-12-11T20:24:37Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 571,591
+! Rules: 571,614
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -1064,6 +1064,9 @@ $removeparam=ysclid
 /__utm.js
 /__wsm.gif
 /_ajax/tebilisim.php?
+/_analytics/api/send|
+/_analytics/event|
+/_analytics/script.js
 /_api/tag-manager/api/*/tags/sites/*$xhr,domain=boraware.kr
 /_assets/oply/public/*
 /_blazor/*$ping
@@ -5307,7 +5310,7 @@ $removeparam=ysclid
 10dkim1._domainkey.ridewith.justeattakeaway.com$image
 10dkim1._domainkey.shopeepay.co.id$image
 10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,deadline.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,goldderby.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,nationalpost.com,news.com.au,newscentermaine.com,newswest9.com,nydailynews.com,oregonlive.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,robbreport.com,rollingstone.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(acs, document.getElementsByTagName, .pubads)
-10tv.com,11alive.com,12news.com,13newsnow.com,5newsonline.com,9news.com,abc10.com,abc15.com,ajc.com,al.com,artforum.com,artnews.com,attackofthefanboy.com,beavertonvalleytimes.com,cbs8.com,cbsnews.com,destructoid.com,firstcoastnews.com,fox2now.com,fox61.com,gamepur.com,gamerjournalist.com,gameskinny.com,indiewire.com,kare11.com,kens5.com,kgw.com,khou.com,king5.com,ksdk.com,kvue.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,newscentermaine.com,oregonlive.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,robbreport.com,rollingstone.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,timesofindia.indiatimes.com,touchtapplay.com,tweaktown.com,variety.com,vibe.com,wbir.com,wcnc.com,weather.com,wegotthiscovered.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,winnipegfreepress.com,wiz.io,wkyc.com,wltx.com,wnep.com,wqad.com,wsvn.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
+10tv.com,11alive.com,12news.com,13newsnow.com,5newsonline.com,9news.com,abc10.com,abc15.com,ajc.com,al.com,artforum.com,artnews.com,attackofthefanboy.com,beavertonvalleytimes.com,cbs8.com,cbsnews.com,destructoid.com,firstcoastnews.com,fox2now.com,fox61.com,gamepur.com,gamerjournalist.com,gameskinny.com,indiewire.com,kare11.com,kens5.com,kgw.com,khou.com,king5.com,ksdk.com,kvue.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,newscentermaine.com,oregonlive.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,robbreport.com,rollingstone.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,timesofindia.indiatimes.com,touchtapplay.com,tweaktown.com,variety.com,vibe.com,wbir.com,wcnc.com,wegotthiscovered.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,winnipegfreepress.com,wiz.io,wkyc.com,wltx.com,wnep.com,wqad.com,wsvn.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
 11005.connector-qa1.marketingcloudqaapis.com$image
 11005.editor-qa1.marketingcloudqaapis.com$image
 11005.ftp-qa1.marketingcloudqaops.com$image
@@ -7867,6 +7870,7 @@ $removeparam=ysclid
 13dkim1._domainkey.messaging.ultimateears.com$image
 13dkim1._domainkey.mycreditnavigator.penfed.org$image
 13dkim1._domainkey.notification.penfed.org$image
+13wham.com,wwmt.com,wutv29.com,wtwc40.com,wset.com,wpgh53.com,wgme.com,wfgxtv.com,weartv.com,wcti12.com,watchdaytime.com,wabm68.com,utv44.com,thenationaldesk.com,thecwtv.tv,thecwtc.com,thecw46.com,thecw38.com,telemundoaustin.com,star64.tv,southernoregoncw.com,seattlerefined.com,raleighcw.com,newschannel9.com,newschannel20.com,nevadasportsnet.com,nebraska.tv,mytvz.com,mytvwichita.com,mytvrichmond.com,mytvdayton.com,mytvcharleston.com,mytvbuffalo.com,mytvbaltimore.com,mytv30web.com,myrdctv.com,midmichigannow.com,local21news.com,kval.com,kunwtv.com,kunptv.com,ktxs.com,ktvo.com,ktvl.com,krcrtv.com,krcgtv.com,kpic.com,kocb.com,kmyu.tv,kimatv.com,khqa.com,kfdm.com,keprtv.com,kdsm17.com,kcby.com,katv.com,idahonews.com,foxrichmond.com,foxkansas.com,fox49.tv,fox47.com,fox38corpuschristi.com,cwtreasurevalley.com,cwlasvegas.com,cwcolumbus.com,cwcincinnati.com,cwcentralpa.com,cwbaltimore.com,cwalbany.com,cw9tv.com,cw35.com,cw34.com,cw23tv.com,cw18milwaukee.com,cwomaha.tv,cw14online.com,chattanoogacw.com,cbsaustin.com,cbs4local.com,cbs12.com,abcnews4.com,abc7amarillo.com,abc45.com,abc3340.com,22thepoint.com,ktul.com,bakersfieldnow.com,local12.com,katu.com,komonews.com,wjactv.com,upnorthlive.com,cnycentral.com,wpde.com,cbs6albany.com,kutv.com,wjla.com,news3lv.com,kmph.com,kfoxtv.com,fox17.com,foxbaltimore.com,foxchattanooga.com,foxillinois.com,foxnebraska.com,foxreno.com,foxrochester.com,foxsanantonio.com,nbcmontana.com,okcfox.com,siouxlandnews.com,wach.com,wchstv.com,wcyb.com,wfxl.com,wgxa.tv,wlos.com,wsbt.com,cbs2iowa.com,fox4beaumont.com,mycbs4.com,mynews4.com,news4sanantonio.com,abc6onyourside.com,wtov9.com,turnto10.com,fox11online.com,mynbc15.com,nbc16.com,fox23maine.com,nbc24.com,fox28savannah.com,myfox28columbus.com,fox42kptm.com,dayton247now.com,fox56.com##div[class^="StoryPage_taboolaDeeperDive"]
 14.connector-qa1.marketingcloudqaapis.com$image
 14.editor-qa1.marketingcloudqaapis.com$image
 14.ftp-qa1.marketingcloudqaops.com$image
@@ -383601,6 +383605,10 @@ forum.click.s11.sfmc-osl.com$image
 forward.mail.nieuweinstituut.nl$image
 foxbusiness.com,foxnews.com##+js(aeld, /load|error/, \,G=null)\,clearTimeout(K)\,!)
 foxbusiness.com,foxnews.com##+js(nostif, \,G=null)\,clearTimeout(K)\,!)
+foxbusiness.com,foxnews.com##+js(prevent-innerHTML, *, /-logo\.svg/i)
+foxbusiness.com,foxnews.com##+js(ra, class, div[style*=visibility], stay)
+foxbusiness.com,foxnews.com##+js(ra, style, body[style*=overflow], stay)
+foxbusiness.com,foxnews.com##+js(ra, style, html[style*=overflow], stay)
 foxbusiness.com,foxnews.com##+js(set-cookie-reload, admbenefits, 1)
 foxnews.com##+js(set-constant, admrlWpJsonP, emptyObj)
 foxnews.com##+js(set-local-storage-item, anon_fpid, $remove$)
@@ -384806,7 +384814,7 @@ hobbylog.jp##.pbancut
 hochi.news###ohtani-pickup
 hokkaido-np.co.jp##.main > section:has(> #ai_recommend_section)
 hola.rocket.la$image
-hollywoodreporter.com,nj.com##+js(acs, setTimeout, succeedscene.com)
+hollywoodreporter.com,nj.com,weather.com##+js(acs, setTimeout, succeedscene.com)
 holtrenfrew.com##+js(set-constant, ometria, {})
 holtrenfrew.com##+js(set-constant, ometria.init, noopFunc)
 home-learn.co.kr##+js(set-constant, eglc, noopFunc)
@@ -413877,6 +413885,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.cibc.com^
 ||analytics.cibcrewards.com^
 ||analytics.cincopa.com^
+||analytics.cinecat.eu^
 ||analytics.cinematoday.jp^
 ||analytics.cirroenergy.com^
 ||analytics.cityskydive.nl^
@@ -416585,6 +416594,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.granasegura.com.br^
 ||api.granistone.com.br^
 ||api.grjus.com.br^
+||api.growi.io/api/v1/visits
 ||api.grupoera.com.br^
 ||api.grupomaisq.com.br^
 ||api.grupotrio.com.br^
@@ -418239,6 +418249,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||app.link/_r?sdk=*&callback=branch_callback
 ||app.link^$third-party,domain=~appipv4.link|~bnc.lt|~branch.io|~hastrk1.com|~hastrk2.com|~hastrk3.com|~impression.link|~launch1.co|~mobileapptracking.com|~test-app.link|~tlnk.io
 ||app.liven.com.au^
+||app.logiwolf.com/pixel-track/$3p
+||app.logiwolf.com/pixel/$3p
 ||app.longbeachstate.com^
 ||app.lootpop.com^
 ||app.luckysweater.com^
@@ -421702,6 +421714,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bestpriceonly.com^
 ||bestreviews.com^$third-party
 ||bestshoesboot.com^
+||bestspoil.com^
 ||bestsportsbra.com^
 ||besucher.nona.de^
 ||besucherstatistiken.com/private/counter.js
@@ -423101,6 +423114,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bookbang.jp^$removeparam=ui_source
 ||bookbear.kr/js/site_log.js
 ||bookbeef.com^
+||bookbless.com^
 ||bookcabin.com/api/log-browser
 ||booking.brianwaldron.net^
 ||booking.com/*/track^
@@ -427604,7 +427618,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||clarifyverse.com^
 ||clarin.com/detail/googleAnalyticsAndGoogleTagManagerUtil.js
 ||clarin.com/js/meter*.js
-||clarip.com^$third-party
 ||clarity-infographic.zebra.com^
 ||clarity.fonio.ai^
 ||clarity.ms/collect
@@ -432025,6 +432038,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cutechin.com^
 ||cutie.kidsmagictree.com^
 ||cutld.kahootsfeedandpet.com^
+||cutopals.com^
 ||cutqsq.winningappliances.com.au^
 ||cutsmarter.net^
 ||cutzl.authorsuccess.com^
@@ -446956,6 +446970,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||events.donerstopbeeston.co.uk^
 ||events.dot-st.com^
 ||events.drogariaveracruz.com.br^
+||events.easyterra.com^
 ||events.edaville.com^
 ||events.elev.io^
 ||events.elliemae.com^
@@ -480462,6 +480477,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||logistics.coyote.com^
 ||logistics.dbschenker.com^
 ||logistics.osmworldwide.com^
+||logiwolf.com^
 ||loglady.kiwi.com^
 ||loglady.publicbroadcasting.net^
 ||loglady.skypicker.com^
@@ -491399,6 +491415,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||moon.lunasandals.com^
 ||mooncrustpizza.com^
 ||moondust.moonshinestory.com^
+||moonfeeling.com^
 ||moonlighthathel.org^$third-party
 ||moonraymarketing.com/tracking.js
 ||moonraymarketing.com^
@@ -498023,6 +498040,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||papel.ingral.com.br^
 ||papemz.rcwilley.com^
 ||paperg.com^
+||paperjig.com^
 ||papi.look.360.cn^
 ||papi.stylar.ai^
 ||papia.zaifaonlineshop.infy.uk^
@@ -499622,6 +499640,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pipeline.rd.nl^$~script
 ||pipeline.sangemeel.shop^
 ||pipelinepub.actonservice.com^
+||pipeopal.com^
 ||piper.amocrm.ru^
 ||pippio.com/api/sync
 ||pippio.com/pippio.com/api/sync$third-party
@@ -499774,6 +499793,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pixel.biano.ro^
 ||pixel.bilinmedia.net^
 ||pixel.blivenyc.com^
+||pixel.blokid.com^
 ||pixel.bridge.dooca.store^
 ||pixel.bullion.media^
 ||pixel.byspotify.com^
@@ -500447,6 +500467,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||plnmf.lovebyemi.com^
 ||plo.pearlinsurance.com^
 ||plongezdanslabdkj.carte-gr.total.fr^
+||plotbest.com^
 ||plotparent.com^
 ||plotrabbit.com^
 ||plotzn.apmex.com^
@@ -554855,6 +554876,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||track.avidata.de^
 ||track.avidlabs.ca^
 ||track.avt.pl/collector.js
+||track.aws.vaudit.com^
 ||track.axolara.com^
 ||track.babycomfortbd.com^
 ||track.balneario.com^
@@ -561428,6 +561450,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||umami.mcpgood.com^
 ||umami.mertwang.top^
 ||umami.napoboczu.pl^
+||umami.reelix.ac^
 ||umami.shiaqiang.cv^
 ||umami.spencerdevs.xyz^
 ||umami.stayspiced.com^

@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (DNS/hosts format)
-# Version: 2026-12-10T19:09:46Z
+# Version: 2026-12-11T20:24:37Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 150,315
+# Domains: 150,327
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -9069,6 +9069,7 @@
 0.0.0.0 analytics.cibc.com
 0.0.0.0 analytics.cibcrewards.com
 0.0.0.0 analytics.cincopa.com
+0.0.0.0 analytics.cinecat.eu
 0.0.0.0 analytics.cinematoday.jp
 0.0.0.0 analytics.cirroenergy.com
 0.0.0.0 analytics.cityskydive.nl
@@ -15639,6 +15640,7 @@
 0.0.0.0 bestpriceonly.com
 0.0.0.0 bestreviews.com
 0.0.0.0 bestshoesboot.com
+0.0.0.0 bestspoil.com
 0.0.0.0 bestsportsbra.com
 0.0.0.0 besucher.nona.de
 0.0.0.0 besucherstatistiken.com
@@ -16775,6 +16777,7 @@
 0.0.0.0 book.subscrify.shop
 0.0.0.0 bookan.mithilakhandaker.com
 0.0.0.0 bookbeef.com
+0.0.0.0 bookbless.com
 0.0.0.0 booking.brianwaldron.net
 0.0.0.0 booking.getwaitnot.com
 0.0.0.0 bookings.nybarbershopgardena.com
@@ -20195,7 +20198,6 @@
 0.0.0.0 clariant.actonservice.com
 0.0.0.0 clarice.streema.com
 0.0.0.0 clarifyverse.com
-0.0.0.0 clarip.com
 0.0.0.0 clarity-infographic.zebra.com
 0.0.0.0 clarity.fonio.ai
 0.0.0.0 clarity.ms
@@ -23847,6 +23849,7 @@
 0.0.0.0 cutechin.com
 0.0.0.0 cutie.kidsmagictree.com
 0.0.0.0 cutld.kahootsfeedandpet.com
+0.0.0.0 cutopals.com
 0.0.0.0 cutqsq.winningappliances.com.au
 0.0.0.0 cutsmarter.net
 0.0.0.0 cutzl.authorsuccess.com
@@ -37537,6 +37540,7 @@
 0.0.0.0 events.donerstopbeeston.co.uk
 0.0.0.0 events.dot-st.com
 0.0.0.0 events.drogariaveracruz.com.br
+0.0.0.0 events.easyterra.com
 0.0.0.0 events.edaville.com
 0.0.0.0 events.elev.io
 0.0.0.0 events.elliemae.com
@@ -67585,6 +67589,7 @@
 0.0.0.0 logistics.coyote.com
 0.0.0.0 logistics.dbschenker.com
 0.0.0.0 logistics.osmworldwide.com
+0.0.0.0 logiwolf.com
 0.0.0.0 loglady.kiwi.com
 0.0.0.0 loglady.publicbroadcasting.net
 0.0.0.0 loglady.skypicker.com
@@ -77740,6 +77745,7 @@
 0.0.0.0 moon.lunasandals.com
 0.0.0.0 mooncrustpizza.com
 0.0.0.0 moondust.moonshinestory.com
+0.0.0.0 moonfeeling.com
 0.0.0.0 moonlighthathel.org
 0.0.0.0 moonraymarketing.com
 0.0.0.0 moonshine.nieucabinetdoors.com
@@ -83136,6 +83142,7 @@
 0.0.0.0 papel.ingral.com.br
 0.0.0.0 papemz.rcwilley.com
 0.0.0.0 paperg.com
+0.0.0.0 paperjig.com
 0.0.0.0 papi.look.360.cn
 0.0.0.0 papi.stylar.ai
 0.0.0.0 papia.zaifaonlineshop.infy.uk
@@ -84457,6 +84464,7 @@
 0.0.0.0 pipeline.rd.nl
 0.0.0.0 pipeline.sangemeel.shop
 0.0.0.0 pipelinepub.actonservice.com
+0.0.0.0 pipeopal.com
 0.0.0.0 piper.amocrm.ru
 0.0.0.0 pippio.com
 0.0.0.0 pipsgain.com
@@ -84581,6 +84589,7 @@
 0.0.0.0 pixel.biano.ro
 0.0.0.0 pixel.bilinmedia.net
 0.0.0.0 pixel.blivenyc.com
+0.0.0.0 pixel.blokid.com
 0.0.0.0 pixel.bridge.dooca.store
 0.0.0.0 pixel.bullion.media
 0.0.0.0 pixel.byspotify.com
@@ -85159,6 +85168,7 @@
 0.0.0.0 plnmf.lovebyemi.com
 0.0.0.0 plo.pearlinsurance.com
 0.0.0.0 plongezdanslabdkj.carte-gr.total.fr
+0.0.0.0 plotbest.com
 0.0.0.0 plotparent.com
 0.0.0.0 plotrabbit.com
 0.0.0.0 plotzn.apmex.com
@@ -135696,6 +135706,7 @@
 0.0.0.0 track.avacare.com
 0.0.0.0 track.avidata.de
 0.0.0.0 track.avidlabs.ca
+0.0.0.0 track.aws.vaudit.com
 0.0.0.0 track.axolara.com
 0.0.0.0 track.babycomfortbd.com
 0.0.0.0 track.balneario.com
@@ -141804,6 +141815,7 @@
 0.0.0.0 umami.mcpgood.com
 0.0.0.0 umami.mertwang.top
 0.0.0.0 umami.napoboczu.pl
+0.0.0.0 umami.reelix.ac
 0.0.0.0 umami.shiaqiang.cv
 0.0.0.0 umami.spencerdevs.xyz
 0.0.0.0 umami.stayspiced.com

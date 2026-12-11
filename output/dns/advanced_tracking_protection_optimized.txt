@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-10T19:09:46Z
+# Version: 2026-12-11T20:24:37Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 130,313
+# Domains: 130,327
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -5400,6 +5400,7 @@
 0.0.0.0 analytics.cibc.com
 0.0.0.0 analytics.cibcrewards.com
 0.0.0.0 analytics.cincopa.com
+0.0.0.0 analytics.cinecat.eu
 0.0.0.0 analytics.cinematoday.jp
 0.0.0.0 analytics.cirroenergy.com
 0.0.0.0 analytics.cityskydive.nl
@@ -10747,6 +10748,7 @@
 0.0.0.0 bestill.help.no
 0.0.0.0 bestpriceonly.com
 0.0.0.0 bestshoesboot.com
+0.0.0.0 bestspoil.com
 0.0.0.0 bestsportsbra.com
 0.0.0.0 besucher.nona.de
 0.0.0.0 besucherzaehler-counter.de
@@ -11572,6 +11574,7 @@
 0.0.0.0 bmslgi.bodylab24.ch
 0.0.0.0 bmspdx.machineseeker.pl
 0.0.0.0 bmtke.bemobilephysio.com.au
+0.0.0.0 bmtrcs.com
 0.0.0.0 bmtzm.ds18.com
 0.0.0.0 bmuyov.bobbibrown.co.kr
 0.0.0.0 bmuzn.aviatorusa.com
@@ -11687,6 +11690,7 @@
 0.0.0.0 book.subscrify.shop
 0.0.0.0 bookan.mithilakhandaker.com
 0.0.0.0 bookbeef.com
+0.0.0.0 bookbless.com
 0.0.0.0 booking.brianwaldron.net
 0.0.0.0 bookings.nybarbershopgardena.com
 0.0.0.0 bookroadtest.com
@@ -29692,6 +29696,7 @@
 0.0.0.0 events.donerstopbeeston.co.uk
 0.0.0.0 events.dot-st.com
 0.0.0.0 events.drogariaveracruz.com.br
+0.0.0.0 events.easyterra.com
 0.0.0.0 events.edaville.com
 0.0.0.0 events.elev.io
 0.0.0.0 events.elliemae.com
@@ -64958,6 +64963,7 @@
 0.0.0.0 moon.lunasandals.com
 0.0.0.0 mooncrustpizza.com
 0.0.0.0 moondust.moonshinestory.com
+0.0.0.0 moonfeeling.com
 0.0.0.0 moonshine.nieucabinetdoors.com
 0.0.0.0 moorechirost.mywellnessoffer.com
 0.0.0.0 moorshoes.com
@@ -69517,6 +69523,7 @@
 0.0.0.0 papaya.kleokolor.com
 0.0.0.0 papel.ingral.com.br
 0.0.0.0 papemz.rcwilley.com
+0.0.0.0 paperjig.com
 0.0.0.0 papi.look.360.cn
 0.0.0.0 papia.zaifaonlineshop.infy.uk
 0.0.0.0 pappagallu.onefootball.com
@@ -70684,6 +70691,7 @@
 0.0.0.0 pipedream.wistia.com
 0.0.0.0 pipeline.rd.nl
 0.0.0.0 pipeline.sangemeel.shop
+0.0.0.0 pipeopal.com
 0.0.0.0 piper.amocrm.ru
 0.0.0.0 pippio.com
 0.0.0.0 pipsgain.com
@@ -70791,6 +70799,7 @@
 0.0.0.0 pixel.biano.cz
 0.0.0.0 pixel.biano.ro
 0.0.0.0 pixel.blivenyc.com
+0.0.0.0 pixel.blokid.com
 0.0.0.0 pixel.bridge.dooca.store
 0.0.0.0 pixel.bullion.media
 0.0.0.0 pixel.byspotify.com
@@ -71254,6 +71263,7 @@
 0.0.0.0 plnhn.littlemindsatwork.in
 0.0.0.0 plnmf.lovebyemi.com
 0.0.0.0 plo.pearlinsurance.com
+0.0.0.0 plotbest.com
 0.0.0.0 plotparent.com
 0.0.0.0 plotrabbit.com
 0.0.0.0 plotzn.apmex.com
@@ -77546,6 +77556,7 @@
 0.0.0.0 scdn.erenja.de
 0.0.0.0 scdn.hostfame.com
 0.0.0.0 scdn.lease-a-bike.de
+0.0.0.0 scdn.literatur-couch.de
 0.0.0.0 scedla.dietbon.fr
 0.0.0.0 scenicapparel.com
 0.0.0.0 scenicchicago.com
@@ -86288,6 +86299,7 @@
 0.0.0.0 siprxt.velez.com.co
 0.0.0.0 siqjzh.incenza.com
 0.0.0.0 siqkut.doctorshoes.com.br
+0.0.0.0 sirdata.eu
 0.0.0.0 sis8.premieremoisson.com
 0.0.0.0 sisag.piquetea.com
 0.0.0.0 sisdtb.climatempo.com.br
@@ -117871,6 +117883,7 @@
 0.0.0.0 track.avacare.com
 0.0.0.0 track.avidata.de
 0.0.0.0 track.avidlabs.ca
+0.0.0.0 track.aws.vaudit.com
 0.0.0.0 track.axolara.com
 0.0.0.0 track.babycomfortbd.com
 0.0.0.0 track.balneario.com
@@ -123297,6 +123310,7 @@
 0.0.0.0 umami.mcpgood.com
 0.0.0.0 umami.mertwang.top
 0.0.0.0 umami.napoboczu.pl
+0.0.0.0 umami.reelix.ac
 0.0.0.0 umami.shiaqiang.cv
 0.0.0.0 umami.stayspiced.com
 0.0.0.0 umami.trackiq.com

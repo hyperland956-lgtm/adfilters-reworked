@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-10T19:09:46Z
+! Version: 2026-12-11T20:24:37Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,004
+! Rules: 1,011
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -195,12 +195,14 @@ begiant.ca##.bg-surface-cream
 begiant.ca##body:style(overflow: auto !important; position: initial !important;)
 beincrypto.com##.bic-newsletter
 beloitdailynews.com,gmanetwork.com,thegazette.com##.newsletter-widget-container
+bestbuy.ca##[class^="newsLetterCont"]
 bhphotovideo.com##.newsletter_PK8HvolxQy
 biblegateway.com##.bg-popup-root
 biblegateway.com##.votd-subscribe-form
 bitcoinist.com,darkreading.com,everydayhealth.com,gamedeveloper.com,historyextra.com,radiotimes.com##.newsletter-sign-up
 bitwarden.com##.bw-newsletter
 bizcommunity.com##.bottom-slideIn
+biznews.com,opindia.com###custom_html-7
 blog.google##.uni-newsletter-toast
 blog.mozilla.org,blog.nightly.mozilla.org###newsletter-subscribe
 blog.youtube##.yt-newsletter-toast
@@ -317,6 +319,9 @@ disqus.com###email-signup
 dlnews.com,interestingengineering.com,inverse.com,straitstimes.com,todaysparent.com,worldpopulationreview.com,zaui.com##+js(aeld, /^(mouseout|mouseleave)$/)
 doctissimo.fr##.doc-newsletter-banner-wrapper
 doctorofcredit.com#@#.wpdiscuz-subscribe-bar
+dollartree.com###email-signup-template
+dollartree.com##.modal-backdrop
+dollartree.com##body,html:style(overflow: auto !important; position: initial !important;)
 drive.com.au###drive-subscribe-newsletter
 drive.com.au##.subscribe_drive-subscribe-content__wrapper__H5Hu0
 drugs.com##.ddc-sidebox-subscribe
@@ -583,6 +588,7 @@ nationalgeographic.com##.InlineEmail__Container
 nationalgeographic.com##body:style(overflow: auto !important; position: initial !important;)
 natlawreview.com###spb-block-popup-newsletter
 natlawreview.com##body,html:style(overflow: auto !important; position: initial !important;)
+naturalnews.com##.Subscription-Article-Box
 nature.com##div.c-site-messages
 nebraskapublicmedia.org##.newsletter-callout__container
 neh.gov##.newsletter-subscribe-block-container
@@ -625,6 +631,7 @@ onepercentclub.co.uk#@#.et_pb_newsletter
 onlyinyourstate.com##.emailSignup-borderRadius
 opendemocracy.net##.donation-cta-contenttop
 openspeedtest.com###footBox3
+opindia.com##.tdi_174
 otakumode.com##.guest-mail
 otisoatmilk.co.nz,socialitelife.com##html:style(overflow:auto !important)
 outdoorlife.com##.newsletter-content

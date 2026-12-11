@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-10T19:09:46Z
+! Version: 2026-12-11T20:24:37Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,626
+! Rules: 1,627
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -1193,6 +1193,7 @@ onlinelibrary.wiley.com##.share-access__ctrl
 open.online##.container-meta-social
 openspeedtest.com###footBox2
 operawire.com##.page-social-share
+opindia.com##.tdi_134
 opto.sic.pt##.socials-networks
 oracle.com##.scl-icons
 orf.at##.share-dialog

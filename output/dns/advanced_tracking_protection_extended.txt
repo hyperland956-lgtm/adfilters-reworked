@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-11T20:24:37Z
+# Version: 2026-12-12T19:13:10Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 150,959
+# Domains: 150,971
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -7760,6 +7760,7 @@
 0.0.0.0 ahzkn.manduka.com
 0.0.0.0 ahzqgr.au-sonpo.co.jp
 0.0.0.0 ahzygy.thesteelshop.com
+0.0.0.0 ai-sentiment.foundryco.app
 0.0.0.0 ai.autoid.com
 0.0.0.0 ai.idg.se
 0.0.0.0 ai.mist.com
@@ -33434,6 +33435,7 @@
 0.0.0.0 dragonfly.jala-one.com
 0.0.0.0 dragontamer.net
 0.0.0.0 drainpaste.com
+0.0.0.0 dramajib.com
 0.0.0.0 dramaticdirection.com
 0.0.0.0 drau.viessmann.si
 0.0.0.0 drawbrid.ge
@@ -34213,6 +34215,7 @@
 0.0.0.0 dwmz.register.domains
 0.0.0.0 dwrlwx.polo-motorrad.de
 0.0.0.0 dwstat.cn
+0.0.0.0 dwt.soundcloud.com
 0.0.0.0 dwtpxq.karaca-home.com
 0.0.0.0 dwtudteo.www.baggallini.com
 0.0.0.0 dwuzxuvwlq.winticket.jp
@@ -38206,6 +38209,7 @@
 0.0.0.0 experiment.pixverse.ai
 0.0.0.0 experiments.parsely.com
 0.0.0.0 experiments.sparanoid.net
+0.0.0.0 expertfang.com
 0.0.0.0 expertise.logarithmicsolutions.com
 0.0.0.0 experts.actonservice.com
 0.0.0.0 experts.cutter.com
@@ -56741,6 +56745,7 @@
 0.0.0.0 js.passaro-de-fogo.biz
 0.0.0.0 js.ptengine.jp
 0.0.0.0 js.pulseinsights.com
+0.0.0.0 js.px-cloud.net
 0.0.0.0 js.sddan.com
 0.0.0.0 js.searchlinks.com
 0.0.0.0 js.sl.pt
@@ -84838,6 +84843,7 @@
 0.0.0.0 pingclock.net
 0.0.0.0 pingdom.net
 0.0.0.0 pingil.com
+0.0.0.0 pingiris.com
 0.0.0.0 pingjs.qq.com
 0.0.0.0 pingma.qq.com
 0.0.0.0 pingmeter.com
@@ -85554,6 +85560,7 @@
 0.0.0.0 playground.xyz
 0.0.0.0 playstream.media
 0.0.0.0 playwarren.com
+0.0.0.0 plazabots.com
 0.0.0.0 plbcsd.vidaxl.se
 0.0.0.0 plbusiness.samsung.com
 0.0.0.0 plccnq.curadellascarpa.it
@@ -86514,6 +86521,7 @@
 0.0.0.0 prod.csr21.net.jumia.com.gh
 0.0.0.0 prod.eulerian.io
 0.0.0.0 prod.event.mwm-asset-manager.mwmwebapis.com
+0.0.0.0 prod.events.mwm-publishing-platform.mwmwebapis.com
 0.0.0.0 prod.ew.srp.navigacloud.com
 0.0.0.0 prod.fennec.atp.fox
 0.0.0.0 prod.lon3-prexcass-a8.net.mydays.de
@@ -87123,6 +87131,7 @@
 0.0.0.0 pumpedpurpose.com
 0.0.0.0 pumpkin.abine.com
 0.0.0.0 pumpkin.bellaandduke.com
+0.0.0.0 punabuse.com
 0.0.0.0 puncherr.com
 0.0.0.0 punchmedia.ru
 0.0.0.0 punchtab.com
@@ -88027,6 +88036,7 @@
 0.0.0.0 quant.jp
 0.0.0.0 quantarelay.net
 0.0.0.0 quantcount.com
+0.0.0.0 quantifygolf.com
 0.0.0.0 quantum-advertising.com
 0.0.0.0 quantum.newlindisability.com
 0.0.0.0 quantumdex.io
@@ -92239,6 +92249,7 @@
 0.0.0.0 sailplay.ru
 0.0.0.0 sailthru.com
 0.0.0.0 saimon.nordesignsolution.com
+0.0.0.0 saintlytones.com
 0.0.0.0 sajari.com
 0.0.0.0 sajeb.ownabode.com
 0.0.0.0 sajma.sokolovelaw.com
@@ -126190,6 +126201,7 @@
 0.0.0.0 stats.crosshair.dev
 0.0.0.0 stats.cruisingpower.com
 0.0.0.0 stats.crunchtime.fun
+0.0.0.0 stats.crustat.com
 0.0.0.0 stats.crypdit.com
 0.0.0.0 stats.cryptmail.io
 0.0.0.0 stats.cuddlers.co.za

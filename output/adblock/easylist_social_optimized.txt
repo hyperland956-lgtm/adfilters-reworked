@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-11T20:24:37Z
+! Version: 2026-12-12T19:13:10Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -555,7 +555,6 @@ advocate.com,comicsands.com#@#.sticky-share
 adweek.com##.aw-social-share-container
 aerztezeitung.de#@#.social-sharer
 aetv.com,wccftech.com##.story-share
-aftermath.site##[data-socials]
 agbi.com#@#.article__socials
 agenziacasaclima.it,anandtech.com,bdonline.co.uk,buzzfil.com,cadenaazul.com,catapult.co,clubic.com,dailymail.co.uk,flightglobal.com,gameranx.com,iexprofs.nl,ifun.de,ilfoglio.it,iphone-ticker.de,lesoir.be,lounge.fm,ludokado.com,mf24.pl,miningjournal.net,peoplesweather.com,programme-tv.net,rfm.fr,richersounds.com,screendaily.com,shortlist.com,teleticino.ch,todomercadoweb.es,trt.net.tr,trueachievements.com,truesteamachievements.com,tuttomercatoweb.com,webnews.it,yoink.com##.twitter
 agrimag.co.za,androidpolice.com,automart.co.za##.btn-facebook
@@ -1200,6 +1199,7 @@ orf.at##.share-dialog
 oricon.co.jp##.block-sub-sns
 oshiete.ai#@#.snsBox
 osxdaily.com###subscribe_box
+otakumode.com##.p-product-detail__social-buttons
 outlookindia.com##.rm-social-share
 overclock3d.net##.socials-container
 overwolf.com##.creator-social

@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-11T20:24:37Z
+# Version: 2026-12-12T19:13:10Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 130,327
+# Domains: 130,331
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -4266,6 +4266,7 @@
 0.0.0.0 ahzkn.manduka.com
 0.0.0.0 ahzqgr.au-sonpo.co.jp
 0.0.0.0 ahzygy.thesteelshop.com
+0.0.0.0 ai-sentiment.foundryco.app
 0.0.0.0 ai.idg.se
 0.0.0.0 ai.mist.com
 0.0.0.0 ai.net.anwalt.de
@@ -26099,6 +26100,7 @@
 0.0.0.0 dragonfly.jala-one.com
 0.0.0.0 dragontamer.net
 0.0.0.0 drainpaste.com
+0.0.0.0 dramajib.com
 0.0.0.0 dramaticdirection.com
 0.0.0.0 drcnmb.liveoficial.com.br
 0.0.0.0 dre.dreamkue.com
@@ -26815,6 +26817,7 @@
 0.0.0.0 dwmz.protect.tm
 0.0.0.0 dwmz.register.domains
 0.0.0.0 dwrlwx.polo-motorrad.de
+0.0.0.0 dwt.soundcloud.com
 0.0.0.0 dwtpxq.karaca-home.com
 0.0.0.0 dwtudteo.www.baggallini.com
 0.0.0.0 dwuzxuvwlq.winticket.jp
@@ -29565,7 +29568,6 @@
 0.0.0.0 event1.thermoscientific.com
 0.0.0.0 event3.thermofisher.com
 0.0.0.0 event3.thermoscientific.com
-0.0.0.0 eventapi.libring.com
 0.0.0.0 eventapi.sooplive.com
 0.0.0.0 eventbus.intuit.com
 0.0.0.0 eventcollector.mcf-prod.a.intuit.com
@@ -30121,10 +30123,10 @@
 0.0.0.0 experiment.pixverse.ai
 0.0.0.0 experiments.parsely.com
 0.0.0.0 experiments.sparanoid.net
+0.0.0.0 expertfang.com
 0.0.0.0 experts.cutter.com
 0.0.0.0 explore-dev.agilent.com
 0.0.0.0 explore-ft.agilent.com
-0.0.0.0 explore-uat.agilent.com
 0.0.0.0 explore.att.com
 0.0.0.0 explore.broncos.com.au
 0.0.0.0 explore.chamberlain.edu
@@ -33206,6 +33208,7 @@
 0.0.0.0 getorbicam-ss.topashopo.com
 0.0.0.0 getorbicam-ss.zavydeals.com
 0.0.0.0 getpuricell-ss.checkoutera.com
+0.0.0.0 getpush.net
 0.0.0.0 getpxq.rivolishop.com
 0.0.0.0 getrewave-ss.olladeals.com
 0.0.0.0 getrockerbox.com
@@ -40981,7 +40984,6 @@
 0.0.0.0 han.babyatoz.com
 0.0.0.0 han.handlestore.com
 0.0.0.0 han.imsohan.com
-0.0.0.0 hancockhealth.hancockregional.org
 0.0.0.0 handelsblatt.met.vgwort.de
 0.0.0.0 handler.rgstats.com
 0.0.0.0 handleteeth.com
@@ -44040,7 +44042,6 @@
 0.0.0.0 info.klett-international.com
 0.0.0.0 info.klett-sprachen.de
 0.0.0.0 info.klett-sprachen.es
-0.0.0.0 info.kollmorgen.cn
 0.0.0.0 info.kollmorgen.com
 0.0.0.0 info.koremanmaastricht.nl
 0.0.0.0 info.kratoscomms.com
@@ -46208,12 +46209,14 @@
 0.0.0.0 js.passaro-de-fogo.biz
 0.0.0.0 js.ptengine.jp
 0.0.0.0 js.pulseinsights.com
+0.0.0.0 js.px-cloud.net
 0.0.0.0 js.stroeermediabrands.de
 0.0.0.0 js.verisoul.ai
 0.0.0.0 js3w.alladale.com
 0.0.0.0 jsahu.shoesforall.com
 0.0.0.0 jsbfg.jcp.com
 0.0.0.0 jsbmf.heymistr.com
+0.0.0.0 jsecoin.com
 0.0.0.0 jsemg.dandelionchocolate.com
 0.0.0.0 jshkyh.29cm.co.kr
 0.0.0.0 jshwg.maku-industrie.de
@@ -57251,7 +57254,6 @@
 0.0.0.0 marketing.alereforensics.com
 0.0.0.0 marketing.aleretoxicology.com
 0.0.0.0 marketing.alfalak.com
-0.0.0.0 marketing.alhi.com
 0.0.0.0 marketing.alibaba.com
 0.0.0.0 marketing.alkhaleej.com.sa
 0.0.0.0 marketing.all-wall.com
@@ -58488,7 +58490,6 @@
 0.0.0.0 marketing.sesui.com
 0.0.0.0 marketing.setaram.com
 0.0.0.0 marketing.shadow-soft.com
-0.0.0.0 marketing.shoplet.com
 0.0.0.0 marketing.shoresandislands.com
 0.0.0.0 marketing.shoresatorangebeach.com
 0.0.0.0 marketing.shoresmith.com
@@ -68660,6 +68661,7 @@
 0.0.0.0 opt.worldmarket.com
 0.0.0.0 opti-digital.com
 0.0.0.0 optically.cyclecourierco.com
+0.0.0.0 opticksprotection.com
 0.0.0.0 optimallimit.com
 0.0.0.0 optimeeze.appspot.com
 0.0.0.0 optimisation.co-oplegalservices.co.uk
@@ -70422,7 +70424,6 @@
 0.0.0.0 perr.l-err.biz
 0.0.0.0 perseus-productanalytics.deliveryhero.net
 0.0.0.0 persianstat.com
-0.0.0.0 persianstat.ir
 0.0.0.0 perso.aws.arc.pub
 0.0.0.0 personal.hubinternational.com
 0.0.0.0 personal.tanowra.com
@@ -70660,6 +70661,7 @@
 0.0.0.0 pingback.issuu.com
 0.0.0.0 pingback.sogou.com
 0.0.0.0 pingdom.net
+0.0.0.0 pingiris.com
 0.0.0.0 pingjs.qq.com
 0.0.0.0 pingma.qq.com
 0.0.0.0 pingmeter.com
@@ -71241,6 +71243,7 @@
 0.0.0.0 playerscache.com
 0.0.0.0 playfulriver.com
 0.0.0.0 playwarren.com
+0.0.0.0 plazabots.com
 0.0.0.0 plbcsd.vidaxl.se
 0.0.0.0 plbusiness.samsung.com
 0.0.0.0 plccnq.curadellascarpa.it
@@ -72025,6 +72028,7 @@
 0.0.0.0 prod.csr21.net.jumia.com.gh
 0.0.0.0 prod.eulerian.io
 0.0.0.0 prod.event.mwm-asset-manager.mwmwebapis.com
+0.0.0.0 prod.events.mwm-publishing-platform.mwmwebapis.com
 0.0.0.0 prod.ew.srp.navigacloud.com
 0.0.0.0 prod.fennec.atp.fox
 0.0.0.0 prod.lon3-prexcass-a8.net.mydays.de
@@ -72507,6 +72511,7 @@
 0.0.0.0 pumpedpurpose.com
 0.0.0.0 pumpkin.abine.com
 0.0.0.0 pumpkin.bellaandduke.com
+0.0.0.0 punabuse.com
 0.0.0.0 puncherr.com
 0.0.0.0 punk.strangereaction.com
 0.0.0.0 puntosadoc.comunicaciones.puntosadoc.com
@@ -72542,7 +72547,6 @@
 0.0.0.0 pushalert.co
 0.0.0.0 pushauction.com
 0.0.0.0 pushbird.com
-0.0.0.0 pushbullet.com
 0.0.0.0 pushd-android-logs.s3.amazonaws.com
 0.0.0.0 pushd.netky.tech
 0.0.0.0 pushengage.com
@@ -73302,6 +73306,7 @@
 0.0.0.0 quality.sonapro.de
 0.0.0.0 quant.jp
 0.0.0.0 quantcount.com
+0.0.0.0 quantifygolf.com
 0.0.0.0 quantum.newlindisability.com
 0.0.0.0 quantumdex.io
 0.0.0.0 quantumlagoon.com
@@ -76897,6 +76902,7 @@
 0.0.0.0 sailfish.youracademycommunity.com
 0.0.0.0 sailthru.com
 0.0.0.0 saimon.nordesignsolution.com
+0.0.0.0 saintlytones.com
 0.0.0.0 sajari.com
 0.0.0.0 sajeb.ownabode.com
 0.0.0.0 sajma.sokolovelaw.com
@@ -77340,7 +77346,6 @@
 0.0.0.0 sawin.londonmintoffice.org
 0.0.0.0 sawpih.bambystore.it
 0.0.0.0 say.ac
-0.0.0.0 sayac.kapital.com.tr
 0.0.0.0 sayac.net.tr
 0.0.0.0 sayac.tmgrup.com.tr
 0.0.0.0 sayfur.eliteempresssolutions.com
@@ -77955,7 +77960,6 @@
 0.0.0.0 secure.analytics.intercontinental.com
 0.0.0.0 secure.arrow.com
 0.0.0.0 secure.avacare.com
-0.0.0.0 secure.bali6nora.com
 0.0.0.0 secure.bamsocks.com
 0.0.0.0 secure.bester-krankenkassen-vergleich.ch
 0.0.0.0 secure.careerfairy.io
@@ -109138,6 +109142,7 @@
 0.0.0.0 stats.crosshair.dev
 0.0.0.0 stats.cruisingpower.com
 0.0.0.0 stats.crunchtime.fun
+0.0.0.0 stats.crustat.com
 0.0.0.0 stats.crypdit.com
 0.0.0.0 stats.cuddlers.co.za
 0.0.0.0 stats.curd.io
@@ -129232,7 +129237,6 @@
 0.0.0.0 yourhealth.bassett.org
 0.0.0.0 yourhealth.cooperhealth.org
 0.0.0.0 yourhealth.nwh.org
-0.0.0.0 yourhealth.sahealth.com
 0.0.0.0 yourhealth.wellness.providence.org
 0.0.0.0 yourlifedream.com
 0.0.0.0 youronestopshop.themagnetgroup.com

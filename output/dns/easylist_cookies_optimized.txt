@@ -1,8 +1,8 @@
 # Title: EasyList Cookie List (Optimized) (DNS/hosts format)
-# Version: 2026-12-09T17:35:13Z
+# Version: 2026-12-12T19:13:10Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 318
+# Domains: 317
 #
 0.0.0.0 9jdq2a.poco.de
 0.0.0.0 acconsento.click
@@ -278,7 +278,6 @@
 0.0.0.0 private.dmscookie.com
 0.0.0.0 publy.net
 0.0.0.0 pubtech.ai
-0.0.0.0 quantcast.mgr.consensu.org
 0.0.0.0 recogerconsentimiento.com
 0.0.0.0 registroconsensi.it
 0.0.0.0 ressource.gdpr-banner.awsmpsa.com

@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-11T20:24:37Z
+! Version: 2026-12-12T19:13:10Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -373,7 +373,6 @@ thestar.com##+js(rc, kumulos-background-mask-blur, , stay)
 threads.com##+js(set-session-storage-item, barcelona_mobile_upsell_state, 1)
 threads.net##+js(set-session-storage-item, barcelona_mobile_upsell_state, 1)
 tiktok.com##+js(set-session-storage-item, webapp_first_open_cta, 1)
-tour.ne.jp###appPopUpBanner
 toy-people.com###notification_alert_container
 trip.com##.m-chromePlugin__pop-wrap
 trip.com##.oh-pwa
@@ -396,6 +395,7 @@ wowhead.com##.notifications-dialog
 wunderground.com##+js(rc, enable-sda, body, stay)
 www.google.com##.tCroyc
 www.reddit.com##.configured-xpromo-bottom-sheet
+www.reddit.com##.configured-xpromo-bottom-sheet-v2
 x.com##html:style(overflow: auto !important;)
 yandex.com##.Distribution-Popup
 youtube.com##.ytmPaidContentOverlayHost

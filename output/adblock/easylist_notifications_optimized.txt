@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-12T19:13:10Z
+! Version: 2026-12-13T18:46:17Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 770
+! Rules: 768
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -239,7 +239,6 @@ gumtree.com##.image-app-banner
 gumtree.com.au##.app-download-wrapper
 hindustantimes.com##.app__link
 hindustantimes.com##.openAppButtonEcho
-homes.co.jp##.mod-smartAppBanner
 homes.co.jp##aside[aria-label="LIFULL HOME'S 無料アプリでもっと便利に"]
 iclarified.com##.pushmodal
 imgur.com###getAppButton
@@ -361,7 +360,6 @@ sports.ndtv.com##body,html:style(overflow: auto !important; position: initial !i
 sportskeeda.com##.sidebar-app-download
 sunday-webry.com##.app-read-content
 swisscows.com##.home-link-instruction
-szeretlekmagyarorszag.hu##.modal-app-promo
 techwalla.com##.component-push-notification
 temu.com##div[style="height:0.66rem"]
 tenor.com##.LanguageBanner

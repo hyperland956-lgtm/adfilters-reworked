@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-12T19:13:10Z
+! Version: 2026-12-13T18:46:17Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,627
+! Rules: 1,626
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -569,7 +569,6 @@ al.com,cleveland.com,lehighvalleylive.com,masslive.com,mlive.com,newyorkupstate.
 alarabiya.net##.google-news-callout
 alarabiya.net,ansa.it,batman-news.com,bbcamerica.com,bit.pt,bitmag.com.br,catholic.org,cheapies.nz,flashbak.com,fox10phoenix.com,fstoppers.com,geeksaresexy.net,macstories.net,medicalxpress.com,mintpressnews.com,mmoga.co.uk,mmoga.com,mmoga.de,mmoga.es,mmoga.fr,mmoga.se,phys.org,shazam.com,silicon.co.uk,silicon.de,silicon.es,skatehut.co.uk,symmetrymagazine.org,techxplore.com,telanganatoday.com,tribuneindia.com,unz.com,wonderwall.com##.follow
 alarabiya.net,ausgamers.com,cgtn.com,cloudwards.net,crypto.news,exitoina.perfil.com,magazine.artstation.com,mensxp.com,notateslaapp.com,republicworld.com,timeslive.co.za,trueachievements.com,truetrophies.com##.follow-us
-alarabiya.net,timeextension.com##.share-this
 alchetron.com##.alchetronShareCard
 alfredopedulla.com##.fb-banner
 alfredopedulla.com##.ig-banner
@@ -753,6 +752,7 @@ cooperativa.cl##.modulo-channels
 cooperativa.cl##.modulo-google-news
 corrosionpedia.com,exchangerates.org.uk,idownloadblog.com,kyivpost.com,thedrinksbusiness.com##.list-inline
 coursera.org##.rc-SocialMediaLinksV2__social-media-list
+cp24.com,epochtimes.com.br,epochtimes.it,lagaceta.com.ar,n-tv.de,progressive.org,quantumcomputingreport.com,toyokeizai.net##.tools
 cpac.ca##.header__multi__social
 crash.net##.block-preferred-source
 crash.net,nltimes.nl,ttnews.com##.block-better-social-sharing-buttons
@@ -1316,7 +1316,6 @@ support.microsoft.com##.ocArticleFooterShareContainer
 support.microsoft.com##.ocArticleFooterShareLinksWrapper
 swingliteracy.com#@#.tve_social_items
 synthanatomy.com##.mh_magazine_facebook_page
-szeretlekmagyarorszag.hu##.fbpage-like-szmo
 tagesspiegel.de##a[data-gtm-class="article-social-link"]
 taiwebs.com##.networking
 tandfonline.com##.a2a_share_target

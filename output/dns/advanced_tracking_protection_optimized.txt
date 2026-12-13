@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-12T19:13:10Z
+# Version: 2026-12-13T18:46:17Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 130,331
+# Domains: 130,335
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -1989,7 +1989,6 @@
 0.0.0.0 a8cv.omtogether.jp
 0.0.0.0 a8cv.one-netbook.jp
 0.0.0.0 a8cv.onebride.jp
-0.0.0.0 a8cv.online-mega.com
 0.0.0.0 a8cv.online.aivil.jp
 0.0.0.0 a8cv.online.bell-road.com
 0.0.0.0 a8cv.online.d-school.co
@@ -3280,6 +3279,7 @@
 0.0.0.0 adebiscname.sumirin-ht.co.jp
 0.0.0.0 adebisu.wowow.co.jp
 0.0.0.0 adelixir.com
+0.0.0.0 adeptmind.ai
 0.0.0.0 adeventtracker.spotify.com
 0.0.0.0 adeventtrackermonitoring.spotify.com
 0.0.0.0 adex.kintetsu-re.co.jp
@@ -16139,6 +16139,7 @@
 0.0.0.0 conversionsapigateway.com
 0.0.0.0 conversoes.guiapatagonia.com.br
 0.0.0.0 convertbatch.com
+0.0.0.0 convertcart.com
 0.0.0.0 convertegtm.anunciojuridico.com.br
 0.0.0.0 convertexperiments.com
 0.0.0.0 convertglobal.com
@@ -26952,7 +26953,6 @@
 0.0.0.0 e.merlin.site
 0.0.0.0 e.metarouter.io
 0.0.0.0 e.mijnstraks.nl
-0.0.0.0 e.muckrack.com
 0.0.0.0 e.needlework-studio.com
 0.0.0.0 e.ngrok.com
 0.0.0.0 e.nidora.family
@@ -31563,6 +31563,7 @@
 0.0.0.0 footprintdns.com
 0.0.0.0 footprintlive.com
 0.0.0.0 footwear.ubmfashion.com
+0.0.0.0 fopkit.com
 0.0.0.0 for-enum22.stape.dev
 0.0.0.0 forbes.realclearpolitics.com
 0.0.0.0 forcapi.naturesnestgoa.com
@@ -67403,7 +67404,6 @@
 0.0.0.0 nurij.fathead.com
 0.0.0.0 nurodermashop-ss.checkoutera.com
 0.0.0.0 nurse.luunascrubs.com
-0.0.0.0 nurse.trustaff.com
 0.0.0.0 nus.nick.com
 0.0.0.0 nussar.tuttocialde.it
 0.0.0.0 nutri.tamararolim.com
@@ -71404,6 +71404,7 @@
 0.0.0.0 podcast.e.adobe.com
 0.0.0.0 podname.com
 0.0.0.0 podph.mielleorganics.com
+0.0.0.0 podstudioapp.com
 0.0.0.0 poefd.bigbarker.com
 0.0.0.0 poemprompt.com
 0.0.0.0 poeqcj.stacyadams.com
@@ -73802,6 +73803,7 @@
 0.0.0.0 readingguilt.com
 0.0.0.0 readnotify.com
 0.0.0.0 readourminds.com
+0.0.0.0 readthisweb.com
 0.0.0.0 ready.capitalbankgroup.com
 0.0.0.0 ready.curriculumassociates.com
 0.0.0.0 readymoon.com
@@ -86156,6 +86158,7 @@
 0.0.0.0 sigma.cases.gg
 0.0.0.0 sigma.litimes.org
 0.0.0.0 sigma.tracking18cb.online
+0.0.0.0 sigmawizard.com
 0.0.0.0 sigmob.cn
 0.0.0.0 signal.abyssbattery.com
 0.0.0.0 signal.ads-gorilla.com
@@ -92324,6 +92327,7 @@
 0.0.0.0 soundmuseums.com
 0.0.0.0 soundstocking.com
 0.0.0.0 soup.themadisonpartners.com
+0.0.0.0 souptasting.com
 0.0.0.0 source-66584305d5.mainpost.de
 0.0.0.0 source-ed91a21bf0.dastelefonbuch.de
 0.0.0.0 source.codacy.com
@@ -122071,6 +122075,7 @@
 0.0.0.0 trueprofit.io
 0.0.0.0 truepush.com
 0.0.0.0 trueroas.io
+0.0.0.0 truescuba.com
 0.0.0.0 trueselfkeys.com
 0.0.0.0 truliantfcu.fmservice.com
 0.0.0.0 truoptik.com
@@ -128876,7 +128881,6 @@
 0.0.0.0 yaslva.codecamp.jp
 0.0.0.0 yast.rutube.ru
 0.0.0.0 yatr.ru
-0.0.0.0 yaudience.com
 0.0.0.0 yawsyi.freedomliftsystems.com
 0.0.0.0 yawxae.footpatrol.com
 0.0.0.0 yaxlek.dandy-house.co.jp

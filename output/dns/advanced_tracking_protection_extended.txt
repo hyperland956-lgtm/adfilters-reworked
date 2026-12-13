@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-12T19:13:10Z
+# Version: 2026-12-13T18:46:17Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 150,971
+# Domains: 150,977
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -6246,6 +6246,7 @@
 0.0.0.0 adelixir.com
 0.0.0.0 adelphic.com
 0.0.0.0 adengage.com
+0.0.0.0 adeptmind.ai
 0.0.0.0 adespresso.com
 0.0.0.0 adeurope.com
 0.0.0.0 adeventtracker.spotify.com
@@ -12635,7 +12636,6 @@
 0.0.0.0 app.dreambox.ru.com
 0.0.0.0 app.drprecoce.com
 0.0.0.0 app.dtlphx.net
-0.0.0.0 app.dub.co
 0.0.0.0 app.e.dowjones.com
 0.0.0.0 app.e.flukecal.com
 0.0.0.0 app.e.gettyimages.com
@@ -39868,6 +39868,7 @@
 0.0.0.0 footprintdns.com
 0.0.0.0 footprintlive.com
 0.0.0.0 footwear.ubmfashion.com
+0.0.0.0 fopkit.com
 0.0.0.0 for-enum22.stape.dev
 0.0.0.0 forbes.realclearpolitics.com
 0.0.0.0 forbidden.actonservice.com
@@ -85759,6 +85760,7 @@
 0.0.0.0 podname.com
 0.0.0.0 podph.mielleorganics.com
 0.0.0.0 podscribe.com
+0.0.0.0 podstudioapp.com
 0.0.0.0 poefd.bigbarker.com
 0.0.0.0 poemprompt.com
 0.0.0.0 poeqcj.stacyadams.com
@@ -88660,6 +88662,7 @@
 0.0.0.0 readserver.net
 0.0.0.0 readspeaker.com
 0.0.0.0 readtargeting.com
+0.0.0.0 readthisweb.com
 0.0.0.0 ready.capitalbankgroup.com
 0.0.0.0 ready.curriculumassociates.com
 0.0.0.0 ready.nerdery.com
@@ -102312,6 +102315,7 @@
 0.0.0.0 sigma.cases.gg
 0.0.0.0 sigma.litimes.org
 0.0.0.0 sigma.tracking18cb.online
+0.0.0.0 sigmawizard.com
 0.0.0.0 sigmob.cn
 0.0.0.0 sign.use-neo.com
 0.0.0.0 signal.abyssbattery.com
@@ -109023,6 +109027,7 @@
 0.0.0.0 soundmuseums.com
 0.0.0.0 soundstocking.com
 0.0.0.0 soup.themadisonpartners.com
+0.0.0.0 souptasting.com
 0.0.0.0 source-66584305d5.mainpost.de
 0.0.0.0 source-ed91a21bf0.dastelefonbuch.de
 0.0.0.0 source.codacy.com
@@ -141001,6 +141006,7 @@
 0.0.0.0 trueprofit.io
 0.0.0.0 truepush.com
 0.0.0.0 trueroas.io
+0.0.0.0 truescuba.com
 0.0.0.0 trueselfkeys.com
 0.0.0.0 truffle.bid
 0.0.0.0 truffle.one

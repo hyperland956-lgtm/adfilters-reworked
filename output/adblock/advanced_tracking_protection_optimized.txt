@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Optimized)
 ! Description: Compact & low-breakage: AdGuard Tracking (optimized, webmail $image pixels stripped), EasyPrivacy (optimized), AdGuard URL Tracking (optimized), DDG TDS (safe categories, >=1% prevalence). Built for mobile, routers, and DNS.
-! Version: 2026-12-12T19:13:10Z
+! Version: 2026-12-13T18:46:17Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 145,240
+! Rules: 145,235
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -639,6 +639,7 @@ $removeparam=ysclid
 /GlanceCobrowseLoader_
 /GoogleAnalyticActionLib.js
 /HeatmapSessionRecording/configs.php
+/KenticoActivityLogger/Logger.js
 /LogAnalysisTracker/*
 /LogImpression?
 /OtAutoBlock.js
@@ -1325,7 +1326,6 @@ $removeparam=ysclid
 /log/report/*
 /log/server?
 /log/track/*
-/log/web?
 /log204?
 /log?action=
 /log?count=
@@ -1653,7 +1653,6 @@ $removeparam=ysclid
 /sentry/bundle.min.js
 /seo/pageStat/*
 /service_worker/6al0/sw.js
-/service_worker/6al0/sw_iframe.html
 /set_tracking.js
 /sfdc/networktracking.js
 /sfp/universal_analytics.min.
@@ -1688,7 +1687,6 @@ $removeparam=ysclid
 /smarttag-prod.js
 /smarttag.js
 /smarttag.js$domain=faz.net|heute.de|zdf.de|zdfinfo.de|zdfkultur.de|zdfneo.de|zdfsport.de
-/smarttag/smarttag-
 /smarttag_PROD.js
 /smetrics.*/b/ss/*
 /smetrics.*/id?
@@ -1910,7 +1908,6 @@ $removeparam=ysclid
 /webAnalytics/*$xhr,script
 /web_analytics/*
 /webdig.js
-/webmr.js
 /webruntime/log/*$domain=help.disneyplus.com|help.hulu.com
 /webservices/remoteModulesTracker.php
 /webtrack.js
@@ -2015,7 +2012,6 @@ $removeparam=ysclid
 ://analytics.*/collect
 ://analytics.*/event
 ://analytics.*/hardal
-://analytics.*/impression
 ://b.*/vanity/?
 ://backstory.ebay.
 ://beacon.*/track
@@ -4754,6 +4750,7 @@ bilibili.com##+js(set-constant, __MIRROR_REPORT__.customPerformanceQuota, noopFu
 bilibili.com##+js(set-constant, __MIRROR_REPORT__.customReportPb, noopFunc)
 bilibili.com##+js(set-constant, __MIRROR_REPORT__.pbReportPv, noopFunc)
 bilibili.com##+js(set-constant, __MIRROR_REPORT__.techReportPb, noopFunc)
+billboard.com,hollywoodreporter.com,nj.com,weather.com##+js(acs, setTimeout, succeedscene.com)
 biologianet.com##+js(set-constant, UOLPD, {})
 biologianet.com##+js(set-constant, UOLPD.dataLayer, {})
 biologianet.com##+js(set-constant, __configuredDFPTags, {})
@@ -4982,7 +4979,6 @@ hmangamatome.net###text-39
 hobbylog.jp##.pbancut
 hochi.news###ohtani-pickup
 hokkaido-np.co.jp##.main > section:has(> #ai_recommend_section)
-hollywoodreporter.com,nj.com,weather.com##+js(acs, setTimeout, succeedscene.com)
 holtrenfrew.com##+js(set-constant, ometria, {})
 holtrenfrew.com##+js(set-constant, ometria.init, noopFunc)
 home-learn.co.kr##+js(set-constant, eglc, noopFunc)
@@ -7614,7 +7610,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||a8cv.omtogether.jp^
 ||a8cv.one-netbook.jp^
 ||a8cv.onebride.jp^
-||a8cv.online-mega.com^
 ||a8cv.online.aivil.jp^
 ||a8cv.online.bell-road.com^
 ||a8cv.online.d-school.co^
@@ -8987,6 +8982,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||adebiscname.sumirin-ht.co.jp^
 ||adebisu.wowow.co.jp^
 ||adelixir.com^$3p
+||adeptmind.ai^$3p
 ||ader.naver.com^$domain=~search.naver.com,xhr
 ||adesampa.com.br^$removeparam=cp_smn_content
 ||adesampa.com.br^$removeparam=cp_smn_source
@@ -14803,7 +14799,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||aplus.aliexpress.*/g.gif?logtype=
 ||aplus.aliexpress.com^$ping
 ||aplus.gmarket.co.kr^
-||aplus.qwen.ai/aplus.monitor.load_cna_success?
 ||aplus.qwen.ai/aplus.monitor.log_arrival_rate
 ||apm-fe.rnote.com^
 ||apm-fe.xiaohongshu.com^
@@ -15134,7 +15129,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||app.jmusports.com^
 ||app.jusnet.pt^
 ||app.k-statefootball.net^
-||app.kajabi.com/health_check/ping
 ||app.kcroos.com^
 ||app.kentstatesports.com^
 ||app.kingcenter.com^
@@ -23919,6 +23913,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||conversionsapigateway.com^
 ||conversoes.guiapatagonia.com.br^
 ||convertbatch.com^
+||convertcart.com^$3p
 ||convertegtm.anunciojuridico.com.br^
 ||convertexperiments.com^$3p
 ||convertglobal.com^$3p
@@ -31499,6 +31494,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||data.pdsdebt.com^
 ||data.pelotine.com^
 ||data.pelvipulsepro.com^
+||data.pendo.io/data/guide.gif/
 ||data.pendo.io^
 ||data.pendo.statista.com/data/ptm.gif
 ||data.pentest7.cjmadobe.com^
@@ -35356,7 +35352,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||e.metarouter.io^
 ||e.mijnstraks.nl^
 ||e.missav.
-||e.muckrack.com^
 ||e.needlework-studio.com^
 ||e.ngrok.com^
 ||e.nidora.family^
@@ -40469,6 +40464,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||footprintdns.com^$3p
 ||footprintlive.com^$3p
 ||footwear.ubmfashion.com^
+||fopkit.com^
 ||for-enum22.stape.dev^
 ||forbes.com^$removeparam=sh
 ||forbes.realclearpolitics.com^
@@ -40502,6 +40498,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||form.info-morimoto-real.jp^$badfilter
 ||form.promerica.com.do^
 ||form.redeverbita.com.br^
+||form.typeform.com/forms/*/insights/
 ||form.vocalink.com^
 ||formalytics.dev^
 ||formalyzer.com^$3p
@@ -41490,7 +41487,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||g.c2consulting.io^
 ||g.capturify.io^
 ||g.cardcam.io^
-||g.cdngeek.com^$domain=edugeek.net
 ||g.cerpro.io^
 ||g.channelgraph.io^
 ||g.charcoalandpencil.com^
@@ -78657,7 +78653,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||nurij.fathead.com^
 ||nurodermashop-ss.checkoutera.com^
 ||nurse.luunascrubs.com^
-||nurse.trustaff.com^
 ||nus.nick.com^
 ||nussar.tuttocialde.it^
 ||nutri.tamararolim.com^
@@ -83134,6 +83129,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||podiums.link/event
 ||podname.com^
 ||podph.mielleorganics.com^
+||podstudioapp.com^
 ||poe.com/api/ping
 ||poefd.bigbarker.com^
 ||poemprompt.com^
@@ -85867,6 +85863,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||readnotify.com^$3p
 ||readourminds.com^
 ||readthedocs.*/javascript/readthedocs-analytics.js
+||readthisweb.com^
 ||ready.capitalbankgroup.com^
 ||ready.curriculumassociates.com^
 ||readyfor.jp^$removeparam=sns_share_token
@@ -98840,6 +98837,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||sigma.cases.gg^
 ||sigma.litimes.org^
 ||sigma.tracking18cb.online^
+||sigmawizard.com^
 ||sigmob.cn^
 ||sign.ing/libs/martech/analytics.js
 ||signal-collector.gemaltodigitalbankingidcloud.com^$script
@@ -105174,6 +105172,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||soundmuseums.com^
 ||soundstocking.com^
 ||soup.themadisonpartners.com^
+||souptasting.com^
 ||source-66584305d5.mainpost.de^
 ||source-ed91a21bf0.dastelefonbuch.de^
 ||source.codacy.com^
@@ -123721,7 +123720,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||statse.deka-private-wealth.de^
 ||statse.ihr-partner-deka.de^
 ||statse.s-investmanager.de^
-||statseggs.cdngeek.com^$domain=edugeek.net
 ||statshunt.com^
 ||statsig.anthropic.com^
 ||statsig.com^$3p
@@ -135976,6 +135974,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||trueprofit.io^$3p
 ||truepush.com^$3p
 ||trueroas.io^$3p
+||truescuba.com^
 ||trueselfkeys.com^
 ||truliantfcu.fmservice.com^
 ||truoptik.com^$3p
@@ -135990,7 +135989,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||trust.zebra.com^
 ||trust.zone/api_ip_info.php?$3p
 ||trustaffs.com/api_ip_info.php?
-||trustarc.com/cap?
 ||trustarc.com/log?
 ||trustcommander.net/iab-tcfapi/
 ||trusted-collector-bk.tmocce.com^
@@ -141670,7 +141668,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||widgeo.net/hitparade.php
 ||widgeo.net/tracking.php?
 ||widget-pixels.outbrain.com^
-||widget.civey.com^$ping
 ||widget.educationdynamics.com^
 ||widget.fitanalytics.com/widget.js$script,redirect=noop.js,domain=pullandbear.com
 ||widget.perfectmarket.com^
@@ -141699,7 +141696,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||wikihow.com/x/collect
 ||wikihow.com/x/collect?
 ||wikihow.com^$removeparam=?utm_source
-||wikily.gg/api/event
 ||wikipedia.org/beacon/
 ||wikipedia.org/ins-502b/v2/events
 ||wikipedia.org^$removeparam=wprov
@@ -143635,7 +143631,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||yastatic.net/s*/milab/js/metrika-counter.js
 ||yastatic.net/s3/distribution/yanalytics/yanalytics.js
 ||yatr.ru^
-||yaudience.com^$3p
 ||yawsyi.freedomliftsystems.com^
 ||yawxae.footpatrol.com^
 ||yaxlek.dandy-house.co.jp^

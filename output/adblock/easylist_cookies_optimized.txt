@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Cookie List (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Cookie List, preserving all network rules.
-! Version: 2026-12-12T19:13:10Z
+! Version: 2026-12-13T18:46:17Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 5,910
+! Rules: 5,908
 !
 -consent-banner-
 -consent-banner.
@@ -1058,6 +1058,7 @@
 500ish.com,betterhumans.pub,bettermarketing.pub,betterprogramming.pub,diylifetech.com,fanfare.pub,gitconnected.com,medium.com,thebolditalic.com,writingcooperative.com##+js(set-local-storage-item, 201805-policy|accepted, 1)
 50five.com,allfunds.com,bcorporation.net,knime.com,quebueno.es##+js(set-cookie, gatsby-gdpr-google-tagmanager, false)
 50plusmatch.fi##+js(set-cookie, cookieconsent, no)
+56orb.ru,atas.info,bel.ru,gorod55.ru,inkazan.ru,karelinform.ru,kubanpress.ru,kursdela.biz,mkset.ru,muksun.fm,nashgorod.ru,newizv.ru,newkhakasiya.online,newsnn.ru,newstracker.ru,novostivolgograda.ru,prmira.ru,properm.ru,rosbalt.ru,rostovgazeta.ru,tagilcity.ru,transsibinfo.com,udm-info.ru,vostokmedia.com,zr.media##.styles_container__uVZ0U
 59northwheels.se,generalprepper.com,kika.*##+js(set-cookie, cookie_accepted, 1)
 5asec.ch,mtishows.com,polymtl.ca,topuniversities.com,uza.be,wizards.com##+js(set-cookie, cookie-agreed, 2)
 5asec.pt,tui.dk,tui.fi,tui.no,tui.se##+js(rc, no-scroll, body, stay)
@@ -1574,6 +1575,7 @@ affordablemobiles.co.uk##+js(set-cookie, __a1cp, false)
 affordablemobiles.co.uk,larian.com,linmot.com,s-court.me##+js(set-cookie, cookie_accept, true)
 afiklmem.com,antenne.at,betsafe.ee,betsafe.lv,biblio.cyldigital.es,booking.autopartner.dk,casino.dk,educont.ru,ekuriren.se,eprimego.com,eqmac.app,flyingblue.us,fr.vanguard,hiopos.com,iconnectfx.com,inforomawebtv.comune.roma.it,inshared.nl,it.vanguard,jobsforgeek.com,jobware.de,kauppakeskuswilla.fi,kkuriren.se,mediaportal.regione.lombardia.it,nl.vanguard,nordicbet.dk,nordpoolgroup.com,rekonise.com,shopstyle.co.uk,skiclub-villingen.de,spedition.de,szukajwarchiwach.gov.pl,tacobot.tf,townsmith.de,vanguardmexico.com,xm.com##.cdk-overlay-container
 afoto.cz,kitepackaging.co.uk##+js(set-cookie, cookie_consent, yes)
+afr.com,nine.com.au##[aria-label="Privacy policy update"]
 afribaba.com,afribobo.com,agroterra.com,aicom.pl,akvis.com,allsmo.com,americanairlines.fi,asklion.co.uk,barker.com.tr,basilica.ro,betmagician.com,broadcasting-services.eu,bucurobor.ro,calamos.com,cfainstitute.org,coalsoft.cz,creacast.com,delonghi.ru,dirigentindustria.it,discoverdominica.com,eichendorff21.de,faperme.it,fecareers.co.uk,fitd.it,gamesjobsdirect.com,go4schools.com,hallo-minden.de,hotelier101.com,jetcs.co,jobflurry.com,jobsinwales.com,kdl.ru,kupbilet.pl,lavozdegalicia.es,linuxcompatible.org,livepartners.it,m-a.org.uk,montenisa.com,nironmagnetics.com,nyman.media,osevio.com,pneusb2b.com,povr.com,smullers.nl,teogkaffespecialisten.dk,theonlinesurgery.co.uk,tinyurl.com,uabstyle.it,varlesca.pl,visitnarva.ee,warp2search.net,www.comune.novara.it,yakobov-dev.co.il,yithlibrary.com##.alert
 africa-uninet.at,etwinning.at,grants.at,innovationsstiftung-bildung.at,oead.at##+js(set-cookie, cookieconsent_status_new, 1)
 afternic.com,godaddy.com,sucuri.net###gtm_privacy
@@ -1589,6 +1591,7 @@ agendatrad.org,alarabiya.net,alhadath.net,bagira.bg,buonmenu.com,cardzmania.com,
 agenziavista.it,boosty.to,e-chladiva.cz,nhif.bg,rule34.xxx,wps.com##+js(set-cookie, gdpr, 1)
 agoda.com###consent-banner-container
 agrarshop-online.com###darkBack
+agrica.co.il,cts.co.il,dnaateyelevel.com,gadgety.co.il,humus-eli-yahoo.com,kidstv.co.il###upnext-cookie-notice
 agriculture.com,allpeoplequilt.com,allrecipes.com,bhg.com,byrdie.com,dailypaws.com,ew.com,foodandwine.com,grundig.com,health.com,ilsole24ore.com,instyle.com,investopedia.com,lifewire.com,liveabout.com,marthastewart.com,midwestliving.com,mydomaine.com,nascar.com,pearson.com,people.com,realsimple.com,seriouseats.com,shape.com,simplyrecipes.com,southernliving.com,thesprucecrafts.com,thespruceeats.com,thoughtco.com,travelandleisure.com,treehugger.com,tripsavvy.com,verywellfit.com,verywellhealth.com,verywellmind.com,woodmagazine.com,xcine-tv.com,zurbrueggen.de##body,html:style(overflow: auto !important; position: initial !important;)
 agvillagecamarguais.com,allokebab-pau.fr,artech-sellerie.com,az-renovation.fr,biomeo-environnement.com,cambridge-centre.fr,campingdusoleil.com,cotedecor.com,croco-kid.com,cuisin-studio.com,desrayaud-paysagistes.com,dj4events.fr,equisud.com,esthetique-meyerbeer.com,etre-visible.local.fr,gabriel-godard.com,helenevue.com,hotel-aigoual.com,hotel-la-chaumiere.com,hotel-restaurant-pau.com,institut-bio-naturel-nice.fr,joyella.com,kinechartreuse.com,ledauphinhotel.com,leman-instruments.com,les-anges-gardiens.fr,lesjardinsinterieurs.com,motoclubernee.com,nature-et-bois.fr,restaurant-la-badiane.fr,saintjoursexpertmaritime.com,saubusse-thermes.com,systelia.fr##+js(rc, unreadable-display, , stay)
 aha-music.com##+js(set-local-storage-item, aha_cookie_consent, declined)
@@ -1615,7 +1618,6 @@ aireuropa.com##+js(set-cookie, AIREUROPA_ENSIGHTEN_PRIVACY_BANNER_VIEWED, 1)
 airlineratings.com,annuaire-du-ecommerce.com,appnetica.com,blog.smithsecurity.biz,bodegacatsofnewyork.com,boo.world,brightwork.com,browser-use.com,canyouhack.org,convex.dev,desenio.se,docs.earthly.dev,downornot.net,foodhubforbusiness.com,freetv.tv,getmerlin.in,gitverse.ru,gpupartner.com,herzindagi.com,justo.ca,letsdatascience.com,liquid.ai,media.halvacard.ru,moises.ai,my.openbb.co,progorod62.ru,promobit.com.br,pump.fun,remnote.com,shuttle.rs,sllm.cloud,snead.app,thinglink.com,topisrael.co.il,trychatgpt.ru,urlcast.io,zerofox.com##.bottom-4
 airnewzealand.co.nz,avianca.com,singaporeair.com##+js(set-cookie, airTRFX_cookies, accepted)
 airportrentacar.gr##+js(set-cookie, cookieControl, true)
-airtel.in,ashdodport.co.il,defensoria.mt.def.br,football.org.il,habblet.city,interativa.ind.br,israelbar.biz,kkl.org.il,moex.com,netshort.com,seedtag.com,snoopza.com,sonol.co.il,trensurb.gov.br,trf1.jus.br##.cookies-container
 airvpn.org###air_cookielaw_container
 airwallex.com##+js(set-cookie, awx_cookie_consent, true)
 aiscore.com##.privaryClass
@@ -2151,6 +2153,7 @@ brettspiel-angebote.de##+js(set-cookie, slimstat_optout_tracking, true)
 brighamandwomens.org,brighamandwomensfaulkner.org,massgeneral.org##.footer__notice
 brightonandhovealbion.com##+js(set-session-storage-item, cookie_reject, true)
 brightree.com,cgtrader.com,configserverfirewall.com,delo.si,dialight.com,evgo.com,fcc-fac.ca,foreground.com.au,fritchy.com,hilltopads.com,instreamatic.com,keenfootwear.com,medicalxpress.com,mygwork.com,outsideonline.com,pajilleros.com,phys.org,pokemon-trainer.com,respawn.media,revolver.news,snbforums.com,socialmediagirls.com,support.therealnews.com,techxplore.com,thresholdtrailseries.com,ubuntu18.com,vialibri.net,vonmoos-luzern.ch##.notice
+brisbanetimes.com.au,smh.com.au,theage.com.au,watoday.com.au##[aria-label="Privacy policy update notice"]
 britishairways.com##+js(set-cookie, BRITISHAIRWAYS_ENSIGHTEN_PRIVACY_Analytics, 0)
 britishairways.com##+js(set-cookie, BRITISHAIRWAYS_ENSIGHTEN_PRIVACY_BANNER_LOADED, 1)
 britishairways.com##+js(set-cookie, BRITISHAIRWAYS_ENSIGHTEN_PRIVACY_BANNER_VIEWED, 1)
@@ -2683,7 +2686,6 @@ easyjet.com##+js(set-cookie, EASYJET_ENSIGHTEN_PRIVACY_MODAL_VIEWED, 1)
 easyjet.com##+js(set-cookie, EASYJET_ENSIGHTEN_PRIVACY_easyJet_Marketing, 0)
 easyticket.de##+js(set-cookie, consent, functional)
 easywintergarten.de##+js(set-cookie, chcCookieHint, 1, , reload, 1)
-eatingwell.com,liquor.com,parents.com,thespruce.com,thesprucepets.com##html:style(overflow: auto !important; position: initial !important;)
 eatsalad.com##+js(set-cookie, userCookies, true)
 ebank.fundamenta.hu##+js(set-cookie, cookie_consent, true, 1year, , domain, ebank.fundamenta.hu)
 ebank.fundamenta.hu##+js(set-cookie, general, true, 1year, , domain, ebank.fundamenta.hu)
@@ -3929,7 +3931,6 @@ nytimes.com##.pz-hide-newsreader
 oantagonista.com.br###card-cookies
 obagstore.pl##+js(set-cookie, cookieConsentAnalyticsGranted, 0)
 obagstore.pl##+js(set-cookie, cookieConsentUserdata, 0)
-oberlo.com,shopify.com###dux-privacy
 ocean.io##+js(set-cookie, cookies, false)
 ocre-project.eu#@#.footer-gdpr
 octopus.energy##+js(set-cookie, dismissCookiePreferencesMessage, 1)
@@ -4175,7 +4176,6 @@ pracuj.pl##+js(set-cookie, gpc_v, 1)
 prageru.com##+js(set-cookie, cookie-status-analytics, false)
 prague-catering.cz##+js(set-cookie, euc, 1)
 praxisplan.at##+js(set-cookie, trackingCookies, off)
-premid.app,vulncheck.com##.cookieControl
 pressassociation.com#@#.cookie_bar
 prestaciones.seg-social.es##app-banner-cookies
 prezzoforte.it###bottombar
@@ -4342,7 +4342,6 @@ rightsize.dk##+js(set-local-storage-item, cookieStatus, rejected)
 rittal.com##+js(set-cookie, rittalCC, 1)
 riverisland.com##html:style(position: static !important; overflow: auto !important; width: auto !important;)
 riversidecompany.com,tcgplayer.com##.compliance-banner
-rmansys.ru###rmsCookieNotice
 roadworksscotland.org##+js(set-cookie, cookieConsent, essential)
 robertsspaceindustries.com##.CybotCookiebotDialogActive
 rodekruis.be#@##cookieconsent-banner
@@ -5158,7 +5157,6 @@ xm.com##+js(set-cookie, xmck_promotional, 0)
 xn--lkylen-vxa.se##+js(set-cookie, gdpr_ok, necessary)
 xplay.gg##+js(set-cookie, zaraz-consent, 1)
 xploo.com##+js(set-cookie, Cookies, 100, , reload, 1)
-xpo.com##.CookieToast
 xsports.lv#@#.notice-cookie
 xv-ru.com,xvideos.com##+js(set, xv.disclaimer.displayCookiePopup, noopFunc)
 xvideos.com##+js(set, xv.disclaimer.displayNewCookiePopup, noopFunc)

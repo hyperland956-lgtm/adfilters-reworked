@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-13T18:46:17Z
+! Version: 2026-12-14T20:20:33Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,006
+! Rules: 1,004
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -110,7 +110,6 @@ action.com##+js(set-local-storage-item, newsletterPopupCount, 1)
 addapinch.com,budgetbytes.com,diethood.com,dinnerthendessert.com,eatingonadime.com,eatyourselfskinny.com,feelgoodfoodie.net,fitfoodiefinds.com,iowagirleats.com,kristineskitchenblog.com,meaningfuleats.com,playswellwithbutter.com,runningonrealfood.com,selfproclaimedfoodie.com,simplegreensmoothies.com,thecookierookie.com,themom100.com,thestayathomechef.com,tonisrecipes.com,vacationstravel.com,wellplated.com,whiskaffair.com,yellowblissroad.com##.wpforms-container
 addictivetips.com,additudemag.com,armytimes.com,biblegateway.com,biopharmadive.com,elie.net,fullfact.org,insidehook.com,moon.com,motorsportweek.com,mumbrella.com.au,reinsurancene.ws,tatemcrae.com,theafricareport.com,thecourier.co.uk,tubefilter.com##.signup
 additudemag.com##.signup-global
-admonsters.com###adm-signupbar
 advocate.com,artisancanvas.com,businessairnews.com,the-ai-beat.com,thesuburbansoapbox.com##.subscribe
 adweek.com,avclub.com,bloomberglinea.com,chicoer.com,coloradodaily.com,coloradohometownweekly.com,corriere.it,dailybreeze.com,dailybulletin.com,dailycamera.com,dailydemocrat.com,dailynews.com,deadspin.com,denverpost.com,detroitnews.com,dw.com,eastbaytimes.com,eco-business.com,euobserver.com,eurweb.com,gizmodo.com,helpnetsecurity.com,infowars.com,jalopnik.com,japantoday.com,jezebel.com,kake.com,lifehacker.com,lowellsun.com,marinij.com,mendocinobeacon.com,mercurynews.com,montereyherald.com,ocregister.com,orovillemr.com,pap.pl,paradisepost.com,pasadenastarnews.com,pe.com,post-gazette.com,presstelegram.com,readingeagle.com,record-bee.com,redbluffdailynews.com,redlandsdailyfacts.com,santacruzsentinel.com,scotsman.com,spokesman.com,stuff.co.nz,telegraph.co.uk,thereporter.com,theroot.com,thetakeout.com,times-standard.com,timesheraldonline.com,ukiahdailyjournal.com,web.dev,whittierdailynews.com,willitsnews.com,wsj.com##a[href*="/newsletter"]
 aeon.co,psyche.co##.NLFormInsertFromCMS
@@ -664,7 +663,6 @@ polygon.com##.header-utility--newsletter
 polygon.com##.promotion-offer-box
 polygon.com##[class]:has(> .duet--cta--newsletter)
 polygon.com,theverge.com##.duet--cta--newsletter
-popsugar.com,thedodo.com##.EmailAcquisitonstyles__EmailAcquisitionOuterContainer-sc-1b9duud-0
 porndoe.com##.-footer-subscribe
 press.moviewalker.jp##.un_newsDetail_mailmagazine_wrap
 press.princeton.edu##+js(set-cookie, block-popuproadblock, true)
@@ -696,6 +694,7 @@ rottentomatoes.com##.footer__newsletter-block
 rt.com##.subscribe-layout
 rtings.com##.newsletter_section
 rtl.be##box-newsletters
+salon.com##.sub_promo
 samsclub.com##.sc-footer-desktop-sect01
 saucerco.com##+js(set-cookie, newsletter-newsletter-popup, true)
 scaleofuniverse.com##+js(set-local-storage-item, email-subscribe-check-41be04a9, false)
@@ -731,10 +730,10 @@ simonandschuster.com##.signup-background
 skil.com##body:style(overflow: auto !important;)
 skil.com##popup-component
 slate.com##.article-cta
-slate.com##.newsletter-footer-signup
 sltrib.com##.slt-popup-overlay
 smashingmagazine.com##.c-garfield__nl
 smithsonianmag.com##.in-article-newsletter
+snexplores.org##.wp-block-newsletter-signup
 snopes.com##+js(set-cookie, newsletter_signup_promo, true)
 snopes.com##+js(set-cookie, newsletter_signup_views, 1)
 somu-lier.jp##.popup-mailmaga
@@ -820,7 +819,6 @@ thestreet.com##.mm-navigation--multiple-menus
 thethaiger.com##html:style(overflow: auto !important;)
 theweek.com###blueconic-article-theweek
 thewrap.com##.wp-block-newsletter-builder-signup-form
-thinkygames.com##.styles_NewsletterSection__IY0HO
 thisoldhouse.com##.c-newsletter-signup-box
 thrillist.com##[class^="EmailAcquisitonstyles"]
 timeout.com###popup-newsletter

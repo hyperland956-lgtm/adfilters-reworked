@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Cookie List (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Cookie List, preserving all network rules.
-! Version: 2026-12-13T18:46:17Z
+! Version: 2026-12-14T20:20:33Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 5,908
+! Rules: 5,907
 !
 -consent-banner-
 -consent-banner.
@@ -2128,6 +2128,8 @@ booking.reederei-zingst.de,booking.weisse-flotte.de,booking2.reederei-hiddensee.
 booking.reederei-zingst.de,booking.weisse-flotte.de,booking2.reederei-hiddensee.de##+js(set-cookie, performance, false)
 booking.reederei-zingst.de,booking.weisse-flotte.de,booking2.reederei-hiddensee.de##+js(set-cookie, targeting, false)
 bookings.hermesairports.com##+js(set-cookie, cookie_choice_made, decline)
+bookmygarage.com,groofly.com,hema.com,hema.nl,remax.at##.modal-overlay
+bookmygarage.com,groofly.com,hema.com,hema.nl,remax.at##body,html:style(overflow: auto !important; position: initial !important;)
 borger.dk##+js(set-cookie, BDK_CookieLawAccepted, false, , reload, 1)
 borisfx.com##.bfx-cookie-banner
 bosch-professional.com##dock-privacy-settings
@@ -2286,6 +2288,7 @@ cda.pl###box_info
 cdek.shopping,hypeddit.com,mangaplanet.com,my-tempmail.com,oponykozak.pl,sourcesecurity.com##.js-cookie-consent
 cdu-fraktion.berlin.de##+js(set-cookie, cookiehinweis1, 1)
 cellcolabsclinical.com,starlux-airlines.com##+js(set-cookie, functionalCookie, true)
+celticfc.com,devart.com,fulhamfc.com,nottinghamforest.co.uk,schuttetweewielers.nl,taptapp.rs##.popup-wrapper
 censor.net###usage_notice
 centrumrowerowe.pl##+js(set-cookie, _cookieConsents, 1, , reload, 1)
 cera.coop#@##CookieBanner
@@ -2686,6 +2689,7 @@ easyjet.com##+js(set-cookie, EASYJET_ENSIGHTEN_PRIVACY_MODAL_VIEWED, 1)
 easyjet.com##+js(set-cookie, EASYJET_ENSIGHTEN_PRIVACY_easyJet_Marketing, 0)
 easyticket.de##+js(set-cookie, consent, functional)
 easywintergarten.de##+js(set-cookie, chcCookieHint, 1, , reload, 1)
+eatingwell.com,liquor.com,parents.com,thespruce.com,thesprucepets.com##html:style(overflow: auto !important; position: initial !important;)
 eatsalad.com##+js(set-cookie, userCookies, true)
 ebank.fundamenta.hu##+js(set-cookie, cookie_consent, true, 1year, , domain, ebank.fundamenta.hu)
 ebank.fundamenta.hu##+js(set-cookie, general, true, 1year, , domain, ebank.fundamenta.hu)
@@ -3593,6 +3597,7 @@ libraries.merton.gov.uk##+js(set-cookie, luci_CC_95973f7b-6dbc-4dac-a916-ab2cf3b
 libraries.merton.gov.uk##+js(set-cookie, luci_gaConsent_95973f7b-6dbc-4dac-a916-ab2cf3b4af11, false)
 librinova.com##+js(set-local-storage-item, cookieconsent_status, false)
 librumreader.com##+js(set-local-storage-item, firstVisit, false)
+life.ru##.jnpUBg
 lifemiles.com##+js(set-cookie, marketing_cookies, false)
 lifemiles.com##+js(set-cookie, statistics_cookies, false)
 lifemiles.com,tise.com##+js(set-cookie, cookiePolicyAccepted, true)
@@ -3844,7 +3849,6 @@ myscience.org##+js(set-cookie, analytics_consent, yes)
 myshows.me##.CookiesPopup
 mythical.market,mythicalgames.com##+js(set-cookie, cookie-preferences-mythical, 1)
 mytime.mk##+js(set-cookie, site_cookie_info, 2, , reload, 1)
-myvi.in##.CookieConsent_cookieBox__G2Gpm
 myworkdayjobs.com##[data-automation-id="legalNotice"]
 mywot.com##+js(set-cookie, cookies_consent_disclaimer, false)
 n.exchange##+js(set-local-storage-item, isUserAcceptCookiesPolicy, true)
@@ -3914,7 +3918,6 @@ notaire.be,notaris.be##+js(set-cookie, cookie-settings-statistics, false)
 notdiamond.ai##+js(set-cookie, hidePopup, true)
 notify.events##+js(set-cookie, _gdpr, necessary, , reload, 1)
 notify.events#@##cookie-gdpr
-notik.ru###usingcookies
 notthebee.com##+js(set-local-storage-item, cookieConsent, granted)
 novacad.fr##+js(set-cookie, nov_rgpd_cookie_opt, 1)
 novaramedia.com###obligation-bar
@@ -4000,7 +4003,6 @@ oponeo.*##+js(set-cookie, _cookieConsents, 1)
 oprah.com##.gtm-consent
 opticron.co.uk,variohm.de##+js(set-cookie, AllowAllCookies, 1, , reload, 1)
 optionsgroup.com##+js(set-local-storage-item, cookie-consent-declined-version, 1)
-optum.com##.o5-legal-banner
 orbia.com##+js(set-cookie, configured_cookie_consents, 0)
 orbia.com##+js(set-cookie, consent_functional, true)
 orbia.com##+js(set-cookie, consent_social, false)
@@ -4033,7 +4035,6 @@ oxfordonlineenglish.com##+js(set-cookie, ooe_cookie_policy_accepted, no)
 oxide.computer##+js(set-cookie, ox-accept-tracking, false)
 oyunlarskor.com###cerez_kabul
 ozon.ru##.h7
-pacificpower.net,rockymountainpower.net##wcss-cookie-banner
 packeasy.ch#@#.cookieconsent-wrapper
 pacstall.dev##+js(set-cookie, privacy-policy-accepted, 1)
 pagesix.com##.zephr-component
@@ -4081,7 +4082,6 @@ petenkoiratarvike.com##+js(set-cookie, pfi_consent_necessary, granted, , reload,
 peterburg2.ru,restate.ru##.cow
 petri.com###enlivy-kit-cookie-policy-container
 petshop.ru##.CookieInformer_wrapper__DUrv9
-pewresearch.org##.wp-block-prc-privacy-consent-banner
 pfand-gehoert-daneben.de#@#.cookie__wrapper
 pga.com##+js(set-cookie, gdprPGA, true)
 philips-hue.com##+js(set, cockieConsentManagement, noopFunc)
@@ -4253,7 +4253,6 @@ quixel.com##.css-wzviqn
 quooker.nl##+js(set-cookie, cookie-consent-io, necessary, , reload, 1)
 quooker.nl##+js(set-cookie, cookie-consent-io-gdpr, 1)
 quora.com##.LoadingDots___StyledFlex-sc-1r7wywh-1
-qwencloud.com##div[data-module-name="CookieConsent"]
 qwice.com##+js(set-cookie, legalOk, true)
 r-studio.com,r-tt.com###pp-info
 r-ulybka.ru##+js(set-local-storage-item, cookieAndRecommendsAgreement, true)
@@ -4485,6 +4484,7 @@ shangri-la.com##body,html:style(overflow: auto !important; position: initial !im
 shareloft.com##+js(set-cookie, shareloft_cookie_decision, 1)
 sharesight.com##+js(set-local-storage-item, gdprPreferencesAccepted, true)
 sharesight.com,wales.nhs.attendanywhere.com##+js(set-local-storage-item, cookieBanner, false)
+sharpconsumer.pl##.webikon-cookies-bar
 shazam.com##.policy-label
 shein.co.uk,shein.com,shein.com.co,shein.com.mx##.c-onetrust-backup
 shein.com##[class^="_shein_privacy_"]
@@ -4734,7 +4734,6 @@ tampereenratikka.fi##+js(set-cookie, cookielawinfo-checkbox-tilastointi, no)
 tapas.io##.z-cookiePopup
 taschen.com##.switch-prompt
 tass.ru##.Cookies_container__d0PFT
-tata.com##.overlayPop
 tattoodo.com##+js(set-local-storage-item, accepted_cookie, true)
 tcm.com##.universal-footer__ribbon
 teamtailor.com##+js(set-local-storage-item, CookieConsent--hideCookieConsent, true)
@@ -4784,7 +4783,6 @@ thehub21.com##+js(set-local-storage-item, hub-cp, true)
 thepensionsregulator.gov.uk##+js(set-cookie, TPR_Cookie_CONSENT, Reject)
 thepodcasthost.com##.tph-cookie-notice
 theroom.lol##+js(set-local-storage-item, room-welcome-ack-v1, 1)
-therover.ca,univie.ac.at##html:style(overflow:auto !important)
 thesports.com##.cookie-message-page
 theweathernetwork.com##+js(set-cookie, pelm_consent, 1)
 theweathernetwork.com##+js(set-cookie, pelm_cstate, 1)
@@ -5131,6 +5129,7 @@ worldjournal.com###privacy-agreement
 worldlibertyfinancial.com##+js(set-local-storage-item, userAcceptedAnalytics, false)
 worldpressphoto.org##+js(set-cookie, CMSCookieLevel, 0, , reload, 1)
 wps.com##+js(set-cookie, ga-disable-UA-126693142-3, true)
+wroom.ru##.warning
 wrpo.wielkopolskie.pl###cookies-eu
 wsj.com###cx-notification
 wtp.waw.pl##.page-consent

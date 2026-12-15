@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (DNS/hosts format)
-# Version: 2026-12-14T20:20:33Z
+# Version: 2026-12-15T23:59:15Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 154,420
+# Domains: 154,430
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -10128,6 +10128,7 @@
 0.0.0.0 analytics.moliagromarket.online
 0.0.0.0 analytics.mondotv.jp
 0.0.0.0 analytics.monetha.io
+0.0.0.0 analytics.morphe-patches.software
 0.0.0.0 analytics.morphe.software
 0.0.0.0 analytics.motoemotostore.it
 0.0.0.0 analytics.mouthshut.com
@@ -16226,6 +16227,7 @@
 0.0.0.0 betterhealthrewards.headuplabs.com
 0.0.0.0 bettermedical-app.hotdoc.com.au
 0.0.0.0 bettermeter.com
+0.0.0.0 betterstack.net
 0.0.0.0 betterup.gainful.com
 0.0.0.0 betwayafrica.com
 0.0.0.0 betweendigital.com
@@ -55258,6 +55260,7 @@
 0.0.0.0 info2.thermoscientific.com
 0.0.0.0 info3.thermofisher.com
 0.0.0.0 infoaction.mimakiusa.com
+0.0.0.0 infoanalysts.com
 0.0.0.0 infobal.readingpartners.org
 0.0.0.0 infobio.ozyme.fr
 0.0.0.0 infoco.readingpartners.org
@@ -57122,6 +57125,7 @@
 0.0.0.0 jo2f.cheque-cadhoc.fr
 0.0.0.0 joant.tbdcoffeeco.com
 0.0.0.0 jobappplus.actonservice.com
+0.0.0.0 jobcompass.net
 0.0.0.0 joblessdrum.com
 0.0.0.0 jobmist.com
 0.0.0.0 jobs.bvng.nl
@@ -59306,6 +59310,7 @@
 0.0.0.0 lattuga.fuocus.org
 0.0.0.0 laudle.sonatural.co.kr
 0.0.0.0 laughcloth.com
+0.0.0.0 laughingboot.net
 0.0.0.0 launch-analytics-plugin.launchpotato.com
 0.0.0.0 launch.aella.app
 0.0.0.0 launch.insightsc3m.com
@@ -59914,6 +59919,7 @@
 0.0.0.0 lifterpopup.com
 0.0.0.0 ligatus.de
 0.0.0.0 light.analytics.memail.com
+0.0.0.0 lightdiner.com
 0.0.0.0 lighteatery.com
 0.0.0.0 lightenafterthought.com
 0.0.0.0 lighterthinnerstronger.fiber-line.com
@@ -69762,6 +69768,7 @@
 0.0.0.0 madvertise.com
 0.0.0.0 maeketing.net.gafas.es
 0.0.0.0 maestra.io
+0.0.0.0 maestro-ue1.tps.dv.tech
 0.0.0.0 mafcq.herbaly.com
 0.0.0.0 mafiahairdresser.actonservice.com
 0.0.0.0 maformationofficinale.actonservice.com
@@ -94981,6 +94988,7 @@
 0.0.0.0 sbpzeq.lululemon.com.au
 0.0.0.0 sbrands.lookfantastic.com
 0.0.0.0 sbrf.ru
+0.0.0.0 sbs-log.cloud.sbs.co.kr
 0.0.0.0 sbttlj.togetter.com
 0.0.0.0 sbvpn.gshock.com
 0.0.0.0 sbvsb.inspiranzadesigns.com
@@ -150173,6 +150181,7 @@
 0.0.0.0 wellheater-ss.offeroshop.com
 0.0.0.0 wellheatershop-ss.checkoutera.com
 0.0.0.0 wellness.palomarhealth.org
+0.0.0.0 wellscopy.com
 0.0.0.0 welltok.net.mydays.de
 0.0.0.0 welove.craftinglove.com
 0.0.0.0 welove.deiters.de
@@ -150602,6 +150611,7 @@
 0.0.0.0 woef.hondensupplement.nl
 0.0.0.0 woefxy.monicaroom.com
 0.0.0.0 woke.leordre.com
+0.0.0.0 wokenwords.com
 0.0.0.0 wolf-327b.com
 0.0.0.0 wolf.novel.io
 0.0.0.0 wolf.samarasousa.com

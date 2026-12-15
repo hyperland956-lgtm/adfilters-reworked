@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Extended)
 ! Description: Maximum coverage: Complete + DDG Social/Embedded/Badge, Ghostery Social/Customer Interaction, Disconnect FingerprintingGeneral/Social/Email, and lighter Privacy Badger filtering.
-! Version: 2026-12-14T20:20:33Z
+! Version: 2026-12-15T23:59:15Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 587,031
+! Rules: 587,050
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -3685,6 +3685,7 @@ $removeparam=ysclid
 /snowplow.js
 /snowplow/*$script
 /snowplow_$script
+/social-pixels-adobe.min.js
 /socialTracking.js
 /social_tracking.js
 /socialtracking.min.js
@@ -5314,7 +5315,8 @@ $removeparam=ysclid
 10dkim1._domainkey.pichincha.com$image
 10dkim1._domainkey.ridewith.justeattakeaway.com$image
 10dkim1._domainkey.shopeepay.co.id$image
-10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,deadline.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,goldderby.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,nationalpost.com,news.com.au,newscentermaine.com,newswest9.com,nydailynews.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,robbreport.com,rollingstone.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(acs, document.getElementsByTagName, .pubads)
+10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,news.com.au,newscentermaine.com,newswest9.com,nydailynews.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(acs, document.getElementsByTagName, .pubads)
+10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,newscentermaine.com,newswest9.com,nydailynews.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(acs, document.getElementsByTagName, .pubads)
 10tv.com,11alive.com,12news.com,13newsnow.com,5newsonline.com,9news.com,abc10.com,abc15.com,ajc.com,al.com,artforum.com,artnews.com,attackofthefanboy.com,beavertonvalleytimes.com,cbs8.com,cbsnews.com,destructoid.com,firstcoastnews.com,fox2now.com,fox61.com,gamepur.com,gamerjournalist.com,gameskinny.com,indiewire.com,kare11.com,kens5.com,kgw.com,khou.com,king5.com,ksdk.com,kvue.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,newscentermaine.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,robbreport.com,rollingstone.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,timesofindia.indiatimes.com,touchtapplay.com,tweaktown.com,variety.com,vibe.com,wbir.com,wcnc.com,wegotthiscovered.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,winnipegfreepress.com,wiz.io,wkyc.com,wltx.com,wnep.com,wqad.com,wsvn.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
 11005.connector-qa1.marketingcloudqaapis.com$image
 11005.editor-qa1.marketingcloudqaapis.com$image
@@ -31666,7 +31668,7 @@ bilibili.com##+js(set-constant, __MIRROR_REPORT__.customPerformanceQuota, noopFu
 bilibili.com##+js(set-constant, __MIRROR_REPORT__.customReportPb, noopFunc)
 bilibili.com##+js(set-constant, __MIRROR_REPORT__.pbReportPv, noopFunc)
 bilibili.com##+js(set-constant, __MIRROR_REPORT__.techReportPb, noopFunc)
-billboard.com,hollywoodreporter.com,nj.com,weather.com##+js(acs, setTimeout, succeedscene.com)
+billboard.com,deadline.com,goldderby.com,hollywoodreporter.com,nj.com,robbreport.com,rollingstone.com,weather.com##+js(acs, setTimeout, succeedscene.com)
 billing.blackafrican.co.za$image
 billing.digitalpharmacist.com$image
 billing.gameshub.com$image
@@ -396385,7 +396387,8 @@ kibana.blackafrican.co.za$image
 kibana.moseasia.com$image
 kick.com##+js(no-setTimeout-if, startBeaconSending)
 kick.com##+js(prevent-fetch, litix.io)
-kiiitv.com,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift/)
+kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift/)
+kiiitv.com,nationalpost.com,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift/)
 kikaku.verwin.com$image
 killeentemple.townsquaremedia.info$image
 kino-zeit.de##.vgwort-metis-marker
@@ -421987,11 +421990,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||adnxtr.com^$third-party,domain=~acexedge.com|~adlookr.com|~admathhd.com|~adsrvs.com|~adsximg.com|~adxyield.com|~adzmath.com|~clcktrax.com|~clean.gg|~clean.io|~hsprotect.net|~humansecurity.com|~iaudienc.com|~imgsynd.com|~mrmserve.com|~ninjapd.com|~perimeterx.com|~perimeterx.net|~pkthop.com|~protechts.net|~px-cdn.net|~px-client.net|~px-cloud.net|~pxi.pub|~pxltgr.com|~script.ac|~srvmath.com|~tagsrvcs.com|~tpctrust.com|~tworismo.com|~whiteops.com
 ||adnymics.com/piwik.js
 ||adnymics.com^
-||adnz.co/api/ws-events-sink/
-||adnz.co/dmp/publisher.js
-||adnz.co/header.js
-||adnz.co/semantiq/semantiq.js
-||adnz.co^
+||adnz.co^$3p
+||adnz.co^$third-party
 ||adobe-analytics-dc.amlc.eu^
 ||adobe-analytics-dc.amlc.nl^
 ||adobe-analytics-dc.belastingdienst.nl^
@@ -424144,6 +424144,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||alliquindoi.ludusbelli.com^
 ||alljapanesepass.com/ascripts/gcu.js
 ||alljapanesepass.com/rstat
+||allkeyshop.com/analytics/
 ||allkeyshop.com/analytics/script.js
 ||allnewhost.com^
 ||allo-media.net^$3p
@@ -426239,6 +426240,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.moliagromarket.online^
 ||analytics.mondotv.jp^
 ||analytics.monetha.io^
+||analytics.morphe-patches.software^
 ||analytics.morphe.software^
 ||analytics.motoemotostore.it^
 ||analytics.mouthshut.com^
@@ -427406,6 +427408,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||aniview.com^
 ||anizmplayer.com/gMetrics/
 ||anjo.vivercuidadores.com.br^
+||anker.com/metrics?
 ||ankpt.theproteinworks.com^
 ||anl.champssports.com^
 ||anl.eclore.com.ua^
@@ -433618,6 +433621,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||betterhealthrewards.headuplabs.com^
 ||bettermedical-app.hotdoc.com.au^
 ||bettermeter.com^$3p
+||betterstack.net^$3p
 ||betterttv.net^
 ||betterup.gainful.com^
 ||betwayafrica.com^$third-party
@@ -439172,6 +439176,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||childrens.care.uhssa.com^
 ||childrensclub.ubmfashion.com^
 ||chilipiper.com^
+||chillflix.pw/api/analytics/player|
 ||chillingtofu.com^
 ||chimpanzee.designerdailyreport.com^
 ||chimpstatic.com/mcjs-connected/js/
@@ -478196,6 +478201,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||info2.thermoscientific.com^
 ||info3.thermofisher.com^
 ||infoaction.mimakiusa.com^
+||infoanalysts.com^
 ||infobae.com/metrics/
 ||infobal.readingpartners.org^
 ||infobio.ozyme.fr^
@@ -480442,6 +480448,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||joann.com/qXTWmr91/init.js
 ||joant.tbdcoffeeco.com^
 ||jobappplus.actonservice.com^
+||jobcompass.net^
 ||jobkorea.co.kr/Net/AdBannerApi/AdBannerLog
 ||joblessdrum.com^
 ||jobmist.com^
@@ -483072,6 +483079,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lattuga.fuocus.org^
 ||laudle.sonatural.co.kr^
 ||laughcloth.com^
+||laughingboot.net^
 ||launch-analytics-plugin.launchpotato.com^
 ||launch.aella.app^
 ||launch.insightsc3m.com^
@@ -483845,6 +483853,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||light.analytics.memail.com^
 ||lightboxcdn.com/*/digibox.gif?c=
 ||lightboxcdn.com/static/identity.html
+||lightdiner.com^
 ||lighteatery.com^
 ||lightenafterthought.com^
 ||lighterthinnerstronger.fiber-line.com^
@@ -494107,6 +494116,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||madvertise.com^$third-party
 ||maeketing.net.gafas.es^
 ||maestra.io^$third-party
+||maestro-ue1.tps.dv.tech^
 ||mafcq.herbaly.com^
 ||mafiahairdresser.actonservice.com^
 ||maformationofficinale.actonservice.com^
@@ -504789,6 +504799,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||moa.mediaoutcast.com^
 ||moai-dev-samsung.com^
 ||moaiex.expocolchones.com^
+||moanatv.live/api/analytics-ingest|
 ||moat.com^$third-party,domain=~addthis.com|~addthiscdn.com|~addthisedge.com|~adrsp.net|~atgsvcs.com|~bkrtx.com|~bluekai.com|~bm23.com|~bronto.com|~clearspring.com|~compendium.com|~compendiumblog.com|~custhelp.com|~datalogix.com|~eloqua.com|~en25.com|~estara.com|~grapeshot.co.uk|~homeip.net|~java.com|~java.net|~livelook.com|~maxymiser.net|~moatads.com|~moatpixel.com|~mysql.com|~netbeans.org|~netsuite.com|~nexac.com|~oracle.com|~oraclecloud.com|~oracleimg.com|~oracleinfinity.com|~oracleinfinity.io|~oracleoutsourcing.com|~q-go.net|~responsys.net|~rightnow.com|~rightnowtech.com|~rnengage.com|~univide.com|~virtualbox.org
 ||moatads.com^$third-party,domain=~addthis.com|~addthiscdn.com|~addthisedge.com|~adrsp.net|~atgsvcs.com|~bkrtx.com|~bluekai.com|~bm23.com|~bronto.com|~clearspring.com|~compendium.com|~compendiumblog.com|~custhelp.com|~datalogix.com|~eloqua.com|~en25.com|~estara.com|~grapeshot.co.uk|~homeip.net|~java.com|~java.net|~livelook.com|~maxymiser.net|~moat.com|~moatpixel.com|~mysql.com|~netbeans.org|~netsuite.com|~nexac.com|~oracle.com|~oraclecloud.com|~oracleimg.com|~oracleinfinity.com|~oracleinfinity.io|~oracleoutsourcing.com|~q-go.net|~responsys.net|~rightnow.com|~rightnowtech.com|~rnengage.com|~univide.com|~virtualbox.org
 ||moatpixel.com^$third-party,domain=~addthis.com|~addthiscdn.com|~addthisedge.com|~adrsp.net|~atgsvcs.com|~bkrtx.com|~bluekai.com|~bm23.com|~bronto.com|~clearspring.com|~compendium.com|~compendiumblog.com|~custhelp.com|~datalogix.com|~eloqua.com|~en25.com|~estara.com|~grapeshot.co.uk|~homeip.net|~java.com|~java.net|~livelook.com|~maxymiser.net|~moat.com|~moatads.com|~mysql.com|~netbeans.org|~netsuite.com|~nexac.com|~oracle.com|~oraclecloud.com|~oracleimg.com|~oracleinfinity.com|~oracleinfinity.io|~oracleoutsourcing.com|~q-go.net|~responsys.net|~rightnow.com|~rightnowtech.com|~rnengage.com|~univide.com|~virtualbox.org
@@ -506623,6 +506634,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nationalaccounts.adp.com^
 ||nationalbusinessawards.ubm-events.com^
 ||nationalgeographic.com^$removeparam=utm_rd
+||nationalpost.com/wp-content/client-mu-plugins/pmd-ads/build/js/frontend/pmd-admiral.js
 ||natite.crowtienda.com^
 ||native-ads-events-api.c4s-rd.services^
 ||native-ads-events-api2.c4s-rd.services^
@@ -507249,6 +507261,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||neuhv.bingoloco.com^
 ||neuiev.weinzeche.de^
 ||neulion.vo.llnwd.net^*/track.js
+||neuralanalog.com/fb-capi/
+||neuralanalog.com/ph/
 ||neuron.americanbrainfoundation.org^
 ||neuron.cbssports.cloud/client.js?platform=tracking-manager
 ||neuronal.infunnel.inconcert.cloud/public/tracking/frame.html
@@ -512654,6 +512668,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pbrvf.daybreakskin.com^
 ||pbs.inmobi.com^
 ||pbs.nextmillmedia.com^
+||pbs.yahoo.com/setuid
 ||pbs.yahoo.com^
 ||pbsadverxo.com^$third-party
 ||pbsoe.softiespjs.com^
@@ -522937,6 +522952,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sbpzeq.lululemon.com.au^
 ||sbrands.lookfantastic.com^
 ||sbrf.ru^$third-party
+||sbs-log.cloud.sbs.co.kr^
 ||sbsun.com/script.js
 ||sbttlj.togetter.com^
 ||sbvpn.gshock.com^
@@ -579099,6 +579115,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||vimeocdn.com/add/player-stats?beacon=
 ||vimeocdn.com/ga/
 ||vimeocdn.com/js_opt/logging_combined.min.js
+||vimeos.net/js/xvs-live-analytics.js
 ||vimhpj.nejlevnejsinabytek.cz^
 ||vimxpd.calcadoslaroche.com.br^
 ||vinc.fr^$third-party
@@ -581925,6 +581942,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wellheater-ss.offeroshop.com^
 ||wellheatershop-ss.checkoutera.com^
 ||wellness.palomarhealth.org^
+||wellscopy.com^
 ||wellsfargo.com/as/jsLog
 ||wellsfargo.com/assets/images/global/s.gif?log=
 ||wellsfargo.com/dti_apg/
@@ -582551,6 +582569,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||woefxy.monicaroom.com^
 ||wogaa.sg/scripts/wogaa.js
 ||woke.leordre.com^
+||wokenwords.com^
 ||wolf-327b.com^$third-party
 ||wolf.novel.io^
 ||wolf.samarasousa.com^

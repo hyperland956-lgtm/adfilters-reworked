@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-14T20:20:33Z
+# Version: 2026-12-15T23:59:15Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 134,390
+# Domains: 134,388
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -2684,7 +2684,6 @@
 0.0.0.0 absentairport.com
 0.0.0.0 absinfo.eagle.org
 0.0.0.0 absm.hostliger.com
-0.0.0.0 absmartly.io
 0.0.0.0 absolstats.co.za
 0.0.0.0 absolutering.com
 0.0.0.0 absorbingband.com
@@ -6420,6 +6419,7 @@
 0.0.0.0 analytics.moliagromarket.online
 0.0.0.0 analytics.mondotv.jp
 0.0.0.0 analytics.monetha.io
+0.0.0.0 analytics.morphe-patches.software
 0.0.0.0 analytics.morphe.software
 0.0.0.0 analytics.motoemotostore.it
 0.0.0.0 analytics.move.ru
@@ -11325,6 +11325,7 @@
 0.0.0.0 betmvx.b-europe.com
 0.0.0.0 better.bettersteps.pl
 0.0.0.0 betterdata.kruu.com
+0.0.0.0 betterstack.net
 0.0.0.0 betterup.gainful.com
 0.0.0.0 beugel.spandoekgigant.nl
 0.0.0.0 beugels.badeschuhebedrucken.de
@@ -14215,7 +14216,6 @@
 0.0.0.0 cdfaq.deako.com
 0.0.0.0 cdfhpj.automobile.it
 0.0.0.0 cdgjcg.novostroy-spb.ru
-0.0.0.0 cdid.trip.com
 0.0.0.0 cdiscount.top
 0.0.0.0 cditah.aidershop.com
 0.0.0.0 cdj.screenprotech.com
@@ -14233,7 +14233,6 @@
 0.0.0.0 cdn-ra.rockcontent.com
 0.0.0.0 cdn-redirector.glopal.com
 0.0.0.0 cdn-rum.ngenix.net
-0.0.0.0 cdn-sitegainer.com
 0.0.0.0 cdn-static.blessedoasis.com
 0.0.0.0 cdn-static.rockclub.gr
 0.0.0.0 cdn-uk.cxix.com
@@ -26341,7 +26340,6 @@
 0.0.0.0 discover.jll.com
 0.0.0.0 discover.kloverproducts.com
 0.0.0.0 discover.lythouse.com
-0.0.0.0 discover.maringeneral.org
 0.0.0.0 discover.megafrost.gr
 0.0.0.0 discover.parker.com
 0.0.0.0 discover.pharmaignite.com
@@ -26470,7 +26468,6 @@
 0.0.0.0 dljtc.paradiseunderthestars.com
 0.0.0.0 dlncdleoi.mosdecor.dk
 0.0.0.0 dlo.biobiene.com
-0.0.0.0 dloeloqua.danskespil.dk
 0.0.0.0 dlog-config.uu.cc
 0.0.0.0 dlog.perfectworldgames.com
 0.0.0.0 dlog.pwsdk.com
@@ -29541,7 +29538,6 @@
 0.0.0.0 engage.jlclive.com
 0.0.0.0 engage.krm22.com
 0.0.0.0 engage.marketone.com
-0.0.0.0 engage.mhainc.com
 0.0.0.0 engage.navigatorgpo.com
 0.0.0.0 engage.neogen.com
 0.0.0.0 engage.nigp.org
@@ -34094,7 +34090,6 @@
 0.0.0.0 getsyngas-ss.offeroshop.com
 0.0.0.0 getter.fun
 0.0.0.0 gettitachef-ss.olladeals.com
-0.0.0.0 gettoknow.skookum.com
 0.0.0.0 getui.com
 0.0.0.0 getui.net
 0.0.0.0 getvistafocus-ss.checkoutera.com
@@ -45394,6 +45389,7 @@
 0.0.0.0 info2.thermoscientific.com
 0.0.0.0 info3.thermofisher.com
 0.0.0.0 infoaction.mimakiusa.com
+0.0.0.0 infoanalysts.com
 0.0.0.0 infobal.readingpartners.org
 0.0.0.0 infobio.ozyme.fr
 0.0.0.0 infoco.readingpartners.org
@@ -46907,6 +46903,7 @@
 0.0.0.0 jnwpr.chefstore.com
 0.0.0.0 jnzedp.his-j.com
 0.0.0.0 joant.tbdcoffeeco.com
+0.0.0.0 jobcompass.net
 0.0.0.0 joblessdrum.com
 0.0.0.0 jobmist.com
 0.0.0.0 jobs.bvng.nl
@@ -48686,6 +48683,7 @@
 0.0.0.0 lattuga.fuocus.org
 0.0.0.0 laudle.sonatural.co.kr
 0.0.0.0 laughcloth.com
+0.0.0.0 laughingboot.net
 0.0.0.0 launch-analytics-plugin.launchpotato.com
 0.0.0.0 launch.insightsc3m.com
 0.0.0.0 launch.turnsignal.io
@@ -49179,6 +49177,7 @@
 0.0.0.0 liftedknowledge.com
 0.0.0.0 lifterpopup.com
 0.0.0.0 light.analytics.memail.com
+0.0.0.0 lightdiner.com
 0.0.0.0 lighteatery.com
 0.0.0.0 lightenafterthought.com
 0.0.0.0 lighterthinnerstronger.fiber-line.com
@@ -57902,6 +57901,7 @@
 0.0.0.0 madnessbuzz.com
 0.0.0.0 madoverrice.com
 0.0.0.0 madrid.report.botm.transparentedge.io
+0.0.0.0 maestro-ue1.tps.dv.tech
 0.0.0.0 mafcq.herbaly.com
 0.0.0.0 magento-recs-sdk.adobe.net
 0.0.0.0 magentoc.opensourcebrokers.ca
@@ -71053,7 +71053,6 @@
 0.0.0.0 opt.worldmarket.com
 0.0.0.0 opti-digital.com
 0.0.0.0 optically.cyclecourierco.com
-0.0.0.0 opticksprotection.com
 0.0.0.0 optimallimit.com
 0.0.0.0 optimeeze.appspot.com
 0.0.0.0 optimisation.co-oplegalservices.co.uk
@@ -73565,7 +73564,6 @@
 0.0.0.0 plane.thebiblechat.com
 0.0.0.0 planebasin.com
 0.0.0.0 plankton-gtm.a.autoscout24.com
-0.0.0.0 plans.ceteraretirement.com
 0.0.0.0 plans.fundtherebuild.com
 0.0.0.0 plantcourse.com
 0.0.0.0 plants.outsidein.com
@@ -74534,7 +74532,6 @@
 0.0.0.0 prod-analytics.royal.drmgms.com
 0.0.0.0 prod-clientlog.fastly.newssuite.sinfony.ne.jp
 0.0.0.0 prod-collector.bigbasket.com
-0.0.0.0 prod-foxkit.kts.fox
 0.0.0.0 prod-landing-page-preset.marketing.racq.com.au
 0.0.0.0 prod-mhaa.mhtr.be
 0.0.0.0 prod-stjohnson.net.mydays.de
@@ -79996,6 +79993,7 @@
 0.0.0.0 sbpiu.prospectingondemand.com
 0.0.0.0 sbpzeq.lululemon.com.au
 0.0.0.0 sbrands.lookfantastic.com
+0.0.0.0 sbs-log.cloud.sbs.co.kr
 0.0.0.0 sbttlj.togetter.com
 0.0.0.0 sbvpn.gshock.com
 0.0.0.0 sbvsb.inspiranzadesigns.com
@@ -85122,7 +85120,6 @@
 0.0.0.0 services.kingstrust.org.uk
 0.0.0.0 services.ludi.digital
 0.0.0.0 services.posildigital.space
-0.0.0.0 services.princes-trust.org.uk
 0.0.0.0 services.relationshipone.com
 0.0.0.0 services.releasepoint.com
 0.0.0.0 services.rotho-babydesign.com
@@ -117017,7 +117014,6 @@
 0.0.0.0 tag.datariver.ru
 0.0.0.0 tag.deardoggo.shop
 0.0.0.0 tag.dec-connect.decsuite.com
-0.0.0.0 tag.decentriq.com
 0.0.0.0 tag.dejuistemix.nl
 0.0.0.0 tag.digops.sincro.io
 0.0.0.0 tag.dipua.com.br
@@ -131093,6 +131089,7 @@
 0.0.0.0 wellheater-ss.checkoutera.com
 0.0.0.0 wellheater-ss.offeroshop.com
 0.0.0.0 wellheatershop-ss.checkoutera.com
+0.0.0.0 wellscopy.com
 0.0.0.0 welltok.net.mydays.de
 0.0.0.0 welove.craftinglove.com
 0.0.0.0 welove.deiters.de
@@ -131452,6 +131449,7 @@
 0.0.0.0 woef.hondensupplement.nl
 0.0.0.0 woefxy.monicaroom.com
 0.0.0.0 woke.leordre.com
+0.0.0.0 wokenwords.com
 0.0.0.0 wolf.novel.io
 0.0.0.0 wolf.samarasousa.com
 0.0.0.0 wolfen.net.anwalt.de

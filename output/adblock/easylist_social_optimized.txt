@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-14T20:20:33Z
+! Version: 2026-12-15T23:59:15Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,624
+! Rules: 1,629
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -290,7 +290,6 @@
 /shareit.js
 /shareon.iife.js
 /shareon.min.css
-/sharer.js
 /sharethis-buttons.js
 /sharethis.js
 /sharetool.php?
@@ -471,7 +470,6 @@
 @@||ifttt.com^$generichide
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png
@@ -578,6 +576,7 @@ aljazeera.com,aljazeera.net##.rich-share
 almanar.com.lb,aol.com,bergamonews.it,combinationsmag.com,coursera.org,deraktionaer.de,fantasymagazine.it,heidi.news,inforum.com,letemps.ch,liberta.it,ndmais.com.br,overwolf.com,portswigger.net,tastecooking.com,thetruthaboutcars.com,tirto.id##.share-button
 almayadeen.net,argovia.ch,augustanews.it,autozeitung.de,avolanews.it,bearingarms.com,catanianews.it,eviva.ch,flashbackfm.ch,formel1.de,glasgowtimes.co.uk,heraldscotland.com,hotair.com,ibleinews.it,latimes.com,leontinoinews.it,meridiano.net,motorsport-total.com,notonews.it,pachinonews.it,pjmedia.com,puntal.com.ar,radio24.ch,radio32.ch,radiocentral.ch,radiofm1.ch,radiomelody.ch,radiopilatus.ch,redstate.com,salisburyjournal.co.uk,sicilianews.it,siracusanews.it,sunshine.ch,tag24.de,telem1.ch,telezueri.ch,thecollegefix.com,thenational.scot,townhall.com,virginradio.ch##.social-bar
 alternet.org,audacy.com,bestlifeonline.com,comicsands.com,commondreams.org,gbnews.com,glennbeck.com,physicsworld.com,pride.com,rawstory.com,spectrum.ieee.org,theblaze.com,thefulcrum.us,upworthy.com##.share-panel
+alwatanvoice.com,atlantablackstar.com,binnews.com,blog.phylum.io,dailymail.co.uk,dailymail.com,fightcancer.org,finurah.com,gulf-times.com,iheart.com,jessekellyshow.com,jfrog.com,merriam-webster.com,noticiasaominuto.com,noticiasaominuto.com.br,sciencefocus.com,snipercentral.com,sportando.basketball,steveharveyfm.com,thehighwire.com,theshadowleague.com,thisismoney.co.uk##.share-icons
 am800cklw.com#@#.share-tools
 amarujala.com##.auw_event_share
 amazon.ae,amazon.ca,amazon.cn,amazon.co.jp,amazon.co.uk,amazon.com,amazon.com.au,amazon.com.be,amazon.com.br,amazon.com.mx,amazon.com.tr,amazon.de,amazon.eg,amazon.es,amazon.fr,amazon.in,amazon.it,amazon.nl,amazon.pl,amazon.sa,amazon.se,amazon.sg###Share
@@ -624,9 +623,12 @@ asiaone.com##.ao-share-buttons
 asiaone.com##.telegram-share-wrapper
 askubuntu.com,mathoverflow.net,nhl.com,petri.com,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.-social
 askubuntu.com,mathoverflow.net,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.bottom-share-links
+atlantablackstar.com##.pre-footer
+atlantablackstar.com##.stay-social
 atlanticcouncil.org##.gta-hover-share-container
 atptour.com##.icon-email
 auction.co.kr##.sare-sns
+autoblog.com##.button--secondary
 autonocion.com###an-gfollow-wrap
 autonocion.com##.mn-share
 avtoradio.ru,franceantilles.fr,hindustantimes.com,rtl.fr##.tw
@@ -699,7 +701,6 @@ canva.com,edmtrain.com,facebook.com#@#.shareLink
 capital.gr##.controls
 card.discover.com#@#.share-widget
 careofcarl.fi#@#.share_wrapper
-carexpert.co.nz##._19v7sel2
 carnewschina.com##.b-preferred-source
 cars.com##.global-footer-social-buttons
 cbc.ca##.engagement-widgets
@@ -1080,6 +1081,9 @@ metro.co.uk##.follow-promo
 metro.co.uk##.item-share-buttons
 michaelwest.com.au##.et_social_icons_container
 microsoft.com##.section-master:has(.socialfollow)
+middleeastmonitor.com##.memo-footer-social
+middleeastmonitor.com##.memo-top-social
+middleeastmonitor.com##.share-link-btn
 milanuncios.com##.ma-AdDetailShare
 milenio.com###share-icons-container
 milenio.com##.google-news-follow
@@ -1168,6 +1172,8 @@ noticiabrasil.net.br,noticiaslatam.lat,spnfa.ir,sputnik-abkhazia.info,sputnik-ge
 noticias.perfil.com,vaticannews.va##.social-btn
 notthebee.com##.take-shareables
 novelpia.com#@#.sns-btns
+nowtoronto.com##.nt-sidebar-social
+nowtoronto.com##.nt-social
 npr.org,symmetrymagazine.org,thefinance.sg,thefulcrum.us,topbet.eu##.subscribe
 nrc.gov,schonmagazine.com#@#.addthis_toolbox
 nsctotal.com.br,pastebin.pl###socials
@@ -1377,7 +1383,6 @@ theroar.com.au##.pm-share-horizontal
 thespectator.com##.article_set_wrap
 thetoc.gr#@#.authorSocial
 theverge.com,vox.com##.duet--article--share-buttons
-timesnownews.com##.SocialShare_followrow__SHotd
 tmstor.es#@#.top_social
 tmz.com##.social-item
 tn.com.ar##.horizontal-share

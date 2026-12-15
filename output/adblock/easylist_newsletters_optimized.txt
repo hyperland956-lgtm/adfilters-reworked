@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-14T20:20:33Z
+! Version: 2026-12-15T23:59:15Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,004
+! Rules: 1,005
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -473,6 +473,7 @@ investopedia.com##html,body:style(overflow: auto !important; position: initial !
 investors.com##body:style(overflow: auto !important; position: initial !important;)
 ip2location.com##.pre-footer-subscribe-box
 irishpost.com###overlay-form-container
+israelhayom.com##.jeg_button_1
 it-daily.net##.itd-nl-box
 itmedia.co.jp##.-mailmagazine
 itsfoss.com##.cta__inner
@@ -542,6 +543,7 @@ metro.co.uk##.newsletter-end-card
 metro.co.uk##.spot-im-spotlight
 metropoles.com###m-newsletter
 metv.com##.side-newsletter-wrap
+middleeastmonitor.com##.memo-newsletter-wrap
 mightyape.co.nz##+js(rc, modal-open, body, stay)
 milenio.com##html:style(overflow: auto !important; position: initial !important;)
 military.com##.mlt-newsletter-v2
@@ -654,6 +656,7 @@ petri.com##body,html:style(overflow: auto !important; position: initial !importa
 pinkvilla.com##.new--lttr--sec
 piratewires.com##[aria-label="Subscribe"]
 plantpowercouple.com##+js(set-cookie, awpopup_450030403, 1)
+platformer.news,substack.com##.show-subscribe
 pnas.org##.signup-ad
 poder360.com.br##.form-subscribe
 poder360.com.br##.navigation-menu__form-create
@@ -824,7 +827,6 @@ thrillist.com##[class^="EmailAcquisitonstyles"]
 timeout.com###popup-newsletter
 timeout.com##div[class^="_inlineNewsletter_"]
 timesnownews.com##+js(set-local-storage-item, useExitIntent, true)
-timesnownews.com##.SubscribeWithEmail_subscribe-body__UQfW_
 timesofisrael.com##.nlsignup
 tirerack.com###footerNewEmail
 tmz.com###browser-notifications-prompt
@@ -884,7 +886,6 @@ whitehouse.gov##.bottomcta-wrapper
 whitehouse.gov##.wp-block-whitehouse-newsletter
 wikihow.com###footer_newsletter
 wikihow.com###hp_newsletter
-windowslatest.com###newsletter-nav
 wired.com##.consumer-marketing-unit--cm-footer
 wired.com##.newsletter-one-click-wrapper--SlimStacked
 wired.com##div[class^="ConsumerMarketingUnitThemedWrapper-"]

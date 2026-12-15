@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Cookie List (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Cookie List, preserving all network rules.
-! Version: 2026-12-14T20:20:33Z
+! Version: 2026-12-15T23:59:15Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 5,907
+! Rules: 5,910
 !
 -consent-banner-
 -consent-banner.
@@ -3348,6 +3348,7 @@ innersloth.com###branda-cookie-notice
 inoreader.com##.landing_promo_banner_top
 inselberlin.de##+js(set-local-storage-item, userAcceptsCookies, 1)
 insideevs.com,motor1.com,motor1.uol.com.br,rideapart.com##.m1-footer-messages
+insider.razer.com##[data-css-anchor="cookie-banner"]
 insomnia.gr###elInsomniaCookieBar
 insource.co.jp##.m_cookieBanner
 inspections.vcha.ca##+js(set-cookie, agreedToCookiesanon, 1)
@@ -3401,6 +3402,7 @@ jibjab.com##+js(set-local-storage-item, cookie_banner:hidden, true)
 jisc.ac.uk##+js(set-cookie, cookiesPrivacy, false)
 jito.network,jito.wtf##+js(set-local-storage-item, hasConsentedPH, no)
 jku.at##+js(set-cookie, CookieConsent, required)
+jmmgc.com###cnotice
 jn.fo##+js(set-cookie, analyticsStatus, false)
 jn.fo##+js(set-cookie, socialMediaStatus, false)
 job.mts.ru##.cookies-agreement-alert
@@ -3520,6 +3522,7 @@ krav-maga-online.de##+js(set-cookie, consent_cookie, declined)
 kroger.com##+js(set-local-storage-item, modal_terms_policy_update_notification, true)
 krsystem.pl###cook_cover
 ksef.podatki.gov.pl##+js(set-local-storage-item, cookieconsent_status, true)
+ksiegarniaipn.pl###cookies_wiadomosc
 ksp.co.il##+js(set, dataLayer, [])
 ksp.co.il##+js(set, gtag, noopFunc)
 kstp.com,lucidchart.com,scribd.com,whec.com##[aria-label="Cookie Consent Banner"]
@@ -3666,6 +3669,7 @@ m-tac.pl##+js(set-cookie, config-message-052fd829-3229-4b96-a597-13e6f2ebee5f, 1
 m.censor.net###usage-notice-message
 m.kaskus.co.id,photobooth.online##+js(set-cookie, cookie_accepted, true)
 m.twitch.tv##+js(set-cookie, tachyon-accepted-cookie-notice, true)
+maariv.co.il##.cookies-notice-container
 macfarlanes.com##+js(set-cookie, macfarlanes-necessary-cookies, accepted)
 macronext.pl,stockwatch.pl##.cppa
 madeiramadeira.com.br##+js(set-local-storage-item, lgpd-agree, 1)
@@ -5043,7 +5047,6 @@ vrsdigital.de##+js(set-cookie, tracking, 0)
 vsp.com###cpra_button
 vsp.com###new_do_not_sell_button
 vtb.ru###cookies-box
-vtb.ru##div[class^="common__Cookies-cookies__sc-"]
 vyos.io##+js(set-cookie, VyosCookies, Accepted)
 wacom.com#@##consent_blackbar
 wagner-tuning.com##+js(set-cookie, CookieLaw, on)

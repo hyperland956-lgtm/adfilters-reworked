@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-14T20:20:33Z
+# Version: 2026-12-15T23:59:15Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,673
+# Domains: 14,675
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -2169,7 +2169,6 @@
 0.0.0.0 a.rw10srv.com
 0.0.0.0 a.santabrowser.com
 0.0.0.0 a.shemale99.com
-0.0.0.0 a.smartfloralab.com
 0.0.0.0 a.stailisyti.space
 0.0.0.0 a.staticport.com
 0.0.0.0 a.successlabsys.com
@@ -3334,6 +3333,7 @@
 0.0.0.0 btz.4wank.com
 0.0.0.0 bu48ms35.goasrv.com
 0.0.0.0 bu9.26qqrwuxr7zjz1k9.cyou
+0.0.0.0 bubblyrabbit.pro
 0.0.0.0 buddha.go-static.info
 0.0.0.0 buddhissmansa.goaserv.com
 0.0.0.0 budgetbeautea.go-static.info
@@ -7993,6 +7993,7 @@
 0.0.0.0 lustfulkitty.goasrv.com
 0.0.0.0 luugy.com
 0.0.0.0 luxjii.goaserv.com
+0.0.0.0 lvscpsmrt.com
 0.0.0.0 lvxuiremkv92e715k2jt.zg6ucmy6jp8tumlo6t4.cfd
 0.0.0.0 lx5.homeporntuber.com
 0.0.0.0 lx9wx995g3r9.zjow97j5ovr7fnzhxi1wlv67izuq.cfd
@@ -10264,7 +10265,6 @@
 0.0.0.0 s.rocoads.net
 0.0.0.0 s.rw360x.com
 0.0.0.0 s.simpletonearrival.com
-0.0.0.0 s.smartfloralab.com
 0.0.0.0 s.superporn.online
 0.0.0.0 s.sweethorizonwave.com
 0.0.0.0 s.t5z3w0p.com
@@ -10643,6 +10643,7 @@
 0.0.0.0 smartac.goasrv.com
 0.0.0.0 smartaedi.goaserv.com
 0.0.0.0 smartchickteacher.goaserv.com
+0.0.0.0 smartfloralab.com
 0.0.0.0 smartftp.goaserv.com
 0.0.0.0 smartytouch.co
 0.0.0.0 smelt.allenpike.com
@@ -12273,6 +12274,7 @@
 0.0.0.0 veenmedia-ads.reviveservers.com
 0.0.0.0 veih8bee.xhcdn.com
 0.0.0.0 velnoraviq.com
+0.0.0.0 velvetloom.net
 0.0.0.0 velvetrill.xyz
 0.0.0.0 vemaybayjetstar.goasrv.com
 0.0.0.0 vempraglobo.goaserv.com

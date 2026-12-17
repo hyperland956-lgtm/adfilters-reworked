@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-15T23:59:15Z
+# Version: 2026-12-17T10:44:07Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 155,062
+# Domains: 155,077
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -9580,6 +9580,7 @@
 0.0.0.0 analytics.fs-bdash.com
 0.0.0.0 analytics.fukugyo.app
 0.0.0.0 analytics.fukusatogama33.com
+0.0.0.0 analytics.funsites.app
 0.0.0.0 analytics.futuro360.com
 0.0.0.0 analytics.fxonlinebanking.com
 0.0.0.0 analytics.gamedatacrunch.com
@@ -34081,6 +34082,7 @@
 0.0.0.0 downtownit.actonservice.com
 0.0.0.0 doyoudi.com
 0.0.0.0 dozententag.ni.com
+0.0.0.0 dp-collect.elementagames.com
 0.0.0.0 dp-dhl.com
 0.0.0.0 dp.casa.it
 0.0.0.0 dp.idealista-assicurazioni.it
@@ -38866,6 +38868,7 @@
 0.0.0.0 evt.ilovepdf.com
 0.0.0.0 evt.mrandmrssmith.com
 0.0.0.0 evt.mxplay.com
+0.0.0.0 evt.red-conversion.com
 0.0.0.0 evtai.coegawear.com
 0.0.0.0 evthz.maisonmiru.com
 0.0.0.0 evts.ecocart.io
@@ -60904,6 +60907,7 @@
 0.0.0.0 linkhealth-app.hotdoc.com.au
 0.0.0.0 linkifier.com
 0.0.0.0 linking.venueapp-system.com
+0.0.0.0 linkmil.com
 0.0.0.0 linkoffers.net
 0.0.0.0 linkort.insights.md
 0.0.0.0 linkortdev.insights.md
@@ -68564,6 +68568,7 @@
 0.0.0.0 log.easy39.com
 0.0.0.0 log.ecgh.dk
 0.0.0.0 log.edidomus.it
+0.0.0.0 log.elementagames.com
 0.0.0.0 log.enuri.com
 0.0.0.0 log.espn.com
 0.0.0.0 log.estand.jp
@@ -79699,6 +79704,7 @@
 0.0.0.0 mindtake.com
 0.0.0.0 mindtrip.ai
 0.0.0.0 mine.nahnoji.cz
+0.0.0.0 minedcoins.com
 0.0.0.0 mineinvoice.com
 0.0.0.0 minerad.com
 0.0.0.0 minero.cc
@@ -81052,6 +81058,7 @@
 0.0.0.0 mukbom.paperlanternstore.com
 0.0.0.0 mule.caddyserver.com
 0.0.0.0 mule.pricelessai.com
+0.0.0.0 muleoutlaw.com
 0.0.0.0 multicounter.de
 0.0.0.0 multimedia.netplusentremont.ch
 0.0.0.0 multiplestreammktg.com
@@ -81909,6 +81916,7 @@
 0.0.0.0 nekudo.com
 0.0.0.0 nelioabtesting.com
 0.0.0.0 nelo2-col.linecorp.com
+0.0.0.0 nelo2-col.navercorp.com
 0.0.0.0 nemedia.codes
 0.0.0.0 nenzr.victoriabeckhambeauty.com
 0.0.0.0 neo.gpetsweb.com
@@ -89830,6 +89838,7 @@
 0.0.0.0 px.staticfiles.at
 0.0.0.0 px.steelhousemedia.com
 0.0.0.0 px.surveywall-api.survata.com
+0.0.0.0 px.tds.bid
 0.0.0.0 px.ucweb.com
 0.0.0.0 px.wp.pl
 0.0.0.0 px.wpk.quark.cn
@@ -91268,6 +91277,7 @@
 0.0.0.0 realsolutions.americanexpress.se
 0.0.0.0 realtime-logger.production-public.tubi.io
 0.0.0.0 realtime-profiling.datarize.ai
+0.0.0.0 realtime-signalr.roblox.com
 0.0.0.0 realtime.bbcl.cl
 0.0.0.0 realtime.co
 0.0.0.0 realtimeanalytics.yext.com
@@ -91672,6 +91682,7 @@
 0.0.0.0 remixslot.com
 0.0.0.0 remnkv.doda.jp
 0.0.0.0 remote.carte-gr.total.fr
+0.0.0.0 remoterange.com
 0.0.0.0 removeads.workers.dev
 0.0.0.0 remp-beam.golem.de
 0.0.0.0 remp.nv.ua
@@ -93046,6 +93057,7 @@
 0.0.0.0 rtbscale.com
 0.0.0.0 rtbsuperhub.com
 0.0.0.0 rtbsystem.com
+0.0.0.0 rtbtrackie.com
 0.0.0.0 rtbuniverse.com
 0.0.0.0 rtbwave.com
 0.0.0.0 rtc-logger-va.tiktokv.com
@@ -93303,6 +93315,7 @@
 0.0.0.0 rudderlabs.com
 0.0.0.0 rudo.video
 0.0.0.0 rudr-events.joybird.com
+0.0.0.0 rudtrack.theepochtimes.com
 0.0.0.0 ruefll.kahi.co.kr
 0.0.0.0 ruehg.dotcompliancegroup.com
 0.0.0.0 rugfrfji.win
@@ -148078,6 +148091,7 @@
 0.0.0.0 vetsource.actonservice.com
 0.0.0.0 vetta.andaloforfamily.com
 0.0.0.0 vetta.andalovacanze.com
+0.0.0.0 vettafi.com
 0.0.0.0 veumpy.shooos.sk
 0.0.0.0 veutax.atlasformen.ru
 0.0.0.0 vewbab.entertainmentearth.com
@@ -150800,6 +150814,7 @@
 0.0.0.0 wemqip.misli.com
 0.0.0.0 wemztu.cuirs-guignard.com
 0.0.0.0 weneor.europcar.co.nz
+0.0.0.0 wentasunder.com
 0.0.0.0 weoccn.bonito.pl
 0.0.0.0 wepany.tripbeat.com
 0.0.0.0 wepowerconnections.com

@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-15T23:59:15Z
+! Version: 2026-12-17T10:44:07Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,629
+! Rules: 1,641
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -532,6 +532,7 @@ abc7ny.com,lineageos.org,morbidology.com,topuniversities.com,westpac.com.au##.fo
 abcnews.com##.Byline__GooglePreferredSource
 abebooks.com,americanbanker.com,koaa.com,kosu.org,nbcsports.com,newatlas.com,nhpr.org,pitchbook.com,refractor.io,scrippsnews.com##.ActionBar
 abebooks.com,atlasobscura.com###footer-social-list
+abplive.com,almayadeen.net,businesstoday.in,catracalivre.com.br,gamesindustry.biz,ilmeteo.it,news18.com##.social_share
 abril.com.br##.f-social
 academic.ru##.smm
 accessonline.com,adressa.no,airandspaceforces.com,ambito.com,animecenterbr.com,arenaev.com,assafirarabi.com,auto-moto.com,autoplus.fr,bank.gov.ua,basic-tutorials.de,canadaradiostations.com,canli-radyo-dinle.com,cbtnews.com,criminaljusticedegreehub.com,datingscammer.info,deseret.com,design-milk.com,diariolasamericas.com,diariouno.com.ar,elancasti.com.ar,emisoras-puertorico.com,emisorascolombianas.co,exputer.com,ff-bz.com,fiets.nl,fmradiofree.com,formule1.nl,gamosaurus.com,gizmodo.com,globalconstructionreview.com,hardwaretimes.com,houstoniamag.com,infoplease.com,informe360.com,internetradio-horen.de,internetradio-schweiz.ch,investigativepost.org,kotaku.com,letrap.com.ar,mediaplaynews.com,metro.co.uk,nachrichten.at,nbcbayarea.com,nbcboston.com,nbcchicago.com,nbcconnecticut.com,nbcdfw.com,nbclosangeles.com,nbcmiami.com,nbcnewyork.com,nbcphiladelphia.com,nbcsandiego.com,nbcwashington.com,ndmais.com.br,olhardigital.com.br,pastebin.pl,psychologies.com,psychologytoday.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiotaiwan.tw,robbreport.com,sanjuan8.com,sipiapa.org,spy.com,techzine.eu,techzine.nl,telemundo20.com,telemundo31.com,telemundo33.com,telemundo40.com,telemundo47.com,telemundo48elpaso.com,telemundo49.com,telemundo51.com,telemundo52.com,telemundo62.com,telemundoareadelabahia.com,telemundoarizona.com,telemundochicago.com,telemundodallas.com,telemundodenver.com,telemundofresno.com,telemundohouston.com,telemundolasvegas.com,telemundonuevainglaterra.com,telemundonuevomexico.com,telemundopr.com,telemundosanantonio.com,telemundoutah.com,telemundowashingtondc.com,tenor.com,the-scientist.com,thecradle.co,theretailbulletin.com,tiempodesanjuan.com,torquenews.com,vlaamskijken.nl,wn.com,wordsworth.co.za##.share-buttons
@@ -573,7 +574,6 @@ alfredopedulla.com##.fb-banner
 alfredopedulla.com##.ig-banner
 alfredopedulla.com##.tw-banner
 aljazeera.com,aljazeera.net##.rich-share
-almanar.com.lb,aol.com,bergamonews.it,combinationsmag.com,coursera.org,deraktionaer.de,fantasymagazine.it,heidi.news,inforum.com,letemps.ch,liberta.it,ndmais.com.br,overwolf.com,portswigger.net,tastecooking.com,thetruthaboutcars.com,tirto.id##.share-button
 almayadeen.net,argovia.ch,augustanews.it,autozeitung.de,avolanews.it,bearingarms.com,catanianews.it,eviva.ch,flashbackfm.ch,formel1.de,glasgowtimes.co.uk,heraldscotland.com,hotair.com,ibleinews.it,latimes.com,leontinoinews.it,meridiano.net,motorsport-total.com,notonews.it,pachinonews.it,pjmedia.com,puntal.com.ar,radio24.ch,radio32.ch,radiocentral.ch,radiofm1.ch,radiomelody.ch,radiopilatus.ch,redstate.com,salisburyjournal.co.uk,sicilianews.it,siracusanews.it,sunshine.ch,tag24.de,telem1.ch,telezueri.ch,thecollegefix.com,thenational.scot,townhall.com,virginradio.ch##.social-bar
 alternet.org,audacy.com,bestlifeonline.com,comicsands.com,commondreams.org,gbnews.com,glennbeck.com,physicsworld.com,pride.com,rawstory.com,spectrum.ieee.org,theblaze.com,thefulcrum.us,upworthy.com##.share-panel
 alwatanvoice.com,atlantablackstar.com,binnews.com,blog.phylum.io,dailymail.co.uk,dailymail.com,fightcancer.org,finurah.com,gulf-times.com,iheart.com,jessekellyshow.com,jfrog.com,merriam-webster.com,noticiasaominuto.com,noticiasaominuto.com.br,sciencefocus.com,snipercentral.com,sportando.basketball,steveharveyfm.com,thehighwire.com,theshadowleague.com,thisismoney.co.uk##.share-icons
@@ -683,6 +683,7 @@ bulawayo24.com,canalarte1.uol.com.br,cleartechnology.nl,dbknews.com,designtaxi.c
 bulawayo24.com,cnr.cn,foodbeast.com,forbes.ru,iol.pt,levantenews.it,twistedfood.co.uk##.shares
 burgosconecta.es,diariosur.es,diariovasco.com,elcomercio.es,elcorreo.com,eldiariomontanes.es,elnortedecastilla.es,hoy.es,ideal.es,larioja.com,lasprovincias.es,laverdad.es,lavozdigital.es,leonoticias.com,salamancahoy.es,todoalicante.es##.v-btn--2
 business-standard.com##.MetaPost_flwggle__kFKIT
+business-standard.com##.prefsourcebtn
 business-standard.com##.whtsclick
 businessday.ng##.join-whatsapp
 businessinsider.com##.brands-social
@@ -693,7 +694,6 @@ buzzap.jp##.sbmk_left
 buzzfeed.com##.js-inline-share-bar
 buzzfeed.com##.share-bar_buzzfeed___uZ4R
 calciomercato.com##.cm-share
-californiawaterblog.com,cheknews.ca,comicbook.com,hyperallergic.com,reneweconomy.com.au,vice.com##.wp-block-jetpack-sharing-buttons
 canalnet.tv##.main-video-single__socials
 canalnet.tv##.the-single-body__share
 canaltech.com.br##.mb-8.flex.flex-col.flex-wrap.justify-between.gap-3.tablet\:flex-row
@@ -734,7 +734,6 @@ cnn.com##.social-share_labelled-list
 cnnbrasil.com.br##.single-editorial__follow
 cnnbrasil.com.br##.single-sharer
 cnnbrasil.com.br##.social__footer
-cnnbrasil.com.br##.top__share
 cnnespanol.cnn.com##.storyfull__social
 codecademy.com##[aria-label="Social Media"]
 coindesk.com###social-icons-box
@@ -789,6 +788,8 @@ dailymail.co.uk,thisismoney.co.uk##ul[class^="linksHolder-"]
 dailymail.com##.share-snapchat
 dataconomy.com,dexerto.com,digitaltrends.com,driveteslacanada.ca,gizmodo.com,mothership.sg##[href^="https://www.google.com/preferences/"]
 davinotti.com##.social__variant
+deccanherald.com###follow-us-card
+deccanherald.com##.NzEvQ
 decider.com,nypost.com,pagesix.com##.google-preferred-sources
 deezer.com#@#.link-social
 deezer.com#@#.share-action
@@ -799,6 +800,8 @@ derstandard.at,derstandard.de##.js-article-tool-socialshare-menu
 diamondv.jp##main[id] > div.MuiBox-root:has(> ul > li > button.react-share__ShareButton)
 dictionary.cambridge.org##.i-facebook
 digitaltrends.com###menu-2021-social
+digitimes.com##.share-frame
+digitimes.com##.social-frame
 dikidi.net#@#.item-shares
 discord.me##li.menu-link.d-xl-inline-block
 discussingfilm.net,douglasnow.com,energy-reporters.com,rockstarintel.com,thehoneypop.com,trustedreviews.com,watchinamerica.com##.post-share-float
@@ -821,12 +824,12 @@ elcomercio.com##.single-layout__community-social
 elcomercio.pe,gestion.pe##.s-buttons
 eldebate.com,eleconomista.com.mx,listindiario.com##.c-footer__share
 eldiario.es,eldiarioar.com##.sn-buttons
+eleconomista.com.ar##.redes-share
 elespectador.com##.Button_googleAlert
 elfinanciero.com.mx##.b-footer__social-links-container
 elonce.com,portafolio.co##.footer__redes
 elpais.com##.w_rs
 elpais.com.uy##.Page-actions-wrapper
-elpais.com.uy##.SocialLink
 elperiodico.com,sport.es##.ft-mol-rrss-column
 elplural.com##.btn-whatsapp
 em.com.br##.edm-bottom-social
@@ -1022,6 +1025,7 @@ kyivpost.com##.section-soc-icons
 la7.it##.socialBtn
 labex.io###tutorial-detail-sidebar > .mb-10
 lacronacadiravenna.it,livesicilia.it,portoravennanews.com,sportoutdoor.tv,ubitennis.com##.condividi
+lanacion.com.ar##.mod-share-container
 lastampa.it#@##shareBar
 latimes.com##.page-actions
 latimes.com##[data-element="google-preferred-sources"]
@@ -1075,6 +1079,7 @@ messengernews.net##.share_icons
 meteoblue.com##.footer-options
 meteofrance.com###block-publicmenusocial
 meteogiuliacci.it##.social-b
+metoffice.gov.uk##.follow-icons
 metro.co.uk###share-buttons-bottom
 metro.co.uk###share-buttons-top
 metro.co.uk##.follow-promo
@@ -1124,6 +1129,7 @@ navigaweb.net###social3
 nbcnews.com##.article-social-share-top
 nbcnews.com#@#.article_share
 ndr.de##.meta
+ndtv.com###googelPref
 ndtv.com##.FtrScl
 ndtv.com##.SSR_drp
 ndtv.com##.SoFl_cr-lf-r2
@@ -1150,7 +1156,9 @@ news.yahoo.com##[aria-label="Share"]
 news18.com###artshare
 news18.com##.article_socials
 news18.com##.flw
+news18.com##.gglebtn
 news18.com##.midgprfd
+news18.com##.phtshare
 newscientist.com##.ArticleHeader__SocialWrapper
 newscientist.com##.social__links
 newsday.com##div[class^="share-tools"]
@@ -1164,7 +1172,6 @@ nist.gov##.nist-social__wrapper
 nlab.itmedia.co.jp###my_social_top
 nn.de,nordbayern.de##.icon__social
 noataque.com.br##.noticia-share
-noisypixel.net##.hw-el-share
 nordvpn.com##.BlogPost__social-block
 notebookcheck.net##.socialarea
 nothiefsallowed.com#@#.twitter-timeline
@@ -1207,7 +1214,6 @@ otakumode.com##.p-product-detail__social-buttons
 outlookindia.com##.rm-social-share
 overclock3d.net##.socials-container
 overwolf.com##.creator-social
-paparazzi.com.ar##.entry-sharer
 pastebin.com##.footer__right
 pastebin.com##.top-footer
 pcgamer.com,tomshardware.com###utility-bar
@@ -1276,6 +1282,7 @@ salon.com###social_total
 salon.com,snopes.com##.social_comments_app_wrapper
 sammobile.com##.google-preferred-news-source-cta
 sanmarinortv.sm#@#.article-share-cnt
+sbs.com.au##.SocialShareSection-module__qe0nXW__shareSection
 science.org##.news-article__share
 scienceinhand.com,thedailyadda.com##.l-shared-sec
 search.brave.com#@#.share-button-wrapper
@@ -1306,6 +1313,7 @@ spaziogames.it##.flex.gap-x-2.mx-auto.my-4
 spectator.co.uk##.entry-meta__item--social
 sportskeeda.com##.follow-action
 sputnikglobe.com###cta
+sqmagazine.co.uk##.child-theme-cta
 srad.jp###article-bottom
 srad.jp##.synd
 statoquotidiano.it#@##sidebar-social
@@ -1343,6 +1351,8 @@ techpartner.news##.badge-light
 techradar.com##.facebook-icon
 techradar.com##.flipboard-icon
 techradar.com,tomshardware.com,windowscentral.com##.flexisites-social
+techspot.com##.add-us
+techspot.com##.google-preferred
 tecmint.com##.tecmint-float-social-wrapper
 tecmundo.com.br##.tec--didyouknow
 tecmundo.com.br##.tec--share__container
@@ -1362,6 +1372,7 @@ thedirect.com##.follow-bar
 thedirect.com##.share-bar-2
 theepochtimes.com###article_top_right_share_btn
 thefitcareerist.com,thewalrus.ca##.dpsp-network-list-item
+thefreedictionary.com###fixedBlock
 theguardian.com##div > gu-island[name="ShareButton"]
 thehackernews.com##.float-share
 thehackernews.com##.follow-box
@@ -1383,6 +1394,7 @@ theroar.com.au##.pm-share-horizontal
 thespectator.com##.article_set_wrap
 thetoc.gr#@#.authorSocial
 theverge.com,vox.com##.duet--article--share-buttons
+timesnownews.com##.SocialShare_followrow__SHotd
 tmstor.es#@#.top_social
 tmz.com##.social-item
 tn.com.ar##.horizontal-share
@@ -1393,11 +1405,10 @@ triblive.com##.navbar-right
 trthaber.com##.social-links-container
 trueachievements.com##.fa-comments
 tuba.pl#@#.social-popup
+tuta.com##.blog__share
 tuttotek.it##.soc-media-sharing
 tvi.iol.pt##.social_media_links
 tviplayer.iol.pt##.icon-share
-tweaktown.com##.tt-ibar-tools
-tweaktown.com##.tt-preferred-sources
 tweetgen.com#@##tweetContainer
 twitch.tv##.social-media-link
 ubitennis.com##.piede-social
@@ -1450,6 +1461,7 @@ wionews.com##.socialShare_shareFixed__xNEGI
 wired.com##div[class^="StickyBoxWrapper"]
 wired.it#@#.sharebox
 wnep.com##.article__sharing
+wordcounter.net##.col-md-2:has(.twitter)
 wpolityce.pl#@#.icon-facebook-official
 www.opera.com##.footer__follow-label
 www.opera.com##.footer__social-icons

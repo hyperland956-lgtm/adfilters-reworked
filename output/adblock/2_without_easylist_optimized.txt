@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: AdGuard Base Filter - Without EasyList (Optimized)
 ! Description: AdGuard-authored rules from AdGuard Base (without EasyList), preserving all network rules and optimized cosmetic rules. Use alongside EasyList.
-! Version: 2026-12-15T23:59:15Z
+! Version: 2026-12-17T10:44:07Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 36,296
+! Rules: 36,371
 !
 $3p,xhr,domain=faselhd.cafe|faselhd-watch.shop,badfilter
 $csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: www.googletagmanager.com *.google.com *.gstatic.com www.google-analytics.com *.googleapis.com *.disqus.com *.disquscdn.com code.jquery.com *.cloudflare.com cdn.streamroot.io cdn.jsdelivr.net vjs.zencdn.net cache.hollywood.to static.hollywood.to,domain=stream1.me|streamz.cc,badfilter
@@ -413,6 +413,7 @@ $~3p,xhr,script,redirect-rule=noop.txt,domain=zertalious.xyz|digworm.io
 /^https?:\/\/ftopx\.com\/[a-z\d]+\.js$/$domain=ftopx.com
 /^https?:\/\/hentaigo\.com\/[a-z\d]+\.js$/$domain=hentaigo.com
 /^https?:\/\/imageboom\.net\/[a-z\d]+\.js$/$domain=imageboom.net
+/^https?:\/\/pahe\.ink\/[0-9a-f]{10}\/[0-9a-f]{8}-[bp]/$script,domain=pahe.ink
 /^https?:\/\/picturelol\.com\/[a-z\d]+\.(js)$/$domain=picturelol.com
 /^https?:\/\/s3\.us-east-1\.amazonaws\.com\/[0-9a-f]{50,}\/[0-9a-f]{10}$/$xhr,3p
 /^https?:\/\/www\.[a-z]{8,14}\.(bid|club|co|com|me|pro|info)\/[a-z]{1,12}\.js$/$script,3p,domain=2ddl.vg|anidl.org|srt.am|widestream.io|speedporn.net|oke.io|2ddl.unblocked.vc|gaypornwave.com|watchpornfree.ws|hentaimoe.me|sportsgala.xyz
@@ -637,6 +638,7 @@ $~3p,xhr,script,redirect-rule=noop.txt,domain=zertalious.xyz|digworm.io
 /getMultiAdsStrategy
 /getStartPageAds
 /getads?
+/gmt\d+\.site/##.spu-container
 /go/*?ident=*&id_site=$~3p
 /gofd_fl.js
 /grgfbigo.js
@@ -911,6 +913,7 @@ $~3p,xhr,script,redirect-rule=noop.txt,domain=zertalious.xyz|digworm.io
 /wp-content/plugins/easy-themes-manager/script.js
 /wp-content/plugins/eazy-ad-unblocker/*
 /wp-content/plugins/form-builder-pro/fbp-script.js
+/wp-content/plugins/host-links-manager/assets/hlm-ads.js^
 /wp-content/plugins/jet-blocker-anti-ad-blocker-detector/*
 /wp-content/plugins/jgc-adblocker-detector/*
 /wp-content/plugins/kill-adblock/*$domain=ceplik.com|udemycoursedownloader.com|techno360.in|mocasoft.ro|articlesjar.com
@@ -1101,7 +1104,6 @@ $~3p,xhr,script,redirect-rule=noop.txt,domain=zertalious.xyz|digworm.io
 321movies.xyz,hmama.tv,definebabe.com,pandamovies.org,englismovies.pro,tmail.io,bclikeqt.com,dailyporn.club,freefeds.com,teleriumtv.com,techgeek.digital,sharer.pw,za.gl,xozilla.com,analdin.com,fc.lc,mp4upload.com###overlay
 360kora.com##+js(abort-current-script, document.addEventListener, abisuq)
 365scores.com##div[class^="_main-content_ad_"]
-38x.io,themepluginblog.com,getav.net,freexxx.to,adultclips.xyz,nhentai.to,taboofox.com,dramaflix.cc,content.st,muchohentai.com,9animetvs.pro,jouasbgo.com,gosbagotui.com,xdabo.com,crypt.cybar.to,animelok.live,mountainpages.cc,dromendra.com,123av.com,javplayer.cc,nhdapi.com,rtally.link,deemix.org,linegee.net,financeehelp.com,cloudhostt.com,selfhostt.com,rule34video.co,vidzen.fun,masrawytrend.com,nuvid.tv,fitpractise.com,crystal-launcher.net,net11.cc,kagane.to,unicorn.asso.eu.org,embedseek.com,gvhot.net,gvhot.com,totalsporteki.st,totalsportekhd.st,player.videasy.*,mmsi02.com,tophostdeal.com,pornhottube.com,mmsi01.com,fileserve.com,pornlib.*,hotchamas.com,fikfap.com,yflix.to,templetoons.com,mntest.seeks.cloud,7mmtv.upns.live,streamdesi.com,tubewav.com,mangaberri.com,mangacherri.com,viduyy.com,primesrc.me,primevid.click,cloudfam.io,rlx7.com,comix.to,rootz.so,rpmlive.online,bigbuttshubvideos.com,upns.live,streamporn.nl,upns.online,player4me.*,seekplayer.vip,speedporn.net,pornwatch.ws,rpmplay.online,pandamovies.*,aagmaal.com,wikwiki.cv,mycima.kim,xsz-av.com,app.link2unlock.com,watchluna.com,nicomanga.com,nihonkuni.com,rawinu.com,weloma.*,love4u.net,pornslash.com,hyhd.org,y2mate.*,abstream.to,nxprime.in,hentakugames.com,adultgamescollector.com,cpmlink.net,yt1s.com.co,nyaa.land,katestube.com,sakuhentai.net,getmodsapk.cc,camsmut.com,kissasian.*,igram.world,surrit.store,javplayer.me,hydrahd.com,svstream.cc,diostream.cc,nomorflix.cc,5masterzzz.*,everydayporn.co,bussyhunter.com,cmsdetect.com,player2.cdnlivestream.xyz,pornez.cam,onionplay.ae,onionplay.*,techbixby.com,ssdhostting.com,zflix.me,xporn.mom,moviesapi.to,watchluna.to,flixcdn.cyou,iqsmartgames.com,pornbusy.com,av.seeks.cloud,pns.pro,4meplayer.pro,seekplays.com,dlsrv.online,vidnest.fun,yeptube.*,vids.st,area.waffi.cloud,nutripulse.one,vercel.app,zdrive.to,1moviesz.to,apksum.com,xvideos-full.com,freemanga.me,funlove.info,javsubidn.tv,streamvid.dev,vidnest.live,vidnest.io,familyporn.tv,5play.app,bingespree.net,spencerdevs.xyz,easyvidplayer.com,cloudhostingz.com,sharedwebs.com,fitnessplanss.com,porn4days.blue,embedplayer.site,animahd.com,exposestrat.com,embedsports.top,vidplayer.live,vik1ngfile.site,fbol.top,sterham.net,embed4me.com,megatukmax.xyz,primewire.pw,primewire.*,primewire.tf,ytapi.cc,mygomp3.com,imagebam.com,ezplayer.me,datavaults.co,clickapi.net,y2down.cc,themezon.net,serverguidez.com,streamup.ws,vidlink.pro,cdn.hentaianimezone.com,galaxyporn.net,teknoasian.com,downloadyoutubesubtitles.com,alex71.com,kecapku.com,vidfast.vc,pornharlot.net,meong.club,hianimez.*,travelironguide.com,kreditexperte.online,shortnest.com,vikingf1le.us.to,mixzdrive.com,get.linkbulks.com,play.upns.live,dropzy.io,dayuploads.com,filespayouts.com,ranoz.gg,zovo.ink,manhwahentai.me,1movielinkbd.com,ytmp3.la,swiftuploads.com,techbloogs.com,oii.la,englismovies.pro,tpi.li,go.cloutgist.com,brbeast.com,vidsrc2.*,tutwuri.id,lokerwfh.net,insmyst.com,iir.la,tvi.la,cosplay18.pics,hianime.*,mobiletvshows.site,movies4u.*,x-x-x.tube,pornx.to,4khd.com,dlhd.*,kissanime.*,vidsrc.*,pahe.*##+js(no-window-open-if)
 3c-lxa.mail.com##.ad.sky
 3c-lxa.mail.com##html.can-have-sky .page-body > .section-content:style(margin-right: 0 !important;)
 3dpchip.com,splashbase.co,ralli.ee,camcam.cc,nsw2u.*,mundovideoshd.com,ayatoon.com,sapphirescan.com,eventiavversinews.it,studybullet.com,studybullet.com##+js(set-constant, adbEnableForPage, false)
@@ -1180,6 +1182,7 @@ $~3p,xhr,script,redirect-rule=noop.txt,domain=zertalious.xyz|digworm.io
 91mobiles.com##+js(addEventListener-defuser, DOMContentLoaded, hubads_ext)
 91porn.com##+js(set-constant, player.preroll, noopFunc)
 91porn.com##div:has(> a > .ad_img)
+94hiphop.com##.widget_text a[href^="https://wayshare.cc/"]
 99bitcoins.com##.nnbtc-article__content-main > p:has(> a[href*="jeweltype.care"])
 99bitcoins.com##.nnbtc-article__crash-course-form
 9anime.*##+js(abort-current-script, document.createElement, ppu_)
@@ -4993,6 +4996,7 @@ alphatv.gr##+js(google-ima)
 alrincon.com###derecha > center
 alrincon.com##+js(abort-current-script, onload, window.open)
 alrincon.com##body:style(background: none !important;)
+alternative.me##.container > .block[style]:has(> .adsbygoogle)
 alternativeto.net##+js(json-prune, props.sponsoredAlternative)
 alternativeto.net##.border-official-partner
 alternativeto.net##div[aria-label="Official partner"]
@@ -5062,6 +5066,7 @@ amtrak.com#@#.ads-block
 amtrak.com#@#.ads-box-border
 anal.media##.text-ad-video
 anal.media##.videoNativeCreatives
+anal.media##.videoRecommendations:has(.thumb + a.external-link)
 analdin.com,streamporn.pw##+js(abort-on-property-read, popunder)
 analdin.xxx###lj-container
 analdin.xxx##div[style^="text-align:"][style*="width: 950px;"]
@@ -5142,7 +5147,6 @@ animenewsnetwork.com###page > div.side:style(visibility: hidden !important;)
 animenewsnetwork.com##body:style(background-image: none !important; background-color: unset !important;)
 animenewsnetwork.com#@#.gutter
 animesa.net,9-anime.me,9anime-hub.com##+js(no-setTimeout-if, -register)
-animeschedule.net###page-partner
 animeshd.online,streamsport.pro,soccerstreams.net,123mkv.*,bagas31.info,akwam.*,file-upload.com,bacakomik.co,mangasee123.com,anitube.biz,dramacool9.co,downloadhub.*,videomega.co,gdriveplayer.me,vidsrc.*,skymovieshd.*##+js(abort-on-property-write, GLX_GLOBAL_UUID_RESULT)
 animeshqip.org##+js(no-setTimeout-if, /getComputedStyle|isBlocked|blockAccess/)
 animeshqip.org##+js(no-setTimeout-if, detect)
@@ -5180,6 +5184,8 @@ aniporn.com##[data-nosnippet]
 aniwave.best##+js(no-setInterval-if, popunder)
 aniwixi.xyz##+js(addEventListener-defuser, , triggerPopunder)
 annas-archive.*##div[class*="html.aa-logged-in_"]:has(> .text-sm > a:is([href="/contact"], [href="/faq#ads"]))
+anobii.com##+js(prevent-fetch, method:HEAD)
+anobii.com#@#.sponsored-ad
 anon-v.com,camwhorescloud.com,dirtyship.com##+js(abort-current-script, onload, onclick)
 anonymousemail.me##.center > a[target="_blank"] > img
 anonymousemail.me#@#.adsense
@@ -5391,9 +5397,6 @@ atlaq.com##+js(abort-on-property-write, flaged)
 atozmath.com##+js(set-constant, vitag.enableGeoLocation, false)
 atozmath.com##+js(set-constant, window_focus, true)
 au.tv.yahoo.com#@#.y7-advertisement
-audacy.com##.rblad-aud_content
-audacy.com,blooloop.com##.placeholder-a-block
-audacy.com,blooloop.com##.topbarplaceholder
 audiobookbay.*###rsidebar > ul > li > h2:contains(/^AD$/)
 audiobookbay.lu###rsidebar > ul > li:has(> h2:contains(ADs))
 audiobookbay.lu##.postContent > table > tbody > tr:has(> td > a > img)
@@ -5476,6 +5479,7 @@ avrebo.com##+js(json-prune, data.[-].ad_url)
 avvocatoandreani.it#@#.AdSense
 awkwardzombie.com###right-space
 awkwardzombie.com###top-space
+awwwards.com##ul.grid-cards[data-group="awards"] > li:not([class])
 axar.az##.branding
 axar.az##.smartbee-adv
 axios.com###main-content > .hp-margins > .block > .hidden > .flex > .pb-40:has(> .sticky > .border-t > .sideRailAd)
@@ -5607,7 +5611,6 @@ bestjavporn.com#@#.ad-placement
 bestjavporn.com,javxxx.me,javhdporn.net###player_3x2_container_inner
 bestmovie.it,treccani.it##.gmp
 bestmp3converter.org##+js(no-window-open-if)
-bestmvno.com##.advertextsize
 bestprice.gr###filters-aside > .ads
 bestprice.gr##a[class^="promo"]
 bestreamsports.org##+js(abort-current-script, document.createElement, adsbygoogle.js)
@@ -5826,6 +5829,8 @@ boyfriendtv.com,historydaily.org##.adwrapper
 boyfriendtv3.com##.media-listing-grid > .js-quiet.mtile-x7:has(> .mtile-x7__inner-wrapper a[href^="/zv3/cam"])
 braflix.win##+js(addEventListener-defuser, click, fireAd)
 brainly.com,brainly.com.br,brainly.co.id,brainly.in,brainly.ph,brainly.pl,brainly.lat,brainly.in,brainly.ro,eodev.com,znanija.com##+js(set-local-storage-item, simple-funnel-name, $remove$)
+bramptonguardian.com,caledonenterprise.com,cambridgetimes.ca,durhamregion.com,edition.pagesuite-professional.co.uk,flamboroughreview.com,guelphmercury.com,hamiltonnews.com,hub.metroland.com,insidehalton.com,insideottawavalley.com,legacy.com,mississauga.com,muskokaregion.com,mykawartha.com,newhamburgindependent.ca,niagarafallsreview.ca,niagarathisweek.com,northbaynipissing.com,northumberlandnews.com,orangeville.com,ourwindsor.ca,parrysound.com,sachem.ca,simcoe.com,stcatharinesstandard.ca,theifp.ca,thepeterboroughexaminer.com,therecord.com,thespec.com,thestar.com,toronto.com,waterloochronicle.ca,wellandtribune.ca,yorkregion.com##div[data-lpos^="more-from-"][data-lpos*="-partners"]
+bramptonguardian.com,caledonenterprise.com,cambridgetimes.ca,durhamregion.com,edition.pagesuite-professional.co.uk,flamboroughreview.com,guelphmercury.com,hamiltonnews.com,hub.metroland.com,insidehalton.com,insideottawavalley.com,legacy.com,mississauga.com,muskokaregion.com,mykawartha.com,newhamburgindependent.ca,niagarafallsreview.ca,niagarathisweek.com,northbaynipissing.com,northumberlandnews.com,orangeville.com,ourwindsor.ca,parrysound.com,sachem.ca,simcoe.com,stcatharinesstandard.ca,theifp.ca,thepeterboroughexaminer.com,therecord.com,thespec.com,thestar.com,toronto.com,waterloochronicle.ca,wellandtribune.ca,yorkregion.com##div[id^="primis"]
 brandbuffet.in.th#@#.category-advertorial
 bravoporn.com##.box-left
 bravoporn.com##.titleline:has(> h2:contains(Ads by))
@@ -5859,6 +5864,7 @@ brzeg24.pl,ostrowiecka.pl,tvwalbrzych.pl,walbrzych24.com,echo24.tv,sportsinwinte
 brzeg24.pl,ostrowiecka.pl,tvwalbrzych.pl,walbrzych24.com,echo24.tv,sportsinwinter.pl,ndz24.pl,przegladkoninski.pl,rzeszow.pl,esopot.pl,lowiczanin.info,gwarek.com.pl,tyna.info.pl,tusochaczew.pl,myglogow.pl,plonskwsieci.pl,spotradomsko.pl,portalsremski.pl,ekstrasierpc.pl,ki24.info,uniejow.net.pl,e-krajna.pl,gwio.pl,faktypilskie.pl,swiecie24.pl,grudziadz365.pl,mielec.pl,iszczecinek.pl,gniewkowo.eu,mojakruszwica.pl,expresskaszubski.pl,gorlice24.pl,gostyn24.pl,wpu24.pl,ddwloclawek.pl,ddtorun.pl##.news-slot-center
 bs.to##+js(abort-current-script, Date, a.href\,a.href)
 bsc.news##div[id^="bscn-ad-"]
+bscscan.com,basescan.org##div.noindex-section[data-nosnippet]
 bscscan.com,basescan.org##img[alt="Ad"]
 bscscan.com,etherscan.io,basescan.org##div.row:has(> .mb-md-0.text-dt > [data-bs-content^="Sponsored"])
 bt.dk##+js(prevent-fetch, gpt.js)
@@ -5873,7 +5879,6 @@ btvnovinite.bg,btvplus.bg,businessnovinite.bg,btv.bg,btvsport.bg##+js(set-consta
 btvnovinite.bg,businessnovinite.bg,btv.bg,btvsport.bg##+js(set-constant, branDetective.detected, noopFunc)
 btvsports.lol##+js(remove-attr, href, .page-header a[href^="mailto:"])
 btweb.trontv.com,utweb.trontv.com#@#.ad-card-container
-buccaneers.com,nfl.com,newyorkjets.com,chicagobears.com,panthers.com,clevelandbrowns.com,dallascowboys.com,packers.com,neworleanssaints.com,seahawks.com,49ers.com,bengals.com,giants.com,buffalobills.com,vikings.com,therams.com,azcardinals.com,houstontexans.com,chiefs.com,tennesseetitans.com,patriots.com,miamidolphins.com,chargers.com,raiders.com,jaguars.com,colts.com,denverbroncos.com##.d3-c-adblock
 buddyporn.com##+js(set-constant, flashvars.logo_text, '')
 buddyporn.com##+js(set-constant, flashvars.logo_url, '')
 bug.hr##.main-content > div[class^="block  "] > div[class=""] > div.block__content:has(span.heading-section__logo > img[alt*=" preporu"])
@@ -5906,6 +5911,11 @@ businesstoday.in##.stoybday-ad
 businesstoday.in,aajtak.in##.right-side-tabola
 busuu.com##+js(adjust-setInterval, clearInterval(a);k.current)
 buzzdrives.com#@#.left_ad
+bxpway.org,fpgvjbo5k8c8rd.org,n1mwq.org,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,rupertisdivingintoocean.com,398fitus.com,f75s.com,f16px.com,9n8o.com,zjet7.com,0vg9r.com,l455o.com,26efp.com,tpz6t.com,c1z39.com,zpjid.com,k6i7b.org,djx10.org,pyy79.art,xcoic.com,nptsr.live,kzjou.com,xztgl.com,ybspw.com,f51rm.com,1bdz3.world,fdvzg.world,0hn75.icu,5gxno.info,2d6ux.info,mee-cccdoz45.com,my4w.com,fu-4u3omzw0.nl,0deh.com,5mgz1.com,6jlvu.com,uthr5j7t.com,2aozkkm.sbs,z4h4.com,qa2h.com,s3qf2.fun,nslhm80.cfd,3ixcf45.cfd,76078rb.sbs,be43473e.fun,semprefi-hdm6l8jq.fun,iq9jhehu.fun,hi0ti780.fun,vqjhqcfk.fun,huzi6or1.fun,5rr03ujky5me3sjzvfosr6p89hk6wd34qamf.fun,279kzq8a4lqa0ddt7sfp825b0epdl922oqu6.fun,z1ekv717.fun,222i8x.lol,l1afav.net,bf0skv.org,stephenking-c8bxyhnp.fun,mee-x63tvple.com,0cbcq8mu.com,brr-69xwmut5-moo.com,moo-teau4c9h-mkay.com,6v254h9v.xyz,fle-rvd0i9o8-moo.com,fle-2ggdmu8q-moo.com,u6lyxl0w.xyz,iqksisgw.xyz,filemoon-j0l2wxjk.com,moon-4uemks89-embed.com,4k2h4w04.xyz,file-mi11ljwj-embed.com,moonfile-62es3l9z.com,moon-kg83docx.com,file-1bl9ruic-moon.com,moon-fm43w1qv.com,jmzkzesy.xyz,filemoon.*##+js(abort-current-script, EventTarget.prototype.addEventListener, delete window)
+bxpway.org,fpgvjbo5k8c8rd.org,n1mwq.org,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,rupertisdivingintoocean.com,398fitus.com,f75s.com,f16px.com,9n8o.com,zjet7.com,0vg9r.com,l455o.com,26efp.com,tpz6t.com,c1z39.com,zpjid.com,k6i7b.org,djx10.org,pyy79.art,xcoic.com,nptsr.live,kzjou.com,xztgl.com,ybspw.com,f51rm.com,1bdz3.world,fdvzg.world,0hn75.icu,5gxno.info,2d6ux.info,mee-cccdoz45.com,my4w.com,fu-4u3omzw0.nl,0deh.com,5mgz1.com,6jlvu.com,uthr5j7t.com,2aozkkm.sbs,z4h4.com,qa2h.com,s3qf2.fun,nslhm80.cfd,3ixcf45.cfd,76078rb.sbs,be43473e.fun,semprefi-hdm6l8jq.fun,iq9jhehu.fun,hi0ti780.fun,vqjhqcfk.fun,huzi6or1.fun,5rr03ujky5me3sjzvfosr6p89hk6wd34qamf.fun,279kzq8a4lqa0ddt7sfp825b0epdl922oqu6.fun,z1ekv717.fun,222i8x.lol,l1afav.net,bf0skv.org,stephenking-c8bxyhnp.fun,mee-x63tvple.com,0cbcq8mu.com,brr-69xwmut5-moo.com,moo-teau4c9h-mkay.com,6v254h9v.xyz,fle-rvd0i9o8-moo.com,fle-2ggdmu8q-moo.com,u6lyxl0w.xyz,iqksisgw.xyz,filemoon-j0l2wxjk.com,moon-4uemks89-embed.com,4k2h4w04.xyz,file-mi11ljwj-embed.com,moonfile-62es3l9z.com,moon-kg83docx.com,file-1bl9ruic-moon.com,moon-fm43w1qv.com,jmzkzesy.xyz,filemoon.*##+js(abort-on-property-read, Dulak)
+bxpway.org,fpgvjbo5k8c8rd.org,n1mwq.org,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,rupertisdivingintoocean.com,398fitus.com,f75s.com,f16px.com,9n8o.com,zjet7.com,0vg9r.com,l455o.com,26efp.com,tpz6t.com,c1z39.com,zpjid.com,k6i7b.org,djx10.org,pyy79.art,xcoic.com,nptsr.live,kzjou.com,xztgl.com,ybspw.com,f51rm.com,1bdz3.world,fdvzg.world,0hn75.icu,5gxno.info,2d6ux.info,mee-cccdoz45.com,my4w.com,fu-4u3omzw0.nl,0deh.com,5mgz1.com,6jlvu.com,uthr5j7t.com,2aozkkm.sbs,z4h4.com,qa2h.com,s3qf2.fun,nslhm80.cfd,3ixcf45.cfd,76078rb.sbs,be43473e.fun,semprefi-hdm6l8jq.fun,iq9jhehu.fun,hi0ti780.fun,vqjhqcfk.fun,huzi6or1.fun,5rr03ujky5me3sjzvfosr6p89hk6wd34qamf.fun,279kzq8a4lqa0ddt7sfp825b0epdl922oqu6.fun,z1ekv717.fun,222i8x.lol,l1afav.net,bf0skv.org,stephenking-c8bxyhnp.fun,mee-x63tvple.com,0cbcq8mu.com,brr-69xwmut5-moo.com,moo-teau4c9h-mkay.com,6v254h9v.xyz,fle-rvd0i9o8-moo.com,fle-2ggdmu8q-moo.com,u6lyxl0w.xyz,iqksisgw.xyz,filemoon-j0l2wxjk.com,moon-4uemks89-embed.com,4k2h4w04.xyz,file-mi11ljwj-embed.com,moonfile-62es3l9z.com,moon-kg83docx.com,file-1bl9ruic-moon.com,moon-fm43w1qv.com,jmzkzesy.xyz,fmoonembed.*,embedme.*,filemoon.*,finfang.*,hellnaw.*,moonembed.*,z12z0vla.*##+js(no-window-open-if)
+bxpway.org,n1mwq.org,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,bysevepoin.com,arbitrarydecisions.com##+js(json-prune, adblock_detection force_disable_adblock)
+bxpway.org,n1mwq.org,govid.live,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,asd.ink,wmovies.one,2embed.org,vidnest.io,vidara.so,vidara.to,doramasonline.org,asd.pics,seeflix.to,stmup.*,s1p1cd.com,strmup.*,flashstream.cc,vixcloud.*,dovkembed.pw,daddylive3.com,ico3c.com,jhdanime.live,tuktukcenma.cam,dramafire.site,miravd.com,3isk.icu,3isk.info,mlbbox.me,icma.az,embedtv.net,megaup.net,luluvid.com,baxoi.buzz,dlhd.*,kaoruhana.com,hianime.to,capo6play.com,fastflix.top,curiosidadtop.com,asd.homes,dorawatch.net,zorroplay.xyz,rpmvid.com,olympustaff.com,hianime.nz,streamcasthub.store,luluvdoo.com,bigwarp.*,cuevana.*,tinyzonetv.cc,youtubemp4.to,forcedtoplay.xyz,cricstreams.re,luckypatchers.com,nmac.to,kinoger.*,snowmtl.ru,animeflv.net,dbsullca.com,topembed.pw,xsportbox.com,linksly.co,anidl.org,hxfile.co,aniworld.to,bclikeqt.com,serien.cam,190.115.18.20,superfilmes.tv,gofilmes.me,warezcdn.com,gowatchseries.*,onlinevideoconverter.com,shadowrangers.live,serienstream.to,goyabu.com,190.115.18.20,databasegdriveplayer.*,watchomovies.*,stream-complet.biz,hh3dhay.com,animesonehd.xyz,cinemakottaga.*,mangahere.today,manganatos.com,animepahe.*,moviesverse.*,messitv.net,slink.bid,shavetape.*,imgbase.ru,klubsports.xyz,world4ufree1.*,simsdom.com,send.cm,sampledrive.in,telefullenvivo.com,streamtapeadblock.*,bflix.to,speedostream.com,yomovies.*,9xmovie.click,airportseirosafar.com,filmovi.ws,gentlewasher.com,mobilephonedir.com,mobiro.org,mp3-gratis.it,mp3-vk.ru,rojadirectahd.online,vbox7-mp3.info,vkmp3s.ru,getmega.net,mobdropro.com,askim-bg.com,comofuncionaque.com,hdzone.org,hwnaturkya.com,ibrasoftware.com,mega-mkv.com,nosong.ru,vkmp3.*,vudeo.io,crystal-launcher.net,crystal-launcher.pl,streamz.ws,animefreak.*,streaming-french.com,watchserieshd.*,lrepacks.net,animeonline.ninja,ssoap2day.*,bmovies.*,techgeek.digital,hurawatch.*,jujutsukaisen-manga.online,pelismart.com,pelismarthd.com,up-load.io,cima-club.*,yesmovies.*,adblockstrtape.link,adblockstrtech.link,vidoo.org,gomoviefree.*,extreme-down.plus,noob4cast.com,cricplay2.xyz,nba-streams.online,mangasco.com,masengwa.com,adblockstreamtape.*,hurawatch.at,tainio-mania.online,vipboxtv.*,upbam.org,myviid.com,vidbam.org,stardima.net,stardima.com,unblockedsites.net,serieskao.*,dartsstream.me,golfstreams.me,motogpstream.me,rugbystreams.me,socceronline.me,tennisstreams.me,boxingstreams.me,ufcstream.me,mlbstream.me,nbastream.nu,divicast.com,uploadflix.org,gdriveplayer.to,lookmoviess.com,beinmatch.*,imgdawgknuttz.com,tv.hd44.net,123-movies.*,dramacool.*,vanime.co,kiss-anime.*,okanime.tv,wat32.tv,eplayvid.*,tvply.me,projectfreetv2.com,faselhd.*,123movie.*,mycima.ink,nocensor.*,shahed4u.*,animeunity.*,mp4upload.com,fmovies.*##+js(abort-current-script, document.createElement, delete window)
 bypass.city##+js(no-window-open-if, /jump/next.php)
 bypass.city##+js(set-local-storage-item, ads_enabled, false)
 bypass.link##+js(no-setTimeout-if, ].innerHTML)
@@ -6120,7 +6130,6 @@ chfi.com,1067rock.ca,921citi.ca,q92sudbury.com,star959.ca,977rock.ca,979rock.ca,
 chfi.com,1067rock.ca,921citi.ca,q92sudbury.com,star959.ca,977rock.ca,979rock.ca,chez106.com,country1011.com,country1043.com,country1067.com,country1071.com,country1073.ca,country600.com,country933.com,country935.ca,easy1013.ca,jack1023.com,jack929.com,jack969.com,jack969.ca,krock1057.ca,sonic1029.com,sonicradio.ca,starfm.com,kiss1023.ca,kiss925.com,kissnorthbay.com,kissottawa.com,kissottawa.com,kisssudbury.com,kisstimmins.com,kiss917.com##+js(set-constant, adUtility.insertAd, noopFunc)
 chili.com##+js(no-xhr-if, /ad-manager/avod/metadata)
 chinagadgetsreviews.com##aside[aria-label="Partners and advertisement"]
-chinagadgetsreviews.com,ingamenews.com,sheepesports.com,thepostmillennial.com##aside[aria-label="Advertisement"]
 chip.pl##.cbad
 chip.pl##.fc-sidebar > .fc-widget
 chip.pl##.sticky-sb-on.sidebar-wrap > .sidebar
@@ -6272,7 +6281,7 @@ cntraveller.com,wired.co.uk,wired.com##.ad-height-hold
 cnxxx.org##+js(prevent-fetch, adsbygoogle)
 coachweb.com,tomshardware.com##.listingResult:has(> div.sponsored-post)
 coastalvirginiamag.com,afk.guide##+js(abort-on-stack-trace, Array.prototype.includes, adblockTrigger)
-cobephim.rest##.sspp-area
+cobephim.homes##.sspp-area
 cochranetimespost.ca,midnorthmonitor.com,4runner6g.com,fortmcmurraytoday.com,airdrieecho.com,calgaryherald.com,calgarysun.com,canoe.com,chathamdailynews.ca,clintonnewsrecord.com,cochranetimes.com,coldlakesun.com,communitypress.ca,countymarket.ca,countyweeklynews.ca,dailyheraldtribune.com,devondispatch.ca,draytonvalleywesternreview.com,driving.ca,edmontonexaminer.com,edmontonjournal.com,edmontonsun.com,elliotlakestandard.ca,fairviewpost.com,financialpost.com,fortmcmurraytoday.com,fortsaskatchewanrecord.com,gananoquereporter.com,goderichsignalstar.com,highrivertimes.com,kincardinenews.com,lakeshoreadvance.com,leaderpost.com,leducrep.com,lfpress.com,lucknowsentinel.com,mayerthorpefreelancer.com,melfortjournal.com,mitchelladvocate.com,napaneeguide.com,nationalpost.com,norfolkandtillsonburgnews.com,northernnews.ca,nugget.ca,ontariofarmer.com,ottawacitizen.com,ottawasun.com,parisstaronline.com,peacecountrysun.com,pembrokeobserver.com,pinchercreekecho.com,princegeorgepost.com,prrecordgazette.com,recorder.ca,saltwire.com,saultstar.com,saultthisweek.com,seaforthhuronexpositor.com,sherwoodparknews.com,shorelinebeacon.com,simcoereformer.ca,sprucegroveexaminer.com,stonyplainreporter.com,stratfordbeaconherald.com,thebeaumontnews.ca,thechronicle-online.com,thecragandcanyon.ca,theobserver.ca,theprovince.com,thestarphoenix.com,thewhig.com,tj.news,todaysfarmer.ca,vulcanadvocate.com,wallaceburgcourierpress.com,wetaskiwintimes.com,whitecourtstar.com,wiartonecho.com,woodstocksentinelreview.com##section[aria-describedby^="advertisment"]
 code2care.org##+js(no-setTimeout-if, displayMsg())
 code2care.org#@##googleAds
@@ -6401,7 +6410,6 @@ coupert.com##div[ga-track="cp_ads/detail"]
 couponcabin.com#@##bottomAd
 couponscorpion.com##+js(no-xhr-if, pagead2.googlesyndication.com)
 coverapi.store##.home_lefts
-cpanel.infinityfree.com##.panel-widget:not([id]):has(> .panel-body > .text-center > ins.adsbygoogle)
 cpmlink.net##+js(abort-current-script, history.pushState, onpopstate)
 cpmlink.net##.block-default > div[align="center"] > iframe
 cpmlink.pro##+js(remove-attr, data-ppcnt_ads|onclick, #main[onclick*="mainClick"], stay)
@@ -6535,6 +6543,7 @@ dailycaller.com##+js(set-constant, dc.adfree, true)
 dailycaller.com##+js(set-constant, dc_noads_page, true)
 dailyfaceoff.com##div.shrink-0 > div.static > div.border-b:has(> div.ad-container)
 dailyfaceoff.com##div[id^="injectedAd_"]
+dailyhunt.in##.ad-container
 dailyjobposting.xyz#@#.clever-core-ads
 dailymail.co.uk##.ad-wrapper
 dailymail.co.uk##.connatix-placeholder
@@ -6553,11 +6562,10 @@ dailynewshungary.com,strumyk.net,flashfootball.com,idahostatesman.com,vidsvidsvi
 dailyrevs.com##+js(no-xhr-if, adsbygoogle)
 dailytrust.com##div[class^="header_ad_container"]
 dailyuploads.net##+js(no-window-open-if)
-dailyuploads.net,gasobni.com,firestream.site,thedaddy.li,govid.live,kavero.biz,vidzy.org,cineblog001.work,vidavaca.net,firestream.to,visorjpg.lat,watchflix.to,stagatv.com,jimpenopisonline.online,smksports.*,movish.to,vidara.so,vidara.to,viduro.top,fithelptipz.com,tpi.li,wmovies.one,instalker.org,twstalker.com,file4go.lol,usescarlet.com,m1xdrop.*,m1xdrop.com,doramasonline.org,hexload.com,myflixerz.to,3xyaoi.com,movies2watch.tv,livesporthub.shop,dstelemundo.site,bulksportsstores.top,yeahstreams.com,goalstreamer.shop,alphastreams.online,buffztreamz.shop,surfg.org,rippleplay.shop,yrtourguide.com,technons.com,tournguide.com,digiztechno.com,shrtslug.biz,seeflix.to,vidfast.vc,deportes.ksdjugfsddeports.com,m1xdrop.net,mixdrop23.net,vipbox.ga,mdy48tn97.com,embedtv.net,dlhd.*,capo6play.com,zorroplay.xyz,luluvdoo.com,vecloud.eu,cordneutral.net,thedaddy.*,fnjplay.xyz,yoxplay.xyz,streamlord.com,giize.com,viprow.nu,dopebox.to,sportshub.stream##+js(abort-current-script, EventTarget.prototype.addEventListener, delete window)
+dailyuploads.net,gasobni.com,firestream.site,dlstreams.pk,govid.live,kavero.biz,vidzy.org,cineblog001.work,vidavaca.net,firestream.to,visorjpg.lat,watchflix.to,stagatv.com,jimpenopisonline.online,smksports.*,movish.to,vidara.so,vidara.to,viduro.top,fithelptipz.com,tpi.li,wmovies.one,instalker.org,twstalker.com,file4go.lol,usescarlet.com,m1xdrop.*,m1xdrop.com,doramasonline.org,hexload.com,myflixerz.to,3xyaoi.com,movies2watch.tv,livesporthub.shop,dstelemundo.site,bulksportsstores.top,yeahstreams.com,goalstreamer.shop,alphastreams.online,buffztreamz.shop,surfg.org,rippleplay.shop,yrtourguide.com,technons.com,tournguide.com,digiztechno.com,shrtslug.biz,seeflix.to,vidfast.vc,deportes.ksdjugfsddeports.com,m1xdrop.net,mixdrop23.net,vipbox.ga,mdy48tn97.com,embedtv.net,dlhd.*,capo6play.com,zorroplay.xyz,luluvdoo.com,vecloud.eu,cordneutral.net,thedaddy.*,fnjplay.xyz,yoxplay.xyz,streamlord.com,giize.com,viprow.nu,dopebox.to,sportshub.stream##+js(abort-current-script, EventTarget.prototype.addEventListener, delete window)
 dailyweb.pl##+js(set-constant, checkAds, noopFunc)
 dailywire.com###global-header-top-ad-slot
 dailywire.com##.homepage-ad-container
-dailywire.com,eweek.com,news.liga.net,pogdesign.co.uk,freebusinessapps.net##div[data-ad-slot]
 dak.gg##div[class^="css-"]:has(> div[class^="ad_"])
 dalmatinskiportal.hr##.ad-click-banner
 dalmatinskiportal.hr##.banner
@@ -6618,7 +6626,6 @@ deezer.com##+js(set-constant, smartLoaded, true)
 defence24.com,defence24.pl,energetyka24.com,infosecurity24.pl##:is(aside, .block) a:is([rel="sponsored"], [href*="utm_campaign"]) > span
 defenceweb.co.za##+js(set-constant, td_ad_background_click_link, '')
 definebabe.com##.main-container > section.p-ig:has(> div.models-videos)
-definebabe.com##.photos > div.d-flex:has(> a[href^="/go/"])
 definebabe.com##.videos > div.d-flex
 definebabe.com##pjsdiv[id^="DF_player_control_"]
 dek-d.com##+js(set-cookie, ad_theme_collapsed_tcas-article, 1)
@@ -6671,7 +6678,6 @@ deve-point.com##body:style(overflow: auto !important;)
 deve-point.com#@#.google-ad
 dexerto.com##body #bottom-adhesion
 dexscreener.com##div[class^="custom-"] > a.chakra-link[href^="https://a1.adform.net"]
-dextools.io##app-mini-banner
 dgb.lol##+js(set-constant, findCMP, noopFunc)
 dhakapost.com##.ads-container
 dhakapost.com##.w-full > div.container-section:has(> div.common-header-ad)
@@ -6747,6 +6753,7 @@ dll-files.com##div[style="text-align: center; padding-bottom: 10px; padding-top:
 dloady.com##+js(abort-current-script, $, !document.getElementById(btoa)
 dlpanda.com##+js(addEventListener-defuser, load, adDLPanda)
 dlpanda.com##+js(no-xhr-if, pagead2.googlesyndication.com)
+dlstreams.pk,dlhd.*##.site-ad
 dlupload.com##+js(no-window-open-if)
 dlupload.com##+js(remove-attr, href, .card-body .col-lg-6 > div > div > a[target="_blank"]:has(> .btn-incomplete)\, #chooseTopic center > a.mylink[target="_blank"])
 dmax.de##+js(remove-class, block-user, .block-user)
@@ -6756,6 +6763,7 @@ dnevno.hr##.mj-pf-widget
 dnevno.hr##.wpipa-container
 dnschecker.org##.ads_block_container
 doba.pl##.special__box
+doba.pl##[id^="liliaA"]
 dobreprogramy.pl##body > div[id][data-container] > div[class]:has(> div[class]:only-child > style:first-child + div[class*=" "]:last-child > div:first-child:not([class]) + img[src^="https://v.wpimg.pl/"] + div:last-child)
 dobreprogramy.pl##body:not(#bd):not([style*="background-image:"]):style(background-image:none!important;)
 dobreprogramy.pl##div[data-container="true"] > div:has(> div > div > img:not([alt]))
@@ -6768,6 +6776,7 @@ doci.pl##iframe#doublebillboard-1:not(:has(>*)):style(width: 1px !important;)
 docs.picotorrent.org##.ethical-sidebar
 docsach24.co##+js(prevent-fetch, pagead2.googlesyndication.com)
 docsmall.com##+js(set-constant, adsbygoogle.loaded, true)
+docsmall.com##body:style(overflow: auto !important;)
 dodz.pro,y2tube.pro,doooood.co##+js(abort-current-script, $, window.open)
 dodz.pro,y2tube.pro,doooood.co##+js(no-window-open-if)
 dogdrip.net##html[lang="ko"] [id^="img_"][style]:has(iframe[frameborder="0"][style]):style(clip-path: circle(0) !important;)
@@ -6795,7 +6804,6 @@ doodss.*##body > div > div.fixed
 doofree88.com##+js(no-window-open-if, openExternalBrowser)
 doofree88.com##+js(set-constant, go.0.skip, 0)
 doomovie-hd.com##+js(json-prune, adParam)
-doomovie-hd.com##.topad_container
 doomovie-hd.pro##+js(set-constant, adSettings, [])
 dopebox.to##+js(abort-current-script, globalThis, /break;case|;break;default:/)
 dopebox.to##+js(abort-on-property-read, _g_sb_click)
@@ -6807,7 +6815,6 @@ dotabuff.com##+js(abort-on-property-write, pbjs)
 dotabuff.com##.footer-nav-right > nav > ul > li > a:is([href="https://www.deadfrag.com"], [href="https://www.speedrun.com"], .color-brand-statlocker)
 dotabuff.com##.header-nav-right > a[data-track-outgoing][target="_blank"]
 dotabuff.com##.multishot
-dotnetfiddle.net##.container-sponsor
 dotyk.cz,fitzivot.cz,kafe.cz,poznatsvet.cz,iglanc.cz,kondice.cz,nationalgeographic.cz,kvety.cz,ireceptar.cz,vlasta.cz,dumazahrada.cz##.content-box-wrap__inner--placeholder
 doujin.desu.xxx##.partner-slot-frame
 doujindesu.tv##center:has(> a[target="_blank"] > img)
@@ -6865,7 +6872,6 @@ drishtiias.com##.banner-section
 drive.com.au##div[class^="adSpacing_drive-ad-spacing"]
 drivelinks.in##+js(abort-on-property-read, dead_file_redirect)
 drivemoe.com##+js(set-constant, showada, true)
-drivereasy.com##.linkOuterAdsContainer
 driverename.iblogbox.com##+js(set-constant, gadb, false)
 driverscloud.com##body .colonne300x600
 driverscloud.com##body .dcpub
@@ -6947,8 +6953,6 @@ ebay.co.uk,ebay.com,ebay.de#@#.adv
 ebd.cda.pl##+js(no-window-open-if, 0, cda.pl)
 ebooksyard.com##.ai-viewports:remove()
 ecardcutter.in##+js(addEventListener-defuser, DOMContentLoaded, adblock)
-economictimes.com##.atf-wrapper
-economictimes.com,samayam.com,indiatimes.com,vijaykarnataka.com,maharashtratimes.com##.alaskamasthead
 economictimes.indiatimes.com##+js(adjust-setTimeout, updateCounter();, , 0.02)
 economictimes.indiatimes.com##+js(no-setTimeout-if, /nltrShow30minFlag|js_primetargeting_popup/)
 economictimes.indiatimes.com##+js(set-cookie, et_interstitial_active, true)
@@ -6961,6 +6965,7 @@ edealinfo.com##+js(abort-current-script, $, fakeAd)
 edealinfo.com##+js(abort-on-property-write, detectAdBlock)
 edition.cnn.com##.ad-feedback-link-container
 edition.cnn.com##.header__wrapper-outer:not([style]):style(height: 40px !important;)
+editorial.rottentomatoes.com##.ad-leaderboard_wrapper
 editpad.org##+js(addEventListener-defuser, error, blockedUrl)
 editpad.org##.inlinADs
 editpad.org##.labels__ads
@@ -7123,6 +7128,7 @@ enit.in##+js(no-window-open-if)
 enit.in##+js(remove-attr, onclick, button#continue[onclick^="window.open"])
 enjoy4k.*##+js(no-window-open-if)
 ephoto360.com##+js(abort-current-script, $, Adblock)
+ephotozine.com##.LB-MPU
 epic.hellosports.live##+js(no-setTimeout-if, offsetHeight)
 epicroms.net##+js(remove-node-text, script, /\(\)\;void window\;/)
 epicroms.net##center > button.file-download-btnn
@@ -7228,7 +7234,6 @@ ewrc-results.com##+js(abort-on-property-write, ADS_URL)
 ewrc-results.com##+js(abort-on-stack-trace, console, onDetected)
 ewrc-results.com##+js(remove-node-text, script, document.addEventListener('click')
 ewrc-results.com##+js(set-constant, adsbygoogle, [])
-ewrc-results.com##.grid > a[target="_blank"] > img
 ewrc-results.com,ewrc-models.com#@#.cardAd
 ewrc.cz##+js(no-xhr-if, pagead2.googlesyndication.com)
 ewybory.eu##+js(abort-on-stack-trace, Array.prototype.forEach, applyAdClasses)
@@ -7285,9 +7290,6 @@ f4splay.vip##+js(remove-attr, data-ads, .player-wrap)
 f4splay.vip##.f4s-pause-ad
 f4splay.vip,f4scdn.com##+js(json-prune, $.[?(@.urls && @.vast)].*)
 f4splay.vip,f4scdn.com##+js(no-window-open-if, _blank)
-f4splay.vip,f4scdn.com##+js(prevent-fetch, pagead2.googlesyndication.com)
-f4splay.vip,f4scdn.com##+js(remove-attr, data-block-adblock, .player-wrap[data-block-adblock])
-f4splay.vip,f4scdn.com##body > .adsbox.pub_300x250[style]:style(display: block !important;)
 f95zone.to##.uix_sidebarNavList > li a[href^="https://"]:not([href="https://f95zone.to/sam/latest_alpha/"])
 f95zone.to##:matches-path(/^/$/) .node:not(.node--forum):has(a[data-xf-init])
 f95zone.to##body > div[id][style*="width: 100%;"]
@@ -7363,8 +7365,11 @@ fapello.com,japan-whores.com,redfans.org,ryuugames.com,biqle.org,shemaleporn.xxx
 fapeza.com##.navbar:style(margin-top: 0 !important;)
 fapgoat.com##+js(set-constant, flashvars.protect_block, '')
 fapgoat.com##.col-asside > .asside-thumb[data-live]
+fapgoat.com##.fgb-reel
 fapgoat.com##.fgm--line
 fapgoat.com##.gxh-pd
+fapgoat.com##.lv-slot
+fapgoat.com##.stage__cta
 fapgoat.com##a[href="https://fapgoat.com/live/"]
 fapgoat.com,3dporndude.com##.header-links
 fapgoat.com,camgirlfap.com,camfoxes.tv,boysxclusive.com,thothub.vip,yesporn.vip,85po.com,85po.net,85xo.com,85xo.com,wxx.wtf,camhub.cc,camhub.world,watchmdh.to,watchporn.to,viralpornhub.com,camwhoresbay.porn,ebalovo.*,camwhores.*,camlovers.tv,sexcams-24.com,camhub.tv,pornissimo.org,porntn.com,femdomtb.com,pornoham.me,tubsexer.com,homegrownfreaks.net,pornfd.com##+js(set-constant, flashvars.protect_block, '')
@@ -7452,6 +7457,7 @@ fetchpik.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 fetchpik.com#@#.ad-unit:not(.textads)
 fetishpapa.com,pornoxo.com,ashemaletube.com,boyfriendtv.com##.ads-block-rightside
 fetishshrine.com##+js(abort-on-property-read, customScript)
+fetishshrine.com##.container > .bottom-content:has(> .bottom-holder > div[id^="bottom-banner"])
 fetishshrine.com##.container > .heading:has(+ .bottom-content > .bottom-holder > div[id^="bottom-banner"])
 fetishshrine.com##.container-side > div[id^="next-tv"]
 fex.net##.ReactVirtualized__Grid__innerScrollContainer:style(height: auto !important;)
@@ -7487,6 +7493,7 @@ file-upload.net##+js(set-constant, advertisement3, true)
 file-upload.org##+js(abort-on-property-read, openExtraPage)
 file.apkmoddone.com##+js(addEventListener-defuser, click, adElements)
 filecatchers.com##+js(abort-current-script, document.getElementById, >>>)
+filecatchers.com##+js(set-constant, __tlm, {})
 filecatchers.com,fcportables.com##+js(abort-on-stack-trace, document.createElement, /aabcBoot|eval/)
 filecr.com#@#.ad-unit:not(.textads)
 filecr.com#@#.ad_unit
@@ -7745,11 +7752,9 @@ foxsports.com.au##+js(google-ima)
 foxtel.com.au##+js(json-prune, adease adeaseBlob vmap)
 foxtel.com.au##+js(xml-prune, xpath(//*[name()="MPD"]/@mediaPresentationDuration | //*[name()="Period"]/@start | //*[name()="Period"][.//*[name()="BaseURL" and contains(text()\,"/adease/")]]), , .mpd)
 foxtube.com,matureworld.ws##+js(no-window-open-if)
+foxweather.com##.sticky-pre-content:style(display: none !important;)
 foxweather.com##.vendor-unit:empty
 fpgvjbo5k8c8rd.org,f7hyg4q.org,q8y5z.com,rupertisdivingintoocean.com,398fitus.com,f75s.com,f16px.com##+js(no-setTimeout-if, readyWait)
-fpgvjbo5k8c8rd.org,n1mwq.org,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,rupertisdivingintoocean.com,398fitus.com,f75s.com,f16px.com,9n8o.com,zjet7.com,0vg9r.com,l455o.com,26efp.com,tpz6t.com,c1z39.com,zpjid.com,k6i7b.org,djx10.org,pyy79.art,xcoic.com,nptsr.live,kzjou.com,xztgl.com,ybspw.com,f51rm.com,1bdz3.world,fdvzg.world,0hn75.icu,5gxno.info,2d6ux.info,mee-cccdoz45.com,my4w.com,fu-4u3omzw0.nl,0deh.com,5mgz1.com,6jlvu.com,uthr5j7t.com,2aozkkm.sbs,z4h4.com,qa2h.com,s3qf2.fun,nslhm80.cfd,3ixcf45.cfd,76078rb.sbs,be43473e.fun,semprefi-hdm6l8jq.fun,iq9jhehu.fun,hi0ti780.fun,vqjhqcfk.fun,huzi6or1.fun,5rr03ujky5me3sjzvfosr6p89hk6wd34qamf.fun,279kzq8a4lqa0ddt7sfp825b0epdl922oqu6.fun,z1ekv717.fun,222i8x.lol,l1afav.net,bf0skv.org,stephenking-c8bxyhnp.fun,mee-x63tvple.com,0cbcq8mu.com,brr-69xwmut5-moo.com,moo-teau4c9h-mkay.com,6v254h9v.xyz,fle-rvd0i9o8-moo.com,fle-2ggdmu8q-moo.com,u6lyxl0w.xyz,iqksisgw.xyz,filemoon-j0l2wxjk.com,moon-4uemks89-embed.com,4k2h4w04.xyz,file-mi11ljwj-embed.com,moonfile-62es3l9z.com,moon-kg83docx.com,file-1bl9ruic-moon.com,moon-fm43w1qv.com,jmzkzesy.xyz,filemoon.*##+js(abort-current-script, EventTarget.prototype.addEventListener, delete window)
-fpgvjbo5k8c8rd.org,n1mwq.org,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,rupertisdivingintoocean.com,398fitus.com,f75s.com,f16px.com,9n8o.com,zjet7.com,0vg9r.com,l455o.com,26efp.com,tpz6t.com,c1z39.com,zpjid.com,k6i7b.org,djx10.org,pyy79.art,xcoic.com,nptsr.live,kzjou.com,xztgl.com,ybspw.com,f51rm.com,1bdz3.world,fdvzg.world,0hn75.icu,5gxno.info,2d6ux.info,mee-cccdoz45.com,my4w.com,fu-4u3omzw0.nl,0deh.com,5mgz1.com,6jlvu.com,uthr5j7t.com,2aozkkm.sbs,z4h4.com,qa2h.com,s3qf2.fun,nslhm80.cfd,3ixcf45.cfd,76078rb.sbs,be43473e.fun,semprefi-hdm6l8jq.fun,iq9jhehu.fun,hi0ti780.fun,vqjhqcfk.fun,huzi6or1.fun,5rr03ujky5me3sjzvfosr6p89hk6wd34qamf.fun,279kzq8a4lqa0ddt7sfp825b0epdl922oqu6.fun,z1ekv717.fun,222i8x.lol,l1afav.net,bf0skv.org,stephenking-c8bxyhnp.fun,mee-x63tvple.com,0cbcq8mu.com,brr-69xwmut5-moo.com,moo-teau4c9h-mkay.com,6v254h9v.xyz,fle-rvd0i9o8-moo.com,fle-2ggdmu8q-moo.com,u6lyxl0w.xyz,iqksisgw.xyz,filemoon-j0l2wxjk.com,moon-4uemks89-embed.com,4k2h4w04.xyz,file-mi11ljwj-embed.com,moonfile-62es3l9z.com,moon-kg83docx.com,file-1bl9ruic-moon.com,moon-fm43w1qv.com,jmzkzesy.xyz,filemoon.*##+js(abort-on-property-read, Dulak)
-fpgvjbo5k8c8rd.org,n1mwq.org,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,rupertisdivingintoocean.com,398fitus.com,f75s.com,f16px.com,9n8o.com,zjet7.com,0vg9r.com,l455o.com,26efp.com,tpz6t.com,c1z39.com,zpjid.com,k6i7b.org,djx10.org,pyy79.art,xcoic.com,nptsr.live,kzjou.com,xztgl.com,ybspw.com,f51rm.com,1bdz3.world,fdvzg.world,0hn75.icu,5gxno.info,2d6ux.info,mee-cccdoz45.com,my4w.com,fu-4u3omzw0.nl,0deh.com,5mgz1.com,6jlvu.com,uthr5j7t.com,2aozkkm.sbs,z4h4.com,qa2h.com,s3qf2.fun,nslhm80.cfd,3ixcf45.cfd,76078rb.sbs,be43473e.fun,semprefi-hdm6l8jq.fun,iq9jhehu.fun,hi0ti780.fun,vqjhqcfk.fun,huzi6or1.fun,5rr03ujky5me3sjzvfosr6p89hk6wd34qamf.fun,279kzq8a4lqa0ddt7sfp825b0epdl922oqu6.fun,z1ekv717.fun,222i8x.lol,l1afav.net,bf0skv.org,stephenking-c8bxyhnp.fun,mee-x63tvple.com,0cbcq8mu.com,brr-69xwmut5-moo.com,moo-teau4c9h-mkay.com,6v254h9v.xyz,fle-rvd0i9o8-moo.com,fle-2ggdmu8q-moo.com,u6lyxl0w.xyz,iqksisgw.xyz,filemoon-j0l2wxjk.com,moon-4uemks89-embed.com,4k2h4w04.xyz,file-mi11ljwj-embed.com,moonfile-62es3l9z.com,moon-kg83docx.com,file-1bl9ruic-moon.com,moon-fm43w1qv.com,jmzkzesy.xyz,fmoonembed.*,embedme.*,filemoon.*,finfang.*,hellnaw.*,moonembed.*,z12z0vla.*##+js(no-window-open-if)
 fplstatistics.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 fragrantica.com##main div.relative[itemtype="http://schema.org/Product"] > div[class]:not(.grid):not([id]):has(a[href^="/goto.php?"])
 fragrantica.com,fragrantica.ru##.text-center.cell > div[style^="clear: both; width: 100%; text-align: left; padding:"]
@@ -7851,6 +7856,7 @@ friv.com##+js(no-setTimeout-if, Visibility)
 frontedelblog.it#@#.widget-ad-image
 frontstretch.com#@#img[width="728"][height="90"]
 frprn.com,youtrannytube.com##.footer-spot
+fselite.net##main > section[class^="brxe-"]:has(> div[id] > div[class]:first-child:empty)
 fshare.vn###showVideo #myElementz
 fshare.vn##div[class^="quang-cao-"]
 fshost.me##+js(abort-current-script, showIt, $)
@@ -8037,6 +8043,7 @@ gazeta.pl##.c2cSection[style*="min-height:"]
 gazeta.pl##.o-section__adform
 gazetadopovo.com.br#@#.ad-content
 gazetaexpress.com##.banner
+gazetaexpress.com##.banner ~ div.mb-4:has(> div.mandeta-ad)
 gazetaolsztynska.pl##+js(set-constant, playerConfig.abWarning, 0)
 gazetaolsztynska.pl##+js(set-constant, playerState.ads.adsBlocked, 0)
 gazetaonline.com.br#@#.ad-top
@@ -8065,12 +8072,10 @@ gazzetta.it##.adv__webvtls
 gazzetta.it##div[class*="adv-frame"]
 gazzettinodelchianti.it##+js(no-window-open-if)
 gbnews.com##.body-description > .video-inbody:has(> .OUTBRAIN)
-gboxes.com,solidfiles.com##body > div[style$="position: absolute; z-index: 999999; cursor: pointer;"]
 gcertificationcourse.com###PAds_header
 gdr-online.com##+js(set-constant, isAdsLoaded, true)
 gearingcommander.com##+js(no-setTimeout-if, fnMaskAdBlock)
 gearspace.com###site-notice-container > .noticeBit:has(> center > a)
-gearspace.com##.pagetakeover_app
 gearspace.com#@#a[onclick]
 gearspace.com#@#iframe[width="100%"][height="120"]:not([src*="bandcamp.com"], [src*="player-widget.mixcloud.com"])
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
@@ -8146,6 +8151,7 @@ giantfreakinrobot.com##.pw-in-article-ad-container
 giantfreakinrobot.com##.pw-in-article-relevant-container
 giantfreakinrobot.com##.pw-leaderboard-btf-container
 gifer.com##.page-media__banner
+gifer.com##.page-tag__banner
 gifer.com##article > div[style^="overflow: hidden; min-height:"][style*="background:"][style*="/gifer_adv."]
 gifhq.com##+js(abort-current-script, $, window.open)
 gifyagusi.pl##+js(set-constant, adsbygoogle.loaded, true)
@@ -8177,10 +8183,9 @@ gizmodo.com##+js(remove-class, dld-cta__link, , stay)
 gktoday.in#@##google-ads
 gktoday.in#@#.adsense
 gktoday.in#@#.sponsored
-glasgowlive.co.uk##div[class*="aboola"]
-glasgowlive.co.uk##div[data-tmdatatrack="non-content-unit"]
 gleaks.pro##+js(remove-node-text, script, fuckAdBlock)
 globalfirepower.com##div[style^="width:100%; display:inline-block; position:relative; text-align:center; padding:"]
+globalfreetv.com##.player-promo
 globalnews.ca###home-houseAd
 globalnews.ca##.c-posts__ad
 globalnews.ca##body div.c-ad
@@ -8201,6 +8206,7 @@ gmanga.me##+js(no-setTimeout-if, smartOverlay)
 gmapgis.com##+js(set-constant, googletag, noopFunc)
 gmapgis.com##+js(set-constant, googletag.cmd, noopFunc)
 gmapgis.com##+js(set-constant, googletag.cmd.push, noopFunc)
+gmtvdb.*,gmtvdb.best,gmt7.site##.spu-container
 gmx.com##html.can-have-sky .page-body > .section-content:style(margin-right: 0 !important;)
 go.datapendidikan.com##+js(no-window-open-if, insurance.cekresi.me)
 go.datapendidikan.com##.text-center:has(> ins.adsbygoogle)
@@ -8349,7 +8355,6 @@ greenlemon.me#@#[id^="ads_"]
 grid.id##+js(abort-current-script, document.addEventListener, iframe-network)
 groceries.morrisons.com##[data-test^="fop-wrapper"] > div:has([data-test="fop-featured"]:contains(Sponsored))
 ground.news##html:style(position: static !important; overflow: auto !important; width: auto !important;)
-groupdiy.com##.cmBP
 growdiaries.com##.cpm_item > .adv-visibility + a[target="_blank"] > img
 grownuprap.com#@#iframe[width="100%"][height="120"]:not([src*="bandcamp.com"], [src*="player-widget.mixcloud.com"])
 gry-online.pl##+js(set-constant, adbstatus, false)
@@ -8359,6 +8364,7 @@ gsmarena.com###review-body > div[style*="padding-bottom:"][style*="min-height:"]
 gsmarena.com###subHeader2
 gsmarena.com###subHeader3
 gsmarena.com###topAdv
+gsmarena.com##.d-flex:has(> span.ad-c-label)
 gsmarena.com##.floating-title > div[style="margin-left: -10px; margin-top: 30px; height: 145px;"] > div[id^="div-gpt-ad"]:upward(1)
 gsmarena.com##.module-arenaev
 gsmfile2025.blogspot.com##+js(no-setTimeout-if, getComputedStyle, 250)
@@ -8367,7 +8373,6 @@ gsmmaniak.pl###topMenu > #topMenu-wrapper[style^="width:"][style*="min-height:"]
 gsmware.com##+js(noeval-if, adblock)
 gsp.ro##div[style="min-height: 80px"]
 gta5-mods.com###content > #file-download > .row > .hidden-xs > h4:contains(/^Sponsored Link$/):upward(1)
-gtaboom.com##.raptivetarget
 gtainside.com##.col-lg-4 > .bar_container > .bar_headline:contains(/^Advertising$/):upward(1)
 gtainside.com##.container > .row > .col-sm-6:has(> .box_grey.ad)
 gtamaxprofit.com##+js(abort-current-script, $, AdBlock)
@@ -8443,6 +8448,7 @@ hanime.tv#@#.vertical-ad
 hanime.xxx##+js(prevent-fetch, ads-twitter.com)
 hanimehentai.tv##+js(no-setTimeout-if, window.open)
 happy-porn.com##+js(set-constant, use_go, false)
+happy-porn.com##div[class^="on-player-wrap"]
 happypancake.se,happypancake.fi##+js(abort-on-property-read, Object.prototype.adUnits)
 happyroms.com,modcombo.com##.txt-ads
 hardgif.com##.item:has(> .osBannerPreload:only-child)
@@ -8504,6 +8510,7 @@ hdzog.com##.content > div:not([class]) > div.content-block ~ div[class]:not(.con
 hdzog.com##.video-page__left + div[class]
 hdzog.com##.video-page__player + div[class]
 hdzog.com,hdzog.tube##.desktop-menu > [href][target="_blank"]
+hdzog.tube##.content > div:not([class]) > div.content-block ~ div[class]:not(.content-block)
 headfonics.com##+js(abort-on-property-read, advanced_ads_ready)
 healdad.com##+js(abort-on-property-read, checkAdBlocker)
 health.clevelandclinic.org##div[data-identity="billboard-ad"]
@@ -8540,6 +8547,7 @@ helpnetsecurity.com##.modal-backdrop:style(display: none!important;)
 helpnetsecurity.com##body:style(overflow: auto!important; padding-right: 0!important;)
 hentai-moon.com##+js(set-constant, flashvars.adv_pre_html, '')
 hentai-moon.com##.item:has(> a[rel="sponsored"])
+hentai-moon.com##ul.primary > li:has(> a[rel="sponsored"])
 hentai-sharing.net###ads300_250-widget-2
 hentai.guru,hentaihaven.vip##+js(prevent-fetch, ads-twitter.com)
 hentai.tv##+js(set-cookie, inter, 1)
@@ -8574,6 +8582,7 @@ hentaiforce.net##+js(set-constant, show_popup, false)
 hentaiforce.net,hentaivox.com,3hentai.net##div[id$="-ban-agsy"]
 hentaifox.com##+js(abort-on-property-read, adsbyjuicy)
 hentaifox.com##+js(abort-on-property-read, mmpsqbdosy)
+hentaifox.com##.axmiddle
 hentaigasm.com##+js(prevent-fetch, agead2.googlesyndication.com/pagead/js/adsbygoogle.js)
 hentaigasm.com##div[id^="custom_html-"]
 hentaigasm.com##div[style*="width: 300px;"][style*="height:"]:has(> ins[data-zoneid])
@@ -8593,6 +8602,7 @@ hentaihd.net##+js(abort-current-script, document.createElement, pagead2.googlesy
 hentaihd.net,xstream.top##+js(prevent-fetch, adsbygoogle)
 hentaihd.xyz,hentaihd.net,hentaihd.*,payskip.org,hentai2read.com,bluedownload.*,pelisflix20.biz,safefileku.com,isekaibrasil.com,pornhoarder.tv,torrentdownloads.pro,cyberfile.me,playkrx18.site,zpaste.net,severeporn.com,readcomiconline.li,vdbtm.shop,urlbluemedia.*,get-to.link,zoro.se,bluemediadownload.*,coolrea.link,limetorrents.lol,updown.ninja,urlcut.ninja,moviesjoyhd.to,f2movies.to,kissasian.*,1l1l.to,fireload.com,kissanimefree.cc,anichin.top,himovies.bz,tuktukcinema.*,truyengihotnhat.com,123-movies.zone,mangago.me,dlpanda.com,oxtorrent.sk,bluemediafile.*,exee.app,exep.app,exe.app,bluemediafiles.*,igg-games.co,javhd.*,ziperto.com,1337xx.to,dropgalaxy.com,pelisplushd.net,torrentmac.net,cuevana3.*,igg-games.com##+js(abort-current-script, globalThis, break;case)
 hentaihere.com##+js(no-window-open-if)
+hentaiheroes.com###iframe_wrapper
 hentaihorizon.com,contactform7.com,techgeekbuzz.com###block-5
 hentaila.com##+js(json-prune, *, *.adcashLib)
 hentaila.com##.flex > div.mx-auto:has(> iframe[width="300"][height="250"])
@@ -8607,10 +8617,12 @@ hentaitoon.tv##+js(no-setTimeout-if, container.remove)
 hentaivideos.net##+js(noeval-if, popUnderStage)
 hentaivideos.net,freehentaistream.com##.aside-banner
 hentaivox.com##.affil-in-content
+hentaiworld.tv##+js(abort-on-stack-trace, addEventListener, preparePop)
 hentaiworld.tv##+js(no-window-open-if, hyenadata)
 hentaiworld.tv##.card-container:not([href^="https://hentaiworld.tv"])
 hentaiworld.tv##.secondary-nav
 hentaiworld.tv##a[href^="https://landing."]
+hentaiworld.tv,dailywire.com,eweek.com,news.liga.net,pogdesign.co.uk,freebusinessapps.net##div[data-ad-slot]
 hentaiz.vip##+js(abort-current-script, EventTarget.prototype.addEventListener, redirect)
 herexxx.com,kissjav.com##+js(addEventListener-defuser, click, triggerPop)
 herokuapp.com##+js(set-constant, gadb, false)
@@ -8840,10 +8852,8 @@ i-loadzone.com##div[id^="custom_html-"][class^="widget_text widget"]
 i.cbsi.com/*/Ads/*.jpg
 i24news.co.il##aside > div.justify-center:has(> div[data-ad-unit])
 iafd.com##.bancol
-iamgujarat.com##.top-atf-wrapper
 iamgujarat.com,eisamay.com,samayam.com,vijaykarnataka.com,indiatimes.com##.wdt-taboola
 iamgujarat.com,eisamay.com,samayam.com,vijaykarnataka.com,indiatimes.com##div[class="news-card col4"]
-iamgujarat.com,indiatimes.com,samayam.com,vijaykarnataka.com##div[class^="mrec"]
 ianseo.net#@#.ad-container
 ianseo.net#@#.ad-left
 ibmmainframes.com##+js(prevent-fetch, pagead2.googlesyndication.com)
@@ -9105,6 +9115,7 @@ innpoland.pl,mamadu.pl,dadhero.pl,natemat.pl##+js(noeval-if, isAdblockActive)
 inporn.com,ooxxx.com,gfthai.com,in-porn.com,vjav.tube,keporn.com,peporn.com,teen21.com,ourgay.tube,pornuse.com,desi-porn.xyz,uanal.com,pornl.tube,pornl.com,pornclassic.tube,tubepornclassic.com,desi-porn.tube,hdzog.*,hotmovs.com,xshemale.tube,ourgay.com,lesbigo.com,porn-latina.com,keporn.vip,fuxxx.com,vjav.*,privatehomeclips.com##div[class^="partners"]
 inporn.com,ooxxx.com,gfthai.com,in-porn.com,vjav.tube,keporn.com,peporn.com,teen21.com,ourgay.tube,pornuse.com,desi-porn.xyz,uanal.com,pornl.tube,pornl.com,pornclassic.tube,tubepornclassic.com,desi-porn.tube,hdzog.*,hotmovs.com,xshemale.tube,ourgay.com,lesbigo.com,porn-latina.com,keporn.vip,fuxxx.com,vjav.*,privatehomeclips.com##div[class^="partners"] + div[class]
 inputmag.dk##+js(abort-current-script, EventTarget.prototype.addEventListener, adsbygoogle.js)
+inquirer.net##div[id^="inq-banner-"]
 insideevs.*##.ap[data-dfp-attrs*="banner"]
 insideevs.com,motor1.com##.outstream_partner
 insidemarketing.it##+js(set-constant, adblock, false)
@@ -9195,6 +9206,7 @@ iphonechecker.herokuapp.com##+js(no-setTimeout-if, "hidden"===r.visibility)
 iphonechecker.herokuapp.com#@#.ad-unit:not(.textads)
 iphoneincanada.ca#@#a[href^="https://click.linksynergy.com/fs-bin/"]
 iphoneitalia.com##.ipit-ac-remove-ads
+iphoneitalia.com##div[id^="addendoContainer_"]
 ipla.tv##+js(google-ima)
 ipleaders.in##a[href^="https://lawsikho.com/"] > img
 ipleak.net##.details tr[data-tooltip^="A VPN based "]
@@ -9245,7 +9257,6 @@ istheservicedown.in,istheservicedown.com##.section-promoted
 istheservicedown.in,istheservicedown.com##.section-promoted-head
 it-sharks.com##+js(no-setTimeout-if, adBlockerModal)
 it.quora.com##.q-box > div:has(> div.q-box > div[style="box-sizing: border-box; display: flex; flex: 1 1 0%;"] > div:contains(Annuncio))
-itchygame.com##.a-th:not([itemscope]):remove()
 itdmusicy.com,xporn.to,irootapk.net,ourcoincash.xyz,idrom.top,claimtrx.com,claimsatoshi.xyz##+js(abort-on-property-write, AdblockRegixFinder)
 itechguides.com##+js(abort-current-script, document.addEventListener, cfg.)
 ithardware.pl###home-sliderBaner
@@ -9327,6 +9338,9 @@ javcl.com##+js(no-setTimeout-if, blockads)
 javcock.com##+js(abort-current-script, String.prototype.split, Popunder)
 javcock.com,poapan.xyz,javboys.com##body > #site-wrapper > footer#site-footer + div[id][class*=" "]
 javcrave.com#@#.widget_custom_html
+javct.net,f4splay.vip,f4scdn.com##+js(prevent-fetch, pagead2.googlesyndication.com)
+javct.net,f4splay.vip,f4scdn.com##+js(remove-attr, data-block-adblock, .player-wrap[data-block-adblock])
+javct.net,f4splay.vip,f4scdn.com##body > .adsbox.pub_300x250[style]:style(display: block !important;)
 javdatabase.com##.row:has(> div.col-md-3 > div.card > div.card-body > div.movie-cover-thumb > a[href^="https://www.fellatiojapan.com/"])
 javdatabase.com##.row:has(> div.col-md-3 > div.card > div.card-body > div.movie-cover-thumb > a[href^="https://www.spermmania.com/"])
 javdock.com#@#.ad-placement
@@ -9347,7 +9361,6 @@ javhd168.com##+js(set-constant, asVideoJson, {})
 javhdporn.net#@#.ad-placement
 javher.com##+js(set-constant, Object.prototype.showPopUnder, noopFunc)
 javhub.net##div[class*="banner-"]
-javideo.net,mangaraw4u.com,asyaanimeleri.top,luluvido.com,javsnap.com,hdporner.me,yespornhd.com,milfnut.com,mangatrend.org,sezonlukdizi.cc,adslink.pw,vpnjantit.com,pitube.net,dromendra.com,vercomicporno.com,reelsuites.tv,tonkacine.xyz,tonkacine.watch,hunkypinoy.com,pxp.farm,pxp.guru,pxp.*,rawmiu.net,rawjx.net,boyplus.net,pxp.news,anime-odcinki.pl,3d-porn.org,yummyanime.tv,thotchicks.com,leakav.com,braflix.win,fileserve.com,desikamababa.com,premiumporn.org,nlcosplay.com,mangatv.net,pornosubtitula2.com,leakslove.com,pornobae.com,novelaplay.com,pelis182.net,pelimeli.com,mmsmasala27.com,isekaitube.com,jav.li,coomer1.net,manhuarmtl.com,turkleak1.live,taboodude.com,bingato.com,bellezashot.com,daemon-hentai.com,pornxp.ph,paipancon.com,jut-su.net,manhwa68.com,mangarawad.fit,thebarchive.com,primewire.*,archived.moe,hentaivox.com,pastelink.net,chikianimation.org,hornyfap.tv,tesbox.my.id,axomtube.in,pahe.plus,watchfreejavonline.co,hanime1-me.icu,hanime1-me.top,kisshentaiz.com,odiafresh.com,aninavi.blog,kiradream.blog,mikohub.blog,vintagepornfun.com,pantieshub.net,ansuko.net,7bit.link,yesjavplease.fun,pornxp.org,areabokep.com,gayfor.us,hentaiasmr.moe,sexpin.net,asiangaysex.net,huurshe.com,kahanighar.com,kuronavi.blog,gomuraw.blog,sweeteroticart.com,apnablogs.in,mangaraw1001.cc,redretti.com,watchmmafull.com,pinayflix.me,asmroger.*,hentaianimezone.com,manhwatop.com,shinshi-manga.net,japangaysex.com,sharinghubs.com,darknaija.com,erokomiksi.com,raw18.*,gayxx.net,xhamster.fm,gosexy.mobi,mangaraw.*,rawkuro.net,mangarawjp.me,mangaraw18.net,mangakoma01.*,echiman.com,earnfromarticles.com,smarttrend.xyz,banglachotigolpo.xyz,onlinework4all.com,likemanga.ink,love4u.net,safefileku.com,turboimagehost.com,otomi-games.com,2girls1cup.ca,nicomanga.com,kmansin09.org,kmansin09.top,rawinu.com,vipstand.*,kaliscan.*,ddd-smart.net,shemale6.com,piratehaven.xyz,raw1001.net,poapan.xyz,theblank.net,javboys.com,nudeslegion.com,sxyprn.com,fucksporn.com,fullxcinema1.com,pornxp.com,pornktubes.net,porhubvideo.com,yesleaks.com,bigojav.com,weloma.*,porn00.org,kisscos.net,besthdgayporn.com,latinohentai.com,vegvorous.com,gigmature.com,xmegadrive.com,gogoanime.*,urbharat.xyz,91.208.197.24,adslink.pw,pornohubonline.com,movieskafanda.xyz,mangamovil.net,tatli.biz,naijauncut.com,10convert.com,moviesjoy.*,javenspanish.com,jav-asia.top,komiklokal.xyz,leermanga.net,leechall.com,watchfreenet.com,javxxx.me,yifysubtitles.vip,justcastingporn.com,justfamilyporn.com,simply-hentai.com##+js(abort-current-script, document.createElement, l.parentNode.insertBefore(s)
 javiku.com##+js(no-window-open-if)
 javjav.top##+js(no-window-open-if)
 javligtgott.se#@#.jet-popup
@@ -9479,6 +9492,7 @@ kaa.lt,kaa.*##.row > div[class^="col"] > div.text-center:has(> div.hide-button)
 kaa.lt,kaa.*##.row > div[class^="col-"]:has(> div.show-item > div.poster-frame-card)
 kaaoszine.fi##.adnm-html-topscroll-frame-wrapper
 kaboompics.com##.photo-advertisement
+kaembed.net###uix_99
 kaipkada.lt##+js(prevent-fetch, adsbygoogle)
 kalaydo.de,cyberghostvpn.com#@##adbox
 kalileaks.com##+js(no-xhr-if, pagead2.googlesyndication.com)
@@ -9621,7 +9635,6 @@ klto9.com###list-imga > center > div[style^="width:336px"]
 klz9.com###list-imga > center > div[style^="width:336px"]
 knaben.xyz,thepiratebay.zone,pirateproxylive.org,tpb.party##.download > a[target="_blank"]:not([href*="magnet:"], [href*="tpb.party"], [href*="pirateproxylive.org"])
 knshow.com##+js(remove-node-text, script, abwall)
-koaa.com###outstream_connatix_container
 kobieta.interia.pl###portal-container > div[class^="sc-"][class*=" "]#service-widget-bar:has(a[href*="interia.pl/horoskop-"]):style(padding-top: 100px !important;)
 kobieta.wp.pl##body > div[class] > div[class*=" "][style^="height:"][style*="transition:"]
 kodibeginner.com##+js(no-setTimeout-if, ai_adb_detected)
@@ -9654,6 +9667,11 @@ kooora.com##div[data-page-type="independent_ad_hp"]
 kooora365.com##+js(set-constant, wpquads_adblocker_check_2, true)
 korben.info##.platform-promo-bar
 korben.info,alternativeto.net##+js(abort-current-script, atob, /googlefc|\.parentNode\.removeChild\(f\)/)
+koreanbj.club###delayed-ad
+koreanbj.club##+js(no-setTimeout-if, delayed-ad)
+koreanbj.club##.one-column-footer
+koreanbj.club,javideo.net,mangaraw4u.com,asyaanimeleri.top,luluvido.com,javsnap.com,hdporner.me,yespornhd.com,milfnut.com,mangatrend.org,sezonlukdizi.cc,adslink.pw,vpnjantit.com,pitube.net,dromendra.com,vercomicporno.com,reelsuites.tv,tonkacine.xyz,tonkacine.watch,hunkypinoy.com,pxp.farm,pxp.guru,pxp.*,rawmiu.net,rawjx.net,boyplus.net,pxp.news,anime-odcinki.pl,3d-porn.org,yummyanime.tv,thotchicks.com,leakav.com,braflix.win,fileserve.com,desikamababa.com,premiumporn.org,nlcosplay.com,mangatv.net,pornosubtitula2.com,leakslove.com,pornobae.com,novelaplay.com,pelis182.net,pelimeli.com,mmsmasala27.com,isekaitube.com,jav.li,coomer1.net,manhuarmtl.com,turkleak1.live,taboodude.com,bingato.com,bellezashot.com,daemon-hentai.com,pornxp.ph,paipancon.com,jut-su.net,manhwa68.com,mangarawad.fit,thebarchive.com,primewire.*,archived.moe,hentaivox.com,pastelink.net,chikianimation.org,hornyfap.tv,tesbox.my.id,axomtube.in,pahe.plus,watchfreejavonline.co,hanime1-me.icu,hanime1-me.top,kisshentaiz.com,odiafresh.com,aninavi.blog,kiradream.blog,mikohub.blog,vintagepornfun.com,pantieshub.net,ansuko.net,7bit.link,yesjavplease.fun,pornxp.org,areabokep.com,gayfor.us,hentaiasmr.moe,sexpin.net,asiangaysex.net,huurshe.com,kahanighar.com,kuronavi.blog,gomuraw.blog,sweeteroticart.com,apnablogs.in,mangaraw1001.cc,redretti.com,watchmmafull.com,pinayflix.me,asmroger.*,hentaianimezone.com,manhwatop.com,shinshi-manga.net,japangaysex.com,sharinghubs.com,darknaija.com,erokomiksi.com,raw18.*,gayxx.net,xhamster.fm,gosexy.mobi,mangaraw.*,rawkuro.net,mangarawjp.me,mangaraw18.net,mangakoma01.*,echiman.com,earnfromarticles.com,smarttrend.xyz,banglachotigolpo.xyz,onlinework4all.com,likemanga.ink,love4u.net,safefileku.com,turboimagehost.com,otomi-games.com,2girls1cup.ca,nicomanga.com,kmansin09.org,kmansin09.top,rawinu.com,vipstand.*,kaliscan.*,ddd-smart.net,shemale6.com,piratehaven.xyz,raw1001.net,poapan.xyz,theblank.net,javboys.com,nudeslegion.com,sxyprn.com,fucksporn.com,fullxcinema1.com,pornxp.com,pornktubes.net,porhubvideo.com,yesleaks.com,bigojav.com,weloma.*,porn00.org,kisscos.net,besthdgayporn.com,latinohentai.com,vegvorous.com,gigmature.com,xmegadrive.com,gogoanime.*,urbharat.xyz,91.208.197.24,adslink.pw,pornohubonline.com,movieskafanda.xyz,mangamovil.net,tatli.biz,naijauncut.com,10convert.com,moviesjoy.*,javenspanish.com,jav-asia.top,komiklokal.xyz,leermanga.net,leechall.com,watchfreenet.com,javxxx.me,yifysubtitles.vip,justcastingporn.com,justfamilyporn.com,simply-hentai.com##+js(abort-current-script, document.createElement, l.parentNode.insertBefore(s)
+koreanbj.club,playmogo.com,daemon-hentai.com,yespornhd.com,rule34porno.cc,101kks.com,adslink.pw,comicsz.com,lectorhentai.com,savefiles.com,mangaball.net,familypornhd.com,porn4days.pw,arigl.com,hispajav.com,erothots1.com,erothots.co,erothots.is,erothots.*,sexlatino.com,bellezashot.com,hentaihd.xyz,bighentai.org,hentaitv.fun,tabooporn.tv,justthegays.tv,mens1069.com,animeyy.com,likemanga.*,brokensilenze.net,kaliscan.me,fastream.to,hdhentai.tv##+js(abort-current-script, Node.prototype.insertBefore, pop1stp)
 kosicak.sk##div[style^="width:100%;min-height:"]
 kotaku.com###app > div.hidden:has(> div.flex div[id^="optidigital-adslot"])
 kotaku.com##.bluesky-embed
@@ -9743,7 +9761,6 @@ latlat.xyz,xstream.top,play.seriesgod.com,videocdnal24.xyz,zarato.top,gayvidsclu
 latlat.xyz,xstream.top,play.seriesgod.com,videocdnal24.xyz,zarato.top,gayvidsclub.com,pokemonlaserielatino.xyz,stbpnetu.xyz,filmcdn.top,vpge.link,opuxa.lat,troncha.lol,player.igay69.com,xtapes.to,player.streaming-integrale.com,vapley.top,cinecalidad.vip,fsohd.pro,vzlinks.com,younetu.org,diziturk.club,1069jp.com,gledajvideo.top,peliculas8k.com,video.q34r.org,porntoday.ws,netuplayer.top,netu.ac,speedporn.net,meucdn.vip,yandexcdn.com,waaw1.tv,waaw.*,hqq.*##+js(abort-on-property-read, popUrl)
 latlat.xyz,xstream.top,play.seriesgod.com,videocdnal24.xyz,zarato.top,gayvidsclub.com,pokemonlaserielatino.xyz,stbpnetu.xyz,filmcdn.top,vpge.link,opuxa.lat,troncha.lol,player.igay69.com,xtapes.to,player.streaming-integrale.com,vapley.top,cinecalidad.vip,fsohd.pro,vzlinks.com,younetu.org,diziturk.club,1069jp.com,gledajvideo.top,younetu.*,video.q34r.org,porntoday.ws,netuplayer.top,netu.ac,hqq.to,hqq.ac,speedporn.net,meucdn.vip,yandexcdn.com,waaw1.tv,waaw.*,hqq.tv##+js(set-constant, adblockcheck, false)
 launcherleaks.net##body:style(overflow: auto !important;)
-lauxanh.cv,lauxanh.*##body .ad
 lazytranslations.com##.lazyt-adlabel
 lca.pl##.baner
 lcpdfr.com#@##HouseAd
@@ -9758,7 +9775,6 @@ leakedmodels.com##.advertising1
 leakedmodels.com,nudostar.com##.azz_div
 leakgallery.com##+js(json-prune, AD_DECISIONS)
 leakgallery.com##.header-right > a.nopop[lggarde][target="_blank"]
-leakgallery.com##.lg-bandes::before
 leakgallery.com##.lg-place-media
 leakgallery.com##.media-shortcuts
 leakgallery.com##.shortcuts-title
@@ -9833,6 +9849,7 @@ libertycity.net,libertycity.ru##div[class^="banner_in_"]
 libertycity.net,libertycity.ru,vgtimes.com,vgtimes.ru##.adfshift
 libertycity.net,libertycity.ru,vgtimes.com,vgtimes.ru##.banner_in_news
 libsyn.com#@#iframe[width="100%"][height="90"]
+lidovky.cz###main > table[id][class*=" "]
 lidovky.cz##div[class] > span:empty
 lifehack.org##.visible-md:has(>[id^="div-dfp-ad"])
 lifehacker.com##.js_commerce-inset-permalink
@@ -9934,7 +9951,6 @@ live-tv-channels.org##+js(prevent-fetch, pagead2.googlesyndication.com)
 live-xo.lovable.app##+js(prevent-fetch, method:HEAD)
 live.golato.io##+js(addEventListener-defuser, load, abDetectorPro)
 live.ugreen.autos,zone-telechargement.*##+js(abort-current-script, setTimeout, aclib.runPop)
-liveabout.com##.reference-outbrain
 liveball.sx##a[href^="https://mercuryeasy.com/"]
 livebasah.eu.org##+js(remove-class, xepo_ads, body)
 livecamrips.*##+js(abort-current-script, EventTarget.prototype.addEventListener, clickadu)
@@ -9944,6 +9960,8 @@ livehindustan.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 liveindex.org##+js(abort-current-script, jQuery, adblock)
 livekoora.info##+js(abort-on-property-write, checkAdsStatus)
 livelaw.in##div[data-category="banner_ad"]
+livemint.com##.inline-carousel-ad
+livemint.com##div[class^="rightblockAd"]
 livemint.com#@#.rhsWidgetNotAdFree
 liveon.sx##+js(noeval-if, popups)
 liveone.com##+js(set-constant, APP.suppressDisplayAds, true)
@@ -10024,6 +10042,7 @@ lpg-forum.pl##+js(no-setTimeout-if, $('#overlay').fadeIn)
 lrt.lt##.banner-block
 lrytas.lt##.LGalleryLightbox__popup
 ltsoft.xyz#@#[href^="http://raboninco.com/"]
+lubiehrubie.pl##.baner
 lubimyczytac.pl###top-sponsorship-banner:remove()
 lubimyczytac.pl##+js(abort-current-script, setProp, adsContainer)
 lubimyczytac.pl##+js(addEventListener-defuser, DOMContentLoaded, adsContainer)
@@ -10051,7 +10070,7 @@ lumiafirmware.com##+js(abort-on-property-read, adsBlocked)
 luongovincenzo.it##+js(abort-on-property-write, ai_adb)
 lupa.cz##+js(set-constant, Gallery.prototype.setupAdsGallery, noopFunc)
 luplaylu.com##+js(remove-node-text, script, showADBOverlay)
-luplaylu.com,goqbiqgfas.com,vidload.online,vvaassjjav.xyz,lplaygo.com,shii4u.media,mxdrop.*,mxzhxco8dft.com,porndish.com,gobsao8u.com,primepages.sbs,as9u7bgh9.com,g8w90qhngo.com,olympustaff.com,sugbaioug.com,gasobni.com,luluvido.com,javsek.net,gaqghe.com,stellarconductornexus.com,firestream.site,dstyladsg.com,jouasbgo.com,gosbagotui.com,animed23.com,hdporner.me,bembed.sbs,balkantelevizija.net,anitube.pro,jav-zozo.live,luluvdo.com,gbsagbo.com,viderea.site,69pedia.com,mxdrop.top,pornd.pro,hdmove99.com,thedaddy.li,miixdrop.top,aniwixi.xyz,totalsporteki.st,totalsportekhd.st,vidwara.cc,vidarae.live,streamhls.to,seriesflixhd.win,seriesflixhd.*,xcandid.vip,xcandid.top,weekendletters.store,kavero.biz,miiixdrop.net,miiixdrop.com,calyro.biz,hunkypinoy.com,miixdrop.com,porneec.com,netfapx.com,procomic.pro,osteusfilmestuga.online,asiaflix.in,b9good.co,vidmatrixa.com,vidchampions.com,vidavaca.cc,sahid4u.com,forogore.net,miiiixdrop.net,vidavaca.net,tuga.best,dyngutter.net,anime-odcinki.pl,shaheed4u.day,maxegatos.net,sflix.st,sflix.*,mods.to,miixdrop.net,kinoking.cc,dlhd.pk,boosteradx.online,cell47.com,vindaz.shop,xca.cymru,expectdynm.net,premiumporn.org,playmogo.com,shaheiid4u.net,file4go.lol,tubexplayer.com,asiaxbit.com,vidsonic.net,turkzzersifsa3.blog,paymoney.click,tpead.net,shahheid4u.net,hentaihd.xyz,hentaihd.net,hentaihd.*,erosxsun.xyz,streamdesi.com,streamingnow.mov,darkmahou.io,xshotcok.com,shiid4u.day,beruang.club,m1xdrop.*,turkifsalife16.blog,bellezashot.com,gupload.*,jav-noni.*,vidara.so,sxyland.com,vidara.to,m1xdrop.com,perisxxx.com,hexload.com,shaahed4u.net,nudesboys.com,streamix.so,turkifsalifetr1.blog,thebarchive.com,upzur.com,archived.moe,vinovo.to,vidnest.io,7fractals.icu,papashd.club,buffztreamz.shop,surfg.org,rippleplay.shop,javx357.com,shah4u.*,mangalivre.tv,sd4u.net,nonixxx.cc,pelisflix1.digital,stmup.*,ask4porn.cc,cdn1.site,vidlink.pro,sshahid4u.*,lek-manga.net,advertape.net,s1p1cd.com,7starhd.*,animefire.io,myvidplay.com,uncut99.com,hdmovie99.*,strmup.*,mens1069.com,seir-sanduk.com,cdxaws.net,piratetv.pro,shahid-4u.*,mixi-xxx.cc,vegamoviies.*,filmnudes.com,luluvid.com,md3b0j6hj.com,watchmmafull.com,shhahid4u.*,shaid4u.day,shahhid4u.cam,dsvplay.com,x18hub.com,gayfor.us,kasiporn.com,tokyocafe.org,projeihale.com,bollyflix.cards,miztv.top,daddylivestream.com,speedporn.net,darkmahou.org,file4go.com,shahidd4u.net,cizgivedizi.com,builddiamond.net,capoplay.net,thedaddy.*,fullboys.com,w4hd.com,dipelis.junctionjive.co.uk,elrefugiodelpirata.com,bokepnya.com,shahid4u.*,jav-coco.*,isekaitube.com,hentaitk.net,4chanarchives.com,turbovid.me,tvsportslive.fr,pelisxporno.net,141tube.com,tempodeconhecer.blogs.sapo.pt,siska.tv,siska.video,zetrrent.com,hentaiporno.xxx,pelisflix20.*,tvids.icu,tlnovelas.net,pencarian.link,vide0.net,hdpornflix.com,flickzap.com,bokep.im,streamingclic.com,asiaflix.*,japangaysex.com,bikinbayi.com,bokep.top,gaypornhot.com,javboys.tv,shaedh4u.net,shad4.cam,stream25.xyz,turboimagehost.com,do7go.com,bigwarp.*,animefire.plus,anime3rb.com,galinhasamurai.com,khatrimazafull.*,bgwp.cc,swipebreed.net,shahed4u.*,thekhatrimaza.ch,bigwarp.io,dooodster.com,kumanga.com,thepiratebay.zone,anichin.co.id,lulu.st,teamoney.site,watchadsontape.com,advertisertape.com,dailyuploads.net,swiftload.io,goflix.*,zpaste.net,tapeadvertisement.com,soccerstream100.to,itopmusics.com,tvappapk.com,erosscans.xyz,downarchive.org,4drumkits.com,streaming-integrale.com,adblockplustape.xyz,jav-fun.cc,clickndownload.*,clicknupload.*,tapelovesads.org,pelisflix.*,lulustream.com,veev.to,kickassanimes.*,kaas.*,kickassanime.*,d000d.com,mixdrop21.net,retrotv.org,dodz.pro,y2tube.pro,doooood.co,itopmusic.com,nlegs.com,stream.crichd.vip,d0000d.com,gettapeads.com,mixdropjmk.pw,tapeadsenjoyer.com,do0od.com,mdzsmutpcvykb.net,mdfx9dc8n.net,asialiveaction.com,myeasymusic.ir,thepiratebay10.info,edwardarriveoften.com,adricami.com,aeblender.com,animespire.net,blackporncrazy.com,erovoice.us,filthy.family,forumchat.club,freeuse.me,gamepcfull.com,influencersgonewild.org,itunesfre.com,keralatvbox.com,ladangreceh.xyz,maturegrannyfuck.com,milfmoza.com,monaskuliner.ac.id,naughtypiss.com,notformembersonly.com,ojearnovelas.com,onlyfams.net,onlyfams.org,piratefast.xyz,pmvzone.com,pornfetishbdsm.com,publicsexamateurs.com,rule34.club,sextubebbw.com,slut.mom,shadowrangers.live,shadowrangers.net,sxnaar.com,tabooflix.cc,tabooflix.org,teenporncrazy.com,torrsexvid.com,ufcfight.online,vfxmed.com,watchbrooklynnine-nine.com,wpdeployit.com,xxxfree.watch,paulkitchendark.com,camgirls.casa,ekasiwap.com,ds2play.com,mdy48tn97.com,pornhoarder.*,showmanga.blog.fc2.com,streamtape.*,akuma.moe,mdbekjwqa.pw,ebookhunter.net,peeplink.in,deepgoretube.site,kathleenmemberhistory.com,acefile.co,hdsaprevodom.com,wwwstream.pro,mixdrp.to,fsicomics.com,manga-lek.net,balkanteka.net,phenomenalityuniform.com,backfirstwo.com,r18.best,simpsonizados.me,blurayufr.xyz,fastreams.*,ytstvmovies.*,shrink.icu,watchop.live,noblocktape.com,kaoskrew.org,sitenable.*,filesdownloader.com,siteget.net,freeproxy.io,glodls.to,dlhd.*,mixdroop.*,fireload.com,doods.pro,antiadtape.com,watchpsychonline.net,justfullporn.net,nicesss.com,privatenudes.com,rivofutboltv.club,sportschamp.fun,pornoflux.com,urochsunloath.com,tapewithadblock.org,torrentdosfilmeshd1.net,anidl.org,netfuck.net,animerigel.com,jpop80ss3.blogspot.com,latinomegahd.net,streamhub.to,dooood.com,musicriders.blogspot.com,mangaclash.com,35volitantplimsoles5.com,javleak.com,daughtertraining.com,hornylips.com,originporn.com,teen-wave.com,theblueclit.com,thesexcloud.com,tightsexteens.com,seegames.xyz,cine20k.blogspot.com,enjoyhd.club,comohoy.com,pornleaks.in,alexsports.site,nsfwr34.com,watchcriminalminds.com,mimaletamusical.blogspot.com,portugues-fcr.blogspot.com,porntn.com,playdede.*,560pmovie.com,adblocktape.*,antecoxalbobbing1010.com,filmesonlinexhd.biz,nu6i-bg-net.com,sexgay18.com,ahdafnews.blogspot.com,cyamidpulverulence530.com,guidon40hyporadius9.com,vidz7.com,myvidster.com,yourupload.com,sports-stream.*,turbogvideos.com,fapptime.com,gameshdlive.xyz,worldstreams.watch,141jav.com,papahd.club,legendei.net,hentaiworld.tv,thepiratebay10.org,streamtapeadblockuser.*,enjoyhd.xyz,ohjav.com,strtapewithadblock.*,watchdoctorwhoonline.com,witanime.best,stapewithadblock.monster,hitomi.la,poapan.xyz,javboys.com,charexempire.com,extrafreetv.com,sportssoccer.club,mangoporn.net,megaddl.u4m.world,xestreams.com,tennisstreams.me,daddylivehd.*,9xmovie.*,juba-get.com,haho.moe,housecardsummerbutton.com,adblockeronstape.me,teamos.xyz,sharemods.com,amateurblog.tv,latinblog.tv,silverblog.tv,xblog.tv,pxxbay.com,wwwsct.com,gawbne.com,forex-trnd.com,masaporn.xyz,un-block-voe.net,xxx18.uno,claimlite.club,socceron.name,pornstreams.co,voeunblk.com,voeunbl0ck.com,voeunblock2.com,sgpics.net,streamgoto.*,curvaweb.com,jiofiles.org,adslink.pw,voeunblock.com,tojav.net,streamadblockplus.com,voe-unblock.*,voe.sx,oneflix.pro,meusanimes.net,xxxxvideo.uno,read-onepiece.net,nocensor.sbs,animeyt.es,mangagenki.me,sanet.st,tvseries.video,masahub.net,anime-king.com,dvdplay.*,cuevana3.fan,javmost.*,nzbstars.com,animesonehd.xyz,rintor.*,animestotais.xyz,leechall.com,123-movies.*,slink.bid,shavetape.*,hesgoal.tv,themoviesflix.*,onlyfullporn.video,plylive.me,2ddl.it,allplayer.tk,askim-bg.com,ytstv.me,androidadult.com,pahe.win,everia.club,adblockstrtape.link,adblockstrtech.link,sexdicted.com,adblockstreamtape.*,vipboxtv.*,xpornium.net,crackstreams.*,037jav.com,beinmatch.*,imgdawgknuttz.com,projectfreetv2.com,youjax.com,silverpic.com,okanime.tv,kuxxx.com,anicosplay.net,aotonline.org,hispasexy.org,pastemytxt.com,mangajokomik.blogspot.com,kantotinyo.com,virpe.cc,stape.fun,4horlover.com,crunchyscan.fr,flizmovies.*,yourdailypornvideos.ws,123movieshub.*,sakurafile.com,idolsblog.tv,tvply.me,dengeki-plusv2.xyz,itdmusics.com,hopepaste.download,filmi123.club,viprow.*,strikeout.*,scatfap.com,socceronline.me,segurosdevida.site,anonymz.com,messitv.net,123watchmovies.*,1stream.top,ytmp3eu.com,streamta.*,swzz.xyz,animesanka.*,webcamrips.com,wickedspot.org,justfullporn.org,123moviesprime.com,masahub.com,viveseries.com,1tamilmv.*,keeplinks.org,kissanimee.ru,javhun.com,findav.*,thebussybandit.com,pornofaps.com,bajarjuegospcgratis.com,balkanportal.net,celebrity-leaks.net,datawav.club,desivdo.com,directupload.net,dvdfullestrenos.com,electro-torrent.pl,femdom-joi.com,gaysex69.net,hentaistream.co,lightdl.xyz,lightdlmovies.blogspot.com,pirateiro.com,pornotorrent.com.br,sexofilm.co,sportstream.tv,torrage.info,video.az,vstorrent.org,watchjavidol.com,xanimeporn.com,javhoho.com,xsober.com,kinemania.tv,manga-mx.com,gambarbogel.xyz,mediapemersatubangsa.com,gomo.to,9anime.*,strtapeadblock.me,myonvideo.com,hwnaturkya.com,lechetube.com,cinema.cimatna.com,password69.com,film1k.com,prostylex.org,pepperlive.info,manyakan.com,hitprn.com,streamzz.*,123moviesg.com,tvplusgratis.com,ask4movie.*,hollymoviehd.cc,123movieshd.*,movi.pk,findporn.*,zeriun.cc,smallencode.me,hexupload.net,123movies-hd.online,adictosalatele.com,filmesonlinex.org,popimed.com,adz7short.space,mixdrop.sx,gledajcrtace.xyz,jpopsingles.eu,xxxwebdlxxx.top,anroll.net,sextgem.com,watchseries.*,imgsto.com,wowlive.info,ustream.to,jorpetz.com,daddyhd.com,daddylive.*,rapelust.com,videostreaming.rocks,imx.to,zonarutoppuden.com,yomovies.*,incestflix.com,dood.yt,dood.re,dood.wf,dood.la,dood.pm,dood.so,dood.to,dood.watch,dood.ws,sports24.*,linkebr.com,videoproxy.*,thiruttuvcd.xyz,smoner.com,movie8k.*,clipwatching.*,strtape.*,vipbox.ga,ccurl.net,usagoals.*,xxvideoss.org,zplayer.live,dropgalaxy.com,streamsport.*,wigilive.com,itopmusic.org,givemenflstreams.com,givemenbastreams.com,proxybit.*,batoscan.net,rule34hentai.net,kwik.cx,illink.net,300mbplus.*,hala-tube.net,hqcelebcorner.net,shrinkme.in,upstream.to,link1s.net,get-to.link,mirrorace.*,300mbfilms.*,hiperdex.com,rawdex.net,verpornocomic.com,scnlog.me,linkjust1.com,iklandb.com,bestjavs.com,nocensor.*,thepiratebay0.org,scat.gold,clik.pw,animeblkom.net,freeomovie.to,leechpremium.link,uii.io,short.pe,snahp.it,animeshouse.net,porncomix.info,7r6.com,zobacz.ws,legendas.dev,sukidesuost.info,animeuniverse.it,drycounty.com,mitly.us,ouo.io,cda-tv.pl,picbaron.com,skidrowcodex.net,streamz.*,business-mortgage.pw,credits-loan.pw,business-credits.cc,business-mortgage.info,filma24.*,playtube.ws,pornxbit.com,pornxday.com,rifurl.com,imgrock.net,piratebay.live##+js(abort-current-script, atob, /popundersPerIP[\s\S]*?(Date|createElement)[\s\S]*?getElementsByTagName[\s\S]*?insertBefore|w47DisKcw5g/)
+luplaylu.com,goqbiqgfas.com,vidload.online,vvaassjjav.xyz,lplaygo.com,shii4u.media,mxdrop.*,mxzhxco8dft.com,porndish.com,gobsao8u.com,primepages.sbs,as9u7bgh9.com,g8w90qhngo.com,olympustaff.com,sugbaioug.com,gasobni.com,luluvido.com,javsek.net,gaqghe.com,stellarconductornexus.com,firestream.site,dstyladsg.com,jouasbgo.com,gosbagotui.com,animed23.com,hdporner.me,bembed.sbs,balkantelevizija.net,anitube.pro,jav-zozo.live,luluvdo.com,gbsagbo.com,viderea.site,69pedia.com,mxdrop.top,pornd.pro,hdmove99.com,dlstreams.pk,miixdrop.top,aniwixi.xyz,totalsporteki.st,totalsportekhd.st,vidwara.cc,vidarae.live,streamhls.to,seriesflixhd.win,seriesflixhd.*,xcandid.vip,xcandid.top,weekendletters.store,kavero.biz,miiixdrop.net,miiixdrop.com,calyro.biz,hunkypinoy.com,miixdrop.com,porneec.com,netfapx.com,procomic.pro,osteusfilmestuga.online,asiaflix.in,b9good.co,vidmatrixa.com,vidchampions.com,vidavaca.cc,sahid4u.com,forogore.net,miiiixdrop.net,vidavaca.net,tuga.best,dyngutter.net,anime-odcinki.pl,shaheed4u.day,maxegatos.net,sflix.st,sflix.*,mods.to,miixdrop.net,kinoking.cc,dlhd.pk,boosteradx.online,cell47.com,vindaz.shop,xca.cymru,expectdynm.net,premiumporn.org,playmogo.com,shaheiid4u.net,file4go.lol,tubexplayer.com,asiaxbit.com,vidsonic.net,turkzzersifsa3.blog,paymoney.click,tpead.net,shahheid4u.net,hentaihd.xyz,hentaihd.net,hentaihd.*,erosxsun.xyz,streamdesi.com,streamingnow.mov,darkmahou.io,xshotcok.com,shiid4u.day,beruang.club,m1xdrop.*,turkifsalife16.blog,bellezashot.com,gupload.*,jav-noni.*,vidara.so,sxyland.com,vidara.to,m1xdrop.com,perisxxx.com,hexload.com,shaahed4u.net,nudesboys.com,streamix.so,turkifsalifetr1.blog,thebarchive.com,upzur.com,archived.moe,vinovo.to,vidnest.io,7fractals.icu,papashd.club,buffztreamz.shop,surfg.org,rippleplay.shop,javx357.com,shah4u.*,mangalivre.tv,sd4u.net,nonixxx.cc,pelisflix1.digital,stmup.*,ask4porn.cc,cdn1.site,vidlink.pro,sshahid4u.*,lek-manga.net,advertape.net,s1p1cd.com,7starhd.*,animefire.io,myvidplay.com,uncut99.com,hdmovie99.*,strmup.*,mens1069.com,seir-sanduk.com,cdxaws.net,piratetv.pro,shahid-4u.*,mixi-xxx.cc,vegamoviies.*,filmnudes.com,luluvid.com,md3b0j6hj.com,watchmmafull.com,shhahid4u.*,shaid4u.day,shahhid4u.cam,dsvplay.com,x18hub.com,gayfor.us,kasiporn.com,tokyocafe.org,projeihale.com,bollyflix.cards,miztv.top,daddylivestream.com,speedporn.net,darkmahou.org,file4go.com,shahidd4u.net,cizgivedizi.com,builddiamond.net,capoplay.net,thedaddy.*,fullboys.com,w4hd.com,dipelis.junctionjive.co.uk,elrefugiodelpirata.com,bokepnya.com,shahid4u.*,jav-coco.*,isekaitube.com,hentaitk.net,4chanarchives.com,turbovid.me,tvsportslive.fr,pelisxporno.net,141tube.com,tempodeconhecer.blogs.sapo.pt,siska.tv,siska.video,zetrrent.com,hentaiporno.xxx,pelisflix20.*,tvids.icu,tlnovelas.net,pencarian.link,vide0.net,hdpornflix.com,flickzap.com,bokep.im,streamingclic.com,asiaflix.*,japangaysex.com,bikinbayi.com,bokep.top,gaypornhot.com,javboys.tv,shaedh4u.net,shad4.cam,stream25.xyz,turboimagehost.com,do7go.com,bigwarp.*,animefire.plus,anime3rb.com,galinhasamurai.com,khatrimazafull.*,bgwp.cc,swipebreed.net,shahed4u.*,thekhatrimaza.ch,bigwarp.io,dooodster.com,kumanga.com,thepiratebay.zone,anichin.co.id,lulu.st,teamoney.site,watchadsontape.com,advertisertape.com,dailyuploads.net,swiftload.io,goflix.*,zpaste.net,tapeadvertisement.com,soccerstream100.to,itopmusics.com,tvappapk.com,erosscans.xyz,downarchive.org,4drumkits.com,streaming-integrale.com,adblockplustape.xyz,jav-fun.cc,clickndownload.*,clicknupload.*,tapelovesads.org,pelisflix.*,lulustream.com,veev.to,kickassanimes.*,kaas.*,kickassanime.*,d000d.com,mixdrop21.net,retrotv.org,dodz.pro,y2tube.pro,doooood.co,itopmusic.com,nlegs.com,stream.crichd.vip,d0000d.com,gettapeads.com,mixdropjmk.pw,tapeadsenjoyer.com,do0od.com,mdzsmutpcvykb.net,mdfx9dc8n.net,asialiveaction.com,myeasymusic.ir,thepiratebay10.info,edwardarriveoften.com,adricami.com,aeblender.com,animespire.net,blackporncrazy.com,erovoice.us,filthy.family,forumchat.club,freeuse.me,gamepcfull.com,influencersgonewild.org,itunesfre.com,keralatvbox.com,ladangreceh.xyz,maturegrannyfuck.com,milfmoza.com,monaskuliner.ac.id,naughtypiss.com,notformembersonly.com,ojearnovelas.com,onlyfams.net,onlyfams.org,piratefast.xyz,pmvzone.com,pornfetishbdsm.com,publicsexamateurs.com,rule34.club,sextubebbw.com,slut.mom,shadowrangers.live,shadowrangers.net,sxnaar.com,tabooflix.cc,tabooflix.org,teenporncrazy.com,torrsexvid.com,ufcfight.online,vfxmed.com,watchbrooklynnine-nine.com,wpdeployit.com,xxxfree.watch,paulkitchendark.com,camgirls.casa,ekasiwap.com,ds2play.com,mdy48tn97.com,pornhoarder.*,showmanga.blog.fc2.com,streamtape.*,akuma.moe,mdbekjwqa.pw,ebookhunter.net,peeplink.in,deepgoretube.site,kathleenmemberhistory.com,acefile.co,hdsaprevodom.com,wwwstream.pro,mixdrp.to,fsicomics.com,manga-lek.net,balkanteka.net,phenomenalityuniform.com,backfirstwo.com,r18.best,simpsonizados.me,blurayufr.xyz,fastreams.*,ytstvmovies.*,shrink.icu,watchop.live,noblocktape.com,kaoskrew.org,sitenable.*,filesdownloader.com,siteget.net,freeproxy.io,glodls.to,dlhd.*,mixdroop.*,fireload.com,doods.pro,antiadtape.com,watchpsychonline.net,justfullporn.net,nicesss.com,privatenudes.com,rivofutboltv.club,sportschamp.fun,pornoflux.com,urochsunloath.com,tapewithadblock.org,torrentdosfilmeshd1.net,anidl.org,netfuck.net,animerigel.com,jpop80ss3.blogspot.com,latinomegahd.net,streamhub.to,dooood.com,musicriders.blogspot.com,mangaclash.com,35volitantplimsoles5.com,javleak.com,daughtertraining.com,hornylips.com,originporn.com,teen-wave.com,theblueclit.com,thesexcloud.com,tightsexteens.com,seegames.xyz,cine20k.blogspot.com,enjoyhd.club,comohoy.com,pornleaks.in,alexsports.site,nsfwr34.com,watchcriminalminds.com,mimaletamusical.blogspot.com,portugues-fcr.blogspot.com,porntn.com,playdede.*,560pmovie.com,adblocktape.*,antecoxalbobbing1010.com,filmesonlinexhd.biz,nu6i-bg-net.com,sexgay18.com,ahdafnews.blogspot.com,cyamidpulverulence530.com,guidon40hyporadius9.com,vidz7.com,myvidster.com,yourupload.com,sports-stream.*,turbogvideos.com,fapptime.com,gameshdlive.xyz,worldstreams.watch,141jav.com,papahd.club,legendei.net,hentaiworld.tv,thepiratebay10.org,streamtapeadblockuser.*,enjoyhd.xyz,ohjav.com,strtapewithadblock.*,watchdoctorwhoonline.com,witanime.best,stapewithadblock.monster,hitomi.la,poapan.xyz,javboys.com,charexempire.com,extrafreetv.com,sportssoccer.club,mangoporn.net,megaddl.u4m.world,xestreams.com,tennisstreams.me,daddylivehd.*,9xmovie.*,juba-get.com,haho.moe,housecardsummerbutton.com,adblockeronstape.me,teamos.xyz,sharemods.com,amateurblog.tv,latinblog.tv,silverblog.tv,xblog.tv,pxxbay.com,wwwsct.com,gawbne.com,forex-trnd.com,masaporn.xyz,un-block-voe.net,xxx18.uno,claimlite.club,socceron.name,pornstreams.co,voeunblk.com,voeunbl0ck.com,voeunblock2.com,sgpics.net,streamgoto.*,curvaweb.com,jiofiles.org,adslink.pw,voeunblock.com,tojav.net,streamadblockplus.com,voe-unblock.*,voe.sx,oneflix.pro,meusanimes.net,xxxxvideo.uno,read-onepiece.net,nocensor.sbs,animeyt.es,mangagenki.me,sanet.st,tvseries.video,masahub.net,anime-king.com,dvdplay.*,cuevana3.fan,javmost.*,nzbstars.com,animesonehd.xyz,rintor.*,animestotais.xyz,leechall.com,123-movies.*,slink.bid,shavetape.*,hesgoal.tv,themoviesflix.*,onlyfullporn.video,plylive.me,2ddl.it,allplayer.tk,askim-bg.com,ytstv.me,androidadult.com,pahe.win,everia.club,adblockstrtape.link,adblockstrtech.link,sexdicted.com,adblockstreamtape.*,vipboxtv.*,xpornium.net,crackstreams.*,037jav.com,beinmatch.*,imgdawgknuttz.com,projectfreetv2.com,youjax.com,silverpic.com,okanime.tv,kuxxx.com,anicosplay.net,aotonline.org,hispasexy.org,pastemytxt.com,mangajokomik.blogspot.com,kantotinyo.com,virpe.cc,stape.fun,4horlover.com,crunchyscan.fr,flizmovies.*,yourdailypornvideos.ws,123movieshub.*,sakurafile.com,idolsblog.tv,tvply.me,dengeki-plusv2.xyz,itdmusics.com,hopepaste.download,filmi123.club,viprow.*,strikeout.*,scatfap.com,socceronline.me,segurosdevida.site,anonymz.com,messitv.net,123watchmovies.*,1stream.top,ytmp3eu.com,streamta.*,swzz.xyz,animesanka.*,webcamrips.com,wickedspot.org,justfullporn.org,123moviesprime.com,masahub.com,viveseries.com,1tamilmv.*,keeplinks.org,kissanimee.ru,javhun.com,findav.*,thebussybandit.com,pornofaps.com,bajarjuegospcgratis.com,balkanportal.net,celebrity-leaks.net,datawav.club,desivdo.com,directupload.net,dvdfullestrenos.com,electro-torrent.pl,femdom-joi.com,gaysex69.net,hentaistream.co,lightdl.xyz,lightdlmovies.blogspot.com,pirateiro.com,pornotorrent.com.br,sexofilm.co,sportstream.tv,torrage.info,video.az,vstorrent.org,watchjavidol.com,xanimeporn.com,javhoho.com,xsober.com,kinemania.tv,manga-mx.com,gambarbogel.xyz,mediapemersatubangsa.com,gomo.to,9anime.*,strtapeadblock.me,myonvideo.com,hwnaturkya.com,lechetube.com,cinema.cimatna.com,password69.com,film1k.com,prostylex.org,pepperlive.info,manyakan.com,hitprn.com,streamzz.*,123moviesg.com,tvplusgratis.com,ask4movie.*,hollymoviehd.cc,123movieshd.*,movi.pk,findporn.*,zeriun.cc,smallencode.me,hexupload.net,123movies-hd.online,adictosalatele.com,filmesonlinex.org,popimed.com,adz7short.space,mixdrop.sx,gledajcrtace.xyz,jpopsingles.eu,xxxwebdlxxx.top,anroll.net,sextgem.com,watchseries.*,imgsto.com,wowlive.info,ustream.to,jorpetz.com,daddyhd.com,daddylive.*,rapelust.com,videostreaming.rocks,imx.to,zonarutoppuden.com,yomovies.*,incestflix.com,dood.yt,dood.re,dood.wf,dood.la,dood.pm,dood.so,dood.to,dood.watch,dood.ws,sports24.*,linkebr.com,videoproxy.*,thiruttuvcd.xyz,smoner.com,movie8k.*,clipwatching.*,strtape.*,vipbox.ga,ccurl.net,usagoals.*,xxvideoss.org,zplayer.live,dropgalaxy.com,streamsport.*,wigilive.com,itopmusic.org,givemenflstreams.com,givemenbastreams.com,proxybit.*,batoscan.net,rule34hentai.net,kwik.cx,illink.net,300mbplus.*,hala-tube.net,hqcelebcorner.net,shrinkme.in,upstream.to,link1s.net,get-to.link,mirrorace.*,300mbfilms.*,hiperdex.com,rawdex.net,verpornocomic.com,scnlog.me,linkjust1.com,iklandb.com,bestjavs.com,nocensor.*,thepiratebay0.org,scat.gold,clik.pw,animeblkom.net,freeomovie.to,leechpremium.link,uii.io,short.pe,snahp.it,animeshouse.net,porncomix.info,7r6.com,zobacz.ws,legendas.dev,sukidesuost.info,animeuniverse.it,drycounty.com,mitly.us,ouo.io,cda-tv.pl,picbaron.com,skidrowcodex.net,streamz.*,business-mortgage.pw,credits-loan.pw,business-credits.cc,business-mortgage.info,filma24.*,playtube.ws,pornxbit.com,pornxday.com,rifurl.com,imgrock.net,piratebay.live##+js(abort-current-script, atob, /popundersPerIP[\s\S]*?(Date|createElement)[\s\S]*?getElementsByTagName[\s\S]*?insertBefore|w47DisKcw5g/)
 luplaylu.com,luluvido.com,upbolt.to,bestbondagevideos.com,up4fun.top,luluvid.com,luluvdoo.com,savefiles.com,rubyvidhub.com,streamruby.com,lulustream.com,luluvdo.com##+js(abort-on-property-read, showADBOverlay)
 luplaylu.com,luluvido.com,upbolt.to,bestbondagevideos.com,up4fun.top,luluvid.com,luluvdoo.com,savefiles.com,rubyvidhub.com,streamruby.com,lulustream.com,luluvdo.com##+js(abort-on-stack-trace, $, showADBOverlay)
 luscious.net##+js(set-constant, LusciousBetterJsPop.add, noopFunc)
@@ -10141,6 +10160,7 @@ mail.aol.com###gpt-iframe-top_right-gam-display
 mail.aol.com##div[data-test-id="mail-app-main-content"] ul[role="list"] > li:has(a[data-test-id="pencil-ad-messageList"])
 mail.aol.com##div[data-test-id="pencil-ad"]
 mail.aol.com##div[style^="padding:"] div[aria-hidden="true"]  div.mb-1.text-xs.font-medium
+mail.bg###main-billboard-spacer
 mail.com##+js(abort-current-script, Date, uabp)
 mail.com##.blocks > div.block:has(> div.ad-container)
 mail.com##.content-wrapper > div[data-mod-name="container"]:has(> div > p:contains(/sponsored news/i))
@@ -10174,6 +10194,7 @@ malaysiakini.com##.flex:has(> div.flex > div.relative > div.adunitContainer)
 malaysiastock.biz##+js(set-constant, canRunAds, true)
 maltatoday.com.mt##+js(abort-current-script, $, currentSkin)
 mamadu.pl##+js(google-ima)
+mamotoja.pl,polki.pl,viva.pl,national-geographic.pl,kobieta.pl,mojegotowanie.pl,przyslijprzepis.pl,mojpieknyogrod.pl,glamour.pl,elle.pl##.ecomm-boxd
 manageditmag.co.uk##+js(addEventListener-defuser, click, window.open)
 managingmadrid.com,bavarianfootballworks.com##div[class]:has(> div[data-concert]:only-child)
 manawatch.com,pornhub-sexfilme.net,pornojenny.net,pornoleon.com,herzporno.net,girlsofdesire.org,faptor.com,truyen-hentai.com,darknessporn.com,familyporner.com,freepublicporn.com,pisshamster.com,punishworld.com,xanimu.com,javvideoporn.com,hqbang.com,hentai2w.com,hot-sex-tube.com,javtsunami.com,fetishshrine.com,gaytail.com,zubby.com,hentaiarena.com,saradahentai.com,anysex.com,ytboob.com,multporn.net,fapnado.com,yespornpleasexxx.com,fux.com,fetish-bb.com,xxxextreme.org,eporner.com,pandamovies.me,thehentaiworld.com,jizz.us,pornhd.com,tubsexer.com,besthugecocks.com,sundukporno.com,zalupok.com,xxxmaturevideos.com,daftporn.com,get-to.link,imgtorrnt.in,pornyfap.com,rumporn.com,soyoungteens.com##+js(addEventListener-defuser, getexoloader)
@@ -10212,11 +10233,9 @@ manilatimes.net##.article-body-content > .fixed-gray-color
 manithan.com##.blurb
 manoramaonline.com##.cmp-container > div.experiencefragment:has(> div.cmp-container > div.embed > div.advtBlock)
 manualslib.es,manualslib.de,manualslib.com##.manualban
-manutd.one##.nz-ad-card
 many.xxx,guru.porn,upornia.*##.video-right-top
 manysex.com,xjav.tube,tubepornclassic.com##.jwplayer > span[style="display:flex !important"] > div > div
 manytoon.com##+js(abort-on-property-write, adsConfig)
-maps.roadtrippers.com##.rt-ad-container
 mapy.meteo.pl#@#.project-title.control-wrapper
 marca.com#@#div[id^="div-gpt-ad-"]
 marca.com,forex-nawigator.biz,jakdojade.pl,metro.co.uk,pokeflix.tv,tabiris.com,4kwallpapers.com,phys.org,gadgetversus.com,guideoftheworld.com,wpteq.org,forocoches.com,0115765.com,graphicget.com,nichepcgamer.com,aquafora.nl,bestreamsports.org,free-play-mahjong.com,toramemoblog.com,plejada.pl,wiki3.jp,3dgifmaker.com,betaprofiles.com,tvonline123.com,sshkit.com,meneame.net,fakt.pl,eggnsemulator.com,nintendoswitchroms.net,tvn.pl,halkarz.com,businessinsider.com.pl,learn-japanese-adventure.com,thetvdb.com,aranzulla.it,drikpanchang.com,ettoday.net,smstome.com,tvp.info,medevel.com,abczdrowie.pl,tvn24.pl,nikkei225jp.com,apuntesdeingles.com,cnbeta.com.tw,lidovky.cz,gazeta.pl,animefillerlist.com,i.pl,interia.pl,japan.techinsight.jp,f1-gate.com,dailymail.co.uk##body div.fc-ab-root:not(#style_important):style(display: none !important;)
@@ -10226,6 +10245,7 @@ marinetraffic.live##+js(no-setInterval-if, /adblock/i)
 marinetraffic.live##+js(no-setTimeout-if, /adblock/i)
 marinetraffic.live,gamezizo.com,cimanowtv.com,weakstreams.online,online-stopwatch.com,formula1streams.club,web.yokugames.com,cimavids.live,cimanow.*,cnvids.com,classic-retro-games.com,ytmp3.cc,lastpass.com,jsoneditoronline.org,ascoltareradio.com,bg-radio.org,ceskaradiaonline.cz,ecouterradioenligne.com,emisora.cl,emisora.org.es,emisoras.com.gt,emisoras.com.mx,emisoras.com.py,nederlandseradio.nl,nettiradiot.org,nettradionorge.com,onlineradio.pl,radio.cd,radio.co.ci,radio.co.cm,radio.co.dk,radio.co.ma,radio.co.si,radio.ht,radio.mg,radio.org.ro,radio.org.se,radio.pp.ru,radio.sn,radioalgerie.eu,radioarg.com,radiohallgatas.hu,radioonline.com.pt,radios.co.at,radios.co.cr,radios.co.ni,radios.co.ve,radios.com.bo,radios.com.co,radios.com.do,radios.com.ec,radios.com.pa,radios.com.pe,radios.com.sv,radios.com.uy,radios.hn,radios.hr,radios.org.il,radiosaovivo.net,radiosdecuba.com,radiosdepuertorico.com,radiosonline.be,radiosonline.ch,radiotunisienne.org,radioua.net,radyodinle.fm,surinaamseradio.com###ad
 mariogames.be#@##adsContainer
+maritime-executive.com,freeroms.com,watcher.guru,thehindubusinessline.com,news18.com##.add
 marketmovers.it##.adsbygoogle
 marketplace.zoom.us#@#.oas-container
 marketwatch.com###__next > div[class*="css-"]:has(> div.region-full > div[class*="css-"] div.dianomi_context)
@@ -10262,6 +10282,8 @@ mathrubhumi.com##.mpp-ad-container
 mathrubhumi.com##.mpp-main-element-sponsor-container
 mathway.com###static-ad-right-alt
 mathway.com##.mw-static-left > div#container:style(width: 100% !important;)
+mathway.com##.mweb-ad
+mathway.com##html.mw-mweb-live body:style(padding-bottom: 0 !important;)
 matureporn.com,machotube.tv##.b-randoms-col
 matzoo.pl##+js(no-setInterval-if, bait.offsetParent)
 mavericktruckclub.com##.message-body > div[data-position^="post_below_content_"]
@@ -10317,6 +10339,7 @@ mediaite.com##+js(set-cookie, am-sub, 1)
 mediateka.pl##+js(set-constant, adblockBait, '')
 medicalnewstoday.com##span ~ div[class]:has(> aside[class] div[data-empty="true"])
 medonet.pl##.ods-ads__ad-space
+medonet.pl,onet.pl##body div.fc-ab-root:not(#style_important):style(display: none !important;)
 medonet.pl,onet.pl##body:style(overflow: visible !important;)
 medonet.pl,onet.pl##div[class*="ad" i][style^="width: 1px; height: 1px; position: absolute; left: -10000px; top: -"]:style(display: block !important;)
 medonet.pl,plejada.pl,onet.pl,auto-swiat.pl,komputerswiat.pl##.ods-ads__ph
@@ -10419,6 +10442,7 @@ milanworld.net##div[aria-label="Advertisement"]
 milfcaps.com,book18.fans,hpjav.in,openload.mov,nyahentai.*,javfan.one,jav.direct,javmix.tv,livecamrips.tv,whoreshub.com,mdhstream.cc,forums.socialmediagirls.com##+js(addEventListener-defuser, load, puURLstrpcht)
 milfcaps.com,leakslove.com##.header-ad-all
 milffox.com###native
+milffox.com###player_container + div.p-ig
 milffox.com###side_content:has(> div.con > div[class$="_banner"])
 milffox.com###thumbs:has(> div.con > ul > script#fapcash-videos)
 milffuck.fun###spotholder
@@ -10476,6 +10500,7 @@ missavtv.com##+js(prevent-fetch, www3.doubleclick.net)
 misterdonghua.in##+js(google-ima)
 mistrzowie.org###skyRightWrapper
 mistrzowie.org,kwejk.pl##.ads
+mitaku.net###secondary > .widget_media_image > .wp-block-image > a:not([href*="mitaku.net"]) > img
 mitaku.net##+js(abort-current-script, document.createElement, appendTo:)
 mitly.us##+js(no-window-open-if)
 mitula.com.au#@#.adsList
@@ -10539,6 +10564,7 @@ mobdisc.com##a[class="b-download__button"][href^="//"][rel]
 mobilarena.hu###right > div[class*=" "]:has(> [style^="width: calc("][style*="height: calc("][onclick*="/kapcsolodas.php?"])
 mobilarena.hu###top > div.container.bg-transparent.overflow-hidden > div:not([class^="content"])
 mobilarena.hu##div[class]:has(> div[onclick^="$.ajax('https://mobilarena.hu/muvelet/hozzaferes/kapcsolodas.php"])
+mobilarena.hu##div[itemprop="articleBody"] > [class] > [style^="width: calc("][style*="height: calc("]
 mobilarena.hu##div[itemprop="articleBody"] > [class]:has(> [style^="width: calc("][style*="height: calc("])
 mobilarena.hu##div[onclick^="$.ajax('https://mobilarena.hu/muvelet/hozzaferes/kapcsolodas.php"]
 mobiledokan.co##span.stream-title:contains(/^Advertisement$/)
@@ -10639,7 +10665,6 @@ moviekhhd.biz###Ads + .tooltip
 moviekhhd.biz##+js(no-setTimeout-if, ads/Ads)
 moviekhhd.biz##a[target="_blank"] > img[src^="ads/"]
 movielair.cc##+js(abort-on-stack-trace, document.createElement, addSponder)
-moviemeter.com##.leaderboard-bar
 moviemeter.com##.small-leaderboard
 movienestbd.*,movienestbd.best##+js(addEventListener-defuser, click, openLink)
 movies123-online.me##a[href$="/premium-membership"] > img
@@ -10773,7 +10798,6 @@ myhentaicomics.com##.comics-grid > li.item:has(> div[class^="image-container"] >
 myhentaicomics.com##.header-image:style(min-height: 0 !important;)
 myhentaicomics.com##center > div[style^="min-height:"]:has(>ins[data-revive-zoneid])
 myhentaigallery.com##.comics-grid > li.item.image-block
-myhentaigallery.com##center:has(> div.gallery2-container)
 myhentaigallery.com,hdzog.com,voyeurhit.com##.footer-banners
 myhome.ge##div[class*="md\:flex h-\[100px\] md\:h-\[90px\]"]
 myhomebook-magazine.com,streamvid.cc,freexcafe.com,freac.org,journaldemontreal.com,securityweek.com,educaplay.com,cloudplayer.online,goldenbbw.com,streamvid.co,eatcells.com,vidload.co###banner
@@ -10791,6 +10815,7 @@ mylust.com##.content > .list_info > .row:last-child
 mylust.com##.no_pop.centeredbox
 mylust.com##div[class^="span"] > div.box:has(> div.title:contains(Advertisement))
 myneobuxportal.com##+js(set-constant, jQuery.adblock, false)
+myplaycity.com##.billborad_snigel
 mypolitics.pl#@#.fade-enter-done
 mypornstarbook.net##div[class^="reklama"]
 myrateplan.com##+js(set-constant, adblockEnabled, false)
@@ -10825,8 +10850,6 @@ n1info.rs##.banner-promotion
 n1info.si##.ad-loading-placeholder
 n1info.si##.banner-promotion
 n1info.si##.linker-widget-col:has(> a[title="Sponzorirano"])
-n1mwq.org,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,bysevepoin.com,arbitrarydecisions.com##+js(json-prune, adblock_detection force_disable_adblock)
-n1mwq.org,govid.live,bysezoxexe.com,dismz4n3wp6xnr3.org,nzn3.org,asd.ink,wmovies.one,2embed.org,vidnest.io,vidara.so,vidara.to,doramasonline.org,asd.pics,seeflix.to,stmup.*,s1p1cd.com,strmup.*,flashstream.cc,vixcloud.*,dovkembed.pw,daddylive3.com,ico3c.com,jhdanime.live,tuktukcenma.cam,dramafire.site,miravd.com,3isk.icu,3isk.info,mlbbox.me,icma.az,embedtv.net,megaup.net,luluvid.com,baxoi.buzz,dlhd.*,kaoruhana.com,hianime.to,capo6play.com,fastflix.top,curiosidadtop.com,asd.homes,dorawatch.net,zorroplay.xyz,rpmvid.com,olympustaff.com,hianime.nz,streamcasthub.store,luluvdoo.com,bigwarp.*,cuevana.*,tinyzonetv.cc,youtubemp4.to,forcedtoplay.xyz,cricstreams.re,luckypatchers.com,nmac.to,kinoger.*,snowmtl.ru,animeflv.net,dbsullca.com,topembed.pw,xsportbox.com,linksly.co,anidl.org,hxfile.co,aniworld.to,bclikeqt.com,serien.cam,190.115.18.20,superfilmes.tv,gofilmes.me,warezcdn.com,gowatchseries.*,onlinevideoconverter.com,shadowrangers.live,serienstream.to,goyabu.com,190.115.18.20,databasegdriveplayer.*,watchomovies.*,stream-complet.biz,hh3dhay.com,animesonehd.xyz,cinemakottaga.*,mangahere.today,manganatos.com,animepahe.*,moviesverse.*,messitv.net,slink.bid,shavetape.*,imgbase.ru,klubsports.xyz,world4ufree1.*,simsdom.com,send.cm,sampledrive.in,telefullenvivo.com,streamtapeadblock.*,bflix.to,speedostream.com,yomovies.*,9xmovie.click,airportseirosafar.com,filmovi.ws,gentlewasher.com,mobilephonedir.com,mobiro.org,mp3-gratis.it,mp3-vk.ru,rojadirectahd.online,vbox7-mp3.info,vkmp3s.ru,getmega.net,mobdropro.com,askim-bg.com,comofuncionaque.com,hdzone.org,hwnaturkya.com,ibrasoftware.com,mega-mkv.com,nosong.ru,vkmp3.*,vudeo.io,crystal-launcher.net,crystal-launcher.pl,streamz.ws,animefreak.*,streaming-french.com,watchserieshd.*,lrepacks.net,animeonline.ninja,ssoap2day.*,bmovies.*,techgeek.digital,hurawatch.*,jujutsukaisen-manga.online,pelismart.com,pelismarthd.com,up-load.io,cima-club.*,yesmovies.*,adblockstrtape.link,adblockstrtech.link,vidoo.org,gomoviefree.*,extreme-down.plus,noob4cast.com,cricplay2.xyz,nba-streams.online,mangasco.com,masengwa.com,adblockstreamtape.*,hurawatch.at,tainio-mania.online,vipboxtv.*,upbam.org,myviid.com,vidbam.org,stardima.net,stardima.com,unblockedsites.net,serieskao.*,dartsstream.me,golfstreams.me,motogpstream.me,rugbystreams.me,socceronline.me,tennisstreams.me,boxingstreams.me,ufcstream.me,mlbstream.me,nbastream.nu,divicast.com,uploadflix.org,gdriveplayer.to,lookmoviess.com,beinmatch.*,imgdawgknuttz.com,tv.hd44.net,123-movies.*,dramacool.*,vanime.co,kiss-anime.*,okanime.tv,wat32.tv,eplayvid.*,tvply.me,projectfreetv2.com,faselhd.*,123movie.*,mycima.ink,nocensor.*,shahed4u.*,animeunity.*,mp4upload.com,fmovies.*##+js(abort-current-script, document.createElement, delete window)
 nabzclan.vip##+js(prevent-fetch, pagead2.googlesyndication.com)
 nabzclan.vip##+js(set-constant, adsbygoogle, {})
 nadmorski24.pl##.jsBanner
@@ -10919,6 +10942,7 @@ net.hr##div[style="padding:0;margin:0;position:relative;width:100%;height:100%"]
 net11.cc##+js(no-setTimeout-if, /\.removeClass/, 5000)
 net11.cc#@#.ad-unit:not(.textads)
 netfapx.com##+js(abort-on-property-write, window.onload)
+netflav.com##.ads_video_overlay_iframe
 netflav.com##.video_iframe_overlay_absolute_background_container
 netflix.com##+js(json-prune, data.pinotPausedPlaybackPage)
 netflix.com##+js(json-prune, result.adverts)
@@ -10986,7 +11010,6 @@ newslywire.com,investgyaan.com,odiadjsong.in,hypicapk.co.in,ugmodzz.blogspot.com
 newsmax.com##div[class^="dfp-article-ad-"]
 newsmemory.com##div[id^="contArea"][id*="Ads"]
 newsmondo.it##+js(set-constant, adBlockRunning, false)
-newsnow.com##.hero-wrapper
 newsnow.com,newsnow.co.uk##+js(set-constant, nnad.networks.house.displayHouseAd, noopFunc, , , true)
 newsnow.com,newsnow.co.uk##.container__group:has(> .ad__container:only-child)
 newsnow.com,newsnow.co.uk##.newsfeed__inner > div:has(> div.container__group > div.ad__container)
@@ -11111,7 +11134,7 @@ novinky.cz#@#+js(acis, String.fromCharCode)
 novinky.cz,seznamzpravy.cz##+js(remove-cookie, qusnyQusny)
 novinky.cz,seznamzpravy.cz##div[data-e2e="mol-advert"]
 now.us,now.gg##+js(prevent-fetch, pagead2.googlesyndication.com)
-noxx.to##+js(remove-node-text, script, _0xmax)
+noxx.gg##+js(abort-current-script, atob, _0x)
 nsfw247.to##body:style(padding-top: 0 !important;)
 nsw2u.*##+js(abort-on-stack-trace, XMLHttpRequest, /Te[\s\S]*?rr[\s\S]*?Xe/)
 ntuplay.xyz##+js(no-window-open-if)
@@ -11162,6 +11185,10 @@ nytimes.com#@#iframe[width="100%"][height="120"]:not([src*="bandcamp.com"], [src
 nytimes.com,nytimesn7cgmftshazwhfgzm37qxb44r64ytbb2dj3x62d2lljsciiyd.onion###stream-panel > .supplemental > aside[class]:style(border-top:0!important;)
 nytimes.com,nytimesn7cgmftshazwhfgzm37qxb44r64ytbb2dj3x62d2lljsciiyd.onion###stream-panel ol > div[id^="mid"][type="supplemental"]
 nytimes.com,nytimesn7cgmftshazwhfgzm37qxb44r64ytbb2dj3x62d2lljsciiyd.onion#@##bottom-wrapper
+nyxporn.com,pornwatch.ws,speedporn.net,xtapes.me,adultdvdparadise.org,watchfreexxx.net##+js(set-constant, UAMD.u, undefined)
+nyxporn.com,pornwatch.ws,speedporn.net,xtapes.me,adultdvdparadise.org,watchfreexxx.net##.card--zn
+nyxporn.com,pornwatch.ws,speedporn.net,xtapes.me,adultdvdparadise.org,watchfreexxx.net##.hlm-pop
+nyxporn.com,pornwatch.ws,speedporn.net,xtapes.me,adultdvdparadise.org,watchfreexxx.net##.zn
 nzbstars.com##+js(abort-current-script, document.getElementById, window.location.replace)
 nzbstars.com##+js(abort-on-property-write, Pub2)
 o2.pl##.relative.items-center .w-full > .flow-root:has(> div[class][style]:only-child > div[class*=" "]:first-child + script:last-child)
@@ -11170,7 +11197,6 @@ o2.pl##div[data-testid^="ad-placeholder-"]
 o2tvseries.com##+js(set-cookie, downloadbypass, 1)
 observer.com#@#.AdSense
 oceantogames.com,themorningtribune.com##center > a[target="_blank"]
-odditycentral.com###sidebar > div[align="center"][class="boxcontent padding"]
 odishabytes.com,techcodex.com,cgtips.org,themeslide.com,prajwaldesai.com,onlinefreecourse.net##div[data-adid]
 odkrywamyzakryte.com##+js(abort-on-property-read, sc_adv_out)
 odleglosci.pl##+js(no-setTimeout-if, mka_od_06_t)
@@ -11183,6 +11209,7 @@ offerup.com##a[href^="https://www.bing.com/aclick?"]
 offerup.com##div[data-testid="BannerInHouseAd"]
 officialcharts.com##div[type="content_ignite_advert"]
 offidocs.com##+js(prevent-fetch, pagead2.googlesyndication.com)
+offidocs.com,onworks.net###ja-container-prev-b
 ofreok.online,ka3boly.site,safary.site,shabory.site,marshoush.site,gameflare.cam,mastaba.site,dl4all.online,maftou7.site,playarena.cam,shallal.site,joyarcade.cam,marcmello.site,hawsa.site,hegry.site,muhager.site,mar3a.site,cheapou.site,mal3oub.site,be7alat.site,moshakes.site,gamevault.cam,kalosha.site,ofre15.online,forgee.xyz,monafes.site,regenzi.site,hegra.cam,migration.cam,reviewpalace.net,techplanet.cam,techland.live,gamehub.cam,gameland.click,gamesera.online,gulftech.live,reviewhub.vip##+js(abort-on-property-write, openPopUnder)
 ofreok.online,ka3boly.site,safary.site,shabory.site,marshoush.site,gameflare.cam,mastaba.site,dl4all.online,maftou7.site,playarena.cam,shallal.site,joyarcade.cam,marcmello.site,hawsa.site,hegry.site,muhager.site,mar3a.site,cheapou.site,mal3oub.site,be7alat.site,moshakes.site,gamevault.cam,kalosha.site,ofre15.online,forgee.xyz,monafes.site,regenzi.site,hegra.cam,migration.cam,reviewpalace.net,techplanet.cam,techland.live,gamehub.cam,gameland.click,gamesera.online,gulftech.live,reviewhub.vip##+js(addEventListener-defuser, /click|DOMContentLoaded/, /window\.open\(_0x|adBlockDetected|\.onerror|anti-adblock|new Promise\(_0x/)
 ofreok.online,ka3boly.site,safary.site,shabory.site,marshoush.site,gameflare.cam,mastaba.site,dl4all.online,maftou7.site,playarena.cam,shallal.site,joyarcade.cam,marcmello.site,hawsa.site,hegry.site,muhager.site,mar3a.site,cheapou.site,mal3oub.site,be7alat.site,moshakes.site,gamevault.cam,kalosha.site,ofre15.online,forgee.xyz,monafes.site,regenzi.site,hegra.cam,migration.cam,reviewpalace.net,techplanet.cam,techland.live,gamehub.cam,gameland.click,gamesera.online,gulftech.live,reviewhub.vip##+js(no-setTimeout-if, /new Request[\s\S]*?Promise\.all[\s\S]*?\.status|function _0x|\.onerror|\.style\.display|=== .none./)
@@ -11267,6 +11294,7 @@ onefootball.com##div[style*="ad-slot"]
 onehack.us##+js(abort-on-property-write, adregain_wall)
 oneindia.com###toptextpromo
 oneindia.com##.oi-header-ad
+oneindia.com##div[class^="discounts-"]
 oneindia.com,gizbot.com,careerindia.com,goodreturns.in##body .oiad
 onejailbreak.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 onejailbreak.com##.gtm-cls
@@ -11524,7 +11552,6 @@ perfektdamen.*,perfectgirls.*,pornhat.*,desipapa.tv,pornteentube.tv##.bns-bl
 pervclips.com##+js(abort-on-property-read, customScript)
 pervclips.com##.spot-after
 pervclips.com,pornicom.com##.thumb_spots
-perverttube.com##.fp-ui > div > a[target="_blank"]
 perverzija.com,pervtube.net##+js(no-setTimeout-if, .offsetHeight)
 perverzija.com,pervtube.net#@#.ad-unit:not(.textads)
 pesktop.com##+js(addEventListener-defuser, click, adUrl)
@@ -11567,6 +11594,7 @@ photopea.com##div[style^="padding-top: 10px; overflow: hidden; padding-left:"] >
 photos.freeones.com##+js(remove-attr, href, a[href]#sponsorHref)
 photos.freeones.com#@#a[href^="http://click.payserve.com/"]
 phuongtrinhhoahoc.com##+js(no-setTimeout-if, adsbygoogle iframe)
+phys.org##div[class*="ads-"]
 physicsandmathstutor.com###video-ad-sidebar
 pianetafanta.it##+js(no-setTimeout-if, .offsetParent||0===)
 pianetafanta.it#@#.ad-space:not(.textads)
@@ -11613,10 +11641,12 @@ pinetools.com###carbon-ads-container-bg
 ping.eu##td > center[style="margin-bottom: 2px;"]
 pinterest.*##+js(json-prune, $..data.*[?(@.is_promoted==true || @.story_pin_data.has_affiliate_products==true)])
 pinterest.*##+js(json-prune, resource_response.data.[-].ad_data)
-pinterest.*##+js(json-prune-fetch-response, $..[?(@.call_to_action_text)], , propsToMatch, UserHomefeedResource)
 pinterest.*##+js(json-prune-xhr-response, $..[?(@.board.privacy=="protected")], , propsToMatch, RelatedModulesResource)
 pinterest.*##+js(no-setTimeout-if, /.\(Array\.from\(document\.querySelectorAll\(.\)\)\.some\(.=>.\(.\)&&!.\(.\)\)\)\}|.\(Array\.from\(document\.querySelectorAll\(.\)\)\.some\(.=>.*checkVisibility/)
 pinterest.*##body[style*="overflow: hidden;"]:style(overflow: auto !important;)
+pinterest.com##+js(json-prune-xhr-response, $.resource_response.data[?(@.is_promoted==true)], , propsToMatch, UserHomefeedResource)
+pinterest.com##div[data-test-id="homefeed-feed"] div[data-test-id="pin"][data-test-pin-id^="A"]:has(a[rel="nofollow"])
+pinterest.com##div[role="list"] > div[data-grid-item="true"]:has(div[data-test-id="pinrep-attribution"])
 pioqthn.com,isbfga.store##+js(addEventListener-defuser, click, /popup/i)
 pipeflare.io#@#div[id^="amzn-assoc-ad"]
 piratehaven.xyz##+js(noeval-if, =__htas)
@@ -11702,7 +11732,6 @@ playhop.com##.app__wrapper [style*="width: calc(100% - 300px);"]:style(width: 10
 playhop.com##.google-sticky-adv-banner__desktop-wrapper:style(display: none !important;)
 playmate.to##+js(abort-current-script, document.createElement, googima.js)
 playmods.net##.recommend-container
-playmogo.com,daemon-hentai.com,yespornhd.com,rule34porno.cc,101kks.com,adslink.pw,comicsz.com,lectorhentai.com,savefiles.com,mangaball.net,familypornhd.com,porn4days.pw,arigl.com,hispajav.com,erothots1.com,erothots.co,erothots.is,erothots.*,sexlatino.com,bellezashot.com,hentaihd.xyz,bighentai.org,hentaitv.fun,tabooporn.tv,justthegays.tv,mens1069.com,animeyy.com,likemanga.*,brokensilenze.net,kaliscan.me,fastream.to,hdhentai.tv##+js(abort-current-script, Node.prototype.insertBefore, pop1stp)
 playmogo.com,myvidplay.com,dsvplay.com,dvdgayonline.com,gaypornhdfree,dood.re##+js(set-constant, bab, noopFunc)
 playmogo.com,myvidplay.com,dsvplay.com,vide0.net,do7go.com,dooodster.com,dood.sh,dood.li,d000d.com,d0000d.com,do0od.com,ds2play.com,doods.pro,dooood.com,dood.yt,dood.re,dood.wf,dood.la,dood.pm,dood.so,dood.to,dood.watch,dood.ws##+js(abort-current-script, document.getElementsByClassName, allow adblock)
 playmogo.com,myvidplay.com,dsvplay.com,vide0.net,do7go.com,dooodster.com,dood.sh,dood.li,d000d.com,d0000d.com,do0od.com,ds2play.com,doods.pro,dooood.com,dvdgayonline.com,fxggxt.com,dood.yt,dood.re,dood.wf,dood.la,dood.pm,dood.so,dood.to,dood.watch,dood.ws##+js(set-constant, googleAd, true)
@@ -11891,6 +11920,7 @@ porner.tv##.VideosList > .video-skeleton
 porner.tv,pornmonde.com##.sources
 pornflixhd.com##+js(set-constant, dtGonza.playeradstime, -1)
 porngames.club,sexgames.xxx##+js(set-constant, starPop, 1)
+porngames.com##.contentbox:has(> div > center > br:last-child)
 porngameshub.com##+js(adjust-setInterval, timer, , 0.01)
 porngameshub.com##.fixed:has(> span:contains(Sponsored))
 porngameshub.com##.mt-6:has(> div.relative > span:contains(Sponsored))
@@ -11920,7 +11950,6 @@ pornhub-sexfilme.net,pornojenny.net,pornoleon.com##+js(abort-on-stack-trace, doc
 pornhub-sexfilme.net,pornojenny.net,pornoleon.com##+js(no-setTimeout-if, chatina)
 pornhub-sexfilme.net,pornojenny.net,pornoleon.com,herzporno.net##+js(no-setTimeout-if, /loadMomoVip|loadExo|includeSpecial/)
 pornhub.*##.networkListContent > li:not(.languageDropdown):has( a:not([href*="pornhub.org"],[href*="help.pornhub.com"]))
-pornhub.com###customSkinCTA
 pornhub.com##.container:style(margin-top: 0 !important;)
 pornhub.com##.hd:has(> div > ins.adsbytrafficjunky)
 pornhub.com##.videoPremiumBlock
@@ -11958,6 +11987,7 @@ pornlib.com,pornlib.icu,winporn.*##+js(set-constant, showspop, undefined)
 pornlib.icu,pornlib.com,viptube.icu,viptube.com,viptube.*##.stop-better-popunder
 pornlore.com##+js(set-constant, post_roll_url, '')
 pornlore.com##+js(set-constant, pre_roll_url, '')
+pornmedium.com##.na
 pornmz.com##+js(abort-current-script, fetch, window.open)
 pornoaffe.com,hd-pornos.net##+js(set-constant, vpUsePreRoll, false)
 pornoeggs.com##div[class^="ib-"]
@@ -11970,7 +12000,7 @@ pornone.com##.popbop > div.float-right
 pornone.com##.vrazka
 pornone.com##body .vjs-paused > .warp
 pornone.com##h2.tracking-tight
-pornosubtitula2.com,pawchive.pw,pawchive.*,nhentai.to,jmcomic-zzz.one,jmcomic-zzz.*,balbums.st,mangaraw.lc,mangaraw.*,shikotch.in,18jav.tv,batcave.biz,camslib.com,traingon.top,momon-ga.la,nyahentai.*,hentai-moon.com,animefire.io,animefire.*,pxp.farm,pxp.guru,pxp.*,upload18.org,luciferdonghua.in,25img.com,netfapx.com,pornleaks.in,twitchnosub.com,fc2ppv.me,fc2ppv.stream,fc2ppv.*,livecamrips.to,camsrip.com,brazz.org,playmogo.com,thotchicks.com,gelbooru.com,lewdzone.com,r-34.xyz,simply-hentai.com,turbo.cr,upload18.com,luluvids.top,paipancon.com,verhentai.top,muchohentai.com,mangago.me,turbovid.*,javx357.com,animebr.org,celebritydeeplink.com,japaneseholes.com,javlab.net,javmeta.com,vipserije.com,javideo.net,advertape.net,cyberdrop.*,popjav.in,vevocloud.com,x-fetish.tube,myvidplay.com,arigl.com,saint2.*,imgbox.com,mens1069.com,simpcity.*,javfan.one,jmanga.global,javfc2.xyz,nukibooks.com,jpg6.su,luluvid.com,jav.si,javtiful.com,pornslash.com,hentai2w.com,javpas.com,nsfwr34.com,luluvdoo.com,tojav.net,ekasiwap.com,xxgasm.com,javmenu.com,porntin.com,asianporn.li,javfor.tv,shinshi-manga.net,asmr18.fans,b-hentai.com,jav-fun.cc,rawkuma.net,spoilerplus.tv,daftporn.com,thefappeningblog.com,javboys.com,empressleak.biz,ddd-smart.net,rule34.*,archivebate.*,apkhosto.com,jpg5.su,nsfwyoutube.com,thefappening.pro,javhd.*,javhdz.today,fapeza.com,xmalay1.net,animeworld.*,natomanga.com,play.playkrx18.site,missavtv.com,poapan.xyz,nudogram.com,watchadsontape.com,streamtape.com,18comic.vip,18comic-gquu.vip,mitaku.net,hitomi.la,klmanga.app,mangarawjp.tv,javmix.tv,hentai2read.com,sxyprn.com,xmoviesforyou.com,fapfappy.com,jav.direct,syosetu.*,kissjav.li,lovingsiren.com,mesex.pro,xanimeporn.com##+js(abort-current-script, WebAssembly, atob)
+pornosubtitula2.com,pawchive.pw,pawchive.*,nhentai.to,jmcomic-zzz.one,jmcomic-zzz.*,balbums.st,mangaraw.lc,mangaraw.*,shikotch.in,18jav.tv,batcave.biz,camslib.com,traingon.top,momon-ga.la,nyahentai.*,hentai-moon.com,animefire.io,animefire.*,pxp.farm,pxp.guru,pxp.*,upload18.org,luciferdonghua.in,25img.com,netfapx.com,pornleaks.in,twitchnosub.com,fc2ppv.me,fc2ppv.stream,fc2ppv.*,livecamrips.to,camsrip.com,brazz.org,playmogo.com,thotchicks.com,gelbooru.com,lewdzone.com,r-34.xyz,simply-hentai.com,turbo.cr,upload18.com,luluvids.top,paipancon.com,verhentai.top,muchohentai.com,mangago.me,turbovid.*,javx357.com,animebr.org,celebritydeeplink.com,japaneseholes.com,javlab.net,javmeta.com,vipserije.com,javideo.net,advertape.net,cyberdrop.*,popjav.in,vevocloud.com,x-fetish.tube,myvidplay.com,arigl.com,saint2.*,imgbox.com,mens1069.com,simpcity.*,javfan.one,jmanga.press,javfc2.xyz,nukibooks.com,jpg6.su,luluvid.com,jav.si,javtiful.com,pornslash.com,hentai2w.com,javpas.com,nsfwr34.com,luluvdoo.com,tojav.net,ekasiwap.com,xxgasm.com,javmenu.com,porntin.com,asianporn.li,javfor.tv,shinshi-manga.net,asmr18.fans,b-hentai.com,jav-fun.cc,rawkuma.net,spoilerplus.tv,daftporn.com,thefappeningblog.com,javboys.com,empressleak.biz,ddd-smart.net,rule34.*,archivebate.*,apkhosto.com,jpg5.su,nsfwyoutube.com,thefappening.pro,javhd.*,javhdz.today,fapeza.com,xmalay1.net,animeworld.*,natomanga.com,play.playkrx18.site,missavtv.com,poapan.xyz,nudogram.com,watchadsontape.com,streamtape.com,18comic.vip,18comic-gquu.vip,mitaku.net,hitomi.la,klmanga.app,mangarawjp.tv,javmix.tv,hentai2read.com,sxyprn.com,xmoviesforyou.com,fapfappy.com,jav.direct,syosetu.*,kissjav.li,lovingsiren.com,mesex.pro,xanimeporn.com##+js(abort-current-script, WebAssembly, atob)
 pornotorrent.eu##+js(no-window-open-if)
 pornoxo.com##+js(abort-current-script, $, Popunder)
 pornoxo.com##+js(abort-on-stack-trace, document.getElementById, loadBannerContent)
@@ -12067,6 +12097,7 @@ pressherald.com##.sub-sponsored
 pricearchive.org##+js(set-cookie, aalset, 1)
 pricecharting.com##div[style*="width:"][style*="height:"][style*="margin-top:"]:has(> ins.epn-placement)
 pricez.co.il##+js(abort-on-property-read, adsBlocked)
+prideofdetroit.com,silverandblackpride.com,bleedinggreennation.com,bigblueview.com,boltsfromtheblue.com,turfshowtimes.com,acmepackingcompany.com,fieldgulls.com,bluebirdbanter.com##.duet--layout--rail > div[class]:has(> div[class] > div[data-concert="medium_rectangle_variable"])
 prideofdetroit.com,silverandblackpride.com,bleedinggreennation.com,bigblueview.com,boltsfromtheblue.com,turfshowtimes.com,acmepackingcompany.com,fieldgulls.com,bluebirdbanter.com##main > div > div[class]:has(> div:is([data-concert="desktop_leaderboard_variable"], [data-concert="frontpage_hero_desktop"]))
 primegrid.com#@#img[width="468"][height="60"]
 primepages.sbs##+js(addEventListener-defuser, click, /window\.open|popunder/)
@@ -12139,6 +12170,7 @@ psa.wf##a[href^="https://fileserve.com/"]
 psa.wf,buildsometech.com,4thsight.xyz,zonegfx.com,hutporner.com,jav1080.com,sakurajav.com,laweekly.com,historicseries.com,indiansexbazar.com,sonixgvn.net,eftm.com,floxblog.com,aceofhacking.com,watchtheoffice.cc,newtechworld.net,collegelearners.com,tecmint.com,firesticktricks.com###custom_html-4
 psprices.com##.creative
 psu.com###desktop-takeover:empty
+psychcentral.com##aside[class^="css-"] div[data-empty="true"] > div[data-adbridg-ad-class]:upward(aside[class^="css-"])
 psychcentral.com##div[data-empty="true"] > div[data-adbridg-ad-class]:upward(1)
 psychologytoday.com##.pt-ad
 pubjav.com###main + div.container > div.row:has(> div[class^="ads-player"])
@@ -12149,6 +12181,11 @@ pulsembed.eu#@#iframe[width="600"][height="90"]
 punchbowl.news,apps2app.com,sexplex.com,etnowpolymers.com,femina.in,filmfare.com,goodhomes.co.in,grazia.co.in,themachinist.in,soopage.com,tokenview.io,xnview.com,apk4free.net,remixsearch.net,sexadultcomics.com,ourcoincash.xyz,nexusmods.com,techxplore.com,strats.gg,gtainside.com,mybestgames.dk,eshop-prices.com,quena.id,sexu.*,gameme.eu,pornwatch.ws,mollygram.com,onlinewebfonts.com,androjungle.com,filerice.com,10001.games,hoes.tube,i24news.tv,rpp.pe,4pig.com,love4porn.com,gametop.com,bluedollar.net,outlookindia.com,blabbermouth.net,ghettotube.com,mangoporn.net,javplay.me,jagranjosh.com,4kporn.xxx,bangkokpost.com,up-load.io,liveindex.org,freeshib.biz,apkmb.com,westkentuckystar.com,namekun.com,piliapp.com,photofunny.net,grazia.co.in,flightpedia.org,thelingerieaddict.com,banglanews24.com,swisscows.com,jagran.com,autocarindia.com,userupload.net,javbraze.com,laptrinhx.com,pinkvilla.com,youramateurporn.com,dausel.co,yesnetwork.com,indiatoday.in,appvn.com,tapas.io,freefrontend.com,myplaycity.com,mercadojobs.com,thepiratebay.org,sgxnifty.org,cyberscoop.com,filmcomment.com,youngpornvideos.com,eventcinemas.com.au,findyourlucky.com,linuxmint.com,mobafire.com,themepack.me,tmail.io##.ads
 purecalculators.com##.hero-thing-d
 puregirl.tv##+js(prevent-fetch, mode:no-cors)
+puregirl.tv##+js(set-constant, navigator.onLine, false)
+puregirl.tv##.native-ad-card
+puregirl.tv##nav[aria-label="Sponsored links"]
+puregirl.tv,38x.io,themepluginblog.com,getav.net,freexxx.to,adultclips.xyz,nhentai.to,taboofox.com,dramaflix.cc,content.st,muchohentai.com,9animetvs.pro,jouasbgo.com,gosbagotui.com,xdabo.com,crypt.cybar.to,animelok.live,mountainpages.cc,dromendra.com,123av.com,javplayer.cc,nhdapi.com,rtally.link,deemix.org,linegee.net,financeehelp.com,cloudhostt.com,selfhostt.com,rule34video.co,vidzen.fun,masrawytrend.com,nuvid.tv,fitpractise.com,crystal-launcher.net,net11.cc,kagane.to,unicorn.asso.eu.org,embedseek.com,gvhot.net,gvhot.com,totalsporteki.st,totalsportekhd.st,player.videasy.*,mmsi02.com,tophostdeal.com,pornhottube.com,mmsi01.com,fileserve.com,pornlib.*,hotchamas.com,fikfap.com,yflix.to,templetoons.com,mntest.seeks.cloud,7mmtv.upns.live,streamdesi.com,tubewav.com,mangaberri.com,mangacherri.com,viduyy.com,primesrc.me,primevid.click,cloudfam.io,rlx7.com,comix.to,rootz.so,rpmlive.online,bigbuttshubvideos.com,upns.live,streamporn.nl,upns.online,player4me.*,seekplayer.vip,speedporn.net,pornwatch.ws,rpmplay.online,pandamovies.*,aagmaal.com,wikwiki.cv,mycima.kim,xsz-av.com,app.link2unlock.com,watchluna.com,nicomanga.com,nihonkuni.com,rawinu.com,weloma.*,love4u.net,pornslash.com,hyhd.org,y2mate.*,abstream.to,nxprime.in,hentakugames.com,adultgamescollector.com,cpmlink.net,yt1s.com.co,nyaa.land,katestube.com,sakuhentai.net,getmodsapk.cc,camsmut.com,kissasian.*,igram.world,surrit.store,javplayer.me,hydrahd.com,svstream.cc,diostream.cc,nomorflix.cc,5masterzzz.*,everydayporn.co,bussyhunter.com,cmsdetect.com,player2.cdnlivestream.xyz,pornez.cam,onionplay.ae,onionplay.*,techbixby.com,ssdhostting.com,zflix.me,xporn.mom,moviesapi.to,watchluna.to,flixcdn.cyou,iqsmartgames.com,pornbusy.com,av.seeks.cloud,pns.pro,4meplayer.pro,seekplays.com,dlsrv.online,vidnest.fun,yeptube.*,vids.st,area.waffi.cloud,nutripulse.one,vercel.app,zdrive.to,1moviesz.to,apksum.com,xvideos-full.com,freemanga.me,funlove.info,javsubidn.tv,streamvid.dev,vidnest.live,vidnest.io,familyporn.tv,5play.app,bingespree.net,spencerdevs.xyz,easyvidplayer.com,cloudhostingz.com,sharedwebs.com,fitnessplanss.com,porn4days.blue,embedplayer.site,animahd.com,exposestrat.com,embedsports.top,vidplayer.live,vik1ngfile.site,fbol.top,sterham.net,embed4me.com,megatukmax.xyz,primewire.pw,primewire.*,primewire.tf,ytapi.cc,mygomp3.com,imagebam.com,ezplayer.me,datavaults.co,clickapi.net,y2down.cc,themezon.net,serverguidez.com,streamup.ws,vidlink.pro,cdn.hentaianimezone.com,galaxyporn.net,teknoasian.com,downloadyoutubesubtitles.com,alex71.com,kecapku.com,vidfast.vc,pornharlot.net,meong.club,hianimez.*,travelironguide.com,kreditexperte.online,shortnest.com,vikingf1le.us.to,mixzdrive.com,get.linkbulks.com,play.upns.live,dropzy.io,dayuploads.com,filespayouts.com,ranoz.gg,zovo.ink,manhwahentai.me,1movielinkbd.com,ytmp3.la,swiftuploads.com,techbloogs.com,oii.la,englismovies.pro,tpi.li,go.cloutgist.com,brbeast.com,vidsrc2.*,tutwuri.id,lokerwfh.net,insmyst.com,iir.la,tvi.la,cosplay18.pics,hianime.*,mobiletvshows.site,movies4u.*,x-x-x.tube,pornx.to,4khd.com,dlhd.*,kissanime.*,vidsrc.*,pahe.*##+js(no-window-open-if)
+pureinfotech.com##.top-rvzone
 pureleaks.net##+js(abort-on-property-write, popName)
 purepc.pl##+js(no-setInterval-if, /fixbg\(\)|unhd2\(\)/)
 purepc.pl##+js(no-setTimeout-if, ubfix2())
@@ -12173,6 +12210,7 @@ putangclan.com#@#.advert-wrapper
 putlocker.best###top-news
 puzzle-minesweeper.com,puzzle-chess.com,puzzle-thermometers.com,puzzle-norinori.com,puzzle-slant.com,puzzle-lits.com,puzzle-galaxies.com,puzzle-tents.com,puzzle-battleships.com,puzzle-pipes.com,puzzle-hitori.com,puzzle-heyawake.com,puzzle-shingoki.com,puzzle-masyu.com,puzzle-stitches.com,puzzle-aquarium.com,puzzle-tapa.com,puzzle-star-battle.com,puzzle-kakurasu.com,puzzle-skyscrapers.com,puzzle-futoshiki.com,puzzle-words.com,puzzle-shakashaka.com,puzzle-kakuro.com,puzzle-jigsaw-sudoku.com,puzzle-killer-sudoku.com,puzzle-binairo.com,puzzle-nonograms.com,puzzle-loop.com,puzzle-sudoku.com,puzzle-light-up.com,puzzle-bridges.com,puzzle-shikaku.com,puzzle-nurikabe.com,puzzle-dominosa.com###bannerTop
 puzzle-minesweeper.com,puzzle-chess.com,puzzle-thermometers.com,puzzle-norinori.com,puzzle-slant.com,puzzle-lits.com,puzzle-galaxies.com,puzzle-tents.com,puzzle-battleships.com,puzzle-pipes.com,puzzle-hitori.com,puzzle-heyawake.com,puzzle-shingoki.com,puzzle-masyu.com,puzzle-stitches.com,puzzle-aquarium.com,puzzle-tapa.com,puzzle-star-battle.com,puzzle-kakurasu.com,puzzle-skyscrapers.com,puzzle-futoshiki.com,puzzle-words.com,puzzle-shakashaka.com,puzzle-kakuro.com,puzzle-jigsaw-sudoku.com,puzzle-killer-sudoku.com,puzzle-binairo.com,puzzle-nonograms.com,puzzle-loop.com,puzzle-sudoku.com,puzzle-light-up.com,puzzle-bridges.com,puzzle-shikaku.com,puzzle-nurikabe.com,puzzle-dominosa.com##.ad-options
+pvpoke.com##div[id^="nitro-sidebar-"]
 pxp.farm,pxp.guru,pxp.*,boyplus.net,thothub.to,thothub.ch,thothub.*,reallifecams.us,tekfullfilmizle5.com,pornxp.org,pornxp.net,speedporn.net,streamhls.to,mmsbee42.com,mmsmasala.com,watchfun.my,mangaforfree.com,pornhoarder.*,krx18.com,khatrimazafull.*,javsek.net,rahim-soft.com,dodz.pro,y2tube.pro,doooood.co,nuuuppp.*,fuxnxx.com,pornxp.org,pornxp.com,sukkisukki.com,hitomi.la,amateurblog.tv,idolsblog.tv,latinblog.tv,silverblog.tv,xblog.tv,ilikecomix.com,edoujin.net,porncomixonline.net,monoschinos2.com,idolsblog.tv,zetporn.com,javtiful.com,torlock.com,javhub.net,kisscos.net,javfor.tv,highporn.net,kissanimex.com##+js(abort-current-script, EventTarget.prototype.addEventListener, 0x)
 pxp.farm,pxp.guru,pxp.*,mmsmasala27.com,chaturflix.cam,omegascans.org##+js(abort-current-script, Date.prototype.toISOString, wpadmngr.com)
 pxp.pink,pxp.farm,pxp.porn,pornxp.org##.player_right
@@ -12183,6 +12221,7 @@ q84sale.com##+js(set-constant, google_jobrunner, noopFunc)
 qafqazinfo.az###topbanner
 qafqazinfo.az##a.visible-lg
 qafqazinfo.az##div[id^="sag-banner-"]
+qaynarinfo.az##.br_300_250
 qdownloader.io##+js(set-constant, popShown, true)
 qiwi.gg##+js(addEventListener-defuser, click, /form\.submit|urlToOpen/)
 qiwi.gg##+js(no-window-open-if, , 10)
@@ -12337,7 +12376,6 @@ redgifs.com##.liveAdButton
 redgifs.com##.previewFeed > div[id^="gif_"]:has(.MetaInfo-BoostedBtn):remove()
 redgifs.com##.topNav-wrap > div:not([class]):contains(/Explore.*Cams$|Watch Live Sex/):style(visibility: hidden !important;)
 redgifs.com##.topNav-wrap button.aTab
-redgifs.com##div[class*="liveAdButton"]
 redirectchecker.com##.ad-container-center
 redirectchecker.io##main > div > div.w-full:has(> div.mx-auto > p.tracking-wide)
 redketchup.io##+js(adjust-setTimeout, "hidden"!=document.visibilityState&&)
@@ -12370,6 +12408,9 @@ renault-club.cz#@#div[data-ad]
 renault-club.cz,citroen-club.cz##+js(set-constant, detectAdFilteringXraveCompatible, noopPromiseResolve)
 rendimentibtp.it##+js(prevent-fetch, pagead2.googlesyndication.com)
 rendimentibtp.it##+js(set-constant, adBlockDetector, noopFunc)
+repack-games.com##.manual-ad-slot
+repack-games.com##.widget_recent_entries ~ .widget_text:has(> .textwidget > p > a[href][target="_blank"])
+repack-games.com,zpaste.net,datavaults.co,fuckingfast.net,fuckingfast.co,uploadrar.com##+js(abort-current-script, document.defaultView.atob, )
 rephrase.info##.text-center > span.text-center[style^="color:"]
 rephrase.info##div[id^="adngin-incontent_"]:remove()
 replica-watch.info##+js(prevent-fetch, pagead2.googlesyndication.com)
@@ -12416,8 +12457,10 @@ richup.io###richup-io_300x250
 riderplanet-usa.com#@##ad_1
 riflegear.com#@#.featuredAds
 riftdecks.com###header-display-ads
+riftdecks.com###in-stream-placement
 riftdecks.com###placement-after-content
 riftdecks.com###placement-header-desktop
+riftdecks.com###placement-mpu
 rifurl.com##+js(abort-on-property-read, _cpp)
 rifurl.com##+js(no-window-open-if)
 rightmove.co.uk##aside > div[class^="_"] > div[class^="_"] > div[class^="_"] + div[class^="_"]:has(> div[class^="_"] > a[href^="/estate-agents/agent/"])
@@ -12555,8 +12598,8 @@ sabishare.com,thenetnaija.net#@#.ad-slot
 sadeempc.com##+js(remove-attr, style, body[style="visibility: hidden !important;"])
 safe.elektroupdate.com#@#ins.adsbygoogle[data-ad-client]
 safe.elektroupdate.com#@#ins.adsbygoogle[data-ad-slot]
-safefileku.com###download + div:has(> a[rel="nofollow"])
 safefileku.com##+js(remove-attr, onclick, button#download)
+safefileku.com##div[class]:has(> small > em)
 safeframe.googlesyndication.com###mys-wrapper
 safeframe.googlesyndication.com##.left-container
 safeku.com##+js(no-window-open-if, passeura)
@@ -12587,6 +12630,7 @@ samsungmagazine.eu##.gallery-banner
 samsungmagazine.eu,letemsvetemapplem.eu##header.lsa:style(margin-top: 0 !important;)
 samsungmagazine.eu,letemsvetemapplem.eu,jablickar.cz###page_wrapper:style(cursor: auto !important;)
 samsungmagazine.eu,letemsvetemapplem.eu,jablickar.cz##.lsads-banner
+samsungmagazine.eu,letemsvetemapplem.eu,jablickar.cz##.lsads-banner + .linesep
 samsungmagazine.eu,letemsvetemapplem.eu,jablickar.cz##.ownad
 samsungmagazine.eu,letemsvetemapplem.eu,jablickar.cz##body .stats:style(display: block !important;)
 sanemoku.com#@##horizontal-ad
@@ -12698,7 +12742,6 @@ seattletimes.com##+js(remove-class, async-hide, html)
 seattletimes.com##.outbrain-recommended
 secretflying.com##+js(abort-current-script, jQuery, /showAdbMsg|AdsContent/)
 secretflying.com##+js(no-setInterval-if, adsbygoogle)
-sector.sk###newsload > div[style*="text-align:"]:has(> a[onmouseover])
 sector.sk##body.bodymain:style(background-image: none!important;)
 sector.sk##div.pb10 > center:has(> div > a[href*="&utm_campaign="])
 secure.goskippy.com##+js(remove-class, async-hide, html)
@@ -12712,6 +12755,11 @@ securityweek.com##html:style(overflow: auto !important;)
 seeflix.to##+js(remove-attr, onclick, div[onclick^="redirectToAd"])
 seeklogo.com##.pagePartnersWp
 seeklogo.com##.sstkBannerWp
+seen.st##+js(addEventListener-defuser, , loadStartAds)
+seen.st##+js(json-prune, ads banners extra gate smartlink)
+seen.st#@#._ap_adrecover_ad
+seen.st#@#.ad--p2
+seen.st,sexallarab.com,4gay.fans,str-cash.xyz,toon34.com,supjav1.live,cum.st,gaystream.pw,yufap.com,yuvideos.com,shyfap.net,4khd.com,pastedownload.com,manhwabuddy.com,tayleewood.com,yespornhd.com,milfnut.com,tt18.info,njav.tv,xxxshut.com,exeporn.net,pixhost.cc,horny69.com,pxp.farm,pxp.guru,pxp.*,matursex.homes,4pornhd.com,pxp.news,sheeshfans.com,sexalarab.com,luluvdo.com,xgx.mobi,hentaisama.net,pxp.ink,streamcash.to,maxegatos.net,avsubtitles.com,manhwa-latino.com,vlxy.org,hanime24.com,rule34h.com,freehentai.com.es,ramdomlives.com,javhdporn.com,javhdporn.net,bestjavporn.com,javdock.com,lewdzone.com,buddyporn.com,porn4days.pw,321tube.com,heavyfetish.com,asmroger.*,perfectgirls.xxx,cnxxx.org,34-hub.com,allclassic.porn,exporntoons.net,thothub.vip,pimpbunny.com,amigosporn.com,leakslove.com,youperv.com,gayzerhd.club,kuramanga.com,javbest.live,porntb.com,yaoiscan.com,viralxxxporn.com,lolpol2.com,javcock.com,porndd.com,pornxp.*,xxxbold.com,onlyfanvideo.com,mzansixporn.co.za,pornxp.ph,rule34.jp.net,monoschino2.com,sxmx.me,sexsq.com,bigshare.io,perisxxx.com,pornbaker.com,porndude.tv,deluxtube.com,leakedzone.com,manhwaus.net,hitomi.la,storyblack.com,topvid.tv,oglaszamy24.pl,hentaianimezone.com,shentai-anime.com,xemphim1.top,xorgasmo.com,zenime.*,itnaked.com,myvidplay.com,4khd.com,uuss.uk,dsvplay.com,watchporn.to,mens1069.com,mundoporn.net,sxyprn.net,sexygirl.cc,xemphim1.top,mostlyboobs.com,nsfwgify.com,pornolatinox.com,topjav.tv,familystrokesvid.com,pornlore.com,lustprn.com,hentai-cosplay-xxx.com,foxprn.com,foxnxx.com,mangas-origines.fr,speedporn.net,hentaiblue.net,otakuporn.com,xx.knit.bid,thefantazy.com,zoom.porn,ciberhentai.com,justtoysnoboys.com,xxxlesvianas.com,amazon-love.com,sxyprn.com,forums.socialmediagirls.com,xxxxxx.hu,daftsex.biz,criollasx.com,worldsex.com,pornoenspanish.es,solopornoitaliani.xxx,adult-empire.com,sex-videos.xyz,hentai-xxx.com,cartoonporn24.com,4khd.com,highheelstrample.com,porncomics.pics,freecomics.xxx,hentaipic.com,porndish.org,soccerfullmatch.com,rokuhentai.com,xfantazy.com,porndrake.com,hentaigifz.com,asianboy.fans,javgay.com,javring.com,xcamcovid.com,fc2ppv.stream,blackwidof.org,x-video.tube,gelbooru.com,mangaforfree.com,3dporndude.com,sweetie-fox.com,akaihentai.com,fikfok.net,69games.xxx,porcore.com,hentaihd.xyz,hentaihd.net,hentaihd.*,hentaigasm.com,tiohentai.com,latinohentai.vip,veo-hentai.com,18adultgames.com,manhwahentai.me,latinpornhd.com,hentaicovid.com,lulu.st,javcl.com,trannyline.com,shemaletoonsex.com,javheroine.com,xn--algododoce-j5a.com,boysxclusive.com,hentaidays.com,otakuraw.net,freegayporn.me,lewdcorner.com,jojolandsmanga.com,bestgirlsexy.com,isekaitube.com,hentai-for.net,hentaicity.com,daemonanime.net,daemon-hentai.com,gayboystube.top,camgirls.casa,recordbate.com,pornheal.com,overhentai.net,hentaiteca.net,amateurporn.co,iusedtobeaboss.com,str8ongay.com,influencersgonewild.com,wowxxxtube.com,arcjav.com,gaypornhot.com,cdimg.blog.2nt.com,adultporn.com.es,asiaontop.com,erogarga.com,zonavideosx.com,manga18.club,mlookalporno.com,imagetwist.netlify.app,adslink.pw,fapdrop.com,manhwas.men,krx18.com,javstream.com,dataporn.pro,sexvideos.host,arabxforum.com,porncomics.to,xforum.live,animetoast.cc,netfuck.net,javbob.co,eahentai.com,a-hentai.tv,deepfucks.com,tokyomotion.com,pornxp.org,manga-scantrad.io,fetishburg.com,560pmovie.com,pianmanga.me,hentaipins.com,micmicidol.club,buondua.com,mrjav.net,seriesyonkis.cx,pornxp.com,iceporn.tv,house.porn,xfantazy.org,otomi-games.com,animeshouse.net,severeporn.com,cosxplay.com,turbogvideos.com,bigwank.tv,lubedk.com,watchfreekav.com,freeomovie.to,darknessporn.com,pisshamster.com,punishworld.com,jizz.us,spycock.com,pvip.gratis,milfzr.com,xanimu.com,hentaiprn.com,jav.monster,javmovieporn.com,tabooporn.tv,scat.gold,bootyexpo.net,webcams.casa,aav.digital,sfmcompile.club,javhd.icu,porn78.info,eroti.ga,3dhentai.club,dbs-manga.online,pussymaturephoto.com,porn00.org,javbull.tv,javpro.cc,saint.to,7mmtv.sx,exee.app,asianpornfilms.com,exep.app,milf300.com,hentaiworld.tv,cat3movie.org,tokyomotion.net,onejav.online,thothd.com,callofnight.com,classroomofelite.online,danmachimanga.com,hxmanga.com,kimetsu.online,komi-san.net,madeinabyssmanga.online,opomanga.com,overlordmanga.org,readchainsaw.online,pornwatchers.com,xxxfiles.com,ilikecomix.com,glavmatures.com,bjhub.me,micmicidol.com,uporn.icu,hentai3z.com,mangadass.com,gayfor.us,gaygo.tv,onepiece-manga-online.net,besthdgayporn.com,risefromrubble.com,hentaisenpai.*,hentai-senpai.*,pornken.com,eshentai.tv,javsaga.ninja,tojav.net,kill-the-hero.com,animesex.me,caitlin.top,nhentai.*,solomax-levelnewbie.online,pornblade.com,pornfelix.com,meetdownload.com,waploaded.com,supremebabes.com,watchfreejavonline.co,javfullmovie.com,animeidhentai.com,hentai.tv,hentaihaven.com,mypornhere.com,japaneseasmr.com,sexoverdose.com,cervezaporno.com,csrevo.com,jav.one,scatkings.com,familyporner.com,pornhub-teen.com,hentaila.com,javxxxporn.com,urgayporn.com,bestpornflix.com,4porn4.com,nudevista.com,mangadna.com,porn77.info,videojav.com,returnofthedisasterclasshero.com,beginningmanga.com,hqpornero.com,hentaiasmr.moe,porner.tv,pornmonde.com,latinohentai.com,sankakucomplex.com,porntry.com,sexkbj.com,madouqu.com,gifhq.com,comicsporno.xxx,turboimagehost.com,ibomma.*,javhoho.com,camgreat.com,bigwank.com,frprn.com,alotporn.com,sexmutant.com,pornpaw.com,asiaon.top,daftporn.com,fapguru.com,xvideis.cc,cfake.com,hentaibros.com,beemtube.com,manhwa18.cc,poseidonhd.in,milkporntube.com,pissingporn.com,xemales.com,grigtube.com,b4watch.com,megapornfreehd.com,sexyhive.com,darkleia.com,pornrabbit.com,javmoviexxx.com,xszav.club,85po.com,85po.net,85xo.com,85xo.com,fapnado.com,videosputas.xxx,animecast.net,pornsai.com,trahodom.com,pixl.is,xxu.mobi,xanimehub.com,pinsexygirls.com,xfreehd.com,descargaranimes.com,celebwhore.com,hitprn.com,sexpuss.org,simply-hentai.com,javmobile.net,film1k.com,vcp.xxx,vermangasporno.com,yporn.tv,sexpox.com,xxr.mobi,nsfwalbum.com,javhun.com,solarmovie.*,gay4porn.com,short.croclix.me,pictoa.com,pasend.*,manyakan.com,jujmanga.com,hmanga.asia,mypornstarbook.net,xfreepornsite.com,hentaitk.net,anybunny.com,celebsnudeworld.com,pornbox.cc,pornhex.com,xxxhub.cc,zthots.com,cartoon.porn,fapcat.com,porn88.org,westmanga.*,ggbases.com,manga18fx.com,pixhost.to,cine-calidad.*,womennaked.net,theyarehuge.com,animejpg.com,ytanime.tv,hanimesubth.com,sitarchive.com,mangaonline.fun,folgenporno.com,toonanime.co,subdivx.com,celebritynakeds.com,ffjav.com,hotntubes.com,ibradome.com,hornyfanz.com,javmelon.com,pornchimp.com,mangamovil.net,exe.app,bitfly.io,bustybloom.com,hentaienglish.com,hentaiporno.xxx,jav380.com,tuhentaionline.com,javix.net,pornone.com,hentaiarena.com,saradahentai.com,aagmaal.com,perfectgirls.net,animeindo.cc,xmoviesforyou.net,xlecx.org,multporn.net,filman.cc,31vakti.*,up-load.io,camarchive.tv,short.croclix.me,primewire.li,fc.lc,xxxrapid.com,kropic.com,kenzato.uk,tii.ai,klikmanga.com,nsfw247.to,javrave.club,thepiratebay.org,taxi69.com,uflash.tv,pornditt.com,topsitestreaming.info,imgrock.net,fetish-bb.com,ero18.cc,stileproject.com,fileone.tv,rapidzona.tv,xxxtor.com,pornovideoshub.com,rule34hentai.net,haho.moe,teenskitten.com,javnew.net,hentaihand.com,ftopx.com,thehentaiworld.com,myreadingmanga.info,imgtown.net,imgbaron.com,get-to.link##+js(abort-current-script, document.querySelectorAll, popMagic)
 segurosdevida.site##+js(prevent-fetch, pagead2.googlesyndication.com)
 seirsanduk.com##+js(set-constant, canRunAds, true)
 self.com##.promo-box
@@ -12750,12 +12798,12 @@ severeporn.com,porntrex.*,mygoodporn.tv,modporn.com,havefunporn.com,eroinside.co
 severeporn.com,watchmdh.to,watchporn.to,fuckcelebs.net,perverttube.com,sexlist.tv,cwtvembeds.com##+js(set-constant, flashvars.video_click_url, '')
 sexallarab.com,4gay.fans,milffuck.fun,str-cash.xyz,pornvov.net,javtnt.com,missavporn.live,elgranonan.com,cum.st,gaystream.pw,yufap.com,yuvideos.com,shyfap.net,sexwave.net,xeden.net,njav.tv,xxxcinema.tube,9vids.live,pristineplay.co,exeporn.net,stickyhentai.com,pxp.guru,pxp.*,kickassanime.*,dp-vids.com,nudetik.com,sheeshfans.com,123av.com,cherrygasp.com,mygoodporn.tv,xgx.mobi,8kporner.com,jptt.tv,pxp.farm,pxp.porn,maxegatos.net,topfaps.com,hqerotica.com,javhdporn.com,javhdporn.net,bestjavporn.com,javdock.com,lewdzone.com,movie4days.com,pornalternatives.com,tubeasiancams.com,allclassic.porn,exporntoons.net,pimpbunny.com,vipporns.com,jerkwell.com,pornsub.me,missax.net,xtusubs.com,rubyvidhub.com,youperv.com,freepornsex.net,freeonestube.com,phim-18.tv,lolpol2.com,pornvee.com,pornxp.*,monoschino2.com,sexsq.com,watchporn4k.com,pornbaker.com,maturesexx.homes,donacalenta.com,ukdevilz.com,xasiat.com,oglaszamy24.pl,r34porn.net,hentaianimezone.com,4khd.com,uuss.uk,luluvdoo.com,xmegadrive.com,qtws.uuss.uk,hentai420.com,eroinside.com,mens1069.com,sxypix.com,mundoporn.net,sxyprn.net,nsfwgify.com,sxyporn.*,sxxx.quest,new-porn.*,hentaidls.com,pantieshub.net,wild-pornstars.com,porntape.net,pornlore.com,koreaporono.com,tabootube.*,foxprn.com,foxnxx.com,pornegy.com,xnxx93.com,sexporner.com,rule34ai.art,speedporn.net,xx.knit.bid,kum.com,eporner.*,porntrex.*,xxbrits.com,movilhentai.com,hentai-ia.com,sexocean.net,sxyprn.com,forums.socialmediagirls.com,criollasx.com,sexbule.com,worldsex.com,solopornoitaliani.xxx,gofile.*,colegialasdeverdad.com,adult-empire.com,esporno.net,aznude.com,wow-xxx-videos.com,tubator.com,fapmovs.tv,otubex.com,x-fetish.tube,mangahentai.io,adultphotosets.best,hentai4f.com,porn-pig.com,fikfok.net,ai18.pics,javball.com,porn4f.org,javtele.net,cnxx.me,cosplay18.pics,cnpics.org,3minx.com,hentai4k.com,javboys.*,gaypornhot.com,teenager365.to,manhwaread.com,hentairead.com,javbee.*,everia.club,pornx.tube,porntn.com,x-tg.tube,yapornsexer.*,javsunday.com,hqporner.com,missavtv.com,ibbs.pro,manhwahentai.me,manhwaclub.net,animelatinohd.com,555fap.com,pornomira.net,kin8-av.com,xyzcomics.com,javfull.net,gaystream.click,gay-streaming.com,gayteam.club,fullporner.com,hentaila.com,porno90.online,mrdeepfakes.com,youxxx.cc,xmateur.com,upskirt.tv,xkeezmovies.com,bunkr.*,bunkr.ci,bunkr.ph,bestgirlsexy.com,mairimashitairuma-kun.com,sundukporno.video,pornoxata.net,pornososalka.org,simpcity.cr,prothots.com,hotleak.vip,thotslife.com,hentaiteca.net,hitomi.la,gaypornhdfree.com,pornognomik.info,gifcandy.net,desijugar.net,manhwas.net,bondagevalley.cc,hachiraw.net,hiperdex.com,fitnakedgirls.com,cutiecomics.com,javroi.com,hentaihaven.red,fap16.net,hcbdsm.com,pervertium.com,kissjav.com,herexxx.com,gayxx.net,meumundogay.net,drochka.vip,pornfuzzy.com,archivebate.com,hdgay.net,ebooxa.com,pornborne.com,iceporn.tv,house.porn,givemeaporn.com,rule34.paheal.net,pornvibe.org,gaystream.pw,gayforfans.com,kissjav.li,watchporninpublic.com,deepfakeporn.net,deepfakesporn.com,simpcity.cr,freepublicporn.com,dandadanmanga.org,xnxx.fit,pornhd.porn,javjavhd.com,hentai-ani.me,porn3dx.com,porngrey.com,javvideoporn.com,hentaiyes.com,gayfor.us,r18hd.com,picyield.com,pictwn.com,pornrewind.com,dewimg.com,outletpic.com,tezzpic.com,meetimgz.com,sex-pornuha.com,tioanime.com,watchhentai.net,sexbixbox.com,pornopuk.com,holaporno.xxx,leaktube.org,holaporno.xxx,x18.xxx,javmobile.net,javdoge.com,jav101.online,javcensored.net,javbake.com,javtsunami.com,freepornhdonlinegay.com,torrentgalaxy.to,javneon.tv,hero-porn.com,drochka.me,bdsmstreak.com,gaymaletubes.*,kr18plus.com,japteenx.com,javenspanish.com,jav-asia.top,webtoonscan.com,javideo.net,hentaihd.xyz,hentaihd.net,hentaihd.*,pornktube.tv,dailyporn.club,hentai2read.com,hentai2w.com,domahatv.com,domaha.tv,movies.meetdownload.com,cocomanga.com,javraveclub.com,yesvids.com,videovak.com,fivestarpornsites.com,pusatporn18.com,povaddict.com,zetporn.com,pornxxxxtube.net,dailyjav.co,reifporn.de,javtiful.com,lewdweb.net,redwap.me,redwap2.com,redwap3.com,javpornfull.com,mp4porn.space,mobileporn.cam,mangahub.io,mejortorrents1.*,mrcong.com,icyporno.com,31vakti.*,3prn.com,8muses.xxx,aagmaal.com,ablefast.com,aii.sh,al4a.com,amateurporn.me,animeindo.cc,anysex.com,assesphoto.com,bestporncomix.com,biguz.net,bitfly.io,boobshere.com,boobsnbuns.com,boolwowgirls.com,camarchive.tv,camcam.cc,cerdas.com,clicporn.com,daftsex.org,ehotpics.com,ero18.cc,exe.app,fastpic.ru,fc.lc,fetish-bb.com,fileone.tv,filman.cc,freepornxxxhd.com,ftopx.com,gaypornlove.net,get-to.link,gigmature.com,gntai.net,gotporn.com,haho.moe,hdpicsx.com,hentaiarena.com,hentaienglish.com,hentaiporno.xxx,hentaisea.com,highporn.net,homeporn.tv,horrortube.fun,hotpornfile.org,huyamba.tv,iir.ai,imgbaron.com,imgdew.com,imgrock.net,imgtown.net,javbangers.com,javbix.com,javfun.me,javix.net,javnew.net,javrave.club,juicygif.com,kenzato.uk,kiaporn.com,klikmanga.com,kropic.com,lesbian8.com,lesboluvin.com,lewdweb.net,likuoo.video,m-hentai.net,mangamovil.net,milftoon.xxx,multporn.net,myporntape.com,myreadingmanga.info,nesaporn.com,netfapx.com,nightlifeporn.com,novojoy.com,novoporn.com,nsfw247.to,nudebeachpussy.com,ohmanhua.com,ok.xxx,onemanhua.com,perfectgirls.net,picbaron.com,pornchimp.com,pornditt.com,pornhat.*,pornhd.com,pornhd8k.net,pornkino.cc,pornktube.porn,pornky.com,pornoakt.*,pornone.com,pornopicshub.com,pornovideoshub.com,primewire.li,rapidzona.tv,repicsx.com,rule34hentai.net,saradahentai.com,shelovesporn.com,short.croclix.me,stileproject.com,sunporno.com,taxi69.com,teenskitten.com,thehentaiworld.com,thepiratebay.org,thisvid.com,tii.ai,tmohentai.com,topsitestreaming.info,tubxporn.com,tuhentaionline.com,uflash.tv,up-load.io,upicsz.com,ver-comics-porno.com,ver-mangas-porno.com,videosection.com,webcamshows.org,wetpussy.sexy,xkeezmovies.com,xlecx.org,xmoviesforyou.net,xpicse.com,xpornzo.com,xsexpics.com,xxxmaturevideos.com,xxxrapid.com,xxxtor.com##+js(addEventListener-defuser, click, popMagic)
 sexallarab.com,4gay.fans,str-cash.xyz,cum.st,gaystream.pw,yufap.com,yuvideos.com,shyfap.net,njav.tv,exeporn.net,pxp.farm,pxp.guru,pxp.*,sheeshfans.com,xgx.mobi,maxegatos.net,javhdporn.com,javhdporn.net,bestjavporn.com,javdock.com,lewdzone.com,allclassic.porn,exporntoons.net,pimpbunny.com,youperv.com,hentaihd.xyz,hentaihd.net,hentaihd.*,lolpol2.com,monoschino2.com,sexsq.com,pornbaker.com,hitomi.la,hentaianimezone.com,4khd.com,uuss.uk,qtws.uuss.uk,mens1069.com,nsfwgify.com,rule34ai.art,tranny.one,aznude.com,faptube.com,gotxx.net,javmilf.xyz,redtub.club,spermogon.com,pornopics.site,gayzerhd.club,hdporn-movies.com,pornpapa.com,gettubetv.com##+js(addEventListener-defuser, load, popMagic)
-sexallarab.com,4gay.fans,str-cash.xyz,toon34.com,supjav1.live,cum.st,gaystream.pw,yufap.com,yuvideos.com,shyfap.net,4khd.com,pastedownload.com,manhwabuddy.com,tayleewood.com,yespornhd.com,milfnut.com,tt18.info,njav.tv,xxxshut.com,exeporn.net,pixhost.cc,horny69.com,pxp.farm,pxp.guru,pxp.*,matursex.homes,4pornhd.com,pxp.news,sheeshfans.com,sexalarab.com,luluvdo.com,xgx.mobi,hentaisama.net,pxp.ink,streamcash.to,maxegatos.net,avsubtitles.com,manhwa-latino.com,vlxy.org,hanime24.com,rule34h.com,freehentai.com.es,ramdomlives.com,javhdporn.com,javhdporn.net,bestjavporn.com,javdock.com,lewdzone.com,buddyporn.com,porn4days.pw,321tube.com,heavyfetish.com,asmroger.*,perfectgirls.xxx,cnxxx.org,34-hub.com,allclassic.porn,exporntoons.net,thothub.vip,pimpbunny.com,amigosporn.com,leakslove.com,youperv.com,gayzerhd.club,kuramanga.com,javbest.live,porntb.com,yaoiscan.com,viralxxxporn.com,lolpol2.com,javcock.com,porndd.com,pornxp.*,xxxbold.com,onlyfanvideo.com,mzansixporn.co.za,pornxp.ph,rule34.jp.net,monoschino2.com,sxmx.me,sexsq.com,bigshare.io,perisxxx.com,pornbaker.com,porndude.tv,deluxtube.com,leakedzone.com,manhwaus.net,hitomi.la,storyblack.com,topvid.tv,oglaszamy24.pl,hentaianimezone.com,shentai-anime.com,xemphim1.top,xorgasmo.com,zenime.*,itnaked.com,myvidplay.com,4khd.com,uuss.uk,dsvplay.com,watchporn.to,mens1069.com,mundoporn.net,sxyprn.net,sexygirl.cc,xemphim1.top,mostlyboobs.com,nsfwgify.com,pornolatinox.com,topjav.tv,familystrokesvid.com,pornlore.com,lustprn.com,hentai-cosplay-xxx.com,foxprn.com,foxnxx.com,mangas-origines.fr,speedporn.net,hentaiblue.net,otakuporn.com,xx.knit.bid,thefantazy.com,zoom.porn,ciberhentai.com,justtoysnoboys.com,xxxlesvianas.com,amazon-love.com,sxyprn.com,forums.socialmediagirls.com,xxxxxx.hu,daftsex.biz,criollasx.com,worldsex.com,pornoenspanish.es,solopornoitaliani.xxx,adult-empire.com,sex-videos.xyz,hentai-xxx.com,cartoonporn24.com,4khd.com,highheelstrample.com,porncomics.pics,freecomics.xxx,hentaipic.com,porndish.org,soccerfullmatch.com,rokuhentai.com,xfantazy.com,porndrake.com,hentaigifz.com,asianboy.fans,javgay.com,javring.com,xcamcovid.com,fc2ppv.stream,blackwidof.org,x-video.tube,gelbooru.com,mangaforfree.com,3dporndude.com,sweetie-fox.com,akaihentai.com,fikfok.net,69games.xxx,porcore.com,hentaihd.xyz,hentaihd.net,hentaihd.*,hentaigasm.com,tiohentai.com,latinohentai.vip,veo-hentai.com,18adultgames.com,manhwahentai.me,latinpornhd.com,hentaicovid.com,lulu.st,javcl.com,trannyline.com,shemaletoonsex.com,javheroine.com,xn--algododoce-j5a.com,boysxclusive.com,hentaidays.com,otakuraw.net,freegayporn.me,lewdcorner.com,jojolandsmanga.com,bestgirlsexy.com,isekaitube.com,hentai-for.net,hentaicity.com,daemonanime.net,daemon-hentai.com,gayboystube.top,camgirls.casa,recordbate.com,pornheal.com,overhentai.net,hentaiteca.net,amateurporn.co,iusedtobeaboss.com,str8ongay.com,influencersgonewild.com,wowxxxtube.com,arcjav.com,gaypornhot.com,cdimg.blog.2nt.com,adultporn.com.es,asiaontop.com,erogarga.com,zonavideosx.com,manga18.club,mlookalporno.com,imagetwist.netlify.app,adslink.pw,fapdrop.com,manhwas.men,krx18.com,javstream.com,dataporn.pro,sexvideos.host,arabxforum.com,porncomics.to,xforum.live,animetoast.cc,netfuck.net,javbob.co,eahentai.com,a-hentai.tv,deepfucks.com,tokyomotion.com,pornxp.org,manga-scantrad.io,fetishburg.com,560pmovie.com,pianmanga.me,hentaipins.com,micmicidol.club,buondua.com,mrjav.net,seriesyonkis.cx,pornxp.com,iceporn.tv,house.porn,xfantazy.org,otomi-games.com,animeshouse.net,severeporn.com,cosxplay.com,turbogvideos.com,bigwank.tv,lubedk.com,watchfreekav.com,freeomovie.to,darknessporn.com,pisshamster.com,punishworld.com,jizz.us,spycock.com,pvip.gratis,milfzr.com,xanimu.com,hentaiprn.com,jav.monster,javmovieporn.com,tabooporn.tv,scat.gold,bootyexpo.net,webcams.casa,aav.digital,sfmcompile.club,javhd.icu,porn78.info,eroti.ga,3dhentai.club,dbs-manga.online,pussymaturephoto.com,porn00.org,javbull.tv,javpro.cc,saint.to,7mmtv.sx,exee.app,asianpornfilms.com,exep.app,milf300.com,hentaiworld.tv,cat3movie.org,tokyomotion.net,onejav.online,thothd.com,callofnight.com,classroomofelite.online,danmachimanga.com,hxmanga.com,kimetsu.online,komi-san.net,madeinabyssmanga.online,opomanga.com,overlordmanga.org,readchainsaw.online,pornwatchers.com,xxxfiles.com,ilikecomix.com,glavmatures.com,bjhub.me,micmicidol.com,uporn.icu,hentai3z.com,mangadass.com,gayfor.us,gaygo.tv,onepiece-manga-online.net,besthdgayporn.com,risefromrubble.com,hentaisenpai.*,hentai-senpai.*,pornken.com,eshentai.tv,javsaga.ninja,tojav.net,kill-the-hero.com,animesex.me,caitlin.top,nhentai.*,solomax-levelnewbie.online,pornblade.com,pornfelix.com,meetdownload.com,waploaded.com,supremebabes.com,watchfreejavonline.co,javfullmovie.com,animeidhentai.com,hentai.tv,hentaihaven.com,mypornhere.com,japaneseasmr.com,sexoverdose.com,cervezaporno.com,csrevo.com,jav.one,scatkings.com,familyporner.com,pornhub-teen.com,hentaila.com,javxxxporn.com,urgayporn.com,bestpornflix.com,4porn4.com,nudevista.com,mangadna.com,porn77.info,videojav.com,returnofthedisasterclasshero.com,beginningmanga.com,hqpornero.com,hentaiasmr.moe,porner.tv,pornmonde.com,latinohentai.com,sankakucomplex.com,porntry.com,sexkbj.com,madouqu.com,gifhq.com,comicsporno.xxx,turboimagehost.com,ibomma.*,javhoho.com,camgreat.com,bigwank.com,frprn.com,alotporn.com,sexmutant.com,pornpaw.com,asiaon.top,daftporn.com,fapguru.com,xvideis.cc,cfake.com,hentaibros.com,beemtube.com,manhwa18.cc,poseidonhd.in,milkporntube.com,pissingporn.com,xemales.com,grigtube.com,b4watch.com,megapornfreehd.com,sexyhive.com,darkleia.com,pornrabbit.com,javmoviexxx.com,xszav.club,85po.com,85po.net,85xo.com,85xo.com,fapnado.com,videosputas.xxx,animecast.net,pornsai.com,trahodom.com,pixl.is,xxu.mobi,xanimehub.com,pinsexygirls.com,xfreehd.com,descargaranimes.com,celebwhore.com,hitprn.com,sexpuss.org,simply-hentai.com,javmobile.net,film1k.com,vcp.xxx,vermangasporno.com,yporn.tv,sexpox.com,xxr.mobi,nsfwalbum.com,javhun.com,solarmovie.*,gay4porn.com,short.croclix.me,pictoa.com,pasend.*,manyakan.com,jujmanga.com,hmanga.asia,mypornstarbook.net,xfreepornsite.com,hentaitk.net,anybunny.com,celebsnudeworld.com,pornbox.cc,pornhex.com,xxxhub.cc,zthots.com,cartoon.porn,fapcat.com,porn88.org,westmanga.*,ggbases.com,manga18fx.com,pixhost.to,cine-calidad.*,womennaked.net,theyarehuge.com,animejpg.com,ytanime.tv,hanimesubth.com,sitarchive.com,mangaonline.fun,folgenporno.com,toonanime.co,subdivx.com,celebritynakeds.com,ffjav.com,hotntubes.com,ibradome.com,hornyfanz.com,javmelon.com,pornchimp.com,mangamovil.net,exe.app,bitfly.io,bustybloom.com,hentaienglish.com,hentaiporno.xxx,jav380.com,tuhentaionline.com,javix.net,pornone.com,hentaiarena.com,saradahentai.com,aagmaal.com,perfectgirls.net,animeindo.cc,xmoviesforyou.net,xlecx.org,multporn.net,filman.cc,31vakti.*,up-load.io,camarchive.tv,short.croclix.me,primewire.li,fc.lc,xxxrapid.com,kropic.com,kenzato.uk,tii.ai,klikmanga.com,nsfw247.to,javrave.club,thepiratebay.org,taxi69.com,uflash.tv,pornditt.com,topsitestreaming.info,imgrock.net,fetish-bb.com,ero18.cc,stileproject.com,fileone.tv,rapidzona.tv,xxxtor.com,pornovideoshub.com,rule34hentai.net,haho.moe,teenskitten.com,javnew.net,hentaihand.com,ftopx.com,thehentaiworld.com,myreadingmanga.info,imgtown.net,imgbaron.com,get-to.link##+js(abort-current-script, document.querySelectorAll, popMagic)
 sexbjcam.com###custom_html-6
 sexbjcam.com##.menu-item > a:not([href^="https://sexbjcam.com"])
 sexbjcam.com##iframe[data-link^="https://r.trackwilltrk.com/"]
 sexbjcam.com#@#.google-ad
 sexcelebrity.net,perverttube.com,fpo.xxx##+js(set-constant, flashvars.adv_pre_src, '')
+sexkbj.*###adbd
 sexkbj.*##+js(set-constant, cRAds, true)
 sextb.cc,sextb.date,sextb.net##.right div[data-asg-ins]
 sextb.cc,sextb.date,sextb.net##.right.hidden-md
@@ -12878,6 +12926,7 @@ shortix.co##+js(abort-on-property-write, checkAdsStatus)
 shortix.co##+js(remove-attr, disabled, button#link)
 shortnest.com###dl-bbtn
 shorttrick.in##+js(no-xhr-if, pagead2.googlesyndication.com)
+showcamrips.com##a[id^="immoiad"]
 shrib.com##+js(no-setTimeout-if, adblock, 6000)
 shrinkforearn.in##+js(no-window-open-if)
 shrinki.cc,shrinkme.click##.smads
@@ -12888,7 +12937,7 @@ shrtfly.net##+js(abort-on-property-read, tabUnder)
 shtms.co,gitizle.vip,ay.live##+js(remove-attr, data-ppcnt_ads, main)
 shtms.co,gitizle.vip,ay.live##+js(set-constant, mainClick, undefined)
 shtms.co,gitizle.vip,ay.live##+js(set-constant, popush, undefined)
-shuttletv.pk,frstream.life,strcsh.xyz,hitcast.st,trendy48.*,trendy48.online,trend48.*,trend48.st,uqload.*,eztv.yt,thedaddy.li,streame.center,totalsporteki.st,totalsportekhd.st,cricwatch.io,cricwatch.*,tennisonline.im,tennisonline.*,posamari.me,ntv.st,ntvs.cx,ntv.cx,fbstream.is,fbstream.*,embed.st,streamcash.to,sololatino.net,dramavideo.se,powwideo.*##+js(abort-on-property-read, AtcshAltNm)
+shuttletv.pk,frstream.life,strcsh.xyz,hitcast.st,trendy48.*,trendy48.online,trend48.*,trend48.st,uqload.*,eztv.yt,dlstreams.pk,streame.center,totalsporteki.st,totalsportekhd.st,cricwatch.io,cricwatch.*,tennisonline.im,tennisonline.*,posamari.me,ntv.st,ntvs.cx,ntv.cx,fbstream.is,fbstream.*,embed.st,streamcash.to,sololatino.net,dramavideo.se,powwideo.*##+js(abort-on-property-read, AtcshAltNm)
 shvoong.co.il##+js(abort-on-property-read, bg_backgrounds)
 si.com##+js(google-ima)
 si.com##.viewablity-block > figure:has(> div[class] > div#mmvid)
@@ -12915,6 +12964,7 @@ sickworldmusic.com##+js(abort-current-script, document.addEventListener, ad bloc
 sigma4pc.com##+js(abort-current-script, document.addEventListener, abisuq)
 sigmatv.com##+js(google-ima)
 siivous.fi,zipextractor.app###cm
+silesia.info.pl,mojbytom.pl,mojchorzow.pl,mojegliwice.pl,mojekatowice.pl,laziska.com.pl,mojmikolow.pl,m-ce.pl,orzesze.com.pl,piekaryslaskie.com.pl,pyskowice.com.pl,rudaslaska.com.pl,rybnicki.com,siemianowice.net.pl,sosnowiecki.pl,swiony.pl,wodzislaw.com.pl,zabrze.com.pl,zory.com.pl##div[class*="-revive-ads-"]
 silicon.de#@#.dfp_ad
 silicon.de#@#div[id^="div-gpt-ad"]
 siliconera.com##iframe[width="580"][height="240"]
@@ -12932,7 +12982,6 @@ simpmusic.org##+js(no-setTimeout-if, window.getComputedStyle)
 simpmusic.org##+js(no-xhr-if, adsbygoogle)
 simpmusic.org##+js(prevent-fetch, ezojs.com)
 simpmusic.org##+js(prevent-fetch, pagead2.googlesyndication.com)
-simsdom.com##div[id^="adv"]
 singletrackworld.com##.ai-sticky-widget:has(> .stw-spot)
 singletrackworld.com##.sticky-sidebar > .widget_block:empty
 singletrackworld.com##.sticky-sidebar > .widget_block:has(> .stw-spot)
@@ -12997,6 +13046,7 @@ slate.com#@#.ad
 slate.com#@#.ad01
 slateforums.com,macanevowners.com,taycanforum.com,tacoma4g.com,4runner6g.com,f150gen14.com,mavericktruckclub.com,cotilleando.com,babia.to,anime-sharing.com,macheforum.com,cybertruckownersclub.com,tdpri.com,xbunker.nu,broncosportforum.com,jeepgladiatorforum.com,titsintops.com,nudostar.com,satelliteguys.us,forums.macrumors.com,androidrepublic.org##.samCodeUnit
 sleazyneasy.com##+js(set-cookie, customscript0, 1)
+sleazyneasy.com##div.heading:has(> h2:contains(/^AD$/))
 sledujfilmy.online##+js(no-window-open-if)
 sledujfilmy.tv##+js(no-window-open-if)
 slickdeals.net###crt-adblock-a
@@ -13124,6 +13174,7 @@ softpedia.com##.topbar_pline:style(display: none !important;)
 softpedia.com##div[class^="container_"] > div[class^="grid_"]:has(> div.ad:only-child)
 softpedia.com##div[class^="grid"]:has(> hr:first-child + .ad:last-child)
 softpedia.com##div[class^="grid"][style="display: none !important;"] + .grid_48:has(> hr:only-child)
+softpedia.com##hr.mgtop_50:empty
 software.informer.com##div[id^="inf_bnr_"]
 softwarecrackguru.com##+js(abort-current-script, addEventListener, abblock)
 softwareok.com##div[style] > table[id^="banner_"][class^="GXG_"]:upward(1)
@@ -13417,6 +13468,8 @@ store.asus.com##+js(prevent-fetch, adblockanalytics.com)
 storiesig.info##+js(no-window-open-if)
 storiesig.info##+js(set-constant, clickAds.init, noopFunc)
 str-cash.xyz##+js(json-prune, qm wc ve cs)
+str-cash.xyz##+js(set-constant, HTMLAnchorElement.prototype.click, noopFunc)
+str-cash.xyz##[id][style="position: absolute; inset: 0px; z-index: 100; cursor: pointer; pointer-events: auto;"]
 str-cash.xyz,strcsh.xyz,streamcash.to###player-wrap > #main-video ~ *
 str-cash.xyz,strcsh.xyz,streamcash.to##+js(json-prune, az gk pa pu sb sk, ad)
 straemplay.*,stre4mpay.one,powcloud.*,powstream.*,stre4mplay.*,streampiay.*,stemplay.*,steamplay.*,steanplay.*,streamp1ay.*,streanplay.*##+js(no-window-open-if)
@@ -13430,7 +13483,6 @@ strcsh.xyz,streamcash.to##+js(no-setInterval-if, /pause|getComputedStyle|tampere
 strcsh.xyz,streamcash.to##+js(set-constant, __abGate, noopFunc)
 strcsh.xyz,streamcash.to##+js(set-constant, __advExempt, true)
 strcsh.xyz,streamcash.to##body > #player-wrap ~ script + div:not([id], [class])
-strcsh.xyz,streamcash.to##body ~ div[class]:style(display: none !important;)
 stream.cz##+js(adjust-setTimeout, createSspError, *, 0.001)
 stream.cz##+js(remove-node-text, script, _isNativeFunction)
 stream.miku-box.com##+js(set-constant, Object.prototype.ads, [])
@@ -13463,6 +13515,9 @@ streamsb.net##+js(no-window-open-if)
 streamsb.net##+js(set-constant, isadb, false)
 streamsport.*##+js(remove-attr, onclick, div[onclick^='javascript:window.open'])
 streamsport.pro##+js(abort-on-property-write, TID)
+streamsports99.*##.m-2 > a[target="_blank"][rel$="sponsored"]
+streamsports99.*##.partner-tiles
+streamsports99.*##a[data-no-ad]
 streamta.*##+js(no-window-open-if)
 streamta.*#@#.google-ad
 streamtape.*##+js(no-window-open-if)
@@ -13553,7 +13608,9 @@ suzukiclub.cz#@#.reklama
 svapo.it##+js(no-setTimeout-if, /window\.location[\s\S]*?\/adb\//)
 svapo.it#@#.ad-placement
 svet24.si##div[data-ocm-ad]
+svet24.si##div[id^="svet_sidebar"]
 svetandroida.cz##+js(abort-on-property-read, detectAdBlocker)
+svetandroida.cz##.bg-center[class*="img/ads.png"]
 svetandroida.cz##.sveta-target[data-sveta-trackid]:has(> .sveta-adlabel)
 svetserialu.io,svetserialu.to,svetserialu.*#@##ads-banner
 svetserialu.io,svetserialu.to,svetserialu.*#@##google-ads
@@ -13608,6 +13665,7 @@ taboolanews.com#@#.trc_rbox_div .syndicatedItem
 taboolanews.com#@#.trc_related_container div[data-item-syndicated="true"]
 tabooporn.to,mylinks.ws,nuvexus.com,tw-calc.net##.top-banner
 tabooporn.tv,camwhoresbay.*,femdomtb.com,zeenite.com,wankyjob.com,amateurporn.me,anon-v.com,javwhores.com,javbangers.com,porntrex.com,pornfapr.com,freepornvideo.sex##.opt
+tabootube.*###list_videos_related_videos_items > div.item ~ div.widget-wrap
 tabootube.*###theporndude
 tabootube.*##.landing-info
 tabootube.*##.link-box-holder
@@ -13746,7 +13804,6 @@ tejtime24.com#@#div[id^="div-gpt-"]
 teknoasian.com,fullmatch.info##div[class^="penci-google-adsense-"]
 tekstowo.pl##.adv-home
 telecharger-youtube-mp3.com##+js(remove-attr, onclick|href, a[href][onclick^="setTimeout(function(){ window.open("][onclick*="clksite.com"])
-telecomasia.net##.js-seo
 telegraf.tv,telegraf.rs##+js(set-constant, telegrafSettings.noAds, true)
 telegraf.tv,telegraf.rs##.banner-placeholder-text
 telegrafi.com##.code-block
@@ -13807,11 +13864,8 @@ tgsearch.su##+js(set-constant, linkOpener, {})
 th2plant.com##+js(abort-current-script, document.getElementById, innerHTML)
 thairath.co.th###headerWraper ~ div:matches-css(min-height: 280px)
 thairath.co.th###headerWraper ~ div[class]:has(> div:only-child > div[style]:only-child > #slot-billboard:only-child)
-thairath.co.th##.ads-style
 thairath.co.th##.adsbox-style
-thairath.co.th##body > div[class^="css-"]:not([aria-label]):has(> div[class^="css-"] > .slot-loaded)
 thairath.co.th##div[class^="ads-slot-"]
-thairath.co.th##div[class^="css-"]:not([aria-label]):has(> .slot-loaded)
 thaiticketmajor.com##.banner-container
 thanhnien.vn##div[id^="dablewidget_"]
 the-sun.com##div[class$="billboard"]
@@ -13888,8 +13942,13 @@ thehindubusinessline.com,thehindubusinessline.com,tv3.lv,bangordailynews.com,hno
 thehockeynews.com##.transition[style*="min-width:"]:has(> div[id^="pw-"]:only-child)
 thehouseofportable.com##+js(no-setTimeout-if, openInNewTab)
 theindex.moe,piracy.moe##div[class^="SupportBanner_"]
+thejakartapost.com##.tjp-placeholder-ads
 thelayoff.com##+js(no-setTimeout-if, AdBlockers)
+thelibertydaily.com##+js(abort-current-script, document.createElement, top.location)
+thelibertydaily.com##+js(abort-on-property-write, hpi)
+thelibertydaily.com##.code-block-label
 thelibertydaily.com##body:style(display: block!important;)
+thelibertydaily.com##div:has(> div[hva])
 thelist.com##+js(abort-current-script, document.createElement, __adblocker)
 thelivenagpur.com##.inner-post-entry > div[id^="media_image-"]
 thelivenagpur.com##.theiaStickySidebar > aside[id^="custom_html-"]
@@ -13917,7 +13976,6 @@ thepioneerwoman.com##div[data-journey-hide]:has(> div.ad-disclaimer)
 thepiratebay.org##+js(remove-attr, href, #home > header a[href^="https://"])
 thepiratebay.org##a[href^="https://italarizege.xyz/"]
 thepiratebay.org##label#d > a[target="_NEW"]
-thepiratebay0.org##a[href^="https://www.get-express-vpn.com/torrent-vpn?a_fid="]
 thepiratesproxy.org,pirateproxy.space,tpbproxypirate.com,pirateproxy-bay.com###float
 thepiratesproxy.org,pirateproxy.space,tpbproxypirate.com,pirateproxy-bay.com##.bc-wrap
 thepiratesproxy.org,pirateproxy.space,tpbproxypirate.com,pirateproxy-bay.com##.symple__block
@@ -13955,7 +14013,6 @@ thesimsresource.com##+js(no-xhr-if, /googletagmanager\.com|googleoptimize\.com|e
 thesimsresource.com##+js(set-constant, isAdBlocked, false)
 thesimsresource.com##.group div[class^="ad-"]
 thesimsresource.com##.pleasewaitad
-thestandard.com.hk##.sidebar__lrec-container
 thestar.com,thespec.com,therecord.com,thepeterboroughexaminer.com,stcatharinesstandard.ca,niagarafallsreview.ca,wellandtribune.ca,bramptonguardian.com,caledonenterprise.com,cambridgetimes.ca,durhamregion.com,flamboroughreview.com,guelphmercury.com,hamiltonnews.com,insidehalton.com,insideottawavalley.com,mississauga.com,muskokaregion.com,mykawartha.com,newhamburgindependent.ca,niagarathisweek.com,northbaynipissing.com,northumberlandnews.com,orangeville.com,ourwindsor.ca,parrysound.com,sachem.ca,simcoe.com,theifp.ca,toronto.com,waterloochronicle.ca,yorkregion.com,legacy.com,edition.pagesuite-professional.co.uk,hub.metroland.com###tncms-region-article_container_bottom > div:has(div.tnt-ads-container)
 thestar.com,thespec.com,therecord.com,thepeterboroughexaminer.com,stcatharinesstandard.ca,niagarafallsreview.ca,wellandtribune.ca,bramptonguardian.com,caledonenterprise.com,cambridgetimes.ca,durhamregion.com,flamboroughreview.com,guelphmercury.com,hamiltonnews.com,insidehalton.com,insideottawavalley.com,mississauga.com,muskokaregion.com,mykawartha.com,newhamburgindependent.ca,niagarathisweek.com,northbaynipissing.com,northumberlandnews.com,orangeville.com,ourwindsor.ca,parrysound.com,sachem.ca,simcoe.com,theifp.ca,toronto.com,waterloochronicle.ca,yorkregion.com,legacy.com,edition.pagesuite-professional.co.uk,hub.metroland.com##.adLabelWrapper
 thestar.com,thespec.com,therecord.com,thepeterboroughexaminer.com,stcatharinesstandard.ca,niagarafallsreview.ca,wellandtribune.ca,bramptonguardian.com,caledonenterprise.com,cambridgetimes.ca,durhamregion.com,flamboroughreview.com,guelphmercury.com,hamiltonnews.com,insidehalton.com,insideottawavalley.com,mississauga.com,muskokaregion.com,mykawartha.com,newhamburgindependent.ca,niagarathisweek.com,northbaynipissing.com,northumberlandnews.com,orangeville.com,ourwindsor.ca,parrysound.com,sachem.ca,simcoe.com,theifp.ca,toronto.com,waterloochronicle.ca,yorkregion.com,legacy.com,edition.pagesuite-professional.co.uk,hub.metroland.com##.adLabelWrapperManual
@@ -14116,6 +14173,7 @@ tnaflix.com##+js(set-cookie, popunder_stop, 1)
 tnaflix.com##.pause-ad-wrap
 tny.so##+js(no-window-open-if)
 today.com##.topbannerAd
+today.com##div[class^="styles_marqueeBreaking"]
 todayonline.com#@#.ad-entity-container
 todaytvseries1.com##article a[href]:style(pointer-events: auto !important; cursor: pointer !important;)
 toeflmocks.com##+js(prevent-fetch, pagead2.googlesyndication.com)
@@ -14230,6 +14288,7 @@ trannytube.tv,icegaytube.tv##.b-secondary-column__banners
 transfap.to,disney-porn.com,sangetods.net##+js(set-constant, dclm_ajax_var.disclaimer_redirect_url, '')
 transfermarkt.*###home-rectangle-spotlight
 transfermarkt.*#@#.AD-POST
+transfermarkt.com###home-rectangle-newsticker
 transfery.info##.advertisement
 transinfo.pl##+js(no-setTimeout-if, /adblockFunc|hasChildNodes\(\)/)
 transjizz.com,pornbaker.com,lesbosland.com,xfemaledom.com###native-boxes-2-ver2
@@ -14248,7 +14307,6 @@ tribuna.com##div[class$="__main-layout__empty-block"]
 tribuna.com##div[class^="Banner-module_"]
 tribuneindia.com,iclarified.com,cpophome.com,dak.gg,japannews.yomiuri.co.jp,investing.com,esportsearnings.com##div[class^="ad_"]
 tribunnews.com###adspop
-tricitiesdispatch.com,thestraight.com.au##.iam-ad
 trojmiasto.pl##+js(abort-on-property-read, HateAdBlock)
 trojmiasto.pl##+js(abort-on-property-read, adBlockDetected)
 trojmiasto.pl##.banner-a
@@ -14413,7 +14471,6 @@ twitchnosub.com##+js(remove-node-text, script, accessGate)
 twitter.com#@#iframe[width="100%"][height="120"]:not([src*="bandcamp.com"], [src*="player-widget.mixcloud.com"])
 twitter.com,x.com##div[data-testid="eventHero"]:first-child
 twitter.com,x.com##div[data-testid="eventHero"]:first-child + div:last-child
-txxx.porn##.item:has(> a[href^="https://a.aivanta76.com/"])
 txxx.porn##a[href^="https://track.lovescape.link/"]
 txxxporn.tube##.sugggestio
 txxxporn.tube,txxx.*##+js(remove-node-text, script, AdManager)
@@ -14493,7 +14550,9 @@ unboxholics.com##div[id^="inside-banner-"]
 uncrn.org#@#.ad-unit:not(.textads)
 undeniable.info##+js(abort-current-script, document.getElementById, testadblock)
 underhentai.net##+js(abort-current-script, $, Object.assign)
+underhentai.net##+js(remove-node-text, script, poz)
 underhentai.net##.data-header-actions > li:has(> a.gtab)
+underhentai.net##.responsive-container.skeleton
 underhentai.net##.theiaStickySidebar > div:not(.telegram-txt)
 undertow.club##div[class*="Content"]:has(> center > ins[id])
 unibilgi.net,4sysops.com,upscpdf.com,javsister.com,arabtimesonline.com###custom_html-11
@@ -14654,8 +14713,10 @@ vebma.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 vebma.com##+js(remove-attr, href, div[x-data="adtival"] a[href][\@click="scroll"])
 vecer.com##.billboard-wrapper
 vecer.com##div[data-ocm-ad]
+vecernji.hr##.njukat-catalogue-widget
 vecernji.hr##.single-article__row--top-offer
 vecernji.hr##div[data-client="vecernji_hr_spotlight"]
+vecernji.hr##main.main > section.block:has(> .block__inner > .grid > .grid__item > .banner)
 vecteezy.com,videezy.com##.partner-sponsored-results
 vector-eps.com##+js(no-setTimeout-if, .adsbygoogle)
 vectr.com##+js(no-setTimeout-if, showAdBlockDialog)
@@ -14688,9 +14749,11 @@ vidbom.com##+js(abort-current-script, atob, removeCookie)
 vidbox.vc,vidbox.*##+js(no-setTimeout-if, getComputedStyle)
 vidbox.vc,vidbox.*##+js(prevent-fetch, method:HEAD)
 vidbox.vc,vidbox.*##html:style(overflow: auto !important;)
+vidcore.io,player.unlimitedfiles.xyz,yomi.to,luplaylu.com,frstream.life,7reels.cc,luluvido.com,vidsrc.sh,broodingmovies.com,moviesapi.to,hdtoday24.at,moviesapi.vip,fmovies.pw,ryuugames.com,kagane.to,popcornmovies.ac,moviesapi.*,animeunity.so,flixzy.online,vaplayer.ru,vidsrcme.ru,player.videasy.*,videasy.to,soap2night.site,streamimdb.ru,airflix1.com,8tsu.net,b9good.org,b9dm.org,9tsu.vip,5mio.org,mov2day.xyz,3xyaoi.com,vidsonic.net,twkan.com,insurance.tempatwisata.pro,vsembed.ru,moviego.watch,ythd.org,vidup.to,screenfetch.xyz,movies2watch.tv,totalsportek777.com,hdtoday.gg,movies4us.co,vidfast.vc,vidora.stream,seriesonline.sx,lodynet.*,watchseries.pe,movieshdwatch.to,himovies.bz,zoechip.*,flixhq.to,flixhd.*,cineb.*,musichq.cc,gomovies.*,hurawatch.cc,theflixertv.to##+js(abort-current-script, addEventListener, HTMLAllCollection)
 videa.hu###videa-video-overlay
 videa.hu##.ad-manager-container
 videakid.hu,videa.hu###wrapfabtest:style(height: 1px!important;)
+videezy.com##.ez-download-ad__ad-wrap
 vidello.net##+js(abort-on-property-read, popUnder)
 vidembed.*##+js(abort-current-script, document.addEventListener, doc click with capture)
 vidembed.*,embedsports.*,720pstream.*,thedaddy.*,anarchy-stream.com,freckledine.net,playertv.net,dlhd.*,mega4upload.com,liveon.sx,dl-protect.link,up-4ever.net,futemax.app,footybite.to,unbiasedsenseevent.com,seegames.xyz,anroll.net,vipleague.*,1l1l.to,livesport24.net,legendei.net,techclips.net,sports-stream.*,cricplay2.xyz,olacast.live,tennisstreams.me,daddylivehd.*,sportsonline.*,socceronline.me,daddyhd.com,daddylive.*,f1livegp.me,atomixhq.*,vipboxtv.*,1337x.*,filmi123.club,vipbox.*,watchseries.*,1stream.top,game3rb.com,uwatchfree.*,yts.lt,yts.*,1337x.unblockit.*,strikeout.*,eztv.re##+js(abort-current-script, atob, aclib.runPop)
@@ -14786,6 +14849,7 @@ vindecoder.pl##+js(no-setTimeout-if, data-adsbygoogle-status)
 vinstartheme.com##+js(addEventListener-defuser, DOMContentLoaded, detect)
 vinstartheme.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 vinstartheme.com#@#.ad-unit:not(.textads)
+vinted.fi##div[data-testid="slot-container"]
 vipergirls.to###ad_global_below_navbar
 vipergirls.to###notices
 vipergirls.to###posts > div[align="center"] > div > a[target="_blank"] > img
@@ -14804,12 +14868,13 @@ viptube.icu,viptube.com,viptube.*##+js(json-prune, click_urls)
 viptube.icu,viptube.com,viptube.*##li:has(> a[href^="https://fhgte.com/"])
 viralnova.com##+js(set-constant, oio, noopFunc)
 viralthread.com#@#.affiliate
+virgilio.it##aside > .hp_300x1
 virgintrainseastcoast.com#@#.banner-top
 virtualdrumming.com,wegotthiscovered.com###sticky-bottom
 visalist.io##+js(prevent-fetch, pagead2.googlesyndication.com)
 vite.dev##.VPDocAsideCarbonAds
 viu.tv#@#.ad-placement
-vivarium.st,vivarium.*,vivarium.cx,fs3.site,ondemand.*,ondemand.st,ondemand.to,retrovault.ch,tossequip.net,thedaddy.li,dembed.st,up-4ever.net,frstream.life,strcsh.xyz,audioz.download,savefiles.com,missflight.net,grandemx.org,bembed.sbs,uqload.*,desicinema.se,dramavideo.se,torupload.com,stellar.rip,streame.center,totalsporteki.st,totalsportekhd.st,cricwatch.io,cricwatch.*,tennisonline.im,tennisonline.*,posamari.me,sportfusion.me,nbabox.*,nbabox.im,dartsstreams.me,soccerbox.st,soccerbox.*,thetvapp.plus,fbstream.is,fbstream.*,dollardescent.net,mappl.tv,lightflix.app,mapple.fun,mapple.*,embed.st,executeandship.com,embedindia.st,strikeout.im,strikeout.*,boxingbox.im,boxingbox.*,rugbybox.me,rugbybox.*,nflbox.sx,nflbox.*,f1live.me,f1live.*,www.viprow.lc,viprow.*,ninguno.cc,mmabox.me,mmabox.*,olympiclive.me,olympicweb.*,sportsonlinee.*,sportsonline.*,4k.beer,streamcash.to,anime.uniquestream.net,cine.su,nepu.*,vidzy.cc,fs16.lol,porneec.com,asiaflix.in,asiaflix.*,streamtape.com,yts.bz,yts.gg,yts.*,filecrypt.co,strumyk.*,powwideo.*,hornysimp.com,futemax.at,embdmstrplayer.com,pahe.ink,foulembeds.live,smksports.*,fileditchfiles.me,strumyk.cfd,dorawatch.one,streamingworld.xyz,streami.su,streamed.pk,streamed.*,visualnewshub.com,cloudnestra.com,cloudfam.io,thepibay.*,bypass.city,eztvx.to,ext.to,vidsrc.cc,sanet.st,yifysubtitles.ch,vinovo.to,livesporthub.shop,dstelemundo.site,7fractals.icu,epicplayplay.cfd,goalstreamer.shop,streameast7.com,buffztreamz.shop,rippleplay.shop,shd247.click,antenasport.top,gamestrend.net,exposestrat.com,embedsports.top,seir-sanduk.com,embedtv-5.icu,daddylive3.com,sterham.net,animeunity.*,vixcloud.*,buffsports.io,soccerstreams7.com,loadvid.com,telewizjada.top,ogladaj.in,istreameast.app,streamingnow.mov,watchug.to,primewire.tf,worldsports.si,filecrypt.cc,veplay.top,colegialasdeverdad.*,anime4i.com,cuttyy.com,puffytr.com,anizm.*,anizle.*##+js(abort-on-property-read, aclib)
+vivarium.st,vivarium.*,vivarium.cx,fs3.site,ondemand.*,ondemand.st,ondemand.to,retrovault.ch,tossequip.net,dlstreams.pk,dembed.st,up-4ever.net,frstream.life,strcsh.xyz,audioz.download,savefiles.com,missflight.net,grandemx.org,bembed.sbs,uqload.*,desicinema.se,dramavideo.se,torupload.com,stellar.rip,streame.center,totalsporteki.st,totalsportekhd.st,cricwatch.io,cricwatch.*,tennisonline.im,tennisonline.*,posamari.me,sportfusion.me,nbabox.*,nbabox.im,dartsstreams.me,soccerbox.st,soccerbox.*,new.thetvapp.plus,fbstream.is,fbstream.*,dollardescent.net,mappl.tv,lightflix.app,mapple.fun,mapple.*,embed.st,executeandship.com,embedindia.st,strikeout.im,strikeout.*,boxingbox.im,boxingbox.*,rugbybox.me,rugbybox.*,nflbox.sx,nflbox.*,f1live.me,f1live.*,www.viprow.lc,viprow.*,ninguno.cc,mmabox.me,mmabox.*,olympiclive.me,olympicweb.*,sportsonlinee.*,sportsonline.*,4k.beer,streamcash.to,anime.uniquestream.net,cine.su,nepu.*,vidzy.cc,fs16.lol,porneec.com,asiaflix.in,asiaflix.*,streamtape.com,yts.bz,yts.gg,yts.*,filecrypt.co,strumyk.*,powwideo.*,hornysimp.com,futemax.at,embdmstrplayer.com,pahe.ink,foulembeds.live,smksports.*,fileditchfiles.me,strumyk.cfd,dorawatch.one,streamingworld.xyz,streami.su,streamed.pk,streamed.*,visualnewshub.com,cloudnestra.com,cloudfam.io,thepibay.*,bypass.city,eztvx.to,ext.to,vidsrc.cc,sanet.st,yifysubtitles.ch,vinovo.to,livesporthub.shop,dstelemundo.site,7fractals.icu,epicplayplay.cfd,goalstreamer.shop,streameast7.com,buffztreamz.shop,rippleplay.shop,shd247.click,antenasport.top,gamestrend.net,exposestrat.com,embedsports.top,seir-sanduk.com,embedtv-5.icu,daddylive3.com,sterham.net,animeunity.*,vixcloud.*,buffsports.io,soccerstreams7.com,loadvid.com,telewizjada.top,ogladaj.in,istreameast.app,streamingnow.mov,watchug.to,primewire.tf,worldsports.si,filecrypt.cc,veplay.top,colegialasdeverdad.*,anime4i.com,cuttyy.com,puffytr.com,anizm.*,anizle.*##+js(abort-on-property-read, aclib)
 vivatube.*##+js(no-window-open-if, about:blank)
 vivicomi18.info,vivicomi19.info,vivicomi20.info,vivicomi21.info,vivicomi22.info,vivicomi23.info,vivicomi24.info,vivicomi25.info,vivicomi26.info,vivicomi27.info,vivicomi28.info,vivicomi29.info,vivicomi30.info,vivicomi31.info,vivicomi32.info,vivicomi33.info,vivicomi34.info,vivicomi35.info,vivicomi36.info,vivicomi37.info,vivicomi38.info,vivicomi39.info,vivicomi40.info,vivicomi41.info,vivicomi42.info,vivicomi43.info,vivicomi44.info,vivicomi45.info,vivicomi46.info,vivicomi47.info,vivicomi48.info,vivicomi49.info,vivicomi50.info##+js(abort-current-script, document.write, )
 vivo.sx##+js(addEventListener-defuser, click, about:blank)
@@ -14850,6 +14915,7 @@ vorek.pl##+js(no-setTimeout-if, .offsetHeight)
 vox.com###content > div[class*=" "]:has(> div[class][data-concert*="_leaderboard"]:only-child)
 vox.com##.duet--navigation--wiki-banner
 vox.com,theverge.com##.duet--layout--rail > div[class]:has(> div[class] > div[data-concert])
+voxalike.com,chinagadgetsreviews.com,ingamenews.com,sheepesports.com,thepostmillennial.com##aside[aria-label="Advertisement"]
 voxfm.pl,se.pl,urzadzamy.pl,muratordom.pl#@#.sponsored-article
 voyeurhit.com##+js(set-constant, adver, noopFunc)
 voyeurhit.com##.video-page > div[class] > div[class]:only-child:has(> div[class] > span:matches-css(before, content: /^Advertisement$/))
@@ -14886,6 +14952,7 @@ vxxx.com##.video-page-content-left div:has(> div[class]:contains(/^Advertisement
 vxxx.com##.videoplayer + div > div[class]
 vxxx.com##.wrapper > div:has(> div > h2:matches-css(after, content: Advertising))
 vxxx.com##.wrapper-margin + div[class]:last-child
+vxxx.com##a[href="/ai"]
 vyce.cloud##+js(prevent-fetch, /adsbygoogle|highrevenueformat\.com/)
 vyce.cloud##aside.w-full > div.flex:has(> span.tracking-wider)
 w2g.tv##+js(set-constant, W2gDFP.loadAcceptableAds, noopFunc)
@@ -14911,11 +14978,13 @@ walla.co.il##+js(set-local-storage-item, __leslie_dynamic, )
 walla.co.il##+js(set-local-storage-item, sdfgh45678, )
 walla.co.il##div[class*="AdInserter"]
 walla.co.il##div[class^="page_promotionSection"]
+walla.co.il##div[class^="styles_topAdMoak__"]
 walla.co.il##li[class*="OnlyAd__"]
 walla.co.il##li[class*="Outbrain"]
 wallpaperaccess.com##+js(addEventListener-defuser, mousedown)
 wallpaperaccess.com#@#.ads1
 wallpapers.com##.cascade-ad-card
+wallpapers.com##.cd-top-ad
 wallscloud.net##.grid-row > figure:has(> div.item > div.wc-ad)
 walmart.com##div[data-testid="flex-container"] > .relative > div[data-testid="buy-box-ad"]
 walmart.com##div[data-testid="flex-container"] > .relative > div[data-testid="skyline-ad"]
@@ -14949,7 +15018,6 @@ watch.shudder.com,peacocktv.com##+js(json-prune, avails dashAvailabilityStartTim
 watch.sling.com##+js(json-prune, playback_info.ad_info ssai_manifest)
 watchasians.cc##+js(addEventListener-defuser, click, popunder)
 watchcartoonsonline.eu##+js(abort-on-property-read, bbHideDiv)
-watchflix.to##.streame-banner-desktop
 watchfreejavonline.co###custom_html-108
 watchfreejavonline.co###sidebar-right > div[id^="custom_"]
 watchfreejavonline.co##.menu-item > a[href]:not([href*="watchfreejavonline.co"],[href^="/"])
@@ -15091,7 +15159,6 @@ wieliczkacity.pl#@#A[target="_self"] > IMG
 wiescirolnicze.pl,pulshr.pl#@#[class$="-ads"]
 wifi4games.com##+js(no-setTimeout-if, /\!window\[[\s\S]*?String\.fromCharCode[\s\S]*?document\.createElement\("script"\)/)
 wifi4games.com##+js(no-window-open-if, /include/redirect.php)
-wiirom.com##button.file-download-btnn
 wiki.gg##.wgg-netbar__deals-link
 wiki.gg##.wikigg-showcase__unit
 wiki.gg##div[class^="games-showcase"]
@@ -15366,7 +15433,6 @@ xmoviesforyou.com##.iframe-container:has(> iframe[src^="https://a.adtng.com/"])
 xmoviesforyou.com##.relative.backdrop-blur-sm:has(a[href^="https://a.adtng.com/"])
 xmoviesforyou.com##a[href^="https://aiformnode.com/"]
 xmoviesforyou.com##div[class*="iframe-brick-container-"]
-xmoviesforyou.top##.ads-submenu
 xn--deepinenespaol-1nb.org,audiotruyenfull.com,daemon-hentai.com,celeb.nude.com,cultura-informatica.com,bajeczki.org,exbulletin.com,burakgoc.com,googledrivelinks.com,thenextdroid.com,world4.eu,javnow.net,pasend.*##+js(abort-on-property-read, ai_run_scripts)
 xn--deepinenespaol-1nb.org,clujust.ro,minemodpacks.ru,apkmb.com,freeiphone.fr##+js(abort-current-script, define, ai_check)
 xn--deepinenespaol-1nb.org,lilymanga.net##+js(no-setTimeout-if, /navigator\.userAgent[\s\S]*?fetch[\s\S]*?catch/)
@@ -15430,6 +15496,7 @@ xvideos2.com,xvideos.com#@##video-right
 xvideos2.com,xvideos.com#@#.remove-ads
 xvideos2.com,xvideos.es,xvideos.com,xnxx.*,xv-ru.com,xnxx-ru.com##.e-banner-game
 xvideos2.com,xvideos.es,xvideos.com,xv-ru.com##.top-top
+xxbrits.com##.aside-spot
 xxbrits.com##.group-links > button.click-fun ~ button
 xxlmag.com##+js(prevent-fetch, adsbygoogle)
 xxvideoss.net##+js(no-setTimeout-if, _0x)
@@ -15494,7 +15561,6 @@ yokugames.com,cimaramadan.site##+js(prevent-fetch, pagead2.googlesyndication.com
 yoloxxx.com##.head-menu li:has(> a[rel="sponsored"])
 yoloxxx.com##.yolo-native-slot
 yoloxxx.com,hihentaiporn.com,rat.xxx,hdtube.porn,pornid.*##.player-top-line
-yomi.to,luplaylu.com,frstream.life,7reels.cc,luluvido.com,vidsrc.sh,broodingmovies.com,moviesapi.to,hdtoday24.at,moviesapi.vip,fmovies.pw,ryuugames.com,kagane.to,popcornmovies.ac,moviesapi.*,animeunity.so,flixzy.online,vaplayer.ru,vidsrcme.ru,player.videasy.*,videasy.to,soap2night.site,streamimdb.ru,airflix1.com,8tsu.net,b9good.org,b9dm.org,9tsu.vip,5mio.org,mov2day.xyz,3xyaoi.com,vidsonic.net,twkan.com,insurance.tempatwisata.pro,vsembed.ru,moviego.watch,ythd.org,vidup.to,screenfetch.xyz,movies2watch.tv,totalsportek777.com,hdtoday.gg,movies4us.co,vidfast.vc,vidora.stream,seriesonline.sx,lodynet.*,watchseries.pe,movieshdwatch.to,himovies.bz,zoechip.*,flixhq.to,flixhd.*,cineb.*,musichq.cc,gomovies.*,hurawatch.cc,theflixertv.to##+js(abort-current-script, addEventListener, HTMLAllCollection)
 yonlendir.whatsaero.com##body > center:contains(/^Advertisement$/)
 yonlendir.whatsaero.com##body > hr:has(+ .description + center:contains(/^Advertisement$/))
 you-porn.com##+js(remove-node-text, script, popShown)
@@ -15587,8 +15653,6 @@ yts.bz,yts.lt,yts.*##.container div[class]:not([id]) > div[class]:not([id]):has(
 yts.ms#@#.popup-ad
 yts.rs##.vpn-container
 ytstv.me,ytstvmovies.*##+js(abort-current-script, document.createElement, adsbygoogle.js)
-yupflix.org###hb-wall:style(display: none !important;)
-yupflix.org##body:style(overflow: auto !important;)
 yuvutu.com##+js(set-cookie, __trx1_p, 1)
 z1035.com##div[class*="-ad-block"]
 za.gl,za.uy##+js(abort-current-script, $, tabunder)
@@ -15684,6 +15748,7 @@ znaki.edu.pl#@##adbox
 znaki.edu.pl#@#.adsbygoogle-noablate
 znaki.edu.pl#@#ins.adsbygoogle[data-ad-slot]
 zobacz.ws##+js(abort-on-property-read, mdpDeBlocker)
+zocdoc.com##article[data-test="search-result-item-ad"]
 zol.com.cn#@##search_ad
 zoomgirls.net###left-panel > * > a[target="_blank"] > img
 zoomgirls.net##.side-header2
@@ -15697,7 +15762,6 @@ zpaste.net##+js(abort-current-script, atob, /Fun.{0\,4}cti.{2\,4}on/)
 zpaste.net##+js(remove-node-text, script, document.createElement('a'))
 zpaste.net##center > a[target="_blank"] > button
 zpaste.net##center > button[class^="file-download-"][style][onmouseover]
-zpaste.net,datavaults.co,fuckingfast.net,fuckingfast.co,uploadrar.com##+js(abort-current-script, document.defaultView.atob, )
 zpaste.net,usersdrive.com,game-repack.site,swiftuploads.com,zovo.to,akirabox.to##+js(noeval-if, atob)
 zplayer.live##+js(addEventListener-defuser, mousedown, )]){return)
 zplayer.live##+js(no-window-open-if)
@@ -18231,6 +18295,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||addurance-delivery.reviveservers.com^
 ||adee.hit.gemius.pl/gdejs/xgde.js$domain=sportacentrs.com
 ||adeqmedia.com^$3p
+||adexchangeclear.com^
 ||adf.underhentai.net^
 ||adflyer.media^
 ||adfractal.com^$all
@@ -18255,6 +18320,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||admaster.cc^$3p
 ||admaster.com.cn^$3p
 ||admaster.cz^$3p
+||admediacore.com^
 ||admin.adsession.com^
 ||admin.adxnow.com^
 ||admin.animesrbija.com/playertag
@@ -19073,6 +19139,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||auntmia.com/promo/
 ||authslatteringmisinters.com^
 ||auto.am/static/azd/
+||autoblog.com/.api/admiral
 ||autocar.co.uk/sites/autocar.co.uk/files/styles/body-image/public/save_you_money_148.jpg
 ||autoconfig.directory.notifysrv.com^
 ||autoembed.cc/vast/
@@ -19836,6 +19903,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bronx.goasrv.com^
 ||browoo.goasrv.com^
 ||browsec-promo.s3.eu-central-1.amazonaws.com/*.html$all
+||bruisedpollution.com^
 ||brunettemattersrefused.com^
 ||brushbeater.goasrv.com^
 ||brutus.clicknplay.to^
@@ -24361,6 +24429,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||grammarist.com/*/*.jpg$script
 ||gran-hermano.goaserv.com^
 ||grandesempresas.goaserv.com^
+||grandiose-object.com^$3p
 ||grapheur.go-static.info^
 ||graphicex.com/fo/300x600
 ||graphicex.com/fo/350x250
@@ -24674,6 +24743,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||hentaitoday.com/wp-content/uploads/*.gif?v=
 ||hentaitube.online/SSJ%20-%20300x250.gif
 ||hentaivideos.net/imp/
+||hentaiworld.tv/assets/popunder-
 ||hentaiworld.tv/footer-banners.html
 ||hentaiworld.tv/wp-content/uploads/*-300x300px-
 ||hentheautumnca.org^$all
@@ -25782,6 +25852,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||jo.lesbianbliss.com^
 ||jo.transhero.com^
 ||jo3w.yp5438pifrzb7e2vkp.cyou^
+||jobnib.com/run/*.js^$domain=jobnib.com
 ||jobs.tokyomansion.online^
 ||jobzhub.store/nt.js
 ||joemonster.org/build/js/prebid_*.js
@@ -25984,6 +26055,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||kaskus.co.id/adv/
 ||kaspianchoob.com/jquerys.js
 ||kataloq.gomap.az/api/banner/
+||katalozi.njuskalo.hr/embed/v*/catalogue-widget.js^$3p
 ||katehra.com/galaksion.js
 ||katestube.com/jsb/js_script.js
 ||katestube.com/right.js
@@ -29001,7 +29073,8 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||punemirror.indiatimes.com/pnmeue/
 ||punosy.best^
 ||puntosbancolombia.goasrv.com^
-||puregirl.tv/api/ads
+||puregirl.tv/ads/
+||puregirl.tv/api/config
 ||purp.sukaporn.com^
 ||purposegames.com/api/*/adblock?token=
 ||push.admidainsight.com^
@@ -29443,6 +29516,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ripaustryffelia.goasrv.com^
 ||risingham.goasrv.com^
 ||risingshadows.goaserv.com^
+||riskaudioblinked.com^
 ||ritgfq8zqe7vqxw86.me3fj71i3f39b4h.cyou^
 ||ritzumafma.com^
 ||rivestream.*/scripts/monetag-special.js^
@@ -32891,6 +32965,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||trustiseverything.de^$3p
 ||trustkiwi.com^
 ||trustsuite.goasrv.com^
+||truthful-game.com^
 ||truthfulsensor.com^$all
 ||truthjihad.go-static.info^
 ||truthjustice.goasrv.com^
@@ -33476,7 +33551,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||vidtrim-video-editor.ru.goasrv.com^
 ||vidwestxyz.com^
 ||vidxhot.net/out.php?$popup
-||vidy.st/scripts/xyz.js
+||vidy.st/scripts/*.js|
 ||vietadx.net^
 ||viidedss.com^$all
 ||vijayawada.goaserv.com^

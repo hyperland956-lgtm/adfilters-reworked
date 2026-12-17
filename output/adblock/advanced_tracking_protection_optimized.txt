@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Optimized)
 ! Description: Compact & low-breakage: AdGuard Tracking (optimized, webmail $image pixels stripped), EasyPrivacy (optimized), AdGuard URL Tracking (optimized), DDG TDS (safe categories, >=1% prevalence). Built for mobile, routers, and DNS.
-! Version: 2026-12-15T23:59:15Z
+! Version: 2026-12-17T10:44:07Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 149,338
+! Rules: 149,351
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -451,7 +451,6 @@ $removeparam=ysclid
 -config.sensic.net/s2s-web.js
 -config.sensic.net/sui.js
 -datareceiver.aki-game.net^
--didomi.js
 -events-collector.spot.im^
 -logsdk.kwai-pro.com^
 -pcre-js-gen.herokuapp.com/tracking-event|
@@ -787,6 +786,7 @@ $removeparam=ysclid
 /analytics/searches?
 /analytics/smarttag-
 /analytics?ver=*&visitor_id=
+/analyticsjs.js
 /analyticstracking.js
 /antanalysis.min.js
 /antnest/NTM-$script
@@ -1141,7 +1141,6 @@ $removeparam=ysclid
 /friendbuy.min.js
 /frontend-gtag.min.js
 /frontend-metrics^
-/funnel-builder/assets/live/js/tracks.min.js
 /g/collect?
 /g00/*/TU9SRVBIRVVTOCRodHRwOi8vY3AtaW4ubmFub3Zpc29yLmlvL2NsaWVudHByb2ZpbGVyL2FkYj9pMTBjLm1hcmsuc2NyaXB0LnR5cGU%3D_$~3p
 /ga-events.js
@@ -1150,6 +1149,7 @@ $removeparam=ysclid
 /gaaddons.js
 /gapro.js
 /gatag.js
+/gatrack.js
 /gc?refurl=
 /gciaf/prod/*-GCIAF-STANDARD
 /gemius.js
@@ -1428,7 +1428,6 @@ $removeparam=ysclid
 /oa-tracking?
 /oas_analytics.js
 /official-facebook-pixel/js/facebook_signal.js
-/omgpixel_validation_osp.json?
 /omniture/visitorapi.
 /omniture_tracking.
 /onetag/*
@@ -1482,6 +1481,7 @@ $removeparam=ysclid
 /ph-tracking-1.2.js
 /phenomtrack.min.js
 /phenomtrack.min.js$script
+/php-stats.js
 /piNctTracking.js
 /piano-analytics-$script
 /piano-analytics.js
@@ -1654,7 +1654,6 @@ $removeparam=ysclid
 /sentry-browser.min.js
 /sentry/bundle.min.js
 /seo/pageStat/*
-/service_worker/6al0/sw.js
 /set_tracking.js
 /sfdc/networktracking.js
 /sfp/universal_analytics.min.
@@ -1667,7 +1666,6 @@ $removeparam=ysclid
 /shinystat_
 /shopify-boomerang-
 /shopify-datalayer-minified.js
-/shopify/fec/produce|
 /shopify_stats.js
 /shopifycloud/media-analytics/v*/analytics.js
 /shopifycloud/perf-kit/shopify-perf-kit-*.min.js
@@ -1679,6 +1677,7 @@ $removeparam=ysclid
 /showhits.php?
 /si-tracking.
 /sig/1?domain=
+/simple.gif?*&hostname=$image
 /simpleEulerian.
 /sitecatalyst/tracking.
 /sk-park.php?pid=
@@ -1796,6 +1795,7 @@ $removeparam=ysclid
 /track/?verbose=
 /track/impression?
 /track/impressions?
+/track/open.php?
 /track/pageviews/*
 /track/pixel.php
 /track/statistic/*
@@ -1863,6 +1863,7 @@ $removeparam=ysclid
 /uniclick.js?attribution=
 /universal_analytics.$domain=foerde-sparkasse.de|sparkasse-dachau.de|sparkasse-hochfranken.de|sparkasse-mittelfranken-sued.de
 /us.list-manage.com^*?e=*&c2id=$image
+/us.list-manage.com^*?i=$image
 /usage/Clickstream?
 /usage/ReportEvent?
 /user-data-minified.$script
@@ -1897,7 +1898,6 @@ $removeparam=ysclid
 /visitor_info.js
 /visitorcountry.svc/*
 /vite/assets/Viafoura/Core/Events.*.js$domain=imore.com|coachweb.com
-/vstat.php
 /w.gif?
 /w_js.php|$script,~3p
 /watch.*.js?key=*&kw=*&refer=
@@ -1913,6 +1913,7 @@ $removeparam=ysclid
 /web_analytics/*
 /webdig.js
 /webruntime/log/*$domain=help.disneyplus.com|help.hulu.com
+/webruntime/log/metrics$ping
 /webservices/remoteModulesTracker.php
 /webtrack.js
 /webtracking.min.js
@@ -1926,6 +1927,7 @@ $removeparam=ysclid
 /woocommerce-analytics/*
 /woocommerce-google-adwords-conversion-tracking-tag/*
 /wp-content/cache/busting/google-tracking/*
+/wp-content/pa-t.js^
 /wp-content/plugins/advanced-ads-tracking/*
 /wp-content/plugins/affiliate-wp/assets/js/tracking.min.js
 /wp-content/plugins/asmb-tracking/*
@@ -1996,7 +1998,6 @@ $removeparam=ysclid
 /~/tr/*$xhr,domain=bio.to
 /~partytown/proxytown
 /~shared/do/api/plausible/?id=$xhr
-10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,news.com.au,newscentermaine.com,newswest9.com,nydailynews.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(acs, document.getElementsByTagName, .pubads)
 10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,newscentermaine.com,newswest9.com,nydailynews.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(acs, document.getElementsByTagName, .pubads)
 10tv.com,11alive.com,12news.com,13newsnow.com,5newsonline.com,9news.com,abc10.com,abc15.com,ajc.com,al.com,artforum.com,artnews.com,attackofthefanboy.com,beavertonvalleytimes.com,cbs8.com,cbsnews.com,destructoid.com,firstcoastnews.com,fox2now.com,fox61.com,gamepur.com,gamerjournalist.com,gameskinny.com,indiewire.com,kare11.com,kens5.com,kgw.com,khou.com,king5.com,ksdk.com,kvue.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,newscentermaine.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,robbreport.com,rollingstone.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,timesofindia.indiatimes.com,touchtapplay.com,tweaktown.com,variety.com,vibe.com,wbir.com,wcnc.com,wegotthiscovered.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,winnipegfreepress.com,wiz.io,wkyc.com,wltx.com,wnep.com,wqad.com,wsvn.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
 11freunde.de##section[data-area*="Eigenwerbung"]
@@ -2362,7 +2363,6 @@ $removeparam=ysclid
 @@||bestbuy.com/*/vendor/analytics*/dist/analyticsQ.bundle.js
 @@||bettycrocker.com/Shared/Javascript/UnicaTag.js
 @@||bettycrocker.com/Shared/Javascript/ntpagetag.js
-@@||bgp.he.net/images/flags/*.gif?$image,~3p
 @@||bhg.com/web/js-min/common/js/dwr/RemoteTargetingService.js
 @@||bild.met.vgwort.de/na^$domain=bild.de
 @@||billiger.de/js/emos2.js
@@ -3391,6 +3391,7 @@ $removeparam=ysclid
 @@||googletagmanager.com/gtm.js$domain=jreastmall.com
 @@||googletagmanager.com/gtm.js$domain=juffing.at
 @@||googletagmanager.com/gtm.js$domain=kakuyomu.jp
+@@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 @@||googletagmanager.com/gtm.js$domain=keramundo-onlineshop.de
 @@||googletagmanager.com/gtm.js$domain=kfc.co.jp
 @@||googletagmanager.com/gtm.js$domain=kitamura.jp|net-chuko.com
@@ -4064,7 +4065,6 @@ $removeparam=ysclid
 @@||plex.tv/api/v2/geoip$xhr
 @@||plplayer.online/log_event$~3p,xhr
 @@||plugin.intuitcdn.net/vep-collab-smlk-ui/assets/vendor/glance/cobrowse/
-@@||pmdstatic.net/advertising-$script,xhr,domain=programme-tv.net
 @@||pobeda.aero/*/check-in/$document
 @@||pokemonblackwhite.com^*/jquery.google-analytics.js
 @@||polarbyte.com^$domain=cambridgeenglish.org
@@ -4843,6 +4843,7 @@ cyclestyle.net,rbbtoday.com##.cx-top-news
 d4?appid*type*
 dailyrecord.co.uk##div[data-testid^="non-commercial-"]
 dailyrecord.co.uk##div[data-testid^="recommended-"]
+danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift|\|pubads|blocker/)
 dealdoktor.de##img[src*="//vg09.met.vgwort.de/"]
 decrypt.co##+js(set-local-storage-item, spindl_persistent_id, $remove$)
 demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label, .trm_event)
@@ -4963,6 +4964,7 @@ gcdsdk.appsflyersdk.com^
 geinoukame.com##.ninja-recommend-block + br
 geinoukame.com##.ninja-recommend-block + hr
 gendai.media##.elementSectionHeadingsWithSuffix:has(+ div[id^="taboola-below-article-thumbnails-gendai_biz-desktop"])
+getmatch.ru##+js(set-local-storage-item, ca_landing_anon_id, $remove$)
 giga.chat##+js(set-local-storage-item, /DEVICE_ID/, $remove$)
 gio.com.au##+js(set-constant, webAnalytics, {})
 gio.com.au##+js(set-constant, webAnalytics.publish, noopFunc)
@@ -5068,8 +5070,6 @@ kf.qq.com##+js(set-constant, Aegis, noopFunc)
 kgm-actyon.co.kr##+js(set-constant, kakaoPixel, noopFunc)
 kick.com##+js(no-setTimeout-if, startBeaconSending)
 kick.com##+js(prevent-fetch, litix.io)
-kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift/)
-kiiitv.com,nationalpost.com,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift/)
 kino-zeit.de##.vgwort-metis-marker
 kinotan.ru,kinotochka.club,legend.az##.counts
 kio.ac##+js(set-local-storage-item, /^kio.ac_fa_/, $remove$)
@@ -10027,7 +10027,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||aghtag.tech^$3p
 ||agi-static.indiatimes.com^
 ||agileformer.com^
-||agilesrv.com^$3p
+||agilesrv.com^
 ||agility.cartoonnetwork.com^
 ||agility.cnn.com^
 ||agility.cnvrm.com^
@@ -11929,6 +11929,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||analytics.fs-bdash.com^
 ||analytics.fukugyo.app^
 ||analytics.fukusatogama33.com^
+||analytics.funsites.app^
 ||analytics.futuro360.com^
 ||analytics.fxonlinebanking.com^
 ||analytics.gamefinity.io^
@@ -14094,6 +14095,8 @@ zoiper.com##+js(remove-class, track-click, a)
 ||api.chavedeleiturabiblica.com.br^
 ||api.chef-daily.com^
 ||api.chien-heureux.fr^
+||api.chzzk.naver.com/service/live-status
+||api.cian.ru/browser-telemetry/v*/send-log/
 ||api.cian.ru/browser-telemetry/v*/send-stats/
 ||api.cian.ru/ebc-analytics/
 ||api.ciganosdotarot.com.br^
@@ -14517,7 +14520,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||api.isajabour.com.br^
 ||api.isdescomplicada.com.br^
 ||api.istonaoefilosofia.com.br^
-||api.iterable.com/api/events/
 ||api.iterable.com^
 ||api.jackiezone.com^
 ||api.jaidel.com^
@@ -14970,6 +14972,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||api.searchdataapi.com/v1/rum/
 ||api.sec.miui.com^
 ||api.securityleaders.com.br^
+||api.seel.com/gateway/frontend/api/push-event|
 ||api.segment.io^
 ||api.selovac.com.br^
 ||api.sempararcondominio.com.br^
@@ -18069,6 +18072,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||bento.agoda.com^
 ||bentonow.com^$3p
 ||benytv.nomadeshop.com^
+||benzinga.com/www/data_collector
 ||beoofo.pairs.lv^
 ||beoyzz.parfymonline.se^
 ||beppk.travelsmith.com^
@@ -18925,7 +18929,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||bloomberg.com^$removeparam=srnd
 ||bloombergbusiness.com/horizon/track
 ||bloomreach.co^
-||bloomreach.com/js/brweb.min.js
 ||bloomsend.com^
 ||bloxd.io/social/analytics/
 ||blozoo.info/js/inouttool/
@@ -19901,6 +19904,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||by.mywd.com^
 ||by0e87-resources.by/analytics/
 ||byb.bybenson.com^
+||bydata.com^
 ||byebyebaby.it.com^
 ||byfweh8u.motorclaimsline.co.uk^
 ||byhqrw.gopeople.co.kr^
@@ -20058,7 +20062,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||c.statcounter.com^
 ||c.tbex.ru^
 ||c.thelevelgroup.co.uk^
-||c.thredup.com^
 ||c.tienda.com^
 ||c.trkn.it^
 ||c.uniten.io^
@@ -22234,6 +22237,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||checkout-ss.getorbicam.com^
 ||checkout-ss.tryrewave.com^
 ||checkout.paze.com/api/v*/logging/logEvent
+||checkout.tabby.ai/dp-event-collector/
 ||checkoutshopper-live.adyen.com/checkoutshopper/*/analytics
 ||checks.velpa.pl^
 ||checkstat.nl^$3p
@@ -23337,6 +23341,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||coincarp.com/cdn-cgi/trace
 ||coincarp.com/script/events.js
 ||coinfomania.com/wp-json/coinfomania-extra/v*/track-view|
+||coinimp.com$3p
 ||coinpot.co^$3p
 ||coinzillatag.com^$3p
 ||col.casa.it^
@@ -24317,6 +24322,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||consentag.eu^$3p
 ||consentmanager.net/delivery/info/$3p
 ||consents.ajobootcampvlab1.netbuildertraining.com^
+||conservativebrief.com/18ep/
 ||console-telemetry.oci.oraclecloud.com^
 ||console.data4.net^
 ||console.rottne.com^
@@ -32220,7 +32226,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||data.pdsdebt.com^
 ||data.pelotine.com^
 ||data.pelvipulsepro.com^
-||data.pendo.io/data/guide.gif/
 ||data.pendo.io^
 ||data.pendo.statista.com/data/ptm.gif
 ||data.pentest7.cjmadobe.com^
@@ -35060,6 +35065,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||downloads.mcgladrey.com^
 ||downloads.redbull.com/webtrekk/
 ||downpayment.fernsby.com^
+||dp-collect.elementagames.com^
 ||dp.casa.it^
 ||dp.idealista-assicurazioni.it^
 ||dp.idealista.com^
@@ -36621,7 +36627,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||ec.metrojourneys.com^
 ||ec.metropolitan-touring.com^
 ||ec.santacruzgalapagoscruise.com^
-||ec.thredup.com^
 ||ec.walkme.com^
 ||ec.yachtisabela.com^
 ||ec114.boutiqueantinuisibles.fr^
@@ -37932,7 +37937,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||emrld.cc^$script
 ||emrld.ltd/collect
 ||emrldco.com/collect
-||emrldtp.cc/collect
 ||emrldtp.com/collect
 ||ems-a8net-tracking.easy-myshop.jp^
 ||ems-stats1.ems-app.com^
@@ -39478,6 +39482,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||evt.ilovepdf.com^
 ||evt.mrandmrssmith.com^
 ||evt.mxplay.com^
+||evt.red-conversion.com^
 ||evtai.coegawear.com^
 ||evthz.maisonmiru.com^
 ||evts.ecocart.io^
@@ -41880,6 +41885,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||frasiperaems1.net.mydays.de^
 ||fraud.adjoe.zone^
 ||fraud0.com^$3p
+||fraudjs.io^$3p
 ||fraudmetrix.cn^
 ||fravininternationalbv.net.mydays.de^
 ||fraysystems.com^
@@ -43176,6 +43182,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||getloomax-ss.getspyfocus.com^
 ||getloomax-ss.zavydeals.com^
 ||getlumiwarm-ss.shopperlo.com^
+||getmatch.ru/api/analytics/
 ||getme.akupanelgigant.nl^
 ||getme.badovo.nl^
 ||getme.glasnu.nl^
@@ -52388,7 +52395,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||hotels.com/cl/*.gif?
 ||hotels.com/cl/2x2.json
 ||hotels.com/egcs/v2/collect
-||hotels.com/tagging-client
 ||hotels.com/taps/v*/Impr?
 ||hotels.com/taps/v*/PageView?
 ||hotjar.com^$3p
@@ -53140,6 +53146,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||iconnode.com^
 ||icstats.nl^$3p
 ||ictrjw.barcastores.com^
+||icu.newsroom.bi/ingest.php
 ||icu.newsroom.bi^
 ||icu.spd.berlin^
 ||icugm.wagamama.us^
@@ -54473,7 +54480,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||info.burnswhite.com^
 ||info.burriswindows.com^
 ||info.bvcm.nl^
-||info.cafonline.org^
 ||info.calnexsol.com^
 ||info.calypto.com^
 ||info.candid.com^
@@ -57031,7 +57037,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||joinus.holidayseniorliving.com^
 ||jokerly.com^$3p
 ||jokvg.sillysanta.de^
-||jolect.com/gohangout/log-proxy
 ||jolect.com/shopify-buyer-center/buyer/event/
 ||jolect.com/shopify-buyer-center/buyer/sg_event/
 ||jollyoutdoorjogger.com^
@@ -57491,7 +57496,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||k.doppio.live^
 ||k.dotnitron.com^
 ||k.evergreenepoxyflooring.com^
-||k.flynas.com^
 ||k.hofmann.es^
 ||k.hofmann.pt^
 ||k.homeenergysaveuk.co.uk^
@@ -59706,6 +59710,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||linkedin.com^$removeparam=trackingId,document
 ||linkedin.com^$removeparam=trk
 ||linkinprofile.com/api/v1/raw_page_view_stats
+||linkmil.com^
 ||linkpulse.com^$3p
 ||links.asbury.org^
 ||links.banking.scottishwidows.co.uk^
@@ -67124,6 +67129,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||log.easy39.com^
 ||log.ecgh.dk^
 ||log.edidomus.it^
+||log.elementagames.com^
 ||log.enuri.com^
 ||log.espn.com^
 ||log.estand.jp^
@@ -67461,7 +67467,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||loja.svdseminovos.com.br^
 ||lokalwerben.t-online.de^
 ||loki-ingest.fox.com/loki/api/v1/push
-||loki-ingest.fox.com^
 ||lolhk.shopfurme.com^
 ||lolly.needforsweet.de^
 ||lomadee.com^$3p
@@ -68795,7 +68800,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||marinsm.com^$3p
 ||marisol.queenofthethrones.com^
 ||mark.isbank.com.tr/hit
-||markadver.com^
 ||markedmeasure.com^
 ||marker.io/widget/ping
 ||marker.konograma.com^
@@ -69496,7 +69500,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||marketing.halcousa.com^
 ||marketing.halldale.com^
 ||marketing.halobi.com^
-||marketing.hardysolutions.com^
 ||marketing.harlancapital.com^
 ||marketing.harrishealthcare.com^
 ||marketing.harveytool.com^
@@ -77630,6 +77633,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||mindhs.mindwell.health^
 ||mindmeister.kiuvix.com^
 ||mindtake.com^$3p
+||minedcoins.com^
 ||mineinvoice.com^
 ||minero.cc^$3p
 ||minerva.devices.a2z.com^
@@ -78890,6 +78894,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||mukbom.paperlanternstore.com^
 ||mule.caddyserver.com^
 ||mule.pricelessai.com^
+||muleoutlaw.com^
 ||multporn.net/modules/statistics/statistics.php
 ||mum.alibabachengdun.com^
 ||munchkin.marketo.net^
@@ -79686,7 +79691,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||nekgtz.bluestoneperennials.com^
 ||nekoweb.org/.nekoweb-api/count-view
 ||nelo2-col.linecorp.com^
-||nelo2-col.navercorp.com^$domain=~map.naver.com
+||nelo2-col.navercorp.com^
 ||nenzr.victoriabeckhambeauty.com^
 ||neo.gpetsweb.com^
 ||neo24.pl/rest/V*/statistics/
@@ -84832,7 +84837,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||piranha.keenanpayne.com^
 ||piranha.mediumsuite.co.uk^
 ||piranha.minnmyatsoe.com^
-||piratewires.substack.com/api/v1/firehose/islands/batch
 ||pirnn.hibobbie.com^
 ||pirsch.io^$3p
 ||pisano.com.tr^
@@ -85842,6 +85846,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||posthog.busy.app^
 ||posthog.com/*/?ip=$xhr
 ||posthog.com/*/?retry_count
+||posthog.com/*/logs?$xhr
 ||posthog.fly.io^
 ||posthog.football24.ua^
 ||posthog.hiretrainva.com^
@@ -86991,6 +86996,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||pushalert.co^$3p
 ||pushauction.com^$3p
 ||pushbird.com^$3p
+||pushbullet.com^$3p
 ||pushd-android-logs.s3.amazonaws.com^
 ||pushd.netky.tech^
 ||pushengage.com^$3p
@@ -87075,6 +87081,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||px.mountain.com^
 ||px.srvcs.tumblr.com^
 ||px.staticfiles.at^
+||px.tds.bid^
 ||px.ucweb.com^
 ||px.wp.pl^
 ||px.wpk.quark.cn^
@@ -88271,6 +88278,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||ray.solius.com^
 ||raycast.com^$removeparam=via
 ||raygun.io/events?
+||razi.sa/_app/e/api/s/track
 ||razon.saree02.com^
 ||razzweb.com^
 ||rbbgbi.greenline.dk^
@@ -88479,6 +88487,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||realmadryt.pl/api/v1/client-log|$important
 ||realtime-logger.production-public.tubi.io^
 ||realtime-profiling.datarize.ai^
+||realtime-signalr.roblox.com^
 ||realtime.bbcl.cl^
 ||realtimeanalytics.yext.com^
 ||realtimely.io^
@@ -88856,6 +88865,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||remixbistro.com^
 ||remixslot.com^
 ||remnkv.doda.jp^
+||remoterange.com^
 ||removeads.workers.dev^
 ||remp-beam.golem.de^
 ||remzba.maninstore.co.kr^
@@ -90124,6 +90134,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||rtb.voltaxam.com^
 ||rtbanalytics.com^
 ||rtbscale.com^
+||rtbtrackie.com^
 ||rtbuniverse.com^
 ||rtc-logger-va.tiktokv.com^
 ||rtc-logger.bytevcloud.com^
@@ -90377,6 +90388,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||rudderstack.com/v1/identify|
 ||rudderstack.com/v1/track|
 ||rudr-events.joybird.com^
+||rudtrack.theepochtimes.com^
 ||ruefll.kahi.co.kr^
 ||ruehg.dotcompliancegroup.com^
 ||rugbypass.com/api/tracking/
@@ -91957,6 +91969,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||sales.virtualpbx.com^
 ||salesandmarketing.aitcfis.com^
 ||salescs.com/liveagent/scripts/track.js
+||salesforce.com/beacon/
 ||saleslists.inform.equifax.com^
 ||salesloft.com/sl.js
 ||salesmanago.com/api/r.gif
@@ -92400,6 +92413,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||sawin.londonmintoffice.org^
 ||sawpih.bambystore.it^
 ||say.ac^$3p
+||sayac.kapital.com.tr^
 ||sayac.net.tr^$3p
 ||sayac.paramedya.com/script.js
 ||sayac.tmgrup.com.tr^
@@ -107930,7 +107944,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||songmeanings.com/*/e.gif?pixels=
 ||songs.newdelica.com^
 ||songsterritory.com^
-||sonic.fdp.api.flipkart.com/4/data/collector/
 ||sonic.productsense.com^
 ||sonicsessions.net^
 ||sonne.helgahilft.com^
@@ -120639,7 +120652,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||st-azkaban.saikoo.ai^
 ||st-nlyss.plala.or.jp^
 ||st-nlyss1.plala.or.jp^
-||st-sentinel.vivo.com.cn^
 ||st-wzb.clarin.com/weizenbock/amazon/min.js
 ||st.7figureofferformula.com^
 ||st.aformuladaloja.com.br^
@@ -124610,6 +124622,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||static.cascadiartpwatch.ca^
 ||static.casinodinheirorealpt.com^
 ||static.cdn-cian.ru/frontend/ca/ca.js
+||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
 ||static.cdn-cian.ru/frontend/frontend-sdk/system-logger/global-system-logger*.js
 ||static.chartbeat.com/js/chartbeat_brightcove_plugin.js$script,redirect=noop.js,important,domain=m2o.it|deejay.it|capital.it
 ||static.cloud.sbs.co.kr/common/js/*/sbs_log_module.min.js
@@ -127351,7 +127364,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||stellarbalms.com^
 ||stellarcoded.com^
 ||stellarduel.com^
-||stellaservice.com^$3p
 ||stem.cellmedicine.com^
 ||stem.chiveceramics.com^
 ||sten.buenaonda-holidays.com^
@@ -127712,7 +127724,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||stpanalyzis.fernandonunes.co^
 ||stpassist.gtmplayground.com^
 ||stpbt.softminkyblankets.com^
-||stpc.vivo.com.cn^
 ||stpcld.campinashipnose.com.br^
 ||stpcld.carolsantannavet.com.br^
 ||stpcld.giselemaraschin.com.br^
@@ -128218,6 +128229,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||subr.loanable.co.uk^
 ||subs.cnameprod.cjmadobe.com^
 ||subs.engtestus.cjmadobe.com^
+||subsapi.epoch.cloud/db/senddata
 ||subscribe.adpinfo.com^
 ||subscribe.dk.nordeafunds.com^
 ||subscribe.dnv.com^
@@ -132231,7 +132243,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||telemetry.vtex.com^
 ||telemetry.webasto.com^
 ||telemetry.zoom.us^
-||telemetrydeck.com^
+||telemetrydeck.com^$3p
 ||telephoneapparatus.com^
 ||teleport.soom.la^
 ||teletarget.ru^$3p
@@ -132773,7 +132785,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||thrive.metagenics.com^
 ||thrivingmarketplace.com^
 ||thrombus.net.anwalt.de^
-||thron.com/shared/plugins/tracking/
 ||thrtle.com^$3p
 ||ths.schoenblick.com^
 ||thsnvv.hollywoodschaukel-paradies.de^
@@ -142957,6 +142968,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||vet.mexicoveterinario.com.mx^
 ||vetta.andaloforfamily.com^
 ||vetta.andalovacanze.com^
+||vettafi.com^$3p
 ||veumpy.shooos.sk^
 ||veutax.atlasformen.ru^
 ||vevo.com/event/
@@ -145571,6 +145583,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||wemqip.misli.com^
 ||wemztu.cuirs-guignard.com^
 ||weneor.europcar.co.nz^
+||wentasunder.com^
 ||weoccn.bonito.pl^
 ||wepany.tripbeat.com^
 ||wer.beauty-hall.gr^

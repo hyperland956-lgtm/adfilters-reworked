@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-15T23:59:15Z
+! Version: 2026-12-17T10:44:07Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 766
+! Rules: 764
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -156,6 +156,7 @@ atptour.com##[href^="https://www.atptour.com/en/apps"]
 audionetwork.com,carlsenfritzoe.no#@##push-container:not(body):not(html)
 audius.co##+js(rc, scrollLock, , stay)
 autoscout24.it,dailynews24.in,m.calciomercato.com,mygwork.com,newsmaxbalkans.al,newsmaxbalkans.com,newsmaxpolska.pl,prioritypass.com,similarweb.com,spooncast.net,substack.com,whosampled.com##.app-banner
+aviacionline.com###google-follow
 axios.com##.mt-6:has(> [href="https://www.axios.com/newsletters"])
 banggood.com##.bottom-app-contain
 behance.net##.PrimaryNav-appLinkContainer-bhx
@@ -178,7 +179,6 @@ citynews.ca##.promo-module
 cnet.com##.c-globalModal
 cnet.com##body:style(height: auto !important; overflow: auto !important)
 coincodex.com##.download-coincodex-app
-coincodex.com##.get-app-wrapper
 computrabajo.com###pop-up-webpush-background
 computrabajo.com###pop-up-webpush-sub
 consumerreports.org###mtRoundupPaywallPopup
@@ -236,7 +236,6 @@ gumtree.com##.image-app-banner
 gumtree.com.au##.app-download-wrapper
 hindustantimes.com##.app__link
 hindustantimes.com##.openAppButtonEcho
-homes.co.jp##aside[aria-label="LIFULL HOME'S 無料アプリでもっと便利に"]
 iclarified.com##.pushmodal
 imgur.com###getAppButton
 imgur.com##.SmartAppBanner-wrapper
@@ -371,7 +370,6 @@ threads.net##+js(set-session-storage-item, barcelona_mobile_upsell_state, 1)
 tiktok.com##+js(set-session-storage-item, webapp_first_open_cta, 1)
 toy-people.com###notification_alert_container
 trip.com##.m-chromePlugin__pop-wrap
-trip.com##.oh-pwa
 trip.com##body:style(overflow: auto !important; position: initial !important;)
 tubitv.com##+js(set-local-storage-item, windows_prompt_shown_v3, 1)
 tumblr.com##.y8Hml

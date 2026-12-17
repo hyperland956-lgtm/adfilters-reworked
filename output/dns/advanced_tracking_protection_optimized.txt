@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-15T23:59:15Z
+# Version: 2026-12-17T10:44:07Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 134,388
+# Domains: 134,397
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -5858,6 +5858,7 @@
 0.0.0.0 analytics.fs-bdash.com
 0.0.0.0 analytics.fukugyo.app
 0.0.0.0 analytics.fukusatogama33.com
+0.0.0.0 analytics.funsites.app
 0.0.0.0 analytics.futuro360.com
 0.0.0.0 analytics.fxonlinebanking.com
 0.0.0.0 analytics.gamefinity.io
@@ -12829,6 +12830,7 @@
 0.0.0.0 bxxqf.soaringeaglecasino.com
 0.0.0.0 by.mywd.com
 0.0.0.0 byb.bybenson.com
+0.0.0.0 bydata.com
 0.0.0.0 byebyebaby.it.com
 0.0.0.0 byfweh8u.motorclaimsline.co.uk
 0.0.0.0 byhqrw.gopeople.co.kr
@@ -12965,7 +12967,6 @@
 0.0.0.0 c.statcounter.com
 0.0.0.0 c.tbex.ru
 0.0.0.0 c.thelevelgroup.co.uk
-0.0.0.0 c.thredup.com
 0.0.0.0 c.tienda.com
 0.0.0.0 c.trkn.it
 0.0.0.0 c.uniten.io
@@ -26750,6 +26751,7 @@
 0.0.0.0 downloads.coface.com
 0.0.0.0 downloads.mcgladrey.com
 0.0.0.0 downpayment.fernsby.com
+0.0.0.0 dp-collect.elementagames.com
 0.0.0.0 dp.casa.it
 0.0.0.0 dp.idealista-assicurazioni.it
 0.0.0.0 dp.idealista.com
@@ -28138,7 +28140,6 @@
 0.0.0.0 ec.metrojourneys.com
 0.0.0.0 ec.metropolitan-touring.com
 0.0.0.0 ec.santacruzgalapagoscruise.com
-0.0.0.0 ec.thredup.com
 0.0.0.0 ec.walkme.com
 0.0.0.0 ec.yachtisabela.com
 0.0.0.0 ec114.boutiqueantinuisibles.fr
@@ -30801,6 +30802,7 @@
 0.0.0.0 evt.ilovepdf.com
 0.0.0.0 evt.mrandmrssmith.com
 0.0.0.0 evt.mxplay.com
+0.0.0.0 evt.red-conversion.com
 0.0.0.0 evtai.coegawear.com
 0.0.0.0 evthz.maisonmiru.com
 0.0.0.0 evts.ecocart.io
@@ -32903,6 +32905,7 @@
 0.0.0.0 frasiperaems1.net.mydays.de
 0.0.0.0 fraud.adjoe.zone
 0.0.0.0 fraud0.com
+0.0.0.0 fraudjs.io
 0.0.0.0 fraudmetrix.cn
 0.0.0.0 fravininternationalbv.net.mydays.de
 0.0.0.0 fraysystems.com
@@ -44580,7 +44583,6 @@
 0.0.0.0 info.burnswhite.com
 0.0.0.0 info.burriswindows.com
 0.0.0.0 info.bvcm.nl
-0.0.0.0 info.cafonline.org
 0.0.0.0 info.calnexsol.com
 0.0.0.0 info.calypto.com
 0.0.0.0 info.candid.com
@@ -47350,7 +47352,6 @@
 0.0.0.0 k.doppio.live
 0.0.0.0 k.dotnitron.com
 0.0.0.0 k.evergreenepoxyflooring.com
-0.0.0.0 k.flynas.com
 0.0.0.0 k.hofmann.es
 0.0.0.0 k.hofmann.pt
 0.0.0.0 k.homeenergysaveuk.co.uk
@@ -49273,6 +49274,7 @@
 0.0.0.0 link.wealthoftrade.com
 0.0.0.0 linkconnector.com
 0.0.0.0 linkedin.ben.org.uk
+0.0.0.0 linkmil.com
 0.0.0.0 linkpulse.com
 0.0.0.0 links.asbury.org
 0.0.0.0 links.banking.scottishwidows.co.uk
@@ -56617,6 +56619,7 @@
 0.0.0.0 log.easy39.com
 0.0.0.0 log.ecgh.dk
 0.0.0.0 log.edidomus.it
+0.0.0.0 log.elementagames.com
 0.0.0.0 log.enuri.com
 0.0.0.0 log.espn.com
 0.0.0.0 log.estand.jp
@@ -56930,7 +56933,6 @@
 0.0.0.0 loja.saojose.mauloniveiculos.com.br
 0.0.0.0 loja.svdseminovos.com.br
 0.0.0.0 lokalwerben.t-online.de
-0.0.0.0 loki-ingest.fox.com
 0.0.0.0 lolhk.shopfurme.com
 0.0.0.0 lolly.needforsweet.de
 0.0.0.0 lomadee.com
@@ -58124,7 +58126,6 @@
 0.0.0.0 marinechurch.com
 0.0.0.0 marinsm.com
 0.0.0.0 marisol.queenofthethrones.com
-0.0.0.0 markadver.com
 0.0.0.0 markedmeasure.com
 0.0.0.0 marker.konograma.com
 0.0.0.0 market-click-baobab.yandex.ru
@@ -58816,7 +58817,6 @@
 0.0.0.0 marketing.halcousa.com
 0.0.0.0 marketing.halldale.com
 0.0.0.0 marketing.halobi.com
-0.0.0.0 marketing.hardysolutions.com
 0.0.0.0 marketing.harlancapital.com
 0.0.0.0 marketing.harrishealthcare.com
 0.0.0.0 marketing.harveytool.com
@@ -66755,6 +66755,7 @@
 0.0.0.0 mindhs.mindwell.health
 0.0.0.0 mindmeister.kiuvix.com
 0.0.0.0 mindtake.com
+0.0.0.0 minedcoins.com
 0.0.0.0 mineinvoice.com
 0.0.0.0 minero.cc
 0.0.0.0 minerva.devices.a2z.com
@@ -67873,6 +67874,7 @@
 0.0.0.0 mukbom.paperlanternstore.com
 0.0.0.0 mule.caddyserver.com
 0.0.0.0 mule.pricelessai.com
+0.0.0.0 muleoutlaw.com
 0.0.0.0 mum.alibabachengdun.com
 0.0.0.0 munchkin.marketo.net
 0.0.0.0 mundanenail.com
@@ -68570,6 +68572,7 @@
 0.0.0.0 nekdwz.aviot.jp
 0.0.0.0 nekgtz.bluestoneperennials.com
 0.0.0.0 nelo2-col.linecorp.com
+0.0.0.0 nelo2-col.navercorp.com
 0.0.0.0 nenzr.victoriabeckhambeauty.com
 0.0.0.0 neo.gpetsweb.com
 0.0.0.0 neocounter.neoworx-blog-tools.net
@@ -75070,6 +75073,7 @@
 0.0.0.0 pushalert.co
 0.0.0.0 pushauction.com
 0.0.0.0 pushbird.com
+0.0.0.0 pushbullet.com
 0.0.0.0 pushd-android-logs.s3.amazonaws.com
 0.0.0.0 pushd.netky.tech
 0.0.0.0 pushengage.com
@@ -75144,6 +75148,7 @@
 0.0.0.0 px.mountain.com
 0.0.0.0 px.srvcs.tumblr.com
 0.0.0.0 px.staticfiles.at
+0.0.0.0 px.tds.bid
 0.0.0.0 px.ucweb.com
 0.0.0.0 px.wp.pl
 0.0.0.0 px.wpk.quark.cn
@@ -76366,6 +76371,7 @@
 0.0.0.0 realm.hearst3pcc.com
 0.0.0.0 realtime-logger.production-public.tubi.io
 0.0.0.0 realtime-profiling.datarize.ai
+0.0.0.0 realtime-signalr.roblox.com
 0.0.0.0 realtime.bbcl.cl
 0.0.0.0 realtimeanalytics.yext.com
 0.0.0.0 realtimely.io
@@ -76666,6 +76672,7 @@
 0.0.0.0 remixbistro.com
 0.0.0.0 remixslot.com
 0.0.0.0 remnkv.doda.jp
+0.0.0.0 remoterange.com
 0.0.0.0 removeads.workers.dev
 0.0.0.0 remp-beam.golem.de
 0.0.0.0 remzba.maninstore.co.kr
@@ -77810,6 +77817,7 @@
 0.0.0.0 rtb.voltaxam.com
 0.0.0.0 rtbanalytics.com
 0.0.0.0 rtbscale.com
+0.0.0.0 rtbtrackie.com
 0.0.0.0 rtbuniverse.com
 0.0.0.0 rtc-logger-va.tiktokv.com
 0.0.0.0 rtc-logger.bytevcloud.com
@@ -78051,6 +78059,7 @@
 0.0.0.0 rudder-tracking.rudderstack.com
 0.0.0.0 rudderlabs.com
 0.0.0.0 rudr-events.joybird.com
+0.0.0.0 rudtrack.theepochtimes.com
 0.0.0.0 ruefll.kahi.co.kr
 0.0.0.0 ruehg.dotcompliancegroup.com
 0.0.0.0 rugs.luxuriousrugs.com.au
@@ -79947,6 +79956,7 @@
 0.0.0.0 sawin.londonmintoffice.org
 0.0.0.0 sawpih.bambystore.it
 0.0.0.0 say.ac
+0.0.0.0 sayac.kapital.com.tr
 0.0.0.0 sayac.net.tr
 0.0.0.0 sayac.tmgrup.com.tr
 0.0.0.0 sayfur.eliteempresssolutions.com
@@ -107621,7 +107631,6 @@
 0.0.0.0 st-azkaban.saikoo.ai
 0.0.0.0 st-nlyss.plala.or.jp
 0.0.0.0 st-nlyss1.plala.or.jp
-0.0.0.0 st-sentinel.vivo.com.cn
 0.0.0.0 st.7figureofferformula.com
 0.0.0.0 st.aformuladaloja.com.br
 0.0.0.0 st.agendacheia.online
@@ -114137,7 +114146,6 @@
 0.0.0.0 stellarbalms.com
 0.0.0.0 stellarcoded.com
 0.0.0.0 stellarduel.com
-0.0.0.0 stellaservice.com
 0.0.0.0 stem.cellmedicine.com
 0.0.0.0 stem.chiveceramics.com
 0.0.0.0 sten.buenaonda-holidays.com
@@ -114469,7 +114477,6 @@
 0.0.0.0 stpanalyzis.fernandonunes.co
 0.0.0.0 stpassist.gtmplayground.com
 0.0.0.0 stpbt.softminkyblankets.com
-0.0.0.0 stpc.vivo.com.cn
 0.0.0.0 stpcld.campinashipnose.com.br
 0.0.0.0 stpcld.carolsantannavet.com.br
 0.0.0.0 stpcld.giselemaraschin.com.br
@@ -128723,6 +128730,7 @@
 0.0.0.0 vet.mexicoveterinario.com.mx
 0.0.0.0 vetta.andaloforfamily.com
 0.0.0.0 vetta.andalovacanze.com
+0.0.0.0 vettafi.com
 0.0.0.0 veumpy.shooos.sk
 0.0.0.0 veutax.atlasformen.ru
 0.0.0.0 vewbab.entertainmentearth.com
@@ -131102,6 +131110,7 @@
 0.0.0.0 wemqip.misli.com
 0.0.0.0 wemztu.cuirs-guignard.com
 0.0.0.0 weneor.europcar.co.nz
+0.0.0.0 wentasunder.com
 0.0.0.0 weoccn.bonito.pl
 0.0.0.0 wepany.tripbeat.com
 0.0.0.0 wer.beauty-hall.gr

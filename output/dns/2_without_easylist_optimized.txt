@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-15T23:59:15Z
+# Version: 2026-12-17T10:44:07Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,675
+# Domains: 14,681
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -2349,6 +2349,7 @@
 0.0.0.0 addin1.name
 0.0.0.0 addurance-delivery.reviveservers.com
 0.0.0.0 adeqmedia.com
+0.0.0.0 adexchangeclear.com
 0.0.0.0 adf.underhentai.net
 0.0.0.0 adflyer.media
 0.0.0.0 adgebra.net
@@ -2372,6 +2373,7 @@
 0.0.0.0 admaster.cc
 0.0.0.0 admaster.com.cn
 0.0.0.0 admaster.cz
+0.0.0.0 admediacore.com
 0.0.0.0 admin.adsession.com
 0.0.0.0 admin.adxnow.com
 0.0.0.0 admin.etology.com
@@ -3317,6 +3319,7 @@
 0.0.0.0 brominer.com
 0.0.0.0 bronx.goasrv.com
 0.0.0.0 browoo.goasrv.com
+0.0.0.0 bruisedpollution.com
 0.0.0.0 brunettemattersrefused.com
 0.0.0.0 brushbeater.goasrv.com
 0.0.0.0 brutus.clicknplay.to
@@ -6513,6 +6516,7 @@
 0.0.0.0 gr.upsize.go-static.info
 0.0.0.0 gran-hermano.goaserv.com
 0.0.0.0 grandesempresas.goaserv.com
+0.0.0.0 grandiose-object.com
 0.0.0.0 grapheur.go-static.info
 0.0.0.0 graphql.goasrv.com
 0.0.0.0 gray.unlikebuck.com
@@ -9425,6 +9429,7 @@
 0.0.0.0 ripaustryffelia.goasrv.com
 0.0.0.0 risingham.goasrv.com
 0.0.0.0 risingshadows.goaserv.com
+0.0.0.0 riskaudioblinked.com
 0.0.0.0 ritgfq8zqe7vqxw86.me3fj71i3f39b4h.cyou
 0.0.0.0 ritzumafma.com
 0.0.0.0 rivistacuore.goasrv.com
@@ -11981,6 +11986,7 @@
 0.0.0.0 trustiseverything.de
 0.0.0.0 trustkiwi.com
 0.0.0.0 trustsuite.goasrv.com
+0.0.0.0 truthful-game.com
 0.0.0.0 truthjihad.go-static.info
 0.0.0.0 truthjustice.goasrv.com
 0.0.0.0 try.notifysrv.com

@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-15T23:59:15Z
+! Version: 2026-12-17T10:44:07Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,005
+! Rules: 1,006
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -110,6 +110,7 @@ action.com##+js(set-local-storage-item, newsletterPopupCount, 1)
 addapinch.com,budgetbytes.com,diethood.com,dinnerthendessert.com,eatingonadime.com,eatyourselfskinny.com,feelgoodfoodie.net,fitfoodiefinds.com,iowagirleats.com,kristineskitchenblog.com,meaningfuleats.com,playswellwithbutter.com,runningonrealfood.com,selfproclaimedfoodie.com,simplegreensmoothies.com,thecookierookie.com,themom100.com,thestayathomechef.com,tonisrecipes.com,vacationstravel.com,wellplated.com,whiskaffair.com,yellowblissroad.com##.wpforms-container
 addictivetips.com,additudemag.com,armytimes.com,biblegateway.com,biopharmadive.com,elie.net,fullfact.org,insidehook.com,moon.com,motorsportweek.com,mumbrella.com.au,reinsurancene.ws,tatemcrae.com,theafricareport.com,thecourier.co.uk,tubefilter.com##.signup
 additudemag.com##.signup-global
+admonsters.com,autocar.co.uk,bookmundi.com##.signup-block
 advocate.com,artisancanvas.com,businessairnews.com,the-ai-beat.com,thesuburbansoapbox.com##.subscribe
 adweek.com,avclub.com,bloomberglinea.com,chicoer.com,coloradodaily.com,coloradohometownweekly.com,corriere.it,dailybreeze.com,dailybulletin.com,dailycamera.com,dailydemocrat.com,dailynews.com,deadspin.com,denverpost.com,detroitnews.com,dw.com,eastbaytimes.com,eco-business.com,euobserver.com,eurweb.com,gizmodo.com,helpnetsecurity.com,infowars.com,jalopnik.com,japantoday.com,jezebel.com,kake.com,lifehacker.com,lowellsun.com,marinij.com,mendocinobeacon.com,mercurynews.com,montereyherald.com,ocregister.com,orovillemr.com,pap.pl,paradisepost.com,pasadenastarnews.com,pe.com,post-gazette.com,presstelegram.com,readingeagle.com,record-bee.com,redbluffdailynews.com,redlandsdailyfacts.com,santacruzsentinel.com,scotsman.com,spokesman.com,stuff.co.nz,telegraph.co.uk,thereporter.com,theroot.com,thetakeout.com,times-standard.com,timesheraldonline.com,ukiahdailyjournal.com,web.dev,whittierdailynews.com,willitsnews.com,wsj.com##a[href*="/newsletter"]
 aeon.co,psyche.co##.NLFormInsertFromCMS
@@ -153,7 +154,6 @@ androidcentral.com,cyclingnews.com,nexttv.com,realhomes.com,t3.com,techradar.com
 androidcentral.com,gamesradar.com,tomsguide.com##.slice-container-newsletterForm
 androidheadlines.com##.newsletter-modal-button
 androidheadlines.com##.widget-ahsubscribe
-androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hotcars.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.w-promotion-offer:has(.newsletter-promotion-large)
 androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,kunstenfestivalwatou.be,makeuseof.com,movieweb.com,pocket-lint.com,polygon.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.footer-newsletter
 anthropologie.com,freepeople.com,urbanoutfitters.com##.c-pwa-email-signup--footer
 antithesis.com##.news
@@ -161,6 +161,7 @@ aol.com##.rmp-module__newsletter-signup
 apnews.com,heraldnet.com,inquirer.com,newsnationnow,njbiz.com,parent.com,thehill.com,therecord.com##body,html:style(overflow: auto !important; position: initial !important;)
 apotekfordeg.no##body:style(overflow: auto !important; position: initial !important;)
 app.perusall.com,varma.fi#@#.needsclick[aria-label][style]
+ar15.com##.notify
 arabnews.com,castanet.net,onmeda.de,tribalfootball.com##.mc_embed_signup
 arcamax.com##.channel-subscribe
 arrowheadpride.com,badlefthook.com,barcablaugranes.com,bavarianfootballworks.com,bleedinggreennation.com,bloggingtheboys.com,bloodyelbow.com,brightsideofthesun.com,cagesideseats.com,celticsblog.com,eater.com,goldenstateofmind.com,libertyballers.com,managingmadrid.com,mmafighting.com,mmamania.com,polygon.com,silverscreenandroll.com,sounderatheart.com##.c-toaster
@@ -217,6 +218,7 @@ britannica.com##.inline-email-capture-placeholder
 brookings.edu##.article-newsletter-bottom-toolbar
 browserstack.com##.guide-newsletter
 building-supply.dk,electronic-supply.dk,energy-supply.dk,food-supply.dk,licitationen.dk,metal-supply.dk,motormagasinet.dk,nordiskemedier.dk,plastforum.dk,retailnews.dk,soefart.dk,transportmagasinet.dk###newsletterPopUp
+business-standard.com##.smtinvNewsltr
 businessinsider.com##.newsletter-dynamic
 bustle.com##.lqj
 bustle.com##div.lqj:last-child
@@ -236,6 +238,7 @@ chicagotribune.com##+js(rc, modal-open, , stay)
 chronicle.com##.SignupModule
 cinemablend.com,tomsguide.com##.widget-membership-signup-popup-2
 cio.com,computerworld.com,csoonline.com,networkworld.com##.newsletter-subscription-small
+cityam.com##.newsletter-auto-inject
 cityandstateny.com##+js(rc, interstitial, aside, stay)
 citybeach.com,worldwidevoltage.com##.newsletter-block
 clevercreations.org##+js(set-cookie, mailerlite:forms:shown:109925949413262377, 1)
@@ -288,7 +291,6 @@ ctvnews.ca##.b-promo-medium-manual-custom
 culture.pl##.node-banner
 culturealberta.com##+js(set-session-storage-item, newsletter_shown, true)
 cybernews.com##.tools-block
-cybersecuritynews.com##.vc_raw_html
 dagelijksestandaard.nl,egyptianstreets.com,evonomics.com,gimmesomeoven.com,investordaily.com.au,macrumors.com,reductress.com,reliefweb.int,slantmagazine.com,theawesomer.com,wweek.com###mc-embedded-subscribe-form
 dailydot.com##footer
 dailydot.com,folhape.com.br##.newsletter-button
@@ -297,6 +299,7 @@ dansinker.com##[x-data="newsletter"]
 dbreunig.com,hillelwayne.com,mylesmarino.com##.embeddable-buttondown-form
 decider.com##.widget__newsletter
 deciem.com,theordinary.com##.page_footer-container_newsletter_sticky
+delish.com,esquire.com,goodhousekeeping.com##body:style(overflow: auto !important; position: initial !important;)
 dell.com##body:style(overflow: auto !important; position: initial !important;)
 deltiasgaming.com,gizmodo.com,helpnetsecurity.com,news.usni.org,orissapost.com,the-berliner.com,thedriven.io##.mc4wp-form
 democracynow.org###daily_digest_modal
@@ -565,7 +568,6 @@ moneycontrol.com##.tech_newsletter
 moneygenius.ca##+js(set-cookie, last-chance-optin, true)
 moneysavingexpert.com##.reference-email-tip-box
 moneysavingexpert.com##.tip-email-popup
-monroenews.com,nationalobserver.com,npr.org,poconorecord.com,thebulletin.org,vice.com,washingtontimes.com##body:style(height: auto !important; overflow: auto !important)
 monstersandcritics.com##.newsletter-surround
 moonpalacecancun.com#@#.footer-newsletter
 motherjones.com###exit-intent-overlay
@@ -654,7 +656,6 @@ penguinrandomhouse.com##.sgnup
 perfil.com##.pw-box
 petri.com##body,html:style(overflow: auto !important; position: initial !important;)
 pinkvilla.com##.new--lttr--sec
-piratewires.com##[aria-label="Subscribe"]
 plantpowercouple.com##+js(set-cookie, awpopup_450030403, 1)
 platformer.news,substack.com##.show-subscribe
 pnas.org##.signup-ad
@@ -679,7 +680,6 @@ pureinfotech.com##.newswrapper-wrapper
 qz.com##+js(set-cookie, exitIntentShown, true)
 radaronline.com##.sc-xGAYn
 railsnotes.xyz##+js(set-cookie, exit-intent, true)
-ransomnews.com##.rn-scp
 rawstory.com###piano-infobar-container
 reason.com##.single-post-signup-box
 refurbed.at,refurbed.de,refurbed.dk,refurbed.fr,refurbed.ie,refurbed.it,refurbed.nl,refurbed.se##.bg-refurbed-blue
@@ -842,6 +842,7 @@ tp-link.com##.tp-follow-container
 triblive.com##.related
 trip.com##.h5-subscribe-card-con
 tsunagujapan.com##html,body:style(overflow: auto !important; position: initial !important;)
+tuta.com##.blog-cta
 tweaktown.com###tt-daily-prompt
 tweaktown.com##+js(rc, modal-open, body, stay)
 tweaktown.com##.right_subscribe

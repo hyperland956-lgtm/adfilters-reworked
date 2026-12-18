@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-17T10:44:07Z
+# Version: 2026-12-18T10:15:46Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 134,397
+# Domains: 134,396
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -6009,6 +6009,7 @@
 0.0.0.0 analytics.hyperlinker.ai
 0.0.0.0 analytics.hypermedia.se
 0.0.0.0 analytics.iatiseguros.com
+0.0.0.0 analytics.iatitools.com
 0.0.0.0 analytics.iaynegocios.com
 0.0.0.0 analytics.ibahwm.com
 0.0.0.0 analytics.ibumovement.org
@@ -15408,6 +15409,7 @@
 0.0.0.0 cm.czaja-feuerschalen.de
 0.0.0.0 cm.g.doubleclick.net
 0.0.0.0 cm.informaengage.com
+0.0.0.0 cm.nordvpn.com
 0.0.0.0 cm.prodo.com
 0.0.0.0 cm8.co-motion.ca
 0.0.0.0 cmaii.letsgoyogi.com
@@ -22646,7 +22648,6 @@
 0.0.0.0 data.email.verizon.com
 0.0.0.0 data.email.virginatlantic.com
 0.0.0.0 data.email.yourhealthandwellness.com
-0.0.0.0 data.email.yourmessage.aviva.co.uk
 0.0.0.0 data.email.yousee.dk
 0.0.0.0 data.email1.wiley.com
 0.0.0.0 data.email2.key.com
@@ -31685,7 +31686,6 @@
 0.0.0.0 fgmbp.txfowlers.com
 0.0.0.0 fgmpq.21scents.com
 0.0.0.0 fgn-plausible.serverable.com
-0.0.0.0 fgosob.unhcr.it
 0.0.0.0 fgqcg.promixx.com
 0.0.0.0 fgqxcz.thehipstore.co.uk
 0.0.0.0 fgrgpzbt.platinumaccounts.com
@@ -58824,7 +58824,6 @@
 0.0.0.0 marketing.havenfinancialgroup.com
 0.0.0.0 marketing.hayesgibson.com
 0.0.0.0 marketing.healthcarousel.com
-0.0.0.0 marketing.healthfoodinsurance.com
 0.0.0.0 marketing.healthtech.net
 0.0.0.0 marketing.heartofnorthcarolina.com
 0.0.0.0 marketing.hellomedia.com
@@ -59257,7 +59256,6 @@
 0.0.0.0 marketing.oxfordlearning.com
 0.0.0.0 marketing.pac.com
 0.0.0.0 marketing.pacificspecialty.com
-0.0.0.0 marketing.paducah.travel
 0.0.0.0 marketing.page1solutions.com
 0.0.0.0 marketing.pal-v.com
 0.0.0.0 marketing.palettesoftware.com
@@ -68726,7 +68724,6 @@
 0.0.0.0 net.epictv.com
 0.0.0.0 net.fashionsisters.de
 0.0.0.0 net.gafas.es
-0.0.0.0 net.haier.com
 0.0.0.0 net.home24.at
 0.0.0.0 net.home24.be
 0.0.0.0 net.home24.ch
@@ -73614,6 +73611,7 @@
 0.0.0.0 plausible.clapoint.com
 0.0.0.0 plausible.cnj.digital
 0.0.0.0 plausible.conveyal.com
+0.0.0.0 plausible.corsme.com
 0.0.0.0 plausible.countingindia.com
 0.0.0.0 plausible.cy.hu
 0.0.0.0 plausible.dailytics.com
@@ -75143,6 +75141,7 @@
 0.0.0.0 px.dmp.zaloapp.com
 0.0.0.0 px.dynamicyield.com
 0.0.0.0 px.effirst.com
+0.0.0.0 px.f4pz.com
 0.0.0.0 px.gfycat.com
 0.0.0.0 px.marchex.io
 0.0.0.0 px.mountain.com
@@ -80493,7 +80492,6 @@
 0.0.0.0 seal.digicert.com
 0.0.0.0 seal.globalsign.com
 0.0.0.0 seal.godaddy.com
-0.0.0.0 sealserver.trustwave.com
 0.0.0.0 sealtravels.com
 0.0.0.0 seam.editsuits.com
 0.0.0.0 seamless.bookedsolidads.com
@@ -113089,7 +113087,6 @@
 0.0.0.0 stats.oasis.supportinsights.adobe.com
 0.0.0.0 stats.oasisdiscipleshiphomes.org
 0.0.0.0 stats.oberoejobs.at
-0.0.0.0 stats.obiit.co
 0.0.0.0 stats.obokat.se
 0.0.0.0 stats.observator-slanic.app
 0.0.0.0 stats.octa-solutions.fr
@@ -119216,6 +119213,7 @@
 0.0.0.0 titomacia.net.anwalt.de
 0.0.0.0 tittendestages.net.anwalt.de
 0.0.0.0 tivan.naver.com
+0.0.0.0 tivan.video.yahoo.com
 0.0.0.0 tivipdd.buscamed.com
 0.0.0.0 tivixv.nutribullet.com
 0.0.0.0 tivwrr.everglades-edu.info
@@ -125936,6 +125934,7 @@
 0.0.0.0 trypurieasy-ss.whizahop.com
 0.0.0.0 tryrewave-ss.zavydeals.com
 0.0.0.0 trytitachef-ss.checkoutera.com
+0.0.0.0 tryvisitor.com
 0.0.0.0 tryzens-analytics.com
 0.0.0.0 ts-analysis.shoalter.com
 0.0.0.0 ts.abuvthepar.com
@@ -131390,7 +131389,6 @@
 0.0.0.0 wl-analytics.tsp.li
 0.0.0.0 wl-pixel.index.digital
 0.0.0.0 wl.gl
-0.0.0.0 wl.jd.com
 0.0.0.0 wl.yna.co.kr
 0.0.0.0 wlct-one.de
 0.0.0.0 wlcyyw.gabangpop.co.kr
@@ -131479,6 +131477,7 @@
 0.0.0.0 woodpecker.ember.ly
 0.0.0.0 woodpecker.mikehalliday.com
 0.0.0.0 woodpecker.uc.cn
+0.0.0.0 woodpeckerlog.com
 0.0.0.0 woodstockcustom.com
 0.0.0.0 woof.haustierbewertungen.de
 0.0.0.0 woof.petsylabs.com

@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-17T10:44:07Z
+! Version: 2026-12-18T10:15:46Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,641
+! Rules: 1,636
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -424,7 +424,6 @@
 4sysops.com##.kleo-quick-contact-wrapper
 5-tv.ru##._links
 50statesoflie.media,addictivetips.com,ambito.com,anews.com.tr,antenneac.de,antenneduesseldorf.de,antennemuenster.de,antenneniederrhein.de,antenneunna.de,archivebate.com,az.nl,bazar.it,bildderfrau.de,brocabrac.fr,candidat.news,carscoops.com,cracked.com,dacast.com,donna-magazin.de,ecodibergamo.it,einbecker-morgenpost.de,fastweb.it,forward.com,hellwegradio.de,hirtv.hu,hot.co.uk,hot.com,hpdetijd.nl,instant-gaming.com,intellinews.com,ipwatchdog.com,iranpress.com,isrotel.com,jagranjosh.com,kyivpost.com,laprovinciadicomo.it,laprovinciaunicatv.it,letterboxd.com,liferadio.at,lippewelle.de,mechanisatiemarkt.nl,mob.org,news894.de,newsbit.nl,ots.at,ouest-france.fr,pleno.news,polskikompas.com,primagames.com,prinspetfoods.nl,radio901.de,radioberg.de,radiobochum.de,radiobonn.de,radioduisburg.de,radioemscherlippe.de,radioenneperuhr.de,radioerft.de,radioessen.de,radioeuskirchen.de,radiohagen.de,radioherne.de,radiokiepenkerl.de,radiokoeln.de,radiokw.de,radioleverkusen.de,radiolina.it,radiomk.de,radiomuelheim.de,radioneandertal.de,radiooberhausen.de,radiorsg.de,radiorst.de,radiorur.de,radiosauerland.de,radiosiegen.de,radiovest.de,radiowmw.de,radiowuppertal.de,recyclingproductnews.com,rt.com,salon.com,scamadviser.com,screenweek.it,secoloditalia.it,sportwebsicilia.it,thejc.com,thetruthaboutcars.com,truthgate.us,tuttotech.net,u24.gov.ua,webcafe.bg,welleniederrhein.de,wng.org##.socials
-6amcity.com,apnews.com,biospace.com,ejecentral.com.mx,ultimahora.com##.Page-actions
 7iber.com,africanews.com,animefenix2.tv,dailycaller.com,dailydispatch.co.za,iservices.pt,motherjones.com,novabh.tv,onet.pl,online-convert.com,rbth.com,theherald.co.za,timeslive.co.za##.social-container
 9to5google.com,9to5mac.com,9to5toys.com,dronedj.com,electrek.co,searchengineland.com,spaceexplored.com##.google-news-link
 9to5google.com,9to5mac.com,9to5toys.com,dronedj.com,mathrubhumi.com,spaceexplored.com##.google-preferred-source-badge
@@ -646,6 +645,7 @@ beebom.com##.beebom-social-share
 beebom.com,captimes.com,cheknews.ca,cockroachlabs.com,cpac.ca,deltiasgaming.com,estadao.com.br,fandomwire.com,gta5-mods.com,mag.toyota.co.uk,mydramalist.com,philstarlife.com,silicon.co.uk,silicon.de,silicon.es,silicon.fr,silicon.pt,stadiumtalk.com##.share-container
 beincrypto.com##.want-to-know-more-block
 berliner-zeitung.de##.share-panel_wrapper__3tHN9
+bestcarweb.jp,biglobe.ne.jp,hankooktire.com,jiji.com,joins.com,op.gg,theinvestor.co.kr,videor.co.jp##.sns
 betanews.com##.bn-share__inner
 bfmtv.com##.footer_social_media
 bgr.com,chowhound.com,engadget.com,foodie.com,foodrepublic.com,gardenguides.com,glam.com,grunge.com,healthdigest.com,housedigest.com,hunker.com,islands.com,jalopnik.com,looper.com,nickiswift.com,planetware.com,sciencing.com,slashfilm.com,slashgear.com,thedailymeal.com,thelist.com,thetakeout.com,tvline.com,women.com,wrestlinginc.com##.add-on-google-widget
@@ -741,7 +741,6 @@ coingape.com###social-ad-new
 cointelegraph.com##.post__socials-block
 cointelegraph.com##.shares-list__list
 complex.com##.social-links-top
-conservativebrief.com,jerseyvindicator.org,karanpc.com,parlamentario.com,sexypedia.it,techaeris.com##.ns-buttons
 consumerfinance.gov##.m-social-media
 consumerreports.org##.btn__social
 cooperativa.cl##.botones-redes-sociales
@@ -1037,7 +1036,6 @@ lemonde.fr#@#.meta__social
 lesnumeriques.com##.ln__m-shr
 libero.it##.iol-social
 libero.it,virgilio.it##.iol-share-menu
-liberoquotidiano.it###dropdown-trigger
 lifehacker.com##[data-ga-element="social-link"]
 lifehacker.ru##.share-button__container
 lifestyleasia.com##.pre-footer_instagram
@@ -1048,6 +1046,7 @@ locataire.dossierfacile.logement.gouv.fr#@#.share-title
 locataire.dossierfacile.logement.gouv.fr,osf.io#@#.share-row
 lubuntu.me##.ff-social-icon
 lupus.org#@#.social-share-wrapper
+m.bilibili.com#@#.video-share
 maariv.co.il##.article-google-button-container
 macrumors.com##.social--159R8SRB
 macrumors.com##.socialMedia--3i9tSnAb
@@ -1151,7 +1150,6 @@ news.sky.com##.ui-news-footer-social-link
 news.sky.com##[data-component-name="sdc-article-strapline"]
 news.sky.com,skysports.com##.site-share-wrapper
 news.tvbs.com.tw##.article_community_box
-news.usni.org##.component56--share
 news.yahoo.com##[aria-label="Share"]
 news18.com###artshare
 news18.com##.article_socials
@@ -1415,7 +1413,6 @@ ubitennis.com##.piede-social
 united24media.com##.gtm-bottom-popup-article
 univ-journal.jp##.snsSpace
 unsw.edu.au##.uds-social-follow
-uol.com.br##.blogger-social
 uol.com.br##.jupiter-share
 uol.com.br##.solar-header-columnist-socialmedia-content
 usmagazine.com##.add-to-google-banner
@@ -1441,8 +1438,6 @@ wapa.pe##.container_shared--internal
 washingtonexaminer.com##.meta-row
 watchhentai.net##.ep-share-toggle
 wattpad.com##[aria-label="Social media links"]
-wccftech.com###google_preferred_source_box
-wccftech.com##.add-google
 wccftech.com##.post-google
 wccftech.com##.story-share-bottom
 web.de##.content__share

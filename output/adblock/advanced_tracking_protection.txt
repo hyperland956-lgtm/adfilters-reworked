@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection
 ! Description: AdGuard Tracking Protection, EasyPrivacy, AdGuard URL Tracking ($removeparam), AdGuard Mail Tracking, DDG TDS (core tracking categories), Ghostery Tracker DB (advertising/analytics/pornvertising), Privacy Badger (filtered), Disconnect.me (core tracking).
-! Version: 2026-12-17T10:44:07Z
+! Version: 2026-12-18T10:15:46Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 585,943
+! Rules: 585,969
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -1036,6 +1036,7 @@ $removeparam=ysclid
 /^https:\/\/www\.lowes\.com\/[a-zA-Z0-9-_]+\/[a-z]+\/[a-zA-Z0-9-_]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+$/$domain=lowes.com,xhr,method=post
 /^https:\/\/www\.purevpn\.[a-z]+\/[a-z0-9]{7}\/$/$script
 /^https:\/\/www\.totaljobs\.com\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+/$script,xhr,domain=totaljobs.com
+/^https:\/\/www\.upday\.com\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.js$/$script,match-case,domain=upday.com
 /^https?:\/\/(?!assets|script|static)(?:[0-9a-z]{10,13}|[0-9a-z]{6})\.[0-9A-Za-z.\-_]+\/(?=[0-9a-z+\/\-]*[A-Z])[0-9A-Za-z+\/\-]{80,106}$/$match-case,script,~3p
 /^https?:\/\/(android\.com\.pl|biznesenter\.pl|invezz\.com)\/[a-z0-9]{1,4}\/$/$script,~3p,domain=android.com.pl|biznesenter.pl|invezz.com
 /^https?:\/\/fdts\.ebay-kleinanzeigen\.de\/[a-z0-9]{13,18}\.js\?/$script,domain=kleinanzeigen.de
@@ -2186,6 +2187,7 @@ $removeparam=ysclid
 /fp2.min.js$domain=~spweb.auction.co.kr|~spweb.gmarket.co.kr
 /fp3.min.js
 /fp_204?
+/fpb.js$domain=3sumxl.com|an4lporn.com|analpornxl.com|analry.com|analrz.com|analxl.com|asianbabez.com|asianpornxl.com|asianrz.com|asianslutz.com|b1gtits.com|b4bz.com|babe4.com|babehump.com|babejizz.com|babepump.com|babexl.com|bigassz.com|bigbigtits.com|bigbumbabes.com|bigbumfun.com|bigbuttholes.com|bigbuttz.com|bigtitbitches.com|bigtitsxl.com|boinkz.com|bondageden.com|bondageluv.com|bondagenest.com|bondagetease.com|bondagevidz.com|cammadam.com|cum-porn.com|cuminstead.com|cumintime.com|cumzie.com|desiresxl.com|desiresxxx.com|dykehq.com|ebonyden.com|ebonypeek.com|ebonyplayz.com|ebtease.com|ebvids.com|extremehoes.com|extremewhores.com|f4pz.com|fapnfuck.com|fapvana.com|fetishz.com|fukxl.com|fuqster.com|fuqstick.com|fuxbee.com|fuxgrid.com|fuxhive.com|fuxstack.com|fuxxporn.com|gogoasians.com|hard3r.com|hardhoes.com|hardwhores.com|hornynest.com|hugedickz.com|hugewangs.com|humpzy.com|japflaps.com|jappornxl.com|japrz.com|jizzpov.com|kinktsy.com|lesfix.com|lesluxe.com|lesvids.com|lustles.com|m1lfs.com|matur3.com|maturekinkys.com|maturepussies.com|maturevices.com|maturexl.com|maturexy.com|milfxl.com|momxl.com|nudzilla.com|nudzr.com|p0rnd.com|p0rntv.com|p0rnvid.com|p0rnz.com|porndreamz.com|pornfant.com|pornmdd.com|porno-cum.com|pornvio.com|povpoof.com|povpow.com|povrz.com|povxl.com|pr1cks.com|public-porno.com|publicpubic.com|publicrz.com|publicxl.com|publixxx.com|pumpjap.com|pumpmilf.com|r4wd.com|s3xd.com|s3xdolls.com|sexpester.com|shagzy.com|slutr.com|smutbee.com|smutzo.com|sxey.ai|t1tz.com|thr33some.com|threesomery.com|threesomerz.com|threesomexl.com|thrupnies.com|tr4n.com|tub3d.com|tw1nk.com|v1dz.com|w1mp.com|w4nker.com|w4nkr.com|xesxy.com|xxjap.com|xxxxcum.com
 /fpc/cookie_js.php
 /fpcookie?
 /fpcount.exe
@@ -3421,6 +3423,7 @@ $removeparam=ysclid
 /remote-weblab-triggers/*
 /renderTimingPixel.
 /replay?ddsource=
+/report-error?msg=
 /reportData/nm.gif?
 /report_ga_events/*
 /report_visit.php
@@ -30676,6 +30679,7 @@ $removeparam=ysclid
 @@||ultimedia.com/js/common/jquery.gatracker.js
 @@||umeng.com/api/$domain=developer.umeng.com
 @@||umeng.com/college/$domain=developer.umeng.com
+@@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~3p
 @@||unpkg.com/@adobe/magento-storefront-event-collector@$domain=osprey.com
 @@||uploadnow.*/share$removeparam=utm_source
 @@||ups.com/*/WebTracking/track&dcs
@@ -424342,15 +424346,24 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||amazon.*$removeparam=adgrpid
 ||amazon.*$removeparam=ascsubtag
 ||amazon.*$removeparam=camp
+||amazon.*$removeparam=content-id
 ||amazon.*$removeparam=creative
 ||amazon.*$removeparam=creativeASIN
 ||amazon.*$removeparam=dchild
 ||amazon.*$removeparam=field-lbr_brands_browse-bin
 ||amazon.*$removeparam=hvadid
 ||amazon.*$removeparam=hvbmt
+||amazon.*$removeparam=hvcampaign
 ||amazon.*$removeparam=hvdev
+||amazon.*$removeparam=hvdvcmdl
+||amazon.*$removeparam=hvexpln
+||amazon.*$removeparam=hvlocint
 ||amazon.*$removeparam=hvlocphy
 ||amazon.*$removeparam=hvnetw
+||amazon.*$removeparam=hvocijid
+||amazon.*$removeparam=hvpone
+||amazon.*$removeparam=hvpos
+||amazon.*$removeparam=hvptwo
 ||amazon.*$removeparam=hvqmt
 ||amazon.*$removeparam=hvrand
 ||amazon.*$removeparam=hvtargid
@@ -424359,6 +424372,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||amazon.*$removeparam=isDramIntegrated
 ||amazon.*$removeparam=linkCode
 ||amazon.*$removeparam=linkId
+||amazon.*$removeparam=mcid
 ||amazon.*$removeparam=pd_rd_i
 ||amazon.*$removeparam=pd_rd_r
 ||amazon.*$removeparam=pd_rd_w
@@ -425779,6 +425793,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.hyperlinker.ai^
 ||analytics.hypermedia.se^
 ||analytics.iatiseguros.com^
+||analytics.iatitools.com^
 ||analytics.iaynegocios.com^
 ||analytics.ibahwm.com^
 ||analytics.ibumovement.org^
@@ -429272,6 +429287,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||apis.naver.com/mcollector/
 ||apis.naver.com/mcollector/mcollector/qoe
 ||apis.naver.com/videostat/videostat/qoe
+||apis.roblox.com/beacon-api/v1/measurements
 ||apis.usonar.jp/alog/alog.php
 ||apisensor.actonservice.com^
 ||apiserver.conkasousa.com.br^
@@ -438797,6 +438813,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||chat.deepseek.com/api/*/telemetry
 ||chat.deepseek.com/api/v0/events
 ||chat.deepseek.com/api/v0/telemetry
+||chat.deepseek.com/static/fp.min.js
 ||chat.forddirectdealers.com^
 ||chat.groq.com/global_stats
 ||chat.guaranteedhealthcarehub.com^
@@ -456409,6 +456426,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||elegantboulevard.com^
 ||elegv.wisdomfoods.com.au^
 ||element-1h.net.mydays.de^
+||elementagames.com/server/index.php/home/point$xhr
 ||elementfleet51.net.mydays.de^
 ||elements.video/tr/
 ||elementwidget.com^$third-party
@@ -460505,7 +460523,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fifef.gohaus.com^
 ||fiftyt.com^$third-party
 ||fight.offtherecord.com^
-||figma.com/api/figment-proxy/
+||figma.com/api/figment-proxy/monitor
+||figma.com/api/figment-proxy/user-support?
 ||figma.com/api/web_logger/
 ||figpii.com^$3p
 ||figpii.com^$third-party
@@ -474202,6 +474221,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hostcontent.live^$3p
 ||hosteagle.club/t.js
 ||hosteagle.club/t/$image
+||hostelworld.com/metrics/
 ||hostingcloud.party
 ||hostingcloud.racing^$third-party
 ||hostingcloud.science^$third-party
@@ -515680,6 +515700,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||px.dmp.zaloapp.com^
 ||px.dynamicyield.com^
 ||px.effirst.com^
+||px.f4pz.com^
 ||px.gfycat.com^
 ||px.marchex.io^
 ||px.mountain.com^
@@ -565506,6 +565527,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||thebicyclehut.com^
 ||thebigvan.com^
 ||theblock.co/api/analytics
+||theblock.co/metrics/
 ||theblogfrog.com^
 ||thebookseller.com/AfoSiteAnalysis/
 ||thebrainybulb.com^
@@ -565792,6 +565814,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tif.ionos.com^
 ||tifbs.net^
 ||tigaa.fromourplace.ca^
+||tiger-algebra.com/papi/vitals
 ||tiger.melissajclark.ca^
 ||tigershark.hasanahmad.ca^
 ||tigershark.integratecolumbus.org^
@@ -565964,6 +565987,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||titomacia.net.anwalt.de^
 ||tittendestages.net.anwalt.de^
 ||tivan.naver.com^
+||tivan.video.yahoo.com^
 ||tivipdd.buscamed.com^
 ||tivixv.nutribullet.com^
 ||tivwrr.everglades-edu.info^
@@ -574115,6 +574139,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tryrewave-ss.zavydeals.com^
 ||trysera.com^$3p
 ||trytitachef-ss.checkoutera.com^
+||tryvisitor.com^$3p
 ||tryzens-analytics.com^
 ||ts-analysis.shoalter.com^
 ||ts.abuvthepar.com^
@@ -574933,6 +574958,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||u.gh-proxy.com^
 ||u.heatmap.it^$3p
 ||u.housefacets.com^
+||u.hwstatic.com/hw/hotjar/
 ||u.icoeman.com^
 ||u.kirkify.co^
 ||u.knuffelwuff.at^

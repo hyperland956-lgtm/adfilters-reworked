@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-17T10:44:07Z
+! Version: 2026-12-18T10:15:46Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,006
+! Rules: 1,011
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -395,6 +395,7 @@ futurity.org##.article-signup
 g1.globo.com##.newsletter-g1
 gamcore.com###subscribeForm
 gamepro.de,gamestar.de###footer-bold
+gamersub.com##.signin-container
 gamespot.com##.wp-block-gamespot-blocks-newsletter
 gamesradar.com,guitarworld.com,pcgamer.com,space.com,tomsguide.com,windowscentral.com###skinnyBanner
 gamesradar.com,guitarworld.com,pcgamer.com,techradar.com,tomshardware.com,windowscentral.com###signupForm
@@ -450,6 +451,7 @@ hypebae.com###newsletter-popup-fullscreen
 hypebeast.com##.article-email-signup-wrapper
 ibm.com##.ibm-marketo-form
 ibtimes.co.uk,ibtimes.com,latintimes.com,musictimes.com##.newsletter-in-article
+ifixit.com##.z-dialog
 ifixit.com##html,body:style(overflow: auto !important; position: initial !important;)
 iflscience.com##.header-secondary
 iflscience.com##.subscribeBox
@@ -604,6 +606,7 @@ newegg.ca,newegg.com##.subscribe-box
 newrepublic.com##.blink-sdk-widget-container
 newrepublic.com##html:style(overflow: auto !important)
 news-medical.net###topic-notification-signup-box
+news10.com##.Sailthru_Subscribe
 newsbreak.com##.bg-blue-link
 newscientist.com##.NewsletterPromotion
 newscientist.com##.NewslettersPanel
@@ -665,6 +668,7 @@ pointmall.rakuten.co.jp##.side-box:has(> ul > li > a[href^="https://emagazine.ra
 politico.com###below-story-text > .story-enhancement
 polygon.com##.header-utility--newsletter
 polygon.com##.promotion-offer-box
+polygon.com##.w-display-card-vignette:has(.polygon-nl__cta)
 polygon.com##[class]:has(> .duet--cta--newsletter)
 polygon.com,theverge.com##.duet--cta--newsletter
 porndoe.com##.-footer-subscribe
@@ -676,6 +680,7 @@ prompthero.com##body:style(overflow:initial!important)
 psychcentral.com###modal-host
 psychcentral.com##body,html:style(overflow: auto !important; position: initial !important;)
 publicdomainreview.org##.exit-modal__shade
+publicdomainreview.org##.homepage__top-grid__newsletter
 pureinfotech.com##.newswrapper-wrapper
 qz.com##+js(set-cookie, exitIntentShown, true)
 radaronline.com##.sc-xGAYn

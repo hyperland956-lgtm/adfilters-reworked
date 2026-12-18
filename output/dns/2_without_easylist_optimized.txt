@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-17T10:44:07Z
+# Version: 2026-12-18T10:15:46Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,681
+# Domains: 14,684
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -2611,6 +2611,7 @@
 0.0.0.0 amaerodactylon.com
 0.0.0.0 amazingfork.com
 0.0.0.0 amazon-adsystem.com
+0.0.0.0 ambersequence.com
 0.0.0.0 amcdn.vn
 0.0.0.0 amdcwiptibfy.in
 0.0.0.0 amkcuwli.in
@@ -3257,6 +3258,7 @@
 0.0.0.0 bonnieradnetwork.se
 0.0.0.0 bonobo.nola.today
 0.0.0.0 bontent.powvideo.net
+0.0.0.0 bony-teaching.com
 0.0.0.0 boob.sukaporn.com
 0.0.0.0 boobsfinder.goaserv.com
 0.0.0.0 boohover.goaserv.com
@@ -8474,6 +8476,7 @@
 0.0.0.0 no.b2y3rzupkbr1elvb3qyy65x3tl.cyou
 0.0.0.0 node.zenivora.info
 0.0.0.0 nol7po.7tlzfijpvkq1vbcu4jqq44.cyou
+0.0.0.0 noobstriker.com
 0.0.0.0 nope.arabxforum.com
 0.0.0.0 nope.xn--mgbkt9eckr.net
 0.0.0.0 nope.xn--ygba1c.wtf

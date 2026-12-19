@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-18T10:15:46Z
+# Version: 2026-12-19T09:49:36Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 155,081
+# Domains: 155,090
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -5018,6 +5018,7 @@
 0.0.0.0 abandonaid.com
 0.0.0.0 abastur.ubmmexico.com
 0.0.0.0 abaxinteractive.com
+0.0.0.0 abbeybricks.com
 0.0.0.0 abbqns.gowabi.com
 0.0.0.0 abbserver.globalbookpublishing.com
 0.0.0.0 abc.3starcosmetics.com
@@ -16117,6 +16118,7 @@
 0.0.0.0 beam.telegram.hr
 0.0.0.0 beam.telex.hu
 0.0.0.0 beamanalytics.b-cdn.net
+0.0.0.0 beamboons.com
 0.0.0.0 beampulse.com
 0.0.0.0 beamvolcano.com
 0.0.0.0 beancontrol.com
@@ -17036,6 +17038,7 @@
 0.0.0.0 blinks.outcomes4me.com
 0.0.0.0 blinkstest.mindoktor.se
 0.0.0.0 blisscalendar.com
+0.0.0.0 blissfulbackyard.com
 0.0.0.0 blissfulcrescendo.com
 0.0.0.0 blissfullagoon.com
 0.0.0.0 blisspointmedia.com
@@ -21489,6 +21492,7 @@
 0.0.0.0 cloudtracer101.com
 0.0.0.0 cloudwp.io
 0.0.0.0 cloudx.io
+0.0.0.0 clovehall.com
 0.0.0.0 clovenetwork.com
 0.0.0.0 clover.luckycharmgold.com
 0.0.0.0 cloverkeys.com
@@ -25147,6 +25151,7 @@
 0.0.0.0 d.footballgadgets.shop
 0.0.0.0 d.formulafina.com
 0.0.0.0 d.forwardmarketing.nl
+0.0.0.0 d.fredrin.com
 0.0.0.0 d.futureofbiohacking.com
 0.0.0.0 d.gaertenundmehr.ch
 0.0.0.0 d.gaertner-harry-poetschke.de
@@ -41384,6 +41389,7 @@
 0.0.0.0 freshcounter.com
 0.0.0.0 freshlyhuman.com
 0.0.0.0 freshmarketer.com
+0.0.0.0 freshoutlook.net
 0.0.0.0 freshpaint-cdn.com
 0.0.0.0 freshpaint-hipaa-maps.com
 0.0.0.0 freshpaint-impression.com
@@ -51693,6 +51699,7 @@
 0.0.0.0 herbgreencolumn.com
 0.0.0.0 herbstarsbuilding.com
 0.0.0.0 heredomain.stape.dev
+0.0.0.0 hermes-api.learnings.ai
 0.0.0.0 hermes-api.net.mydays.de
 0.0.0.0 hermes.allo-media.net
 0.0.0.0 hermes.jd.com
@@ -55913,6 +55920,7 @@
 0.0.0.0 insights.personified.tech
 0.0.0.0 insights.petwellbeing.com
 0.0.0.0 insights.pharma-news-insights.com
+0.0.0.0 insights.pickr.com.au
 0.0.0.0 insights.playpilot.net
 0.0.0.0 insights.primodesigns.net
 0.0.0.0 insights.prophet.com
@@ -61312,7 +61320,6 @@
 0.0.0.0 lkjtdydert.deutsche-seniorenbetreuung.de
 0.0.0.0 lkkqmp.partners-finances.pt
 0.0.0.0 lkksdgme.homeratessaver.com
-0.0.0.0 lklfwu-inapps.appsflyersdk.com
 0.0.0.0 lkluoz.saraceniwines.com
 0.0.0.0 lklzo.demandflow.ai
 0.0.0.0 lkmaev.footway.ie
@@ -69503,6 +69510,7 @@
 0.0.0.0 luhoio.zum.com
 0.0.0.0 luid-inzicht.kunststofkozijn.nl
 0.0.0.0 luigisbox.com
+0.0.0.0 luigisbox.tech
 0.0.0.0 luis.armedion.de
 0.0.0.0 luizherminiocapi.reformadigital.org
 0.0.0.0 lujaqg.e-blooming.com
@@ -136003,6 +136011,7 @@
 0.0.0.0 tc.europcar.es
 0.0.0.0 tc.geniusmonkey.com
 0.0.0.0 tc.mnbvcxzq.com
+0.0.0.0 tc.prusa3d.com
 0.0.0.0 tc.trustedcollection.com
 0.0.0.0 tc.v4company.com
 0.0.0.0 tc.vbnmhjlp.com

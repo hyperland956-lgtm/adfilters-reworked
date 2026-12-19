@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-18T10:15:46Z
+! Version: 2026-12-19T09:49:36Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,636
+! Rules: 1,625
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -664,7 +664,6 @@ bleedingcool.com###bc_sharing_is_caring
 bleedingcool.com###google_follow
 blog.mozilla.org##.ft-c-post-share
 blog.youtube##.yt-social__list
-bloomberg.com##div:has(> [class*="PreferUs_preferUsTextButton__"])
 bnnbloomberg.ca,cp24.com,ctvnews.ca,irishnews.com,tsn.ca##.b-share-bar
 boredpanda.com,criticalthreats.org,lasexta.com,newsmaxbalkans.al,newsmaxbalkans.com,newsmaxpolska.pl,supermarketnews.co.nz,varesenews.it,vat19.com,wolverine.com##.social-box
 bot.targethunter.ru#@#.fb_sidebar
@@ -707,15 +706,11 @@ cbc.ca##.engagement-widgets
 cbsnews.com##.content__google
 cbsnews.com##.sharebar
 cbssports.com##.SocialIconsBar
-celebs100.com##.tags-share-box
 centrometeoitaliano.it,leggo.it###box-social
 cgdirector.com##.cgd-social-wrapper
 cgtn.com##.news-share-wrapper
 cgtn.com,citynews.ca##.share-icon
 checkyourmath.com,techonthenet.com##.article_footer
-cheezburger.com##.chz-no-shrink
-cheezburger.com##.chz-round.chz-icon-btn
-cheezburger.com##.js-chz-google-preferred
 chess.com##.navigation-footer-platforms-component
 chinadaily.com.cn##.three-right
 chosun.com##.article-control-bar
@@ -796,6 +791,7 @@ deezer.com#@#.share-message
 depor.com##.nav__story-social-network
 dermatologytimes.com,drive.com.au##.react-share__ShareButton
 derstandard.at,derstandard.de##.js-article-tool-socialshare-menu
+dhnet.be,lalibre.be##.ap-FollowList
 diamondv.jp##main[id] > div.MuiBox-root:has(> ul > li > button.react-share__ShareButton)
 dictionary.cambridge.org##.i-facebook
 digitaltrends.com###menu-2021-social
@@ -803,7 +799,6 @@ digitimes.com##.share-frame
 digitimes.com##.social-frame
 dikidi.net#@#.item-shares
 discord.me##li.menu-link.d-xl-inline-block
-discussingfilm.net,douglasnow.com,energy-reporters.com,rockstarintel.com,thehoneypop.com,trustedreviews.com,watchinamerica.com##.post-share-float
 dissapore.com##._social-share
 docusign.com#@##social-share
 dolarhoy.com##.header__redes
@@ -826,7 +821,6 @@ eldiario.es,eldiarioar.com##.sn-buttons
 eleconomista.com.ar##.redes-share
 elespectador.com##.Button_googleAlert
 elfinanciero.com.mx##.b-footer__social-links-container
-elonce.com,portafolio.co##.footer__redes
 elpais.com##.w_rs
 elpais.com.uy##.Page-actions-wrapper
 elperiodico.com,sport.es##.ft-mol-rrss-column
@@ -1024,6 +1018,7 @@ kyivpost.com##.section-soc-icons
 la7.it##.socialBtn
 labex.io###tutorial-detail-sidebar > .mb-10
 lacronacadiravenna.it,livesicilia.it,portoravennanews.com,sportoutdoor.tv,ubitennis.com##.condividi
+lalibre.be##.ap-Button
 lanacion.com.ar##.mod-share-container
 lastampa.it#@##shareBar
 latimes.com##.page-actions
@@ -1289,8 +1284,6 @@ securityweek.com##.zox-foot-soc
 securityweek.com##.zox-post-soc-list
 securityweek.com##.zox-top-soc-wrap
 sfgate.com##[aria-label="Share from Email"]
-shattered.io##.sh-preferred-sources
-shattered.io##.share-icons
 sheknows.com,spy.com##.o-social-list__item
 shironet.mako.co.il##.FBLikeWrapper
 sibnet.ru###telegram_push
@@ -1340,8 +1333,6 @@ taz.de##.shariff-wrapper
 tech-insider.org##.ti-preferred-sources
 techcrunch.com##.wp-block-tc23-author-card-social
 techcrunch.com##.wp-block-techcrunch-social-share
-technastic.com##.post__share-div
-technastic.com##.social-share-mobile__wrap
 technobezz.com##.google-news-source-section
 technobezz.com##.tb-ps-follow
 technologyreview.com##div[class^="socialList_"]
@@ -1369,7 +1360,6 @@ thebanker.com##div[data-trackable-section="social-networks-widget"]
 thedirect.com##.follow-bar
 thedirect.com##.share-bar-2
 theepochtimes.com###article_top_right_share_btn
-thefitcareerist.com,thewalrus.ca##.dpsp-network-list-item
 thefreedictionary.com###fixedBlock
 theguardian.com##div > gu-island[name="ShareButton"]
 thehackernews.com##.float-share
@@ -1380,7 +1370,6 @@ thehackernews.com##.top-follow
 thehawk.in##.hk-gnews-box
 thehawk.in##.hk-gnews-pill
 thehawk.in##.hk-sharebar
-thehoneypop.com,trustedreviews.com##.widget-social-b
 theintercept.com###share-menu-top-button
 thenation.com##.sharethis-menu
 thenewstack.io###tns-footer-bar

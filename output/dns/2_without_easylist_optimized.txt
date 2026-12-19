@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-18T10:15:46Z
+# Version: 2026-12-19T09:49:36Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,684
+# Domains: 14,689
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -2269,6 +2269,7 @@
 0.0.0.0 abc.cda-hd.co
 0.0.0.0 abc.notifysrv.com
 0.0.0.0 abdalminhag.com
+0.0.0.0 abimagecdn.com
 0.0.0.0 abjectionfreedpaying.com
 0.0.0.0 abodealley.com
 0.0.0.0 aboveaveragefinallycast.com
@@ -3064,6 +3065,7 @@
 0.0.0.0 beetle.enlacepermanente.es
 0.0.0.0 beetlejuice.go-static.info
 0.0.0.0 beixisys.com
+0.0.0.0 belatedexternal.com
 0.0.0.0 bellelin752.goaserv.com
 0.0.0.0 bellnewyork.org
 0.0.0.0 benchcrafted.go-static.info
@@ -4734,6 +4736,7 @@
 0.0.0.0 d7796e8499.bf608c30c9.com
 0.0.0.0 d7c422bada.514df5b14c.com
 0.0.0.0 d7db11a718.7246ae5b07.com
+0.0.0.0 d7oc8z3lu6svo.cloudfront.net
 0.0.0.0 d8d0bc1aa3.fec98ad2c4.com
 0.0.0.0 d8fabfdde3.3f849b392f.com
 0.0.0.0 d983f679b7.d285ff9533.com
@@ -8956,6 +8959,7 @@
 0.0.0.0 player.gliacloud.com
 0.0.0.0 player.resonance.pk
 0.0.0.0 plc7owleb.tbllrej.com
+0.0.0.0 plump-plastic.com
 0.0.0.0 plxnt.com
 0.0.0.0 pmcfarsi1.go-static.info
 0.0.0.0 pmi.nxu1qz1kfov756.cfd
@@ -12143,6 +12147,7 @@
 0.0.0.0 uncch.pure.goaserv.com
 0.0.0.0 uncle-johns-room.at.goasrv.com
 0.0.0.0 undertale-underfell.go-static.info
+0.0.0.0 unfolded-uncle.com
 0.0.0.0 unfoldedtrade.com
 0.0.0.0 unissonsnostalents.go-static.info
 0.0.0.0 unitedfinancial.goaserv.com

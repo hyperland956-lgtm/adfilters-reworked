@@ -1,5 +1,5 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-18T10:15:46Z
+# Version: 2026-12-19T09:49:36Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
 # Domains: 134,396
@@ -324,7 +324,6 @@
 0.0.0.0 157.230.3.9.sslip.io
 0.0.0.0 15gifts.com
 0.0.0.0 16ao.mathon.fr
-0.0.0.0 16i6nuuc2ej.koelewijn.nl
 0.0.0.0 180.76.2.18
 0.0.0.0 1800cnt.com
 0.0.0.0 1886.olympia.co.uk
@@ -2475,6 +2474,7 @@
 0.0.0.0 ab.tienda.primemobiliario.com
 0.0.0.0 ab.vmevent.dk
 0.0.0.0 ab.vmmad.dk
+0.0.0.0 abbeybricks.com
 0.0.0.0 abbqns.gowabi.com
 0.0.0.0 abbserver.globalbookpublishing.com
 0.0.0.0 abc.3starcosmetics.com
@@ -11185,6 +11185,7 @@
 0.0.0.0 beam.telegram.hr
 0.0.0.0 beam.telex.hu
 0.0.0.0 beamanalytics.b-cdn.net
+0.0.0.0 beamboons.com
 0.0.0.0 beamvolcano.com
 0.0.0.0 beancontrol.com
 0.0.0.0 beandelight.com
@@ -11939,6 +11940,7 @@
 0.0.0.0 blink.fra-01.braze.eu
 0.0.0.0 blink.willowmovies.com
 0.0.0.0 blisscalendar.com
+0.0.0.0 blissfulbackyard.com
 0.0.0.0 blissfulcrescendo.com
 0.0.0.0 blissfullagoon.com
 0.0.0.0 blitzcampaigns.com
@@ -15113,7 +15115,6 @@
 0.0.0.0 click.vgnett.no
 0.0.0.0 click.zoominfo-notification.com
 0.0.0.0 click.zoominfo-notifications.com
-0.0.0.0 click.zoominformation.com
 0.0.0.0 click2.cafepress.com
 0.0.0.0 click4assistance.co.uk
 0.0.0.0 clickable.net
@@ -15372,6 +15373,7 @@
 0.0.0.0 cloudninefresh.com
 0.0.0.0 clouds.stapepeople.com
 0.0.0.0 cloudx.io
+0.0.0.0 clovehall.com
 0.0.0.0 clover.luckycharmgold.com
 0.0.0.0 cloverkeys.com
 0.0.0.0 cloverleaf.infor.com
@@ -15631,6 +15633,7 @@
 0.0.0.0 cohorts.boardenhance.com
 0.0.0.0 coikujte.g-heat.com
 0.0.0.0 coin-coin.top
+0.0.0.0 coin-have.com
 0.0.0.0 coin.historyhoard.com
 0.0.0.0 coinpot.co
 0.0.0.0 coinzillatag.com
@@ -18419,6 +18422,7 @@
 0.0.0.0 d.footballgadgets.shop
 0.0.0.0 d.formulafina.com
 0.0.0.0 d.forwardmarketing.nl
+0.0.0.0 d.fredrin.com
 0.0.0.0 d.futureofbiohacking.com
 0.0.0.0 d.gaertenundmehr.ch
 0.0.0.0 d.gaertner-harry-poetschke.de
@@ -30933,7 +30937,6 @@
 0.0.0.0 experience.micromine.kz
 0.0.0.0 experience.phenomenex.com
 0.0.0.0 experience.premiereshows.com
-0.0.0.0 experience.rochesterregional.org
 0.0.0.0 experience.stamfordhealth.org
 0.0.0.0 experience2013.elliemae.com
 0.0.0.0 experiences.cibc.com
@@ -32984,6 +32987,7 @@
 0.0.0.0 freshcounter.com
 0.0.0.0 freshlyhuman.com
 0.0.0.0 freshmarketer.com
+0.0.0.0 freshoutlook.net
 0.0.0.0 fresnel-events.vimeocdn.com
 0.0.0.0 frewf.roofersmatched.co.uk
 0.0.0.0 frfcgn.justfab.dk
@@ -35185,7 +35189,6 @@
 0.0.0.0 go.victorychirooh.com
 0.0.0.0 go.virusintl.com
 0.0.0.0 go.vitalbalancereport.com
-0.0.0.0 go.vitalitybrasil.com
 0.0.0.0 go.vividlearningsystems.com
 0.0.0.0 go.voiscentre.com
 0.0.0.0 go.wacom.com
@@ -42235,6 +42238,7 @@
 0.0.0.0 hera.rottne.com
 0.0.0.0 herbal.naturegreenbd.com
 0.0.0.0 heredomain.stape.dev
+0.0.0.0 hermes-api.learnings.ai
 0.0.0.0 hermes-api.net.mydays.de
 0.0.0.0 hermes.allo-media.net
 0.0.0.0 hernandescapi.reformadigital.org
@@ -44895,7 +44899,6 @@
 0.0.0.0 info.johnsoncontrols.com
 0.0.0.0 info.johnsonindint.com
 0.0.0.0 info.johonnottechnologies.com
-0.0.0.0 info.jordansc.com
 0.0.0.0 info.josephmday.com
 0.0.0.0 info.junior-deutsch.ch
 0.0.0.0 info.juniperwealthmanagement.com
@@ -44928,7 +44931,6 @@
 0.0.0.0 info.kroff.com
 0.0.0.0 info.kubotausa.com
 0.0.0.0 info.kuttatech.com
-0.0.0.0 info.labelworks.com
 0.0.0.0 info.laconservancy.org
 0.0.0.0 info.lahood.co.nz
 0.0.0.0 info.lakewoodwestend.org
@@ -45735,6 +45737,7 @@
 0.0.0.0 insights.personified.tech
 0.0.0.0 insights.petwellbeing.com
 0.0.0.0 insights.pharma-news-insights.com
+0.0.0.0 insights.pickr.com.au
 0.0.0.0 insights.playpilot.net
 0.0.0.0 insights.primodesigns.net
 0.0.0.0 insights.prophet.com
@@ -49411,7 +49414,6 @@
 0.0.0.0 lkjtdydert.deutsche-seniorenbetreuung.de
 0.0.0.0 lkkqmp.partners-finances.pt
 0.0.0.0 lkksdgme.homeratessaver.com
-0.0.0.0 lklfwu-inapps.appsflyersdk.com
 0.0.0.0 lkluoz.saraceniwines.com
 0.0.0.0 lklzo.demandflow.ai
 0.0.0.0 lkmaev.footway.ie
@@ -57468,6 +57470,7 @@
 0.0.0.0 luhhbq.abhplus.com
 0.0.0.0 luhoio.zum.com
 0.0.0.0 luid-inzicht.kunststofkozijn.nl
+0.0.0.0 luigisbox.tech
 0.0.0.0 luis.armedion.de
 0.0.0.0 luizherminiocapi.reformadigital.org
 0.0.0.0 lujaqg.e-blooming.com
@@ -62813,7 +62816,6 @@
 0.0.0.0 media.evolv.ai
 0.0.0.0 media.ferncashierbench.nz
 0.0.0.0 media.fmid5-1.fna.whatsapp.net.iberostar.com
-0.0.0.0 media.fsctrust.com
 0.0.0.0 media.furnituredirectonline.co.uk
 0.0.0.0 media.gotham.com
 0.0.0.0 media.gstoneinc.com
@@ -68769,7 +68771,6 @@
 0.0.0.0 netcuriosity.com
 0.0.0.0 netdeal.com.br
 0.0.0.0 netdebit-counter.de
-0.0.0.0 netflame.cc
 0.0.0.0 netgraviton.net
 0.0.0.0 netlify-rum.netlify.app
 0.0.0.0 netmarbleslog.netmarble.com
@@ -71603,7 +71604,6 @@
 0.0.0.0 p.statp.com
 0.0.0.0 p.stats.zerobinary.net
 0.0.0.0 p.staub.com
-0.0.0.0 p.teamily.ai
 0.0.0.0 p.tencentmind.com
 0.0.0.0 p.tesiterv.hu
 0.0.0.0 p.timelesssong.com
@@ -118300,6 +118300,7 @@
 0.0.0.0 tc.europcar.de
 0.0.0.0 tc.europcar.es
 0.0.0.0 tc.mnbvcxzq.com
+0.0.0.0 tc.prusa3d.com
 0.0.0.0 tc.trustedcollection.com
 0.0.0.0 tc.v4company.com
 0.0.0.0 tc.vbnmhjlp.com
@@ -124633,7 +124634,6 @@
 0.0.0.0 travel.onvclux.com
 0.0.0.0 traveler.oceanwide-expeditions.com
 0.0.0.0 travelerpic.com
-0.0.0.0 traversedlp.com
 0.0.0.0 traxex.gannettdigital.com
 0.0.0.0 trbett.oeko-planet.com
 0.0.0.0 trbuod.megalos.co.jp

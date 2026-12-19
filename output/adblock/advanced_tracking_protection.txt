@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection
 ! Description: AdGuard Tracking Protection, EasyPrivacy, AdGuard URL Tracking ($removeparam), AdGuard Mail Tracking, DDG TDS (core tracking categories), Ghostery Tracker DB (advertising/analytics/pornvertising), Privacy Badger (filtered), Disconnect.me (core tracking).
-! Version: 2026-12-18T10:15:46Z
+! Version: 2026-12-19T09:49:36Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 585,969
+! Rules: 585,981
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -497,6 +497,7 @@ $removeparam=ysclid
 -didomi.js
 -events-collector.spot.im^
 -geoIP.js
+-inapps.appsflyersdk.com^
 -inview-tracker.
 -logging.nextmedia.com^
 -logsdk.kwai-pro.com^
@@ -807,6 +808,7 @@ $removeparam=ysclid
 .useinsider.com/pixel?$image
 .v4.analytics.
 .vzbv.de/-open2/$image
+.vzbv.de/-open3/$image
 .warehousefashion.com/warehouse/e/$image
 .webex.com/q/
 .wix.com/_api/ping/
@@ -420219,6 +420221,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||abandonaid.com^
 ||abastur.ubmmexico.com^
 ||abaxinteractive.com^$third-party
+||abbeybricks.com^
 ||abbqns.gowabi.com^
 ||abbserver.globalbookpublishing.com^
 ||abc.3starcosmetics.com^
@@ -433273,6 +433276,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||beam.telegram.hr^
 ||beam.telex.hu^
 ||beamanalytics.b-cdn.net^
+||beamboons.com^
 ||beampulse.com^
 ||beamvolcano.com^
 ||beancontrol.com^
@@ -434386,6 +434390,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||blis.com/blis.com/BlisPixel.js$third-party
 ||blismedia.com^$third-party,domain=~blis.com
 ||blisscalendar.com^
+||blissfulbackyard.com^
 ||blissfulcrescendo.com^
 ||blissfullagoon.com^
 ||blisspointmedia.com^$3p
@@ -440067,6 +440072,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cloudwp.io^
 ||cloudx.io^
 ||cloudzilla.ai/ingest/
+||clovehall.com^
 ||clovenetwork.com^
 ||clover.luckycharmgold.com^
 ||cloverkeys.com^
@@ -444286,6 +444292,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||d.footballgadgets.shop^
 ||d.formulafina.com^
 ||d.forwardmarketing.nl^
+||d.fredrin.com^
 ||d.futureofbiohacking.com^
 ||d.gaertenundmehr.ch^
 ||d.gaertner-harry-poetschke.de^
@@ -462202,6 +462209,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||freshcounter.com^$3p
 ||freshlyhuman.com^
 ||freshmarketer.com^$3p
+||freshoutlook.net^
 ||freshpaint-cdn.com^
 ||freshpaint-impression.com^
 ||freshplum.com^
@@ -473449,6 +473457,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||herbgreencolumn.com^
 ||herbstarsbuilding.com^
 ||heredomain.stape.dev^
+||hermes-api.learnings.ai^
 ||hermes-api.net.mydays.de^
 ||hermes.allo-media.net^
 ||hermes.jd.com^
@@ -478307,6 +478316,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||insights.personified.tech^
 ||insights.petwellbeing.com^
 ||insights.pharma-news-insights.com^
+||insights.pickr.com.au^
 ||insights.playpilot.net^
 ||insights.primodesigns.net^
 ||insights.prophet.com^
@@ -480874,6 +480884,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kameleoon.eu/kameleoon.eu/engine.js$third-party
 ||kameleoon.eu/kameleoon.eu/geolocation$third-party
 ||kameleoon.eu^$3p
+||kameleoon.io/active-script/event?
 ||kameleoon.io/kameleoon.io/engine.js$third-party
 ||kameleoon.io/kameleoon.io/geolocation$third-party
 ||kameleoon.io/kameleoon.io/visit/events$third-party
@@ -484717,7 +484728,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lkjtdydert.deutsche-seniorenbetreuung.de^
 ||lkkqmp.partners-finances.pt^
 ||lkksdgme.homeratessaver.com^
-||lklfwu-inapps.appsflyersdk.com^
 ||lkluoz.saraceniwines.com^
 ||lklzo.demandflow.ai^
 ||lkmaev.footway.ie^
@@ -493021,6 +493031,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||luhoio.zum.com^
 ||luid-inzicht.kunststofkozijn.nl^
 ||luigisbox.com^$third-party
+||luigisbox.tech^$3p
 ||luis.armedion.de^
 ||luisaviaroma.com/*/p$removeparam=lvrid
 ||luisaviaroma.com/dynamic/log
@@ -564458,6 +564469,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tc.europcar.es^
 ||tc.geniusmonkey.com^
 ||tc.mnbvcxzq.com^
+||tc.prusa3d.com^
 ||tc.trustedcollection.com^
 ||tc.v4company.com^
 ||tc.vbnmhjlp.com^

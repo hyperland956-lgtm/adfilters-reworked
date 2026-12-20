@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-19T09:49:36Z
+! Version: 2026-12-20T09:52:44Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,009
+! Rules: 1,003
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -127,8 +127,6 @@ aircargonext.com,baltimoremagazine.com,cargofacts.com,deseret.com,govtech.com,gv
 aiscoop.com,cyberscoop.com,defensescoop.com,edscoop.com,fedscoop.com,statescoop.com##.site-header__subscribe
 alarabiya.net,ambito.com,deutschland.de,intego.com,letrap.com.ar,netwerk24.com,news24.com,ourworldindata.org,phonearena.com,recepty.cz##.newsletter-subscription
 alaraby.co.uk,fbi.gov,newarab.com,puck.news##.sticky-footer
-albertleatribune.com##.pg-article-body-email-capture
-albertleatribune.com##.pg-email-capture
 algemeiner.com##.formnews
 all3dp.com##+js(rc, root-modal-container-open, body, stay)
 allevents.in##.bottom-right-subscribe
@@ -190,7 +188,6 @@ bcliquorstores.com##+js(set-session-storage-item, enews_popup_session, 1)
 bedbathandbeyond.com###page_triggers
 bedbathandbeyond.com##body,html:style(overflow: auto !important; position: initial !important;)
 beincrypto.com##.bic-newsletter
-beloitdailynews.com,gmanetwork.com,thegazette.com##.newsletter-widget-container
 bestbuy.ca##[class^="newsLetterCont"]
 bhphotovideo.com##.newsletter_PK8HvolxQy
 biblegateway.com##.bg-popup-root
@@ -239,7 +236,6 @@ cinemablend.com,tomsguide.com##.widget-membership-signup-popup-2
 cio.com,computerworld.com,csoonline.com,networkworld.com##.newsletter-subscription-small
 cityam.com##.newsletter-auto-inject
 cityandstateny.com##+js(rc, interstitial, aside, stay)
-citybeach.com,worldwidevoltage.com##.newsletter-block
 clevercreations.org##+js(set-cookie, mailerlite:forms:shown:109925949413262377, 1)
 cloudflare.com##.mt6.ph2.bg-blue4
 clubic.com##.eFAwfk.sc-a0d67cb1-0
@@ -255,7 +251,6 @@ cnn.com##.newsletter_deals
 cnn.com##html:style(overflow: auto !important; position: initial !important;)
 codeburst.io,medium.com##[class][style="bottom: 0px;"]
 coinbase.com##+js(set-cookie, bytes_signup_modal_viewed, 1)
-cointribune.com,elcaribe.com.do,feinschmecker.de,friendsjournal.org,la-croix.com,momentarecovery.com,romesentinel.com,slate.fr,starlocalmedia.com,thedial.world,wfyi.org##.newsletter-block
 columbiasportswear.at##+js(set-cookie, Columbia_AT_emailPopup, 1)
 columbiasportswear.co.uk##+js(set-cookie, Columbia_UK_emailPopup, 1)
 columbiasportswear.de##+js(set-cookie, Columbia_DE_emailPopup, 1)
@@ -442,6 +437,7 @@ helpnetsecurity.com##.bar
 history.com##body,html:style(overflow: auto !important; position: initial !important;)
 historynewsnetwork.org,hnn.us,itsfoss.com,therighthairstyles.com##.hero
 hmart.com##.vtex-flex-layout-0-x-flexRow--newsletter
+hp.com###inside_holder
 hrw.org###block-rollupnewslettersignup
 huckmag.com##+js(set-cookie, huck-newsletter-popup, true)
 huffingtonpost.es##.c-newsletter
@@ -490,7 +486,6 @@ jpost.com###premium-link
 justgeek.fr##.cs-entry__subscribe
 justjared.com,theblast.com##.tpd-newsletter-card
 kcrw.com##.CTAnewsletter
-kcur.org,keranews.org,kpbs.org,publicradiotulsa.org,statenews.org##.PromoD
 kermitlynch.com##+js(set-cookie, hidePopUp, true)
 keychron.com##.footer-col--newsletter
 khaleejtimes.com##.newletter-widget-wrapper
@@ -540,6 +535,7 @@ medicalnewstoday.com##hl-newsletter-cta
 medium.com##+js(aeld, scroll)
 medium.com##.am.j:has(> .e.bv)
 medizinfuchs.de##.NewsletterInlineContent
+memri.org##.subscribe-for-updates
 menards.com###mcomEmailBanner
 merriam-webster.com##.footer-subscribe-block
 merriam-webster.com##.wotd-side__subscribe
@@ -592,7 +588,6 @@ natlawreview.com###spb-block-popup-newsletter
 natlawreview.com##body,html:style(overflow: auto !important; position: initial !important;)
 naturalnews.com##.Subscription-Article-Box
 nature.com##div.c-site-messages
-nebraskapublicmedia.org##.newsletter-callout__container
 neh.gov##.newsletter-subscribe-block-container
 nejm.org##.pb-house-message
 neowin.net##.category-bar
@@ -653,7 +648,6 @@ pcastuces.com##.inscriptionmail
 pcguide.com##.newsletter-block-wrapper
 pcliquidations.com##.pclHotDeals
 pcmag.com##div[x-init*="initNewsletter"]
-pcworld.com##.TrendingBar__item--subscribe
 penguinrandomhouse.com##.sgnup
 perfil.com##.pw-box
 petri.com##body,html:style(overflow: auto !important; position: initial !important;)

@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-19T09:49:36Z
+# Version: 2026-12-20T09:52:44Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 134,396
+# Domains: 134,397
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -7657,6 +7657,7 @@
 0.0.0.0 ape.pytch.co.uk
 0.0.0.0 apehg.foxandfallow.com.au
 0.0.0.0 apelih.rajapack.be
+0.0.0.0 apeorganics.com
 0.0.0.0 apetite.index.hr
 0.0.0.0 apetq.swaddelini.com
 0.0.0.0 apex.elitemeds.com
@@ -11301,6 +11302,7 @@
 0.0.0.0 best.saloonclo.com
 0.0.0.0 best.waqir.com
 0.0.0.0 bestboundary.com
+0.0.0.0 bestcaradvice.com
 0.0.0.0 bestchoice.citimarinestore.com
 0.0.0.0 bestclimbers.net
 0.0.0.0 bestcoffeemachine.net
@@ -11841,7 +11843,6 @@
 0.0.0.0 bizible.com
 0.0.0.0 bizlog-gateway.myrealtrip.com
 0.0.0.0 bizmkt.lguplus.com
-0.0.0.0 biznews.oregon.gov
 0.0.0.0 bizo.com
 0.0.0.0 bizrate.com
 0.0.0.0 bizspring.net
@@ -12502,6 +12503,7 @@
 0.0.0.0 browndogmanor.com
 0.0.0.0 brownies.bobbyseamoss.com
 0.0.0.0 brownmouse.net
+0.0.0.0 browsecasts.com
 0.0.0.0 browser-fp.production.linktr.ee
 0.0.0.0 browser-intake-datadoghq.com
 0.0.0.0 browser-intake-datadoghq.eu
@@ -15635,6 +15637,7 @@
 0.0.0.0 coin-coin.top
 0.0.0.0 coin-have.com
 0.0.0.0 coin.historyhoard.com
+0.0.0.0 coinerra.com
 0.0.0.0 coinpot.co
 0.0.0.0 coinzillatag.com
 0.0.0.0 col.casa.it
@@ -19237,6 +19240,7 @@
 0.0.0.0 darkartsyoga.com
 0.0.0.0 darki.sokolovelaw.com
 0.0.0.0 darklinear.net
+0.0.0.0 darkmeteor.com
 0.0.0.0 darngavel.com
 0.0.0.0 darnuid.netflix.com
 0.0.0.0 das.deepsnitch.ai
@@ -25629,6 +25633,7 @@
 0.0.0.0 deleteme.intuit.com
 0.0.0.0 delicatecascade.com
 0.0.0.0 deliciousducks.com
+0.0.0.0 deliciousrev.com
 0.0.0.0 deliver.oztam.com.au
 0.0.0.0 deliver.ptgncdn.com
 0.0.0.0 delivery.boraso.com
@@ -25733,6 +25738,7 @@
 0.0.0.0 detaillog-global-dual.coolccloud.com
 0.0.0.0 detaillog-global-dual.coolgcloud.com
 0.0.0.0 detaillog-global-dual.coolhcloud.com
+0.0.0.0 detailmgr.com
 0.0.0.0 detailroi.com
 0.0.0.0 details.pella.com
 0.0.0.0 detect.rayjump.com
@@ -29250,7 +29256,6 @@
 0.0.0.0 email-em.stage-uk.jll.com
 0.0.0.0 email-em.us.jll.com
 0.0.0.0 email-emea.stage-uk.jll.com
-0.0.0.0 email-hg.holyredeemer.com
 0.0.0.0 email-match.com
 0.0.0.0 email-reflex.com
 0.0.0.0 email.adgtrk.com
@@ -41803,6 +41808,7 @@
 0.0.0.0 h5collector.miyoushe.com
 0.0.0.0 h5f1s8.musiqa.ro
 0.0.0.0 h5log-api-dualstack.miyoushe.com
+0.0.0.0 h5log.joybuy.com
 0.0.0.0 h689.nydailynews.com
 0.0.0.0 h9hy9.pyrenex.com
 0.0.0.0 ha.hftco.ca
@@ -42007,6 +42013,7 @@
 0.0.0.0 hbgcxdsl.sackitshop.de
 0.0.0.0 hbghu.1898leather.com
 0.0.0.0 hbhdi.wiser-reviews.com
+0.0.0.0 hbiq.net
 0.0.0.0 hblcr.plug.tech
 0.0.0.0 hblnqr.blackwidowpro.com
 0.0.0.0 hbmjq.sunbum.com
@@ -44904,7 +44911,6 @@
 0.0.0.0 info.juniperwealthmanagement.com
 0.0.0.0 info.jusnet.pt
 0.0.0.0 info.jwpepper.com
-0.0.0.0 info.kahnlitwin.com
 0.0.0.0 info.kanetix.ca
 0.0.0.0 info.kangan.edu.au
 0.0.0.0 info.kantooropschiphol.nl
@@ -46062,7 +46068,6 @@
 0.0.0.0 iqjrfm.housfy.com
 0.0.0.0 iqjwrk.crocodile.co.jp
 0.0.0.0 iqlhlp.ab-in-den-urlaub.ch
-0.0.0.0 iqm.com
 0.0.0.0 iqmetrics.11freunde.de
 0.0.0.0 iqmetrics.ariva.de
 0.0.0.0 iqmetrics.btc-echo.de
@@ -47737,7 +47742,6 @@
 0.0.0.0 kidrobotgames.com
 0.0.0.0 kids.senner-music.com
 0.0.0.0 kidsdeservethebest.childrenswi.org
-0.0.0.0 kidsdeservethebest.chw.org
 0.0.0.0 kidss.rhshakil.xyz
 0.0.0.0 kieden.com
 0.0.0.0 kielce.bedlava.pl
@@ -48543,7 +48547,6 @@
 0.0.0.0 labs.relationshipone.com
 0.0.0.0 labs.rottne.com
 0.0.0.0 labs.science-labs.com
-0.0.0.0 labs.verticurl.com
 0.0.0.0 lac.chiaracelani.it
 0.0.0.0 lacantina.net.mydays.de
 0.0.0.0 lacenvda.peptilab.ca
@@ -119436,7 +119439,6 @@
 0.0.0.0 tk.interflora.fr
 0.0.0.0 tk.interflora.it
 0.0.0.0 tk.jeux.loro.ch
-0.0.0.0 tk.jim-joe.fr
 0.0.0.0 tk.jtbc.co.kr
 0.0.0.0 tk.kaufda.de
 0.0.0.0 tk.kidsaround.com
@@ -123123,6 +123125,7 @@
 0.0.0.0 tracking.case-justice.com
 0.0.0.0 tracking.casewins.law
 0.0.0.0 tracking.cat898.com
+0.0.0.0 tracking.cdiscount.com
 0.0.0.0 tracking.cello-square.com
 0.0.0.0 tracking.cengage.com
 0.0.0.0 tracking.centerfield.com
@@ -130727,7 +130730,6 @@
 0.0.0.0 webengage.com
 0.0.0.0 webepf.keratinbakim.com
 0.0.0.0 webest.info
-0.0.0.0 webflowmetrics.com
 0.0.0.0 webforensics.co.uk
 0.0.0.0 webfountains.com
 0.0.0.0 webgains.com
@@ -133281,7 +133283,6 @@
 0.0.0.0 your.xserver.ptvgroup.com
 0.0.0.0 youramigo.com
 0.0.0.0 yourblocksite.com
-0.0.0.0 yourcare.pennstatehealth.org
 0.0.0.0 yourfuture.walsh.edu
 0.0.0.0 yourgiftedbaby.com
 0.0.0.0 yourhealth.bassett.org

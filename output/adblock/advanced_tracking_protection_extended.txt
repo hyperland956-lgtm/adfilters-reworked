@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Extended)
 ! Description: Maximum coverage: Complete + DDG Social/Embedded/Badge, Ghostery Social/Customer Interaction, Disconnect FingerprintingGeneral/Social/Email, and lighter Privacy Badger filtering.
-! Version: 2026-12-19T09:49:36Z
+! Version: 2026-12-20T09:52:44Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 587,113
+! Rules: 587,125
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -1472,6 +1472,7 @@ $removeparam=ysclid
 /awstats.js
 /awstats_misc_tracker
 /awstats_misc_tracker.js
+/ayAnalytics.js
 /azion-pulse.js
 /aztracker.js
 /azzas-tracker-web@
@@ -427678,6 +427679,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||apehg.foxandfallow.com.au^
 ||apelih.rajapack.be^
 ||apenterprise.io^
+||apeorganics.com^
 ||aperio.leicabiosystems.com^
 ||apester.com/cookie/bundle.js
 ||apester.com/event^
@@ -433598,6 +433600,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bestbuycreators.7tiv.net^$removeparam=subId2
 ||bestbuycreators.7tiv.net^$removeparam=subId3
 ||bestbuycreators.7tiv.net^$removeparam=svlink
+||bestcaradvice.com^
 ||bestchoice.citimarinestore.com^
 ||bestclimbers.net^
 ||bestcoffeemachine.net^
@@ -435620,6 +435623,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||browse-privately.net/event/
 ||browsealoud.com/plus/scripts/$script
 ||browsec-uninstall.s3-website.eu-central-1.amazonaws.com^$removeparam
+||browsecasts.com^
 ||browser-fp.production.linktr.ee^
 ||browser-intake-*-datadoghq.com^
 ||browser-intake-datadoghq.com^
@@ -445554,6 +445558,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||darkfans.com^$removeparam=ref
 ||darki.sokolovelaw.com^
 ||darklinear.net^
+||darkmeteor.com^
 ||darkpetalia.com^$third-party
 ||darkreader.org/elements/statistics.js
 ||darkroomvr.com^$removeparam=nats
@@ -452312,6 +452317,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||delfi.lv/t/p.js
 ||delicatecascade.com^
 ||deliciousducks.com^
+||deliciousrev.com^
 ||delidatax.net^$3p
 ||delikoko.openapp.link^
 ||delishkitchen.tv/api/access_trackers
@@ -452504,6 +452510,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||detaillog-global-dual.coolccloud.com^
 ||detaillog-global-dual.coolgcloud.com^
 ||detaillog-global-dual.coolhcloud.com^
+||detailmgr.com^
 ||detailroi.com^
 ||details.pella.com^
 ||detect.rayjump.com^
@@ -473822,6 +473829,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||henkel.com.tr/resources/*/webtrekk.js
 ||hensonempire.com^
 ||hentai.name/js/track.js
+||hentaianimezone.com/cdn-cgi/rum
+||hentaianimezone.com/cdn-cgi/speculation
 ||hentaicounter.com^$3p
 ||hentaigold.net^$third-party
 ||hentaihd.net/wp-content/plugins/animehub-insights/assets/js/track.js
@@ -482535,6 +482544,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kupona.de^$3p
 ||kurier.at/adblock
 ||kurnhiafb.in^$third-party
+||kurocore.com/analytics.js
 ||kurzweiledu.actonservice.com^
 ||kussens.stoov.com^
 ||kustomerapp.com/c/v1/tracking/
@@ -576579,6 +576589,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||uki2.secureforms.mcafee.com^
 ||ukjlox.topbusinessclass.com^
 ||ukjphn.vitaminler.com^
+||ukkphczkthpiosuezgfj.supabase.co/rest/v*/rpc/track_view
 ||ukmarketing.sedgwick.com^
 ||ukmnlp.techbang.com^
 ||uknnly.angfa-store.jp^
@@ -580530,6 +580541,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wa.tjmaxx.tjx.com^
 ||wa.tribe.dk^
 ||wa.ui-portal.de^
+||wa.versicherungen.check24.de/js/tracker.php
 ||wa.vodafone.cz^
 ||wa.vodafone.de^
 ||wa.vodafone.nl^

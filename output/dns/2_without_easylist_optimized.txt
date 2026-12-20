@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-19T09:49:36Z
+# Version: 2026-12-20T09:52:44Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,689
+# Domains: 14,691
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -8763,6 +8763,7 @@
 0.0.0.0 pacificridge.learning.go-static.info
 0.0.0.0 packagehandler.van.go-static.info
 0.0.0.0 packsitracks.com3419733.notifysrv.com
+0.0.0.0 pagazqoxgn.de
 0.0.0.0 pahtbt.tech
 0.0.0.0 pahter.tech
 0.0.0.0 pahtlf.tech
@@ -10117,6 +10118,7 @@
 0.0.0.0 rtvutrecht-static.reviveservers.com
 0.0.0.0 ruamupr.com
 0.0.0.0 rubird.ru
+0.0.0.0 rude-movie.com
 0.0.0.0 rudimentarytheoreticalrome.com
 0.0.0.0 rugosaaidman.click
 0.0.0.0 run.go-track.net

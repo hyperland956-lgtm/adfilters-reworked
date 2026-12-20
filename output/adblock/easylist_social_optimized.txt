@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-19T09:49:36Z
+! Version: 2026-12-20T09:52:44Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,625
+! Rules: 1,621
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -735,7 +735,6 @@ coindesk.com###social-icons-box
 coingape.com###social-ad-new
 cointelegraph.com##.post__socials-block
 cointelegraph.com##.shares-list__list
-complex.com##.social-links-top
 consumerfinance.gov##.m-social-media
 consumerreports.org##.btn__social
 cooperativa.cl##.botones-redes-sociales
@@ -750,7 +749,6 @@ crash.net,nltimes.nl,ttnews.com##.block-better-social-sharing-buttons
 crealitycloud.com##.right-share-box
 crn.com#@#.social-share-container
 csis.org##.block--social-sharing
-cultofmac.com,mlive.com##.google-preferred-source
 cumhuriyet.com.tr##.sosyal-medya
 cybermap.kaspersky.com###footer_social_channels
 cybernews.com##.links-bar
@@ -1002,7 +1000,6 @@ jpost.com##.footer-top-container-social-icons-wrapper
 jutarnji.hr##.item_social_share
 kakakumag.com##.article-sns-btm
 kakakumag.com##.hd-sns
-kcur.org,publicradiotulsa.org,stlpr.org##.gtm_share
 keepa.com#@#.socialButtons
 kicker.de##.kick__article__social
 kingjamesbibleonline.org#@#.social-sec
@@ -1010,7 +1007,6 @@ kioskpolis.pl#@#.footer__socials
 knewz.com,politico.eu,revolvermag.com##.social-items
 knowablemagazine.org,leouve.com.br,newskarnataka.com,ric.com.br,securityaffairs.com,ucl.ac.uk##.social-media-links
 koimoi.com##.btn-whatsup
-kosu.org,suntimes.com,tageblatt.de##.SocialLink
 krone.at##.al__socials
 kuriertczewski.pl#@#.social_header
 kyivindependent.com##.c-share__wrapper
@@ -1069,7 +1065,6 @@ meiobit.com##.socialfloating
 memuplay.com###fixed-share
 menews.org##.gcard
 merriam-webster.com##.social-link
-messengernews.net##.share_icons
 meteoblue.com##.footer-options
 meteofrance.com###block-publicmenusocial
 meteogiuliacci.it##.social-b
@@ -1361,6 +1356,7 @@ thedirect.com##.follow-bar
 thedirect.com##.share-bar-2
 theepochtimes.com###article_top_right_share_btn
 thefreedictionary.com###fixedBlock
+thegatewaypundit.com,wersm.com##.essb_links
 theguardian.com##div > gu-island[name="ShareButton"]
 thehackernews.com##.float-share
 thehackernews.com##.follow-box

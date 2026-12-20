@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-19T09:49:36Z
+# Version: 2026-12-20T09:52:44Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 155,090
+# Domains: 155,096
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -11508,6 +11508,7 @@
 0.0.0.0 apehg.foxandfallow.com.au
 0.0.0.0 apelih.rajapack.be
 0.0.0.0 apenterprise.io
+0.0.0.0 apeorganics.com
 0.0.0.0 aperio.leicabiosystems.com
 0.0.0.0 apester.com
 0.0.0.0 apetite.index.hr
@@ -16271,6 +16272,7 @@
 0.0.0.0 best.waqir.com
 0.0.0.0 bestboundary.com
 0.0.0.0 bestbuy.actonservice.com
+0.0.0.0 bestcaradvice.com
 0.0.0.0 bestchoice.citimarinestore.com
 0.0.0.0 bestclimbers.net
 0.0.0.0 bestcoffeemachine.net
@@ -17920,6 +17922,7 @@
 0.0.0.0 browndogmanor.com
 0.0.0.0 brownies.bobbyseamoss.com
 0.0.0.0 brownmouse.net
+0.0.0.0 browsecasts.com
 0.0.0.0 browser-fp.production.linktr.ee
 0.0.0.0 browser-intake-datadoghq.com
 0.0.0.0 browser-intake-datadoghq.eu
@@ -26008,6 +26011,7 @@
 0.0.0.0 darkartsyoga.com
 0.0.0.0 darki.sokolovelaw.com
 0.0.0.0 darklinear.net
+0.0.0.0 darkmeteor.com
 0.0.0.0 darkpetalia.com
 0.0.0.0 darks.live
 0.0.0.0 darngavel.com
@@ -32612,6 +32616,7 @@
 0.0.0.0 deleteme.intuit.com
 0.0.0.0 delicatecascade.com
 0.0.0.0 deliciousducks.com
+0.0.0.0 deliciousrev.com
 0.0.0.0 delidatax.net
 0.0.0.0 delikoko.openapp.link
 0.0.0.0 deliver.oztam.com.au
@@ -32748,6 +32753,7 @@
 0.0.0.0 detaillog-global-dual.coolccloud.com
 0.0.0.0 detaillog-global-dual.coolgcloud.com
 0.0.0.0 detaillog-global-dual.coolhcloud.com
+0.0.0.0 detailmgr.com
 0.0.0.0 detailroi.com
 0.0.0.0 details.pella.com
 0.0.0.0 detect.rayjump.com

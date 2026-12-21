@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-20T09:52:44Z
+! Version: 2026-12-21T11:27:51Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,621
+! Rules: 1,617
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -423,7 +423,7 @@
 4cc.com.au,ansa.it,cryptopotato.com,dailyartmagazine.com,eff.org,ewn.co.za,fightful.com,hannity.com,jurist.org,lagaceta.com.ec,melmagazine.com,menselijklichaam.nl,miragenews.com,mobilesyrup.com,mole24.it,newhumanist.org.uk,sampdoria.it,thecookscook.com,upcomingvinyl.com,vivercomsaude.site##.share-links
 4sysops.com##.kleo-quick-contact-wrapper
 5-tv.ru##._links
-50statesoflie.media,addictivetips.com,ambito.com,anews.com.tr,antenneac.de,antenneduesseldorf.de,antennemuenster.de,antenneniederrhein.de,antenneunna.de,archivebate.com,az.nl,bazar.it,bildderfrau.de,brocabrac.fr,candidat.news,carscoops.com,cracked.com,dacast.com,donna-magazin.de,ecodibergamo.it,einbecker-morgenpost.de,fastweb.it,forward.com,hellwegradio.de,hirtv.hu,hot.co.uk,hot.com,hpdetijd.nl,instant-gaming.com,intellinews.com,ipwatchdog.com,iranpress.com,isrotel.com,jagranjosh.com,kyivpost.com,laprovinciadicomo.it,laprovinciaunicatv.it,letterboxd.com,liferadio.at,lippewelle.de,mechanisatiemarkt.nl,mob.org,news894.de,newsbit.nl,ots.at,ouest-france.fr,pleno.news,polskikompas.com,primagames.com,prinspetfoods.nl,radio901.de,radioberg.de,radiobochum.de,radiobonn.de,radioduisburg.de,radioemscherlippe.de,radioenneperuhr.de,radioerft.de,radioessen.de,radioeuskirchen.de,radiohagen.de,radioherne.de,radiokiepenkerl.de,radiokoeln.de,radiokw.de,radioleverkusen.de,radiolina.it,radiomk.de,radiomuelheim.de,radioneandertal.de,radiooberhausen.de,radiorsg.de,radiorst.de,radiorur.de,radiosauerland.de,radiosiegen.de,radiovest.de,radiowmw.de,radiowuppertal.de,recyclingproductnews.com,rt.com,salon.com,scamadviser.com,screenweek.it,secoloditalia.it,sportwebsicilia.it,thejc.com,thetruthaboutcars.com,truthgate.us,tuttotech.net,u24.gov.ua,webcafe.bg,welleniederrhein.de,wng.org##.socials
+50statesoflie.media,addictivetips.com,ambito.com,anews.com.tr,antenneac.de,antenneduesseldorf.de,antennemuenster.de,antenneniederrhein.de,antenneunna.de,archivebate.com,az.nl,bazar.it,bildderfrau.de,bonus-xp.com,brocabrac.fr,candidat.news,carscoops.com,cracked.com,dacast.com,donna-magazin.de,ecodibergamo.it,einbecker-morgenpost.de,fastweb.it,forward.com,hellwegradio.de,hirtv.hu,hot.co.uk,hot.com,hpdetijd.nl,instant-gaming.com,intellinews.com,ipwatchdog.com,iranpress.com,isrotel.com,jagranjosh.com,kyivpost.com,laprovinciadicomo.it,laprovinciaunicatv.it,letterboxd.com,liferadio.at,lippewelle.de,mechanisatiemarkt.nl,mob.org,news894.de,newsbit.nl,ots.at,ouest-france.fr,pleno.news,polskikompas.com,primagames.com,prinspetfoods.nl,radio901.de,radioberg.de,radiobochum.de,radiobonn.de,radioduisburg.de,radioemscherlippe.de,radioenneperuhr.de,radioerft.de,radioessen.de,radioeuskirchen.de,radiohagen.de,radioherne.de,radiokiepenkerl.de,radiokoeln.de,radiokw.de,radioleverkusen.de,radiolina.it,radiomk.de,radiomuelheim.de,radioneandertal.de,radiooberhausen.de,radiorsg.de,radiorst.de,radiorur.de,radiosauerland.de,radiosiegen.de,radiovest.de,radiowmw.de,radiowuppertal.de,recyclingproductnews.com,rt.com,salon.com,scamadviser.com,screenweek.it,secoloditalia.it,sportwebsicilia.it,thejc.com,thetruthaboutcars.com,truthgate.us,tuttotech.net,u24.gov.ua,webcafe.bg,welleniederrhein.de,wng.org##.socials
 7iber.com,africanews.com,animefenix2.tv,dailycaller.com,dailydispatch.co.za,iservices.pt,motherjones.com,novabh.tv,onet.pl,online-convert.com,rbth.com,theherald.co.za,timeslive.co.za##.social-container
 9to5google.com,9to5mac.com,9to5toys.com,dronedj.com,electrek.co,searchengineland.com,spaceexplored.com##.google-news-link
 9to5google.com,9to5mac.com,9to5toys.com,dronedj.com,mathrubhumi.com,spaceexplored.com##.google-preferred-source-badge
@@ -597,7 +597,6 @@ androidpolice.com,cbr.com,dualshockers.com,gamerant.com,makeuseof.com,movieweb.c
 androidpolice.com,givemesport.com##.btn-flipboard
 animenewsnetwork.com###social-bookmarks
 ansa.it##.media-share
-antena3.com##.article-author__social
 apa.org##.horizontal-icon-bar
 apa.org##.vertical-icon-bar
 apkpure.com,azoai.com,azobuild.com,azocleantech.com,azolifesciences.com,azom.com,azomining.com,azonano.com,azooptics.com,azoquantum.com,azorobotics.com,azosensors.com,calcioefinanza.it,christianpost.com,crealitycloud.com,libreriascolastica.it,libreriauniversitaria.it,news-medical.net,proteste.org.br,scientificamerican.com,tiscali.it##.share-box
@@ -655,7 +654,6 @@ bild.de##.sharingbar
 biobiochile.cl##.botones-google-news-wsp
 biobiochile.cl##.post-social-container
 birminghammail.co.uk,bristolpost.co.uk,dailyrecord.co.uk,dailystar.co.uk,irishstar.com,liverpoolecho.co.uk,manchestereveningnews.co.uk,mirror.co.uk,stokesentinel.co.uk,themirror.com,walesonline.co.uk##.SocialFollowBar_wrapper__h4k_D
-bismarcktribune.com,chippewa.com,columbustelegram.com,journalstar.com,pantagraph.com,qctimes.com,siouxcityjournal.com,wcfcourier.com###preferredSource
 bitly.com,knivesout.jp#@#.share-btn
 biz-journal.jp###vertical_sns
 bizgate.nikkei.com##.c-single-sns
@@ -664,7 +662,10 @@ bleedingcool.com###bc_sharing_is_caring
 bleedingcool.com###google_follow
 blog.mozilla.org##.ft-c-post-share
 blog.youtube##.yt-social__list
+bmwblog.com##.bmw-search-follow-widget
+bmwblog.com##.google-preferred-mini
 bnnbloomberg.ca,cp24.com,ctvnews.ca,irishnews.com,tsn.ca##.b-share-bar
+bonus-xp.com##.pref
 boredpanda.com,criticalthreats.org,lasexta.com,newsmaxbalkans.al,newsmaxbalkans.com,newsmaxpolska.pl,supermarketnews.co.nz,varesenews.it,vat19.com,wolverine.com##.social-box
 bot.targethunter.ru#@#.fb_sidebar
 boursedirect.fr##.content-social
@@ -758,7 +759,6 @@ cyclingnews.com,livescience.com##.buttons-social
 cyprus-mail.com##social-share-links
 dagbladet.no,seher.no,sol.no#@#.share-icons-bottom
 daily.jstor.org##.top-bar-right
-dailyboulder.com,echonewshub.com,jugomobile.com,myelectricsparks.com,statestories.com,thartribune.com,ubitennis.com##.t-shared-sec
 dailyboulder.com,echonewshub.com,jugomobile.com,scienceinhand.com,thartribune.com,thedailyadda.com,thegamepost.com,townflex.com##.e-shared-sec
 dailymail.co.uk###articleIconLinksContainer
 dailymail.co.uk##.container-3zJLP
@@ -810,7 +810,6 @@ ea.com##ea-social-links
 eadaily.com##.feed
 earthsky.org##.connect-2
 ebc.com.br##.redes-sociais-header
-ecohustler.com##.zine-share-sidebar
 elcolombiano.com##.contenedor-google-noticias
 elcomercio.com##.single-layout__community-social
 elcomercio.pe,gestion.pe##.s-buttons
@@ -978,7 +977,6 @@ inman.com,simpletax.ca#@#.share-section
 inosmi.ru#@#.header__social
 insideclimatenews.org##.icn-share-holder
 insideevs.com##.isBottomShare
-insideevs.com,motor1.uol.com.br##.m1-article-meta_share
 insider-gaming.com##.aspect-1660-250
 insider-gaming.com##.aspect-400-600
 interfax.ru##.header__soc
@@ -1331,7 +1329,6 @@ techcrunch.com##.wp-block-techcrunch-social-share
 technobezz.com##.google-news-source-section
 technobezz.com##.tb-ps-follow
 technologyreview.com##div[class^="socialList_"]
-techpartner.news##.badge-light
 techradar.com##.facebook-icon
 techradar.com##.flipboard-icon
 techradar.com,tomshardware.com,windowscentral.com##.flexisites-social
@@ -1427,7 +1424,6 @@ wccftech.com##.post-google
 wccftech.com##.story-share-bottom
 web.de##.content__share
 welt.de##.c-social-bar
-whispersinthecorridors.in##.wh-share
 wikihow.com###preferred_source_btn
 wikihow.com###sf
 wikihow.com##.share_dropdown_wrap

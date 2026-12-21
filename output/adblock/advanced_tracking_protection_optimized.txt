@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Optimized)
 ! Description: Compact & low-breakage: AdGuard Tracking (optimized, webmail $image pixels stripped), EasyPrivacy (optimized), AdGuard URL Tracking (optimized), DDG TDS (safe categories, >=1% prevalence). Built for mobile, routers, and DNS.
-! Version: 2026-12-20T09:52:44Z
+! Version: 2026-12-21T11:27:51Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 149,358
+! Rules: 149,354
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -569,7 +569,6 @@ $removeparam=ysclid
 .providesupport.com/cmd/*?ps_t=
 .pstmrk.it/open^
 .ru/stat/?c=$domain=ucoz.net
-.sendcloud.net/track/$image
 .sendibm1.com/*.gif?
 .sendibm1.com/mk/op/$image
 .skadsdkless.appsflyersdk.com^
@@ -10514,6 +10513,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||albdg.smartassproducts.net^
 ||albve.shopcarteblanche.com^
 ||alc.ameliecharme.com^
+||alchemyjewels.com^
 ||alcmpn.com^$3p
 ||alcotestspro-ss.checkoutera.com^
 ||alcotestspro-ss.offeroshop.com^
@@ -11256,6 +11256,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||analytics-tracker.thescore.com^
 ||analytics-tracking.meetup.com^
 ||analytics-v*.eip.telegraph.co.uk^
+||analytics-v2.eip.telegraph.co.uk^
 ||analytics-v2.wetransfer.com^
 ||analytics-wcms.joins.net^
 ||analytics-webhook.doximity.com^
@@ -13253,6 +13254,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||analytics.tv-kast.nl^
 ||analytics.tver.jp^
 ||analytics.twitter.com/*/adsct?
+||analytics.twitter.com/measurement/personalization_id_sync
 ||analytics.typesite.io^
 ||analytics.ubports.com^
 ||analytics.ubs.com^
@@ -18607,6 +18609,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||bigleapforward.org^
 ||bigmining.com^$3p
 ||bigmir.net^$3p
+||bigpawdesigns.com^
 ||bigpicframing.com^
 ||bigsauron.ru^$3p
 ||bigstats.net^$3p
@@ -19119,6 +19122,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||bmuzn.aviatorusa.com^
 ||bmvij.legacybox.com^
 ||bmw-connecteddrive.de/z.gif?x=
+||bmwblog.com/1MvdRufwopDv.js
 ||bmwebm.org^
 ||bmyudk.clarins.de^
 ||bmziog.supplyanddemand.co.uk^
@@ -22009,6 +22013,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||cenpsn.creatework.jp^
 ||census-app.scorecardresearch.com^
 ||center.io^$3p
+||centinelanalytica.com^
 ||centipede.davimug.com^
 ||central.onecommerceconsulting.com/analytics/
 ||central.pontebacan.pe^
@@ -23760,6 +23765,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||collector.power.dk^
 ||collector.power.fi^
 ||collector.prod.expedia.com^
+||collector.pulse-internal-pre.schibsted.io^
 ||collector.quillbot.com^
 ||collector.quizzop.com^
 ||collector.reelevant.com^
@@ -24317,7 +24323,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||connectvet.rossu.edu^
 ||connexity.net^
 ||connext-cdn.azureedge.net^
-||connext-fd-gnbrate4fjhjb3f7.z01.azurefd.net^
 ||consciouschairs.com^
 ||consciouscheese.com^
 ||consciousremnant.com^
@@ -25306,6 +25311,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||crykue.muckbootcompany.co.uk^
 ||cryo.socialblade.com^
 ||cryp-o.online^$all
+||cryptcal.com^
 ||crypticgenius.com^
 ||crypto-loot.com^$3p
 ||crypto-o.click^$all
@@ -25771,6 +25777,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||cunle.calliesbiscuits.com^
 ||cupcbn.otrium.de^
 ||cuphk.ecsportsusa.com^
+||cuppadoodle.com^
 ||cupqkf.laimprentacg.com^
 ||cupra.euroshop.com.pe^
 ||cups.republicoftea.com^
@@ -33519,6 +33526,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||dc.reiseversicherung.de^
 ||dc.repsol.com^
 ||dc.repsol.es^
+||dc.schibsted.io^
 ||dc.services.visualstudio.com/*/track
 ||dc.stenaline.co.uk^
 ||dc.stenaline.com^
@@ -35072,6 +35080,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||download-4-8.net.mydays.de^
 ||download-stats.mozilla.org^
 ||download.amd.com/OneTrust/consent/
+||download.amd.com/js/analytics/analyticscore-min.js
 ||download.createyournextcustomer.com^
 ||download.dnv.com^
 ||download.gameanalytics.com^
@@ -35161,6 +35170,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||dragon.strategyandsolidarity.com^
 ||dragonbats.com^
 ||dragonfly.jala-one.com^
+||dragonlace.net^
 ||dragonquest.jp^$removeparam=_bdld
 ||dragontamer.net^
 ||drainpaste.com^
@@ -36134,6 +36144,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||e.gettyimages.nl^
 ||e.gettyimages.pt^
 ||e.heimat.style^
+||e.higgsfield.ai^
 ||e.homeenergyatlas.com^
 ||e.houses-for-sale.co.il^
 ||e.incomestories.org^
@@ -38150,7 +38161,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||engage.jlclive.com^
 ||engage.krm22.com^
 ||engage.marketone.com^
-||engage.navigatorgpo.com^
 ||engage.neogen.com^
 ||engage.nigp.org^
 ||engage.nusoftsolutions.com^
@@ -40429,7 +40439,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||felinesocial.com^
 ||felix.alpinloacker.com^
 ||felix.feelgrounds.com^
-||feliz.data.tm-awx.com/netro-web/batch
 ||fellowshipvillage.fellowshiplifeinc.org^
 ||fem.gprod.postmedia.digital^
 ||femalecook.com^
@@ -42285,7 +42294,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||fvvyjd.jtv.com^
 ||fvzva.frankandeileen.com^
 ||fw-ad.jp^$3p
-||fw-cdn.com^$3p
 ||fw-csr11.net.abomix.de^
 ||fw2.velpa.pl^
 ||fwc.footballwallcharts.com^
@@ -42536,7 +42544,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||g1be.swisslife-direct.fr^
 ||g2.com/activity/events
 ||g2insights-cdn.azureedge.net^
-||g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net^
 ||g5hvff5.chatwerk.de^
 ||g650.delcotimes.com^
 ||g986.themorningsun.com^
@@ -53391,6 +53398,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||ihc.cellmarque.com^
 ||ihcamp.ybtour.co.kr^
 ||ihcrqa.sonnenklar.tv^
+||iheart.com/api/v3/playback/reporting
 ||iheart.com/events
 ||ihfwer.aboutyou.com^
 ||ihgfdc.miu-star.com.tw^
@@ -57055,8 +57063,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||joinus.holidayseniorliving.com^
 ||jokerly.com^$3p
 ||jokvg.sillysanta.de^
-||jolect.com/shopify-buyer-center/buyer/event/
-||jolect.com/shopify-buyer-center/buyer/sg_event/
 ||jollyoutdoorjogger.com^
 ||jomxnj.manymornings.com^
 ||jonzos.cashconverters.es^
@@ -58812,7 +58818,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||l.traxmag.com^
 ||l.tsukuba.ch^
 ||l.typesquare.com^
-||l.usaa.com/e/v1/
 ||l.vietnhat.tv^
 ||l.vitaminfit.com^
 ||l.web.huya.com^
@@ -68306,7 +68311,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||m.1688.com^$removeparam=src_cna
 ||m.1gr.cz^
 ||m.aclk.jp^
-||m.acmgloballab.com^
 ||m.addthisedge.com^
 ||m.adhdonline.com^
 ||m.adtiming.com^
@@ -68906,7 +68910,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||marketing.agencybrokerage.com^
 ||marketing.agerightcareathome.com^
 ||marketing.agerightcaremanagement.com^
-||marketing.agracel.com^
 ||marketing.airefco.com^
 ||marketing.akaes.com^
 ||marketing.alaskavisit.com^
@@ -73597,7 +73600,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||media.fmid5-1.fna.whatsapp.net.iberostar.com^
 ||media.furnituredirectonline.co.uk^
 ||media.gotham.com^
-||media.gstoneinc.com^
 ||media.here2winlevantamentos.com^
 ||media.home-scandinavian.de^
 ||media.ignitium.com^
@@ -85338,7 +85340,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||plausible.clapoint.com^
 ||plausible.cnj.digital^
 ||plausible.conveyal.com^
-||plausible.corsme.com^
 ||plausible.countingindia.com^
 ||plausible.cy.hu^
 ||plausible.dailytics.com^
@@ -85773,7 +85774,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||popin.cc/conversion2.js
 ||popin.cc/popin_discovery/$script,removeparam=info
 ||popin.cc/popin_discovery/$script,removeparam=uid
-||popin.cc/test/popin_send_cookie_set_fail.js
 ||popliquids.com^
 ||popln.rci.com^
 ||popmixradio.com^
@@ -87008,7 +87008,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||pushalert.co^$3p
 ||pushauction.com^$3p
 ||pushbird.com^$3p
-||pushbullet.com^$3p
 ||pushd-android-logs.s3.amazonaws.com^
 ||pushd.netky.tech^
 ||pushengage.com^$3p
@@ -132344,6 +132343,9 @@ zoiper.com##+js(remove-class, track-click, a)
 ||temu.com^$removeparam=top_gallery_url
 ||tenaciousd.zeeprime.com.br^
 ||tenant-content.apm.appfolio-analytics.com^
+||tenbizt.com/w3v.gif?
+||tenbizt.com/w3v?
+||tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php
 ||tencentcs.com/structuredlog?
 ||tend-table.com/cgi-bin/WebLog.dll
 ||tendertest.com^
@@ -139845,6 +139847,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||trust.zebra.com^
 ||trust.zone/api_ip_info.php?$3p
 ||trustaffs.com/api_ip_info.php?
+||trustarc.com/cap?
 ||trustarc.com/log?
 ||trustcommander.net/iab-tcfapi/
 ||trusted-collector-bk.tmocce.com^
@@ -140731,7 +140734,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||ub-xjp.vvbrd.com^
 ||ub.finanzfrage.net^
 ||ubacollect-*.cloud.dbankcloud.cn^
-||ubbrobccheck20.cc^
 ||ubcaih.xlmoto.dk^
 ||ubcolj.cebu-oh.com^
 ||ubdbja.bellaboho.com^
@@ -141070,7 +141072,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||uiqca.swimoutlet.com^
 ||uisxua.benettonmall.com^
 ||uitdz.biomel.life^
-||uiusqp.crowdcow.com^
 ||uivybz.frankfurter-jobanzeiger.de^
 ||uiwibff.production.ippen.space/api/metrics
 ||uiwock.epantofi.ro^
@@ -143221,8 +143222,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||view.peek-cloppenburg.de^
 ||view.peek-cloppenburg.nl^
 ||view.peek-cloppenburg.pl^
-||view.publitas.com/ecommTracker.js
-||view.publitas.com/javascripts/vendors/publitas-stats.js
 ||view.stylebob.com^
 ||view.trendwiseai.com^
 ||view.truecorepanels.com^
@@ -143643,7 +143642,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||vkbvny.weeklyseoul.net^
 ||vkcache.com/js/amung_counter.js
 ||vkcache.com/js/video.*counter*.js
-||vkcdnservice.com^$3p
 ||vkctxy.yves-rocher.fi^
 ||vkdvow.livingmotif.com^
 ||vkebfg.mymoons.co^
@@ -145730,7 +145728,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||whisperingcrib.com^
 ||whisperingsummit.com^
 ||whispermeeting.com^
-||whispersinthecorridors.in/public/js/analytics.js
 ||whistleout.com.au/track?u=
 ||whitefish.antonopoulos-stores.gr^
 ||whitefish.autharmor.com^
@@ -146440,7 +146437,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||www.adtrkvc.com^
 ||www.affiliate.logitravel.com^
 ||www.afternoonmeeting.com^
-||www.airbnb.*/gtg/$script
 ||www.aldarcommunications.com^
 ||www.allergodil.ua^
 ||www.almirallhcp.com^

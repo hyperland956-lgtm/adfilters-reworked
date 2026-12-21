@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-20T09:52:44Z
+# Version: 2026-12-21T11:27:51Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,691
+# Domains: 14,693
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -3145,6 +3145,7 @@
 0.0.0.0 blackbird.docstation.co
 0.0.0.0 blakeunwanted.com
 0.0.0.0 blank080227.shop
+0.0.0.0 blazingcdn.link
 0.0.0.0 bleua.ecefibwja.xyz
 0.0.0.0 bliss91.com
 0.0.0.0 blo.goasrv.com
@@ -11938,6 +11939,7 @@
 0.0.0.0 track.adoptim.com
 0.0.0.0 track.bcvc.mobi
 0.0.0.0 track.sparta-tracking.xyz
+0.0.0.0 track.usa-memoryhealth.com
 0.0.0.0 tracking.cirrusinsight.com
 0.0.0.0 tracking.scenepass.com
 0.0.0.0 trackit.goaserv.com

@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-20T09:52:44Z
+! Version: 2026-12-21T11:27:51Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,003
+! Rules: 1,002
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -151,6 +151,7 @@ androidauthority.com##[class] > [class] > form[class]
 androidcentral.com,gamesradar.com,tomsguide.com##.slice-container-newsletterForm
 androidheadlines.com##.newsletter-modal-button
 androidheadlines.com##.widget-ahsubscribe
+androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hotcars.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.w-promotion-offer:has(.newsletter-promotion-large)
 androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,kunstenfestivalwatou.be,makeuseof.com,movieweb.com,pocket-lint.com,polygon.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.footer-newsletter
 anthropologie.com,freepeople.com,urbanoutfitters.com##.c-pwa-email-signup--footer
 antithesis.com##.news
@@ -222,7 +223,7 @@ campaignlive.co.uk##+js(set-session-storage-item, articleModalShown, true)
 canadiantire.ca##.footer-social-share-icon__container-1
 canadiantire.ca##.nl-email-sticky-banner
 capital.fr##.pmcInsert
-carbonbrief.org,pbs.org##.newsletter-inline
+carbonbrief.org,carsauce.com,pbs.org##.newsletter-inline
 carboncredits.com##body,html:style(overflow: auto !important; position: initial !important;)
 carnegieendowment.org,iranwire.com,lifesitenews.com,payloadspace.com,proofpoint.com,sciencetimes.com,techtimes.com##.subscribe-block
 cbssports.com##.Newsletter-container
@@ -626,7 +627,6 @@ oglobo.globo.com##.news-container
 oled-info.com##+js(set-cookie, awpopup_501941328, 1)
 oneesports.gg##html,body:style(overflow: auto !important; position: initial !important;)
 onepercentclub.co.uk#@#.et_pb_newsletter
-onlyinyourstate.com##.emailSignup-borderRadius
 opendemocracy.net##.donation-cta-contenttop
 openspeedtest.com###footBox3
 opindia.com##.tdi_174
@@ -879,7 +879,6 @@ wellplated.com##.block-join
 wellplated.com##.cpro-overlay
 wellplated.com##.mz-signup-block
 welt.de##.c-oembed
-whispersinthecorridors.in##.wh-share-box
 whitehouse.gov##.bottomcta-wrapper
 whitehouse.gov##.wp-block-whitehouse-newsletter
 wikihow.com###footer_newsletter

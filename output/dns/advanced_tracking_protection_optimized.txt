@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-20T09:52:44Z
+# Version: 2026-12-21T11:27:51Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 134,397
+# Domains: 134,395
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -4654,6 +4654,7 @@
 0.0.0.0 albdg.smartassproducts.net
 0.0.0.0 albve.shopcarteblanche.com
 0.0.0.0 alc.ameliecharme.com
+0.0.0.0 alchemyjewels.com
 0.0.0.0 alcmpn.com
 0.0.0.0 alcotestspro-ss.checkoutera.com
 0.0.0.0 alcotestspro-ss.offeroshop.com
@@ -5179,6 +5180,7 @@
 0.0.0.0 analytics-stg.samsungknox.com
 0.0.0.0 analytics-tracker.thescore.com
 0.0.0.0 analytics-tracking.meetup.com
+0.0.0.0 analytics-v2.eip.telegraph.co.uk
 0.0.0.0 analytics-v2.wetransfer.com
 0.0.0.0 analytics-wcms.joins.net
 0.0.0.0 analytics-webhook.doximity.com
@@ -11760,6 +11762,7 @@
 0.0.0.0 bigleapforward.org
 0.0.0.0 bigmining.com
 0.0.0.0 bigmir.net
+0.0.0.0 bigpawdesigns.com
 0.0.0.0 bigpicframing.com
 0.0.0.0 bigsauron.ru
 0.0.0.0 bigstats.net
@@ -14563,6 +14566,7 @@
 0.0.0.0 cenpsn.creatework.jp
 0.0.0.0 census-app.scorecardresearch.com
 0.0.0.0 center.io
+0.0.0.0 centinelanalytica.com
 0.0.0.0 centipede.davimug.com
 0.0.0.0 central.pontebacan.pe
 0.0.0.0 central.vanypets.com
@@ -16025,6 +16029,7 @@
 0.0.0.0 collector.power.dk
 0.0.0.0 collector.power.fi
 0.0.0.0 collector.prod.expedia.com
+0.0.0.0 collector.pulse-internal-pre.schibsted.io
 0.0.0.0 collector.quillbot.com
 0.0.0.0 collector.quizzop.com
 0.0.0.0 collector.reelevant.com
@@ -16513,7 +16518,6 @@
 0.0.0.0 connectvet.rossu.edu
 0.0.0.0 connexity.net
 0.0.0.0 connext-cdn.azureedge.net
-0.0.0.0 connext-fd-gnbrate4fjhjb3f7.z01.azurefd.net
 0.0.0.0 consciouschairs.com
 0.0.0.0 consciouscheese.com
 0.0.0.0 consciousremnant.com
@@ -17366,6 +17370,7 @@
 0.0.0.0 crwxun.24mx.co.uk
 0.0.0.0 crykue.muckbootcompany.co.uk
 0.0.0.0 cryo.socialblade.com
+0.0.0.0 cryptcal.com
 0.0.0.0 crypticgenius.com
 0.0.0.0 crypto-loot.com
 0.0.0.0 cryptonow.algomoneo.com
@@ -17815,6 +17820,7 @@
 0.0.0.0 cunle.calliesbiscuits.com
 0.0.0.0 cupcbn.otrium.de
 0.0.0.0 cuphk.ecsportsusa.com
+0.0.0.0 cuppadoodle.com
 0.0.0.0 cupqkf.laimprentacg.com
 0.0.0.0 cupra.euroshop.com.pe
 0.0.0.0 cups.republicoftea.com
@@ -25384,6 +25390,7 @@
 0.0.0.0 dc.reiseversicherung.de
 0.0.0.0 dc.repsol.com
 0.0.0.0 dc.repsol.es
+0.0.0.0 dc.schibsted.io
 0.0.0.0 dc.stenaline.co.uk
 0.0.0.0 dc.stenaline.com
 0.0.0.0 dc.stenaline.cz
@@ -26829,6 +26836,7 @@
 0.0.0.0 dragon.strategyandsolidarity.com
 0.0.0.0 dragonbats.com
 0.0.0.0 dragonfly.jala-one.com
+0.0.0.0 dragonlace.net
 0.0.0.0 dragontamer.net
 0.0.0.0 drainpaste.com
 0.0.0.0 dramajib.com
@@ -27688,6 +27696,7 @@
 0.0.0.0 e.gettyimages.nl
 0.0.0.0 e.gettyimages.pt
 0.0.0.0 e.heimat.style
+0.0.0.0 e.higgsfield.ai
 0.0.0.0 e.homeenergyatlas.com
 0.0.0.0 e.houses-for-sale.co.il
 0.0.0.0 e.incomestories.org
@@ -29549,7 +29558,6 @@
 0.0.0.0 engage.jlclive.com
 0.0.0.0 engage.krm22.com
 0.0.0.0 engage.marketone.com
-0.0.0.0 engage.navigatorgpo.com
 0.0.0.0 engage.neogen.com
 0.0.0.0 engage.nigp.org
 0.0.0.0 engage.nusoftsolutions.com
@@ -33254,7 +33262,6 @@
 0.0.0.0 fvvyjd.jtv.com
 0.0.0.0 fvzva.frankandeileen.com
 0.0.0.0 fw-ad.jp
-0.0.0.0 fw-cdn.com
 0.0.0.0 fw-csr11.net.abomix.de
 0.0.0.0 fw2.velpa.pl
 0.0.0.0 fwc.footballwallcharts.com
@@ -33496,7 +33503,6 @@
 0.0.0.0 g1584674684.co
 0.0.0.0 g1be.swisslife-direct.fr
 0.0.0.0 g2insights-cdn.azureedge.net
-0.0.0.0 g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net
 0.0.0.0 g5hvff5.chatwerk.de
 0.0.0.0 g650.delcotimes.com
 0.0.0.0 g986.themorningsun.com
@@ -57717,7 +57723,6 @@
 0.0.0.0 m.1313xlife.tw
 0.0.0.0 m.1gr.cz
 0.0.0.0 m.aclk.jp
-0.0.0.0 m.acmgloballab.com
 0.0.0.0 m.addthisedge.com
 0.0.0.0 m.adhdonline.com
 0.0.0.0 m.adtiming.com
@@ -58211,7 +58216,6 @@
 0.0.0.0 marketing.agencybrokerage.com
 0.0.0.0 marketing.agerightcareathome.com
 0.0.0.0 marketing.agerightcaremanagement.com
-0.0.0.0 marketing.agracel.com
 0.0.0.0 marketing.airefco.com
 0.0.0.0 marketing.akaes.com
 0.0.0.0 marketing.alaskavisit.com
@@ -62821,7 +62825,6 @@
 0.0.0.0 media.fmid5-1.fna.whatsapp.net.iberostar.com
 0.0.0.0 media.furnituredirectonline.co.uk
 0.0.0.0 media.gotham.com
-0.0.0.0 media.gstoneinc.com
 0.0.0.0 media.here2winlevantamentos.com
 0.0.0.0 media.home-scandinavian.de
 0.0.0.0 media.ignitium.com
@@ -73614,7 +73617,6 @@
 0.0.0.0 plausible.clapoint.com
 0.0.0.0 plausible.cnj.digital
 0.0.0.0 plausible.conveyal.com
-0.0.0.0 plausible.corsme.com
 0.0.0.0 plausible.countingindia.com
 0.0.0.0 plausible.cy.hu
 0.0.0.0 plausible.dailytics.com
@@ -75074,7 +75076,6 @@
 0.0.0.0 pushalert.co
 0.0.0.0 pushauction.com
 0.0.0.0 pushbird.com
-0.0.0.0 pushbullet.com
 0.0.0.0 pushd-android-logs.s3.amazonaws.com
 0.0.0.0 pushd.netky.tech
 0.0.0.0 pushengage.com
@@ -126679,7 +126680,6 @@
 0.0.0.0 ub-analytics.com
 0.0.0.0 ub-xjp.vvbrd.com
 0.0.0.0 ub.finanzfrage.net
-0.0.0.0 ubbrobccheck20.cc
 0.0.0.0 ubcaih.xlmoto.dk
 0.0.0.0 ubcolj.cebu-oh.com
 0.0.0.0 ubdbja.bellaboho.com
@@ -126983,7 +126983,6 @@
 0.0.0.0 uiqca.swimoutlet.com
 0.0.0.0 uisxua.benettonmall.com
 0.0.0.0 uitdz.biomel.life
-0.0.0.0 uiusqp.crowdcow.com
 0.0.0.0 uivybz.frankfurter-jobanzeiger.de
 0.0.0.0 uiwock.epantofi.ro
 0.0.0.0 uiwyirmq.kids-world.com
@@ -129312,7 +129311,6 @@
 0.0.0.0 vkbvny.mediaus.co.kr
 0.0.0.0 vkbvny.ppss.kr
 0.0.0.0 vkbvny.weeklyseoul.net
-0.0.0.0 vkcdnservice.com
 0.0.0.0 vkctxy.yves-rocher.fi
 0.0.0.0 vkdvow.livingmotif.com
 0.0.0.0 vkebfg.mymoons.co

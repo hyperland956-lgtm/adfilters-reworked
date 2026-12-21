@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection
 ! Description: AdGuard Tracking Protection, EasyPrivacy, AdGuard URL Tracking ($removeparam), AdGuard Mail Tracking, DDG TDS (core tracking categories), Ghostery Tracker DB (advertising/analytics/pornvertising), Privacy Badger (filtered), Disconnect.me (core tracking).
-! Version: 2026-12-20T09:52:44Z
+! Version: 2026-12-21T11:27:51Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 585,993
+! Rules: 586,009
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -423958,6 +423958,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||alby.net/tracking-service/
 ||alc.ameliecharme.com^
 ||alchemer.eu^$third-party
+||alchemyjewels.com^
 ||alchemyx.tech^$third-party
 ||alcmpn.com^$3p
 ||alcmpn.com^$third-party,domain=~alc.com|~bluecava.com|~idify.com
@@ -424910,6 +424911,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics-tracker.thescore.com^
 ||analytics-tracking.meetup.com^
 ||analytics-v*.eip.telegraph.co.uk^
+||analytics-v2.eip.telegraph.co.uk^
 ||analytics-v2.wetransfer.com^
 ||analytics-wcms.joins.net^
 ||analytics-webhook.doximity.com^
@@ -426998,6 +427000,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.tv-kast.nl^
 ||analytics.tver.jp^
 ||analytics.twitter.com/*/adsct?
+||analytics.twitter.com/measurement/personalization_id_sync
 ||analytics.typesite.io^
 ||analytics.ubports.com^
 ||analytics.ubs.com^
@@ -434036,6 +434039,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bigmir.net^
 ||bigmobileads.com^
 ||bignutty.xyz^$3p
+||bigpawdesigns.com^
 ||bigpicframing.com^
 ||bigpoint.net^$third-party
 ||bigreal.org^$3p
@@ -434721,6 +434725,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bmuzn.aviatorusa.com^
 ||bmvij.legacybox.com^
 ||bmw-connecteddrive.de/z.gif?x=
+||bmwblog.com/1MvdRufwopDv.js
 ||bmwebm.org^
 ||bmyudk.clarins.de^
 ||bmziog.supplyanddemand.co.uk^
@@ -438575,6 +438580,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||centerblog.net/a/in
 ||centerblog.net/stats.js
 ||centermarkplacements.actonservice.com^
+||centinelanalytica.com^
 ||centipede.davimug.com^
 ||central.actonservice.com^
 ||central.onecommerceconsulting.com/analytics/
@@ -440974,6 +440980,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||collector.power.dk^
 ||collector.power.fi^
 ||collector.prod.expedia.com^
+||collector.pulse-internal-pre.schibsted.io^
 ||collector.quillbot.com^
 ||collector.quizzop.com^
 ||collector.reelevant.com^
@@ -443030,6 +443037,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cryo.socialblade.com^
 ||cryp-o.online^$all
 ||cryptaloot.pro^$third-party
+||cryptcal.com^
 ||crypticgenius.com^
 ||crypto-coins.com^$3p
 ||crypto-coins.info^$3p
@@ -443566,6 +443574,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cupbearergrowllurch.com^$third-party
 ||cupcbn.otrium.de^
 ||cuphk.ecsportsusa.com^
+||cuppadoodle.com^
 ||cupqkf.laimprentacg.com^
 ||cupra.euroshop.com.pe^
 ||cups.republicoftea.com^
@@ -451616,6 +451625,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dc.reiseversicherung.de^
 ||dc.repsol.com^
 ||dc.repsol.es^
+||dc.schibsted.io^
 ||dc.services.visualstudio.com/*/track
 ||dc.stenaline.co.uk^
 ||dc.stenaline.com^
@@ -453731,6 +453741,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||download-staging.planify.io^
 ||download-stats.mozilla.org^
 ||download.amd.com/OneTrust/consent/
+||download.amd.com/js/analytics/analyticscore-min.js
 ||download.backpackergame.com^
 ||download.bonnti.com^
 ||download.coinseed.co^
@@ -453864,6 +453875,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dragon.strategyandsolidarity.com^
 ||dragonbats.com^
 ||dragonfly.jala-one.com^
+||dragonlace.net^
 ||dragonquest.jp^$removeparam=_bdld
 ||dragontamer.net^
 ||drainpaste.com^
@@ -454974,6 +454986,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||e.gettyimages.nl^
 ||e.gettyimages.pt^
 ||e.heimat.style^
+||e.higgsfield.ai^
 ||e.homeenergyatlas.com^
 ||e.houses-for-sale.co.il^
 ||e.incomestories.org^
@@ -565098,6 +565111,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||temu.com^$third-party,domain=~4pn.cn|~kwcdn.com|~pddpic.com|~pddugc.com|~pinduoduo.com|~pinduoduo.net|~y4n.cn|~yangkeduo.com
 ||tenaciousd.zeeprime.com.br^
 ||tenant-content.apm.appfolio-analytics.com^
+||tenbizt.com/w3v.gif?
+||tenbizt.com/w3v?
+||tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php
 ||tencentcs.com/structuredlog?
 ||tend-table.com/cgi-bin/WebLog.dll
 ||tend-table.com^$third-party

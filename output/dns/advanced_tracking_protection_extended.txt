@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-20T09:52:44Z
+# Version: 2026-12-21T11:27:51Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 155,096
+# Domains: 155,106
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -8213,6 +8213,7 @@
 0.0.0.0 albve.shopcarteblanche.com
 0.0.0.0 alc.ameliecharme.com
 0.0.0.0 alchemer.eu
+0.0.0.0 alchemyjewels.com
 0.0.0.0 alchemyx.tech
 0.0.0.0 alcmpn.com
 0.0.0.0 alcotestspro-ss.checkoutera.com
@@ -8859,6 +8860,7 @@
 0.0.0.0 analytics-stg.samsungknox.com
 0.0.0.0 analytics-tracker.thescore.com
 0.0.0.0 analytics-tracking.meetup.com
+0.0.0.0 analytics-v2.eip.telegraph.co.uk
 0.0.0.0 analytics-v2.wetransfer.com
 0.0.0.0 analytics-wcms.joins.net
 0.0.0.0 analytics-webhook.doximity.com
@@ -16793,6 +16795,7 @@
 0.0.0.0 bigmir.net
 0.0.0.0 bigmobileads.com
 0.0.0.0 bignutty.xyz
+0.0.0.0 bigpawdesigns.com
 0.0.0.0 bigpicframing.com
 0.0.0.0 bigpoint.net
 0.0.0.0 bigreal.org
@@ -20374,6 +20377,7 @@
 0.0.0.0 census.misterspex.no
 0.0.0.0 center.io
 0.0.0.0 centermarkplacements.actonservice.com
+0.0.0.0 centinelanalytica.com
 0.0.0.0 centipede.davimug.com
 0.0.0.0 central.actonservice.com
 0.0.0.0 central.pontebacan.pe
@@ -22250,6 +22254,7 @@
 0.0.0.0 collector.power.dk
 0.0.0.0 collector.power.fi
 0.0.0.0 collector.prod.expedia.com
+0.0.0.0 collector.pulse-internal-pre.schibsted.io
 0.0.0.0 collector.quillbot.com
 0.0.0.0 collector.quizzop.com
 0.0.0.0 collector.reelevant.com
@@ -23970,6 +23975,7 @@
 0.0.0.0 crykue.muckbootcompany.co.uk
 0.0.0.0 cryo.socialblade.com
 0.0.0.0 cryptaloot.pro
+0.0.0.0 cryptcal.com
 0.0.0.0 crypticgenius.com
 0.0.0.0 crypto-coins.com
 0.0.0.0 crypto-coins.info
@@ -24476,6 +24482,7 @@
 0.0.0.0 cupbearergrowllurch.com
 0.0.0.0 cupcbn.otrium.de
 0.0.0.0 cuphk.ecsportsusa.com
+0.0.0.0 cuppadoodle.com
 0.0.0.0 cupqkf.laimprentacg.com
 0.0.0.0 cupra.euroshop.com.pe
 0.0.0.0 cups.republicoftea.com
@@ -32255,6 +32262,7 @@
 0.0.0.0 dc.reiseversicherung.de
 0.0.0.0 dc.repsol.com
 0.0.0.0 dc.repsol.es
+0.0.0.0 dc.schibsted.io
 0.0.0.0 dc.stenaline.co.uk
 0.0.0.0 dc.stenaline.com
 0.0.0.0 dc.stenaline.cz
@@ -34168,6 +34176,7 @@
 0.0.0.0 dragon.strategyandsolidarity.com
 0.0.0.0 dragonbats.com
 0.0.0.0 dragonfly.jala-one.com
+0.0.0.0 dragonlace.net
 0.0.0.0 dragontamer.net
 0.0.0.0 drainpaste.com
 0.0.0.0 dramajib.com
@@ -35114,6 +35123,7 @@
 0.0.0.0 e.gettyimages.nl
 0.0.0.0 e.gettyimages.pt
 0.0.0.0 e.heimat.style
+0.0.0.0 e.higgsfield.ai
 0.0.0.0 e.homeenergyatlas.com
 0.0.0.0 e.houses-for-sale.co.il
 0.0.0.0 e.incomestories.org

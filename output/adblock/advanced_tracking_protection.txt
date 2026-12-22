@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection
 ! Description: AdGuard Tracking Protection, EasyPrivacy, AdGuard URL Tracking ($removeparam), AdGuard Mail Tracking, DDG TDS (core tracking categories), Ghostery Tracker DB (advertising/analytics/pornvertising), Privacy Badger (filtered), Disconnect.me (core tracking).
-! Version: 2026-12-21T11:27:51Z
+! Version: 2026-12-22T10:57:38Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 586,009
+! Rules: 586,030
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -2390,6 +2390,7 @@ $removeparam=ysclid
 /gtm4wp-$script
 /gtmDataLayer.js
 /gtmTracking.js
+/gtmetrics/*
 /gv-analytics/*
 /gv-analytics/riveted.js
 /h.gif?
@@ -28555,6 +28556,7 @@ $removeparam=ysclid
 @@||deals.nextag.com^*/ClickTracker.jsp
 @@||debenhams.com/foresee/foresee-trigger.js
 @@||dekra-akademie.de/resource/*/eCom_FrontendV3/assets/js/gtm.js$~3p
+@@||delivery.rocketcdn.me/wp-content/cache/min/1/wp-content/themes/gurus/elements/widgets/js/counter.js$script,domain=go-next.de
 @@||delivery.satr.jp^$script,domain=mieru-ca.com
 @@||delta.com/dlhome/ruxitagentjs$~3p
 @@||descopera.ro/js/addLinkerEvents-ga.js
@@ -31819,6 +31821,7 @@ cb.stylecaster.com$image
 cb.viagraconnect.co.uk$image
 cb9eeca1-e88c-4e7e-a134-38a4313a82e2.random.kdpwizard.app$image
 cbc.irisworschech.de$image
+cbssports.com##+js(rmnt, script, loadAdmiralScript)
 cbssports.com##.taboola-recommends
 cbssports.com,gbatemp.net,news.com.au,pcworld.com,usatoday.com##+js(set, admiral, noopFunc)
 ccc.schoolsparrow.com$image
@@ -427001,6 +427004,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.tver.jp^
 ||analytics.twitter.com/*/adsct?
 ||analytics.twitter.com/measurement/personalization_id_sync
+||analytics.twitter.com^
 ||analytics.typesite.io^
 ||analytics.ubports.com^
 ||analytics.ubs.com^
@@ -431324,6 +431328,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||assets.laurentiangaminglab.ca^
 ||assets.loomia.com/js/
 ||assets.loomia.com^
+||assets.mailerlite.com/jsonp/*/track-view
 ||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.mediadelivery.net/rum.js
 ||assets.mediahostingcdn.com^
@@ -432868,6 +432873,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bannertgt.com^
 ||banopz.superkancl.cz^
 ||banstat.nadavi.net^
+||banyanweb.com^
 ||banzaiadv.it^
 ||baotintuc.vn/scripts/log.js
 ||bapages.carte-gr.total.fr^
@@ -434520,6 +434526,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bloomreach.com/bloomreach.com/webxp/streams/8eb8b21c-a852-4a15-baac-97dc420c5ff8/script/new/modifications.min.js$third-party
 ||bloomreach.com/js/brweb.min.js
 ||bloomsend.com^
+||bloomsfair.com^
 ||bloxd.io/social/analytics/
 ||blozoo.info/js/inouttool/
 ||blozoo.info/js/ranktool/
@@ -434826,6 +434833,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||boersennews.de/js/lib/BnPageTracker.js
 ||boewzj.meiji-jisho.com^
 ||bogcig.blockofgear.com^
+||bogusreality.com^
 ||bohee.med-gesund.de^
 ||boil.toshibavarmepumper.no^
 ||boiledegglabs.com^
@@ -434949,6 +434957,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||booster.osnova.io^
 ||booster.osnova.io^$removeparam=boosterUid
 ||booster.osnova.io^$removeparam=place
+||boosterfunnel.com^
 ||boostog.net/visitor/
 ||boosty.to^$removeparam=_1ld
 ||boosty.to^$removeparam=_1lp
@@ -437655,6 +437664,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cattlecommittee.com^
 ||cauldronfest.com^
 ||causecherry.com^
+||causeguru.com^
 ||cauth.9c9media.com/auth9/axisAuthApi.js
 ||cautiouscamera.com^$third-party
 ||cautiouscherries.com^
@@ -438580,7 +438590,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||centerblog.net/a/in
 ||centerblog.net/stats.js
 ||centermarkplacements.actonservice.com^
-||centinelanalytica.com^
 ||centipede.davimug.com^
 ||central.actonservice.com^
 ||central.onecommerceconsulting.com/analytics/
@@ -441237,6 +441246,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||community.pikminbloom.com/*/vanillaanalytics$script
 ||community.rottne.com^
 ||community.theta360.guide/assets/google-universal-analytics-v4
+||commzen.com^
 ||comodo.com^$removeparam=af
 ||comodo.com^$removeparam=key5sk1
 ||comodo.com^$removeparam=track
@@ -453091,6 +453101,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||discovery.newspic.kr^
 ||discreetfield.com^
 ||discreetquarter.com^
+||discusfishinfo.com^
 ||dismas.novusordowatch.org^
 ||disney.net.mydays.de^
 ||dispatcher.upmc.uc.cn^
@@ -456117,6 +456128,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||education.ricoh.ch^
 ||education.ricoh.fr^
 ||education.velocify.com^
+||educationbyte.com^
 ||educationcar.com^
 ||educationlink.clear360.com^
 ||educontinua.javeriana.edu.co^
@@ -459298,6 +459310,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||exhibition.edm.globalsources.com^
 ||exhibitsneeze.com^
 ||eximius.epoise.com^
+||existholistic.com^
 ||exitachieve.myre.io^
 ||exitbee.com^$3p
 ||exitbee.com^$third-party
@@ -460651,6 +460664,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||finance.siemens-info.com^
 ||finance.stockwire.de^
 ||financefear.com^
+||financepunch.com^
 ||financialcontent.com^$third-party
 ||financialeducation-info.uchicago.edu^
 ||financialservices.nada.org^
@@ -460966,6 +460980,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||five.zesminakter.com^
 ||five.zunezbd.com^
 ||fivebigbooms.cashed.gg^
+||fivebits.net^
 ||fiveplusthree.com^
 ||fiverr.com/api/v1/activities
 ||fiverr.com/px/client/PXK3bezZfO/main.min.js
@@ -462908,6 +462923,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||g2575096355.co^
 ||g2insights-cdn.azureedge.net^
 ||g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net^
+||g4blin.ru^
 ||g4p.redtram.com^
 ||g594253006.co^
 ||g5hvff5.chatwerk.de^
@@ -473768,6 +473784,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hirtv.hu/ajaxx/_stat/
 ||hirtv.hu/nx_general_stat.jpg?
 ||his.v4company.com^
+||hisarhospital.com/fdyr/
 ||hisavana.com^$third-party
 ||hisdc.shakerandspoon.com^
 ||hisense.com/ta.js
@@ -503141,6 +503158,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||metrics.trendmicro.co.jp^
 ||metrics.trendmicro.com^
 ||metrics.trendyol.com^
+||metrics.tresorit.com^
 ||metrics.treudelberg-resort.com^
 ||metrics.trihair.com.br^
 ||metrics.tropicalairportparking.com^
@@ -518952,6 +518970,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rmcje.remedymeds.com^
 ||rmdvca.belvilla.de^
 ||rmdwf.franciskurkdjian.com^
+||rmetrics.ru^
 ||rmfah.guudies.co^
 ||rmffg.tadibrothers.com^
 ||rmgdapfnccsharpprd.azurewebsites.net^
@@ -558160,6 +558179,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.mycars254.co.ke^
 ||stats.myfidm.fidm.edu^
 ||stats.myherocard.com^
+||stats.myibtimes.com^
 ||stats.mykiwi.blog^
 ||stats.mylittletrivia.com^
 ||stats.myserverhome.de^
@@ -580294,6 +580314,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||webapi.depop.com/*/collector
 ||webapi.depop.com/api/v1/performance/collect/
 ||webapi.tresorit.com/*/weblogformdata/
+||webapi.tresorit.com/v1/weblogformdata/
 ||webapi.wral.com/api/analytics/
 ||webapp-middleware.21buttons.com/event_log/
 ||webapp.e-post.smn.no^

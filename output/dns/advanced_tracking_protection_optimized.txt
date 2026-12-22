@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-21T11:27:51Z
+# Version: 2026-12-22T10:57:38Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 134,395
+# Domains: 134,413
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -22,6 +22,7 @@
 0.0.0.0 1.tracktrack.org
 0.0.0.0 1025default.cadriamarketing.com
 0.0.0.0 103bees.com
+0.0.0.0 109.123.233.251
 0.0.0.0 10stepswp.advancedtech.com
 0.0.0.0 10x.yecstore.be
 0.0.0.0 110.93.143.144
@@ -7167,6 +7168,7 @@
 0.0.0.0 analytics.turnertv.com
 0.0.0.0 analytics.tv-kast.nl
 0.0.0.0 analytics.tver.jp
+0.0.0.0 analytics.twitter.com
 0.0.0.0 analytics.typesite.io
 0.0.0.0 analytics.ubports.com
 0.0.0.0 analytics.ubs.com
@@ -10901,6 +10903,7 @@
 0.0.0.0 bannerave.com
 0.0.0.0 banopz.superkancl.cz
 0.0.0.0 banstat.nadavi.net
+0.0.0.0 banyanweb.com
 0.0.0.0 baptisttop1000.com
 0.0.0.0 baqend.com
 0.0.0.0 barbarousbase.com
@@ -11994,6 +11997,7 @@
 0.0.0.0 bloom.dainely.com
 0.0.0.0 bloomreach.co
 0.0.0.0 bloomsend.com
+0.0.0.0 bloomsfair.com
 0.0.0.0 blrag.georgiemane.com
 0.0.0.0 blrhel.veronicabeard.com
 0.0.0.0 bls.aarongolub.com
@@ -12223,6 +12227,7 @@
 0.0.0.0 boelsl.lastijerasmagicas.com
 0.0.0.0 boewzj.meiji-jisho.com
 0.0.0.0 bogcig.blockofgear.com
+0.0.0.0 bogusreality.com
 0.0.0.0 bohee.med-gesund.de
 0.0.0.0 boil.toshibavarmepumper.no
 0.0.0.0 boiledegglabs.com
@@ -12285,6 +12290,7 @@
 0.0.0.0 boost.govertical.ch
 0.0.0.0 boost.klientboost.com
 0.0.0.0 boostbehavior.com
+0.0.0.0 boosterfunnel.com
 0.0.0.0 boqjm.wyndhamhotels.com
 0.0.0.0 boqufs.2nn.jp
 0.0.0.0 borckt.abarth.it
@@ -14093,6 +14099,7 @@
 0.0.0.0 cattlecommittee.com
 0.0.0.0 cauldronfest.com
 0.0.0.0 causecherry.com
+0.0.0.0 causeguru.com
 0.0.0.0 cautiouscherries.com
 0.0.0.0 cautiouscrate.com
 0.0.0.0 cautiouscredit.com
@@ -14566,7 +14573,6 @@
 0.0.0.0 cenpsn.creatework.jp
 0.0.0.0 census-app.scorecardresearch.com
 0.0.0.0 center.io
-0.0.0.0 centinelanalytica.com
 0.0.0.0 centipede.davimug.com
 0.0.0.0 central.pontebacan.pe
 0.0.0.0 central.vanypets.com
@@ -15186,6 +15192,7 @@
 0.0.0.0 clientengagement.ehpartners.com
 0.0.0.0 clientgear.com
 0.0.0.0 clientlog.midomi.com
+0.0.0.0 clientlog.music.163.com
 0.0.0.0 clientlog.perfectworldgames.com
 0.0.0.0 clientlog.pwsdk.com
 0.0.0.0 clientlog.wanmei.com
@@ -16189,6 +16196,7 @@
 0.0.0.0 community.fusesource.com
 0.0.0.0 community.onofficeom.com
 0.0.0.0 community.rottne.com
+0.0.0.0 commzen.com
 0.0.0.0 company-target.com
 0.0.0.0 comparereaction.com
 0.0.0.0 compass.createinspireteach.com
@@ -26371,6 +26379,7 @@
 0.0.0.0 discovery.newspic.kr
 0.0.0.0 discreetfield.com
 0.0.0.0 discreetquarter.com
+0.0.0.0 discusfishinfo.com
 0.0.0.0 dismas.novusordowatch.org
 0.0.0.0 disney.net.mydays.de
 0.0.0.0 dispatcher.upmc.uc.cn
@@ -28588,6 +28597,7 @@
 0.0.0.0 education.greatbatch.com
 0.0.0.0 education.leads360.com
 0.0.0.0 education.velocify.com
+0.0.0.0 educationbyte.com
 0.0.0.0 educationcar.com
 0.0.0.0 eduynp.fcl-hid.com
 0.0.0.0 edvaor.estro.ua
@@ -30918,6 +30928,7 @@
 0.0.0.0 exhibit.ubmamevents.com
 0.0.0.0 exhibition.edm.globalsources.com
 0.0.0.0 exhibitsneeze.com
+0.0.0.0 existholistic.com
 0.0.0.0 exitbee.com
 0.0.0.0 exitblocked.com
 0.0.0.0 exitmonitor.com
@@ -31814,6 +31825,7 @@
 0.0.0.0 finance.siemens-info.com
 0.0.0.0 finance.stockwire.de
 0.0.0.0 financefear.com
+0.0.0.0 financepunch.com
 0.0.0.0 financialeducation-info.uchicago.edu
 0.0.0.0 financialservices.nada.org
 0.0.0.0 financialservices.teranet.ca
@@ -32092,6 +32104,7 @@
 0.0.0.0 five.zesminakter.com
 0.0.0.0 five.zunezbd.com
 0.0.0.0 fivebigbooms.cashed.gg
+0.0.0.0 fivebits.net
 0.0.0.0 fiveplusthree.com
 0.0.0.0 fivesidedsquare.com
 0.0.0.0 fivlr.goodsolutions.tech
@@ -33503,6 +33516,7 @@
 0.0.0.0 g1584674684.co
 0.0.0.0 g1be.swisslife-direct.fr
 0.0.0.0 g2insights-cdn.azureedge.net
+0.0.0.0 g4blin.ru
 0.0.0.0 g5hvff5.chatwerk.de
 0.0.0.0 g650.delcotimes.com
 0.0.0.0 g986.themorningsun.com
@@ -66247,6 +66261,7 @@
 0.0.0.0 metrics.trendmicro.co.jp
 0.0.0.0 metrics.trendmicro.com
 0.0.0.0 metrics.trendyol.com
+0.0.0.0 metrics.tresorit.com
 0.0.0.0 metrics.treudelberg-resort.com
 0.0.0.0 metrics.trihair.com.br
 0.0.0.0 metrics.tropicalairportparking.com
@@ -70543,6 +70558,7 @@
 0.0.0.0 omguk.com
 0.0.0.0 omieuz.razer.ru
 0.0.0.0 omiki.com
+0.0.0.0 omine.org
 0.0.0.0 ominousmusic.com
 0.0.0.0 omjtca.emlakjet.com
 0.0.0.0 omkxrp.ongediertewinkel.nl
@@ -75076,6 +75092,7 @@
 0.0.0.0 pushalert.co
 0.0.0.0 pushauction.com
 0.0.0.0 pushbird.com
+0.0.0.0 pushbullet.com
 0.0.0.0 pushd-android-logs.s3.amazonaws.com
 0.0.0.0 pushd.netky.tech
 0.0.0.0 pushengage.com
@@ -76896,7 +76913,6 @@
 0.0.0.0 resources.reutersevents.com
 0.0.0.0 resources.rockwellautomation.com
 0.0.0.0 resources.sightlogix.com
-0.0.0.0 resources.talentrise.com
 0.0.0.0 resources.thermofisher.com
 0.0.0.0 resources.vizientinc.com
 0.0.0.0 resources.vovici.com
@@ -77343,6 +77359,7 @@
 0.0.0.0 rmcje.remedymeds.com
 0.0.0.0 rmdvca.belvilla.de
 0.0.0.0 rmdwf.franciskurkdjian.com
+0.0.0.0 rmetrics.ru
 0.0.0.0 rmfah.guudies.co
 0.0.0.0 rmffg.tadibrothers.com
 0.0.0.0 rmgdapfnccsharpprd.azurewebsites.net
@@ -113014,6 +113031,7 @@
 0.0.0.0 stats.myafco.com
 0.0.0.0 stats.mycars254.co.ke
 0.0.0.0 stats.myfidm.fidm.edu
+0.0.0.0 stats.myibtimes.com
 0.0.0.0 stats.mykiwi.blog
 0.0.0.0 stats.mylittletrivia.com
 0.0.0.0 stats.myserverhome.de

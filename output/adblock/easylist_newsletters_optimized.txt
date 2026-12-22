@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-21T11:27:51Z
+! Version: 2026-12-22T10:57:38Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,002
+! Rules: 1,004
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -152,7 +152,6 @@ androidcentral.com,gamesradar.com,tomsguide.com##.slice-container-newsletterForm
 androidheadlines.com##.newsletter-modal-button
 androidheadlines.com##.widget-ahsubscribe
 androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hotcars.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.w-promotion-offer:has(.newsletter-promotion-large)
-androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,kunstenfestivalwatou.be,makeuseof.com,movieweb.com,pocket-lint.com,polygon.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.footer-newsletter
 anthropologie.com,freepeople.com,urbanoutfitters.com##.c-pwa-email-signup--footer
 antithesis.com##.news
 aol.com##.rmp-module__newsletter-signup
@@ -173,6 +172,7 @@ askleo.com###block-16
 askleo.com,musically.com###block-15
 assos.com##+js(set-cookie, popup-newsletter, true)
 atgames.us##+js(set-local-storage-item, theme:popup-appeared, true)
+atlasobscura.com###homepage-newsletter-component
 atlasobscura.com##.js-email-ask-form
 atlasobscura.com##body:style(overflow: auto !important; position: initial !important;)
 audialab.com##+js(set-local-storage-item, user_closed_pop_up, true)
@@ -418,6 +418,7 @@ gourmetfoodstore.com##+js(set-cookie, SuppressInterstitial, true, , reload, 1)
 greynoise.io##.sidebar-subscribe-box
 gtaservers.org##+js(set-local-storage-item, np-west-signup-seen-2, 1)
 guidingtech.com##.home-form
+guinnessworldrecords.com###newsletter-wrap-b2c
 guitarcenter.com##.bg-borderMoreLightColor
 gulfnews.com###article-nl-wrap
 gurufocus.com##.el-dialog__wrapper
@@ -448,7 +449,6 @@ ibm.com##.ibm-marketo-form
 ibtimes.co.uk,ibtimes.com,latintimes.com,musictimes.com##.newsletter-in-article
 ifixit.com##.z-dialog
 ifixit.com##html,body:style(overflow: auto !important; position: initial !important;)
-iflscience.com##.header-secondary
 iflscience.com##.subscribeBox
 igeeksblog.com##.quick-tips
 ign.com###pit-below-all-content
@@ -746,7 +746,9 @@ sportskeeda.com##.newsletter-ui
 sportskeeda.com##body:style(overflow: auto !important; position: initial !important;)
 statista.com###infographicNewsletter
 statista.com##body,html:style(overflow: auto !important; position: initial !important;)
+statnews.com##.newsletters
 statnews.com##.stat-hubspot-signup
+statnews.com##body,html:style(overflow: auto !important; position: initial !important;)
 stereogum.com##.subscribe-article
 storm.mg###lock_pre_desc
 streamily.com##+js(set-cookie, email_modal, true)
@@ -848,7 +850,6 @@ tweaktown.com##.tt-rail-daily
 twilog.togetter.com##.subscription_banner
 twz.com##.recurrent-sidebar-newsletter-block
 tycsports.com##.subs-box
-ubuntu.com##.grid-col:has(> [data-ga-submit-category="Newsletter"])
 ugreen.com##.ug-footer-subscribe
 ultimate-guitar.com###ug-article-email-subscribe
 unseen-japan.com##.uj-cta
@@ -866,6 +867,7 @@ vinepair.com##.home-email-cta
 virgilio.it##.box_newsletter
 virginvoyages.com##+js(set-session-storage-item, emailSignupModal_isShown, true)
 visualcapitalist.com##.wpforms-ajax-form
+voiceoverherald.com##.voh-sub
 vokey.com##+js(set-cookie, enewsOptin, 1)
 vox.com##.duet--layout--rail
 wahaca.co.uk##+js(rc, oxy-modal-active, body, stay)

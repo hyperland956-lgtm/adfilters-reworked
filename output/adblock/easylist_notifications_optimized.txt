@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-21T11:27:51Z
+! Version: 2026-12-22T10:57:38Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 760
+! Rules: 762
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -174,6 +174,7 @@ cba24n.com.ar##view-firebase-prompt
 chaturbate.com##.RoomSignupPopup
 cheaptickets.com,orbitz.com,travelocity.com,wotif.com##.CustomerNotificationsWrapper
 chess.com##.ready-to-play-banner-component
+cityam.com##.header__cta-area
 citynews.ca##.promo-module
 cnet.com##.c-globalModal
 cnet.com##body:style(height: auto !important; overflow: auto !important)
@@ -247,10 +248,12 @@ iwate-np.co.jp###widget-webpush-popup
 izi.travel##.app_message
 joinhandshake.com,online.rsb.ru#@#.notifications-wrapper
 jp-m.banggood.com##+js(rc, show-app-bar, , stay)
+kamigame.jp##.store-dl-navigation--header
 kogan.com###footer-native-banner
 ktoo.org##+js(set-cookie, modalDismissed, 1)
 lemon8-app.com##.pc-reflow
 levels.fyi##.download-app-promo-module-scss-module__g5Zuta__downloadAppPromoContent
+levels.fyi##.modal-module-scss-module__jIc2SW__overlay
 levels.fyi##body:style(overflow: auto !important; position: initial !important;)
 lightinthebox.com##.top_open_app
 lightnovelworld.com##html:style(overflow: auto !important;)
@@ -358,7 +361,6 @@ tenor.com##.LanguageBanner
 thehindu.com##.read-in-app-floating-btn
 thehindu.com,thehindubusinessline.com###gsi_overlay
 themonthly.com.au##+js(set-local-storage-item, rn, $remove$)
-thescore.com##div[class^="GetTheApp__fullScreenContainerScrolldown--"]
 thestar.com##+js(rc, kumulos-background-mask-blur, , stay)
 threads.com##+js(set-session-storage-item, barcelona_mobile_upsell_state, 1)
 threads.net##+js(set-session-storage-item, barcelona_mobile_upsell_state, 1)

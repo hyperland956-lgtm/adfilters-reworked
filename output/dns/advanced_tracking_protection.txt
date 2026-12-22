@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (DNS/hosts format)
-# Version: 2026-12-21T11:27:51Z
+# Version: 2026-12-22T10:57:38Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 154,474
+# Domains: 154,489
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -10903,6 +10903,7 @@
 0.0.0.0 analytics.turnertv.com
 0.0.0.0 analytics.tv-kast.nl
 0.0.0.0 analytics.tver.jp
+0.0.0.0 analytics.twitter.com
 0.0.0.0 analytics.typesite.io
 0.0.0.0 analytics.ubports.com
 0.0.0.0 analytics.ubs.com
@@ -15697,6 +15698,7 @@
 0.0.0.0 bannertgt.com
 0.0.0.0 banopz.superkancl.cz
 0.0.0.0 banstat.nadavi.net
+0.0.0.0 banyanweb.com
 0.0.0.0 banzaiadv.it
 0.0.0.0 bapages.carte-gr.total.fr
 0.0.0.0 baptisttop1000.com
@@ -17026,6 +17028,7 @@
 0.0.0.0 bloom.dainely.com
 0.0.0.0 bloomreach.co
 0.0.0.0 bloomsend.com
+0.0.0.0 bloomsfair.com
 0.0.0.0 blrag.georgiemane.com
 0.0.0.0 blrhel.veronicabeard.com
 0.0.0.0 bls.aarongolub.com
@@ -17303,6 +17306,7 @@
 0.0.0.0 boelsl.lastijerasmagicas.com
 0.0.0.0 boewzj.meiji-jisho.com
 0.0.0.0 bogcig.blockofgear.com
+0.0.0.0 bogusreality.com
 0.0.0.0 bohee.med-gesund.de
 0.0.0.0 boil.toshibavarmepumper.no
 0.0.0.0 boiledegglabs.com
@@ -17378,6 +17382,7 @@
 0.0.0.0 boostbehavior.com
 0.0.0.0 boostbox.com.br
 0.0.0.0 booster.osnova.io
+0.0.0.0 boosterfunnel.com
 0.0.0.0 bopmkf.lolahome.es
 0.0.0.0 boqjm.wyndhamhotels.com
 0.0.0.0 boqufs.2nn.jp
@@ -19678,6 +19683,7 @@
 0.0.0.0 cattlecommittee.com
 0.0.0.0 cauldronfest.com
 0.0.0.0 causecherry.com
+0.0.0.0 causeguru.com
 0.0.0.0 cautiouscamera.com
 0.0.0.0 cautiouscherries.com
 0.0.0.0 cautiouscrate.com
@@ -20262,7 +20268,6 @@
 0.0.0.0 census.misterspex.no
 0.0.0.0 center.io
 0.0.0.0 centermarkplacements.actonservice.com
-0.0.0.0 centinelanalytica.com
 0.0.0.0 centipede.davimug.com
 0.0.0.0 central.actonservice.com
 0.0.0.0 central.pontebacan.pe
@@ -22322,6 +22327,7 @@
 0.0.0.0 community.keeperz.app
 0.0.0.0 community.onofficeom.com
 0.0.0.0 community.rottne.com
+0.0.0.0 commzen.com
 0.0.0.0 company-target.com
 0.0.0.0 compare.easyviaggio.com
 0.0.0.0 compare.easyviajar.com
@@ -33363,6 +33369,7 @@
 0.0.0.0 discovery.newspic.kr
 0.0.0.0 discreetfield.com
 0.0.0.0 discreetquarter.com
+0.0.0.0 discusfishinfo.com
 0.0.0.0 dismas.novusordowatch.org
 0.0.0.0 disney.net.mydays.de
 0.0.0.0 dispatcher.upmc.uc.cn
@@ -35954,6 +35961,7 @@
 0.0.0.0 education.ricoh.ch
 0.0.0.0 education.ricoh.fr
 0.0.0.0 education.velocify.com
+0.0.0.0 educationbyte.com
 0.0.0.0 educationcar.com
 0.0.0.0 educationlink.clear360.com
 0.0.0.0 educontinua.javeriana.edu.co
@@ -38813,6 +38821,7 @@
 0.0.0.0 exhibition.edm.globalsources.com
 0.0.0.0 exhibitsneeze.com
 0.0.0.0 eximius.epoise.com
+0.0.0.0 existholistic.com
 0.0.0.0 exitachieve.myre.io
 0.0.0.0 exitbee.com
 0.0.0.0 exitblocked.com
@@ -39863,6 +39872,7 @@
 0.0.0.0 finance.siemens-info.com
 0.0.0.0 finance.stockwire.de
 0.0.0.0 financefear.com
+0.0.0.0 financepunch.com
 0.0.0.0 financialcontent.com
 0.0.0.0 financialeducation-info.uchicago.edu
 0.0.0.0 financialservices.nada.org
@@ -40154,6 +40164,7 @@
 0.0.0.0 five.zesminakter.com
 0.0.0.0 five.zunezbd.com
 0.0.0.0 fivebigbooms.cashed.gg
+0.0.0.0 fivebits.net
 0.0.0.0 fiveplusthree.com
 0.0.0.0 fiverr.com
 0.0.0.0 fivesidedsquare.com
@@ -41798,6 +41809,7 @@
 0.0.0.0 g2575096355.co
 0.0.0.0 g2insights-cdn.azureedge.net
 0.0.0.0 g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net
+0.0.0.0 g4blin.ru
 0.0.0.0 g4p.redtram.com
 0.0.0.0 g594253006.co
 0.0.0.0 g5hvff5.chatwerk.de
@@ -78865,6 +78877,7 @@
 0.0.0.0 metrics.trendmicro.co.jp
 0.0.0.0 metrics.trendmicro.com
 0.0.0.0 metrics.trendyol.com
+0.0.0.0 metrics.tresorit.com
 0.0.0.0 metrics.treudelberg-resort.com
 0.0.0.0 metrics.trihair.com.br
 0.0.0.0 metrics.tropicalairportparking.com
@@ -92083,6 +92096,7 @@
 0.0.0.0 rmcje.remedymeds.com
 0.0.0.0 rmdvca.belvilla.de
 0.0.0.0 rmdwf.franciskurkdjian.com
+0.0.0.0 rmetrics.ru
 0.0.0.0 rmfah.guudies.co
 0.0.0.0 rmffg.tadibrothers.com
 0.0.0.0 rmgdapfnccsharpprd.azurewebsites.net
@@ -129678,6 +129692,7 @@
 0.0.0.0 stats.mycars254.co.ke
 0.0.0.0 stats.myfidm.fidm.edu
 0.0.0.0 stats.myherocard.com
+0.0.0.0 stats.myibtimes.com
 0.0.0.0 stats.mykiwi.blog
 0.0.0.0 stats.mylittletrivia.com
 0.0.0.0 stats.myserverhome.de

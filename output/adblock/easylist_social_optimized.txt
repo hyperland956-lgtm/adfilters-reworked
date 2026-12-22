@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-21T11:27:51Z
+! Version: 2026-12-22T10:57:38Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,617
+! Rules: 1,614
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -597,6 +597,7 @@ androidpolice.com,cbr.com,dualshockers.com,gamerant.com,makeuseof.com,movieweb.c
 androidpolice.com,givemesport.com##.btn-flipboard
 animenewsnetwork.com###social-bookmarks
 ansa.it##.media-share
+ansalatina.com,disroot.org,onpulson.de,rand.org,sportwebsicilia.it##.social-button
 apa.org##.horizontal-icon-bar
 apa.org##.vertical-icon-bar
 apkpure.com,azoai.com,azobuild.com,azocleantech.com,azolifesciences.com,azom.com,azomining.com,azonano.com,azooptics.com,azoquantum.com,azorobotics.com,azosensors.com,calcioefinanza.it,christianpost.com,crealitycloud.com,libreriascolastica.it,libreriauniversitaria.it,news-medical.net,proteste.org.br,scientificamerican.com,tiscali.it##.share-box
@@ -664,7 +665,6 @@ blog.mozilla.org##.ft-c-post-share
 blog.youtube##.yt-social__list
 bmwblog.com##.bmw-search-follow-widget
 bmwblog.com##.google-preferred-mini
-bnnbloomberg.ca,cp24.com,ctvnews.ca,irishnews.com,tsn.ca##.b-share-bar
 bonus-xp.com##.pref
 boredpanda.com,criticalthreats.org,lasexta.com,newsmaxbalkans.al,newsmaxbalkans.com,newsmaxpolska.pl,supermarketnews.co.nz,varesenews.it,vat19.com,wolverine.com##.social-box
 bot.targethunter.ru#@#.fb_sidebar
@@ -761,8 +761,6 @@ dagbladet.no,seher.no,sol.no#@#.share-icons-bottom
 daily.jstor.org##.top-bar-right
 dailyboulder.com,echonewshub.com,jugomobile.com,scienceinhand.com,thartribune.com,thedailyadda.com,thegamepost.com,townflex.com##.e-shared-sec
 dailymail.co.uk###articleIconLinksContainer
-dailymail.co.uk##.container-3zJLP
-dailymail.co.uk##.dms-puff
 dailymail.co.uk##.flipboard
 dailymail.co.uk##.image_strapline_slant_wocc
 dailymail.co.uk##.prevNextWrapper-1Vg7e
@@ -1010,7 +1008,6 @@ kuriertczewski.pl#@#.social_header
 kyivindependent.com##.c-share__wrapper
 kyivpost.com##.section-soc-icons
 la7.it##.socialBtn
-labex.io###tutorial-detail-sidebar > .mb-10
 lacronacadiravenna.it,livesicilia.it,portoravennanews.com,sportoutdoor.tv,ubitennis.com##.condividi
 lalibre.be##.ap-Button
 lanacion.com.ar##.mod-share-container
@@ -1050,7 +1047,6 @@ marianne.net#@#.share__item
 marianne.net#@#.share__link
 marianne.net,rambler.ru#@#.share__list
 marieclaire.ru#@#.pinterestShare
-marketscreener.com,zonebourse.com##[data-ga_action="Google Preferred Source"]
 marktplaats.nl,mijnaegonpensioen.nl#@##socialButtons
 mediaite.com###post-social
 mediaite.com##.c-youtube-subscribe
@@ -1414,6 +1410,7 @@ vinepair.com##.social-footer-row
 virgilio.it##.vv-shr
 vitruvianthing.com#@##social2
 vk.com#@#.share_link
+voiceoverherald.com##.voh-share
 vtvgujarati.com#@#.sharing-box
 w3schools.com##.ws-share
 wapa.pe##.container_shared--internal

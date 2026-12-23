@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-22T10:57:38Z
+! Version: 2026-12-23T11:07:25Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 762
+! Rules: 763
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -179,6 +179,7 @@ citynews.ca##.promo-module
 cnet.com##.c-globalModal
 cnet.com##body:style(height: auto !important; overflow: auto !important)
 coincodex.com##.download-coincodex-app
+coincodex.com##.get-app-wrapper
 consumerreports.org###mtRoundupPaywallPopup
 copilot.microsoft.com##body,html:style(overflow: auto !important; position: initial !important;)
 cosmos.so##+js(set, Object.prototype.disablePaginationLimitForLoggedOut, true)

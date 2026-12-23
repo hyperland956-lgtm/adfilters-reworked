@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-22T10:57:38Z
+! Version: 2026-12-23T11:07:25Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,004
+! Rules: 1,007
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -197,6 +197,7 @@ bitcoinist.com,darkreading.com,everydayhealth.com,gamedeveloper.com,historyextra
 bitwarden.com##.bw-newsletter
 bizcommunity.com##.bottom-slideIn
 biznews.com,opindia.com###custom_html-7
+blog.github.com##[aria-label="Subscribe to our developer newsletter"]
 blog.google##.uni-newsletter-toast
 blog.mozilla.org,blog.nightly.mozilla.org###newsletter-subscribe
 blog.youtube##.yt-newsletter-toast
@@ -225,7 +226,6 @@ canadiantire.ca##.nl-email-sticky-banner
 capital.fr##.pmcInsert
 carbonbrief.org,carsauce.com,pbs.org##.newsletter-inline
 carboncredits.com##body,html:style(overflow: auto !important; position: initial !important;)
-carnegieendowment.org,iranwire.com,lifesitenews.com,payloadspace.com,proofpoint.com,sciencetimes.com,techtimes.com##.subscribe-block
 cbssports.com##.Newsletter-container
 ccm.net,commentcamarche.net,journaldesfemmes.fr,journaldunet.com,linternaute.com##.nl-box
 census.gov##.uscb-email-subscription
@@ -278,6 +278,7 @@ crucial.com,magazines.com,napacanada.com##.email-signup
 crutchfield.com##.footer-card-email
 cryptobriefing.com##.cb-nl-inline
 cryptonews.com,perizona.it,tarnkappe.info,thejc.com###newsletter-modal
+cryptonomist.ch##.cn-news
 cryptopotato.com###mo_optin_widgets-2
 cryptoslate.com###cs-newsletter
 csmonitor.com###ezve-inbody-newsletter-widget
@@ -289,6 +290,7 @@ cybernews.com##.tools-block
 dagelijksestandaard.nl,egyptianstreets.com,evonomics.com,gimmesomeoven.com,investordaily.com.au,macrumors.com,reductress.com,reliefweb.int,slantmagazine.com,theawesomer.com,wweek.com###mc-embedded-subscribe-form
 dailydot.com##footer
 dailydot.com,folhape.com.br##.newsletter-button
+dailymail.com##.newsletter-sign-up_f8VahQzx
 dailymemphian.com,thekitchn.com##.EmailSignup
 dansinker.com##[x-data="newsletter"]
 dbreunig.com,hillelwayne.com,mylesmarino.com##.embeddable-buttondown-form
@@ -436,6 +438,7 @@ health.com,lifewire.com##.newsletter-dialog-header-link
 health.harvard.edu##.sticky-popup
 health.harvard.edu##.welcome-popup
 helpnetsecurity.com##.bar
+highalert.org.nz##.cta-block
 history.com##body,html:style(overflow: auto !important; position: initial !important;)
 historynewsnetwork.org,hnn.us,itsfoss.com,therighthairstyles.com##.hero
 hmart.com##.vtex-flex-layout-0-x-flexRow--newsletter
@@ -581,6 +584,7 @@ musiciansfriend.com##.responsive-footer_email-signup
 mymodernmet.com##.like-newsletter
 mymodernmet.com##.side-subscribe
 n-tv.de##.teaser--newsletter
+nashvillebanner.com###block-47
 nationalgeographic.com###natgeo-marketing-inline-email-footer-frame1-module2
 nationalgeographic.com##+js(aeld, scroll)
 nationalgeographic.com##.InlineEmail__Container
@@ -886,7 +890,6 @@ whitehouse.gov##.wp-block-whitehouse-newsletter
 wikihow.com###footer_newsletter
 wikihow.com###hp_newsletter
 wired.com##.consumer-marketing-unit--cm-footer
-wired.com##.newsletter-one-click-wrapper--SlimStacked
 wired.com##div[class^="ConsumerMarketingUnitThemedWrapper-"]
 witt-weiden.de###newsletter-flyout
 wwd.com##.wwd-subscribe-now-banner-ad-container

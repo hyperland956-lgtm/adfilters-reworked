@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (DNS/hosts format)
-# Version: 2026-12-22T10:57:38Z
+# Version: 2026-12-23T11:07:25Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 154,489
+# Domains: 154,500
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -15022,10 +15022,12 @@
 0.0.0.0 auto-ping.com
 0.0.0.0 auto.boostpouchco.com
 0.0.0.0 autoaffiliatenetwork.com
+0.0.0.0 autoanew.com
 0.0.0.0 autoappearancetraining.com
 0.0.0.0 autoaudience.com
 0.0.0.0 autocarinsurance.eurasc.org
 0.0.0.0 autocentre.ua
+0.0.0.0 autoeffort.com
 0.0.0.0 autofaq.ai
 0.0.0.0 autoid.com
 0.0.0.0 autoimmunity.thermo.com
@@ -15059,6 +15061,7 @@
 0.0.0.0 automotive.autodeskcommunications.com
 0.0.0.0 automotive.balluff.com
 0.0.0.0 automotive.kangan.edu.au
+0.0.0.0 autoowns.com
 0.0.0.0 autoplicity.com
 0.0.0.0 autotrack.studyquicks.com
 0.0.0.0 autovista-fi.autovistagroup.com
@@ -19927,7 +19930,6 @@
 0.0.0.0 cdn.defractal.com
 0.0.0.0 cdn.deviceinf.com
 0.0.0.0 cdn.dfsdk.com
-0.0.0.0 cdn.diginetica.net
 0.0.0.0 cdn.dminorschool.com
 0.0.0.0 cdn.dsspn.com
 0.0.0.0 cdn.dulceauroraa.com
@@ -21701,6 +21703,7 @@
 0.0.0.0 cohbjtqd.parfium.bg
 0.0.0.0 cohesionapps.com
 0.0.0.0 cohesive.actonservice.com
+0.0.0.0 cohesivemind.com
 0.0.0.0 cohfp.chairish.com
 0.0.0.0 cohorts.boardenhance.com
 0.0.0.0 coikujte.g-heat.com
@@ -33765,6 +33768,7 @@
 0.0.0.0 dog.streameon.com
 0.0.0.0 dogcollarfavourbluff.com
 0.0.0.0 doggy.digitalninjas.com
+0.0.0.0 doghunter.net
 0.0.0.0 dogo.intel.cn
 0.0.0.0 dogo.intel.co.jp
 0.0.0.0 dogo.intel.co.kr
@@ -40252,6 +40256,7 @@
 0.0.0.0 flagcounter.com
 0.0.0.0 flaghit.com
 0.0.0.0 flags.es
+0.0.0.0 flagsflyforever.com
 0.0.0.0 flakyfeast.com
 0.0.0.0 flameuncle.com
 0.0.0.0 flamingo.abihome.de
@@ -72274,6 +72279,7 @@
 0.0.0.0 matomo.21stcenturyskills.eu
 0.0.0.0 matomo.22kf.com
 0.0.0.0 matomo.3dpcs.eu
+0.0.0.0 matomo.5element.by
 0.0.0.0 matomo.5sinnekaffee.de
 0.0.0.0 matomo.77bombaystreet.de
 0.0.0.0 matomo.7creative.eu
@@ -110552,6 +110558,7 @@
 0.0.0.0 snalytics.allyz.com
 0.0.0.0 snalytics.travel.allianz.com.au
 0.0.0.0 snalytics.travelinsurance.ca
+0.0.0.0 snap.licdn.com
 0.0.0.0 snap.vintagephotolab.com
 0.0.0.0 snapcapi.yallatoys.com
 0.0.0.0 snapdeal.biz
@@ -111861,6 +111868,7 @@
 0.0.0.0 sqforo.darienzocollezioni.it
 0.0.0.0 sqgvl.naoskingdom.com
 0.0.0.0 sqhlta.rockdenim.no
+0.0.0.0 sqm.telemetry.microsoft.com
 0.0.0.0 sqmazf.workamajig.com
 0.0.0.0 sqmtbdof.cocunat.com
 0.0.0.0 sqolwzbx.almainvest.bg
@@ -135984,6 +135992,7 @@
 0.0.0.0 tepshared.tep.test.ajo.adobe.com
 0.0.0.0 tepwxt.bonescoffee.com
 0.0.0.0 teqeft.allegromedical.com
+0.0.0.0 ter-jrnl-na.vidaahub.com
 0.0.0.0 terabytemedia.com
 0.0.0.0 teracent.com
 0.0.0.0 teracent.net
@@ -140679,6 +140688,7 @@
 0.0.0.0 tracker-beam.tempo.co
 0.0.0.0 tracker-dot-dfty-optimeeze-leroymerlinfr.appspot.com
 0.0.0.0 tracker-dot-optimeeze.appspot.com
+0.0.0.0 tracker-ec-force.com
 0.0.0.0 tracker-proxy.getmimo.com
 0.0.0.0 tracker-rec.smart-bdash.com
 0.0.0.0 tracker-remp.active.radio
@@ -140894,6 +140904,7 @@
 0.0.0.0 tracking-sst.clicksafety.com
 0.0.0.0 tracking-test.esearchvision.com
 0.0.0.0 tracking-uat.veritas.com
+0.0.0.0 tracking-vss.vidaahub.com
 0.0.0.0 tracking-widget.fillr.com
 0.0.0.0 tracking-www.yourtourguidetours.com
 0.0.0.0 tracking.1updigitalmarketing.com

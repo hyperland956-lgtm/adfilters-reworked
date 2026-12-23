@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Extended)
 ! Description: Maximum coverage: Complete + DDG Social/Embedded/Badge, Ghostery Social/Customer Interaction, Disconnect FingerprintingGeneral/Social/Email, and lighter Privacy Badger filtering.
-! Version: 2026-12-22T10:57:38Z
+! Version: 2026-12-23T11:07:25Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 587,162
+! Rules: 587,180
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -31691,7 +31691,7 @@ bingo.webspecmail.com$image
 biologianet.com##+js(set-constant, UOLPD, {})
 biologianet.com##+js(set-constant, UOLPD.dataLayer, {})
 biologianet.com##+js(set-constant, __configuredDFPTags, {})
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 bismarck.townsquaremedia.info$image
 bitdefender.com##body[style="opacity: 0;"]:style(opacity: 1 !important;)
 biteki.com##.slick-slide > div[id] + script:upward(1):remove()
@@ -430343,6 +430343,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||app.recruit.caterermail.com^
 ||app.redretarget.com^
 ||app.reelcin.org^
+||app.refericon.pl/api/campaigns/*/event
+||app.refericon.pl/api/campaigns/*/visit
 ||app.refericon.pl/js
 ||app.renozee.com^
 ||app.reply.perkinelmer.com^
@@ -432093,6 +432095,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||auto.ru/-/ajax/$~xhr
 ||auto.ru/cookiesync/
 ||autoaffiliatenetwork.com^$3p
+||autoanew.com^
 ||autoappearancetraining.com^
 ||autoaudience.com^$3p
 ||autoblog.com/.api/admiral
@@ -432101,6 +432104,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||autocentre.ua^$third-party
 ||autodaily.ru^$removeparam=from
 ||autodoc.dk/securegtm/
+||autoeffort.com^
 ||autofaq.ai^$third-party
 ||autoguide.com/api/posts/*/impressions
 ||autohome.com.cn/impress?
@@ -432149,6 +432153,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||automotive.kangan.edu.au^
 ||autonews.ru/redir/stat/
 ||autonotizen.de/user/*/js/galocal.js
+||autoowns.com^
 ||autopilotmail.io^$third-party
 ||autoplicity.com^$third-party
 ||autoscout24.de/ArticleList/CustomLogging
@@ -438199,7 +438204,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cdn.dev.skype.com/uri/
 ||cdn.deviceinf.com^
 ||cdn.dfsdk.com^
-||cdn.diginetica.net^
+||cdn.diginetica.net/fingerprint/
 ||cdn.dminorschool.com^
 ||cdn.dopc.cz/gen/detect.png
 ||cdn.doublepimpssl.com/scripts/infinity.js.aspx
@@ -440780,6 +440785,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cohesionapps.com^$3p
 ||cohesionapps.com^$third-party
 ||cohesive.actonservice.com^
+||cohesivemind.com^
 ||cohfp.chairish.com^
 ||cohorts.boardenhance.com^
 ||coikujte.g-heat.com^
@@ -452354,6 +452360,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||delivery.buffetti.it^
 ||delivery.casabito.io^
 ||delivery.casabito.it^
+||delivery.consentmanager.net/delivery/consent.php?id=$image
 ||delivery.consentmanager.net/delivery/info/
 ||delivery.dighty.com^
 ||delivery.email-pepipost.branch.rocks^
@@ -453876,6 +453883,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dogbedscentral.com^$redirect=noop.js,script
 ||dogcollarfavourbluff.com^
 ||doggy.digitalninjas.com^
+||doghunter.net^
 ||dogo.intel.cn^
 ||dogo.intel.co.jp^
 ||dogo.intel.co.kr^
@@ -461434,6 +461442,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||flaghit.com^$3p
 ||flagr.worldstarhiphop.com/api/v1/evaluation
 ||flags.es^$3p
+||flagsflyforever.com^
 ||flakyfeast.com^
 ||flameuncle.com^
 ||flamingo.abihome.de^
@@ -475571,6 +475580,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ib-ibi.com^
 ||ib.snssdk.com^
 ||ibamolecular.actonservice.com^
+||ibaotv.com/xhs/c.js^
 ||ibbmfq.decameron.com^
 ||ibbmly.moneymetals.com^
 ||ibclick.stream^
@@ -477050,6 +477060,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||incisive.actonservice.com^
 ||includemodal.global.ssl.fastly.net/sp.js
 ||inco.clinicaincorpus.com.br^
+||incogni.com/fpomup/
 ||incogni.com^$removeparam=aff_sub
 ||incogni.com^$removeparam=affiliate_id
 ||incogni.com^$removeparam=offer_id
@@ -496859,6 +496870,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||matomo.21stcenturyskills.eu^
 ||matomo.22kf.com^
 ||matomo.3dpcs.eu^
+||matomo.5element.by^
 ||matomo.5sinnekaffee.de^
 ||matomo.77bombaystreet.de^
 ||matomo.7creative.eu^
@@ -539405,6 +539417,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||snap-api.arkoselabs.com/metrics/
 ||snap.com^$third-party,domain=~bitmoji.com|~bitstrips.com|~sc-cdn.net|~sc-jpl.com|~sc-prod.net|~sc-static.net|~snapads.com|~snapchat.com|~snapkit.com|~zen.ly|~zenly-app.com|~zenly.com
 ||snap.licdn.com/li.lms-analytics/insight.min.js
+||snap.licdn.com^
 ||snap.vintagephotolab.com^
 ||snapabug.appspot.com^$3p
 ||snapcapi.yallatoys.com^
@@ -540931,6 +540944,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sqforo.darienzocollezioni.it^
 ||sqgvl.naoskingdom.com^
 ||sqhlta.rockdenim.no^
+||sqm.telemetry.microsoft.com^
 ||sqmazf.workamajig.com^
 ||sqmtbdof.cocunat.com^
 ||sqolwzbx.almainvest.bg^
@@ -566133,6 +566147,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tepshared.tep.test.ajo.adobe.com^
 ||tepwxt.bonescoffee.com^
 ||teqeft.allegromedical.com^
+||ter-jrnl-na.vidaahub.com^
 ||terabox.app/api/analytics?
 ||terabox.app/issue/terabox/ts_ad/
 ||terabox.app/nodeapi/reporterror?*HTMLScriptElement
@@ -571250,6 +571265,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tracker-beam.tempo.co^
 ||tracker-dot-dfty-optimeeze-leroymerlinfr.appspot.com^
 ||tracker-dot-optimeeze.appspot.com^
+||tracker-ec-force.com^
 ||tracker-proxy.getmimo.com^
 ||tracker-rec.smart-bdash.com^
 ||tracker-remp.active.radio^
@@ -571482,6 +571498,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tracking-test.esearchvision.com^
 ||tracking-uat.veritas.com^
 ||tracking-v*.a.run.app^
+||tracking-vss.vidaahub.com^
 ||tracking-widget.fillr.com^
 ||tracking-www.yourtourguidetours.com^
 ||tracking.*.miui.com^
@@ -582412,6 +582429,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wikihow.com/x/collect
 ||wikihow.com/x/collect?
 ||wikihow.com^$removeparam=?utm_source
+||wikily.gg/*/api/event
 ||wikily.gg/api/event
 ||wikimonde.com/matom.js
 ||wikipedia.de/tracking.js

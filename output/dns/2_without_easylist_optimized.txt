@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-22T10:57:38Z
+# Version: 2026-12-23T11:07:25Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,694
+# Domains: 14,701
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -2368,6 +2368,7 @@
 0.0.0.0 adkernel.crakrevenue.com
 0.0.0.0 adkfilter.mybestclick.net
 0.0.0.0 adklogin.mybestclick.net
+0.0.0.0 adlbnbntyyvvti.com
 0.0.0.0 adm.3labs.it
 0.0.0.0 adman.antenna.gr
 0.0.0.0 admarket.network
@@ -6516,10 +6517,12 @@
 0.0.0.0 gpolicy.blog50.go-static.info
 0.0.0.0 gpt.throatbulge.com
 0.0.0.0 gpt.tubetruck.com
+0.0.0.0 gpwcfnpuhfx.com
 0.0.0.0 gq.9vkybcq1n1bxyo2blemzki.cfd
 0.0.0.0 gq59.qkfjoik8mhrwxlxjttkl.cyou
 0.0.0.0 gqoz.fknmxv7zenzxhy4kpgqj.cyou
 0.0.0.0 gr.upsize.go-static.info
+0.0.0.0 grahuzvawo.de
 0.0.0.0 gran-hermano.goaserv.com
 0.0.0.0 grandesempresas.goaserv.com
 0.0.0.0 grandiose-object.com
@@ -7460,6 +7463,7 @@
 0.0.0.0 kee7l5zj.xyz
 0.0.0.0 keimapokemon.blog.goaserv.com
 0.0.0.0 keiridriven.goasrv.com
+0.0.0.0 kelpgrid.com
 0.0.0.0 kenmy.goaserv.com
 0.0.0.0 kennedysclass.goasrv.com
 0.0.0.0 kennyp.goasrv.com
@@ -8004,6 +8008,7 @@
 0.0.0.0 luugy.com
 0.0.0.0 luxjii.goaserv.com
 0.0.0.0 lvscpsmrt.com
+0.0.0.0 lvsptrack.com
 0.0.0.0 lvxuiremkv92e715k2jt.zg6ucmy6jp8tumlo6t4.cfd
 0.0.0.0 lx5.homeporntuber.com
 0.0.0.0 lx9wx995g3r9.zjow97j5ovr7fnzhxi1wlv67izuq.cfd
@@ -8566,6 +8571,7 @@
 0.0.0.0 obcc-delivery.reviveservers.com
 0.0.0.0 objethos.goaserv.com
 0.0.0.0 obluda.goasrv.com
+0.0.0.0 obviouswait.com
 0.0.0.0 ocean.gigatron.rs
 0.0.0.0 ocelot.anthroquiches.fr
 0.0.0.0 ocelot.pixlwebs.nl
@@ -9493,6 +9499,7 @@
 0.0.0.0 rq6jn.i5n7j18plvvgkw4fg4ukbmzxhb9fz.cfd
 0.0.0.0 rrz9gvyr643p8cf93p.bf8eulp1crk7jwfk.cyou
 0.0.0.0 rs.picmega.com
+0.0.0.0 rsc-ads.vidaahub.com
 0.0.0.0 rsc.notifysrv.com
 0.0.0.0 rsc.zenivora.info
 0.0.0.0 rsptkogqvascs.site

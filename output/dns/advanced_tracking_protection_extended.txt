@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-23T11:07:25Z
+# Version: 2026-12-24T11:08:18Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 155,132
+# Domains: 155,157
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -15132,6 +15132,7 @@
 0.0.0.0 automotive.autodeskcommunications.com
 0.0.0.0 automotive.balluff.com
 0.0.0.0 automotive.kangan.edu.au
+0.0.0.0 autoooze.com
 0.0.0.0 autoowns.com
 0.0.0.0 autopilotmail.io
 0.0.0.0 autoplicity.com
@@ -21974,6 +21975,7 @@
 0.0.0.0 collect.clogauoutlet.co.uk
 0.0.0.0 collect.cloudsponge.com
 0.0.0.0 collect.cottona.com
+0.0.0.0 collect.daangn.com
 0.0.0.0 collect.damaigtm.com
 0.0.0.0 collect.damaiwizard.com
 0.0.0.0 collect.dancovershop.com
@@ -25646,6 +25648,7 @@
 0.0.0.0 d27623md02evp.cloudfront.net
 0.0.0.0 d28082025.entrelogik.com.br
 0.0.0.0 d2c-lp.mobilefirst.digital
+0.0.0.0 d2c.aws.amazon.com
 0.0.0.0 d2c.dr-wack.com
 0.0.0.0 d2c.ne.jp
 0.0.0.0 d2cli4kgl5uxre.cloudfront.net
@@ -39018,6 +39021,7 @@
 0.0.0.0 exhibitsneeze.com
 0.0.0.0 eximius.epoise.com
 0.0.0.0 existholistic.com
+0.0.0.0 existingwell.com
 0.0.0.0 exitachieve.myre.io
 0.0.0.0 exitbee.com
 0.0.0.0 exitblocked.com
@@ -39135,6 +39139,7 @@
 0.0.0.0 extralocker.com
 0.0.0.0 extramilefloorcare.ericksonbuilt.com
 0.0.0.0 extramonies.com
+0.0.0.0 extrataco.com
 0.0.0.0 extrawatch.com
 0.0.0.0 extreme-dm.com
 0.0.0.0 extreme-ip-lookup.com
@@ -39985,6 +39990,7 @@
 0.0.0.0 fibqxe.lagrandeepicerie.com
 0.0.0.0 fibroid-gtm.dominionvascularspecialist.com
 0.0.0.0 fibvg.mathishome.com
+0.0.0.0 fictioncoop.com
 0.0.0.0 fidelity-media.com
 0.0.0.0 fidelity.activate.ensighten.com
 0.0.0.0 fidri.hireagogetter.com
@@ -40072,6 +40078,7 @@
 0.0.0.0 finance.siemens-info.com
 0.0.0.0 finance.stockwire.de
 0.0.0.0 financefear.com
+0.0.0.0 financegrab.com
 0.0.0.0 financepunch.com
 0.0.0.0 financialcontent.com
 0.0.0.0 financialeducation-info.uchicago.edu
@@ -40632,6 +40639,7 @@
 0.0.0.0 flyingfish.whoisrepresented.org
 0.0.0.0 flyingpress.com
 0.0.0.0 flyingpt.com
+0.0.0.0 flyrighttees.com
 0.0.0.0 flystranger.com
 0.0.0.0 flysupercars.com
 0.0.0.0 flytxt.com
@@ -40716,6 +40724,7 @@
 0.0.0.0 foco.veteranodaspromos.com.br
 0.0.0.0 focus.biggsuccess.com
 0.0.0.0 focus.met.vgwort.de
+0.0.0.0 focusedrider.com
 0.0.0.0 focusfitwear.com
 0.0.0.0 foffz.cameraintelligence.com
 0.0.0.0 fog.pixual.co
@@ -40892,6 +40901,7 @@
 0.0.0.0 forseasky.com
 0.0.0.0 fortbeach.com
 0.0.0.0 forter.com
+0.0.0.0 forthsocial.com
 0.0.0.0 fortunatemark.com
 0.0.0.0 fortvision.com
 0.0.0.0 fortyninemaps.com
@@ -41441,6 +41451,7 @@
 0.0.0.0 friendfeed.com
 0.0.0.0 friendlycrayon.com
 0.0.0.0 friendlyfold.com
+0.0.0.0 friendlylook.com
 0.0.0.0 friends.hyll.com
 0.0.0.0 friendshipmale.com
 0.0.0.0 frihcl.jothencosmetics.com
@@ -42212,6 +42223,7 @@
 0.0.0.0 garn.garnspecialisten.dk
 0.0.0.0 garn.garnspecialisten.se
 0.0.0.0 garn.garnspesialisten.no
+0.0.0.0 garterbox.com
 0.0.0.0 gartner.com
 0.0.0.0 garvum.julesb.co.uk
 0.0.0.0 gary.altsuperstore.com
@@ -43372,6 +43384,7 @@
 0.0.0.0 globalcommunications.sc.com
 0.0.0.0 globale-analytics-sdk.global-e.com
 0.0.0.0 globaleloqua.americanexpress.com
+0.0.0.0 globalgloss.com
 0.0.0.0 globallearningsystems.actonservice.com
 0.0.0.0 globalmed.actonservice.com
 0.0.0.0 globalorders.net
@@ -68706,8 +68719,8 @@
 0.0.0.0 log.rutube.ru
 0.0.0.0 log.scanqrcodedesign.live
 0.0.0.0 log.seekda.com
-0.0.0.0 log.shortbread.analytics.console.aws.a2z.com
 0.0.0.0 log.shortbread.aws.dev
+0.0.0.0 log.shortbread.console.api.aws
 0.0.0.0 log.shufoo.net
 0.0.0.0 log.sina.cn
 0.0.0.0 log.smartclearpro.com
@@ -68870,6 +68883,7 @@
 0.0.0.0 logomet.com
 0.0.0.0 logperf.vnexpress.net
 0.0.0.0 logql.yahoo.co.jp
+0.0.0.0 logr-in.com
 0.0.0.0 logr-ingest.com
 0.0.0.0 logrcv.adseyeservice.com
 0.0.0.0 logreport-global-dual.coolbcloud.com
@@ -80440,6 +80454,7 @@
 0.0.0.0 monitoring.medizinbedarf.eu
 0.0.0.0 monitoring.paw-wow.de
 0.0.0.0 monitoring.rottne.com
+0.0.0.0 monitoring.senpai.house
 0.0.0.0 monitoring.youronlinechoices.com
 0.0.0.0 monitus.net
 0.0.0.0 monkey.colinjohnston.com
@@ -85728,6 +85743,7 @@
 0.0.0.0 pa.alyverx.com
 0.0.0.0 pa.belantis.de
 0.0.0.0 pa.bellewaerde.be
+0.0.0.0 pa.cdn.uis.awsstatic.com
 0.0.0.0 pa.centrefrance.com
 0.0.0.0 pa.centrefrance.com.cdn.cloudflare.net
 0.0.0.0 pa.cfelicio.com
@@ -88994,6 +89010,7 @@
 0.0.0.0 prlik.site
 0.0.0.0 prmtch.com
 0.0.0.0 prmuemtg.kruuse.com
+0.0.0.0 prmutv.co
 0.0.0.0 prnetwork.de
 0.0.0.0 prnewswire.com
 0.0.0.0 prnx.net
@@ -89885,6 +89902,7 @@
 0.0.0.0 px.surveywall-api.survata.com
 0.0.0.0 px.tds.bid
 0.0.0.0 px.ucweb.com
+0.0.0.0 px.washingtonpost.com
 0.0.0.0 px.wp.pl
 0.0.0.0 px.wpk.quark.cn
 0.0.0.0 px.za.zaloapp.com
@@ -93017,6 +93035,7 @@
 0.0.0.0 rt.healthchoices4seniors.com
 0.0.0.0 rt.healthttpure.online
 0.0.0.0 rt.healthvswzkitchen.online
+0.0.0.0 rt.hwupgrade.it
 0.0.0.0 rt.improvetechlife.com
 0.0.0.0 rt.jbnaturals.com
 0.0.0.0 rt.jizzy.app
@@ -105027,6 +105046,7 @@
 0.0.0.0 shopzilla.com
 0.0.0.0 short.afgruppen.no
 0.0.0.0 short.isdev.info
+0.0.0.0 shortbread.analytics.console.aws.a2z.com
 0.0.0.0 shorte.st
 0.0.0.0 shortener.np6.com
 0.0.0.0 shorttailmedia.com
@@ -111072,6 +111092,7 @@
 0.0.0.0 sn.www.tejalchopra.com
 0.0.0.0 snack.foodboom.ua
 0.0.0.0 snackly.co
+0.0.0.0 snackmittens.com
 0.0.0.0 snacksalive.com
 0.0.0.0 snacktoken.com
 0.0.0.0 snacktv.de
@@ -112187,6 +112208,7 @@
 0.0.0.0 spicevikings.com
 0.0.0.0 spicy.timeflic.com
 0.0.0.0 spicyframes.com
+0.0.0.0 spicyprints.com
 0.0.0.0 spider-mich.com
 0.0.0.0 spider-tracker.xiaohongshu.com
 0.0.0.0 spider.ad
@@ -136966,6 +136988,7 @@
 0.0.0.0 theme.echovisuals.com
 0.0.0.0 themegoats.com
 0.0.0.0 themepicker.com
+0.0.0.0 themerun.com
 0.0.0.0 themig.com
 0.0.0.0 thenai.org
 0.0.0.0 thenewsbox.net
@@ -138007,6 +138030,7 @@
 0.0.0.0 tools.ricoh.ie
 0.0.0.0 tools.ricoh.no
 0.0.0.0 tools.rottne.com
+0.0.0.0 tools.shortbread.panorama.console.api.aws
 0.0.0.0 tools.velpa.pl
 0.0.0.0 tools.vpscash.nl
 0.0.0.0 toonboom.actonservice.com
@@ -151369,6 +151393,7 @@
 0.0.0.0 workforce-optimization.insperity.com
 0.0.0.0 workforcetrends.advancedtech.com
 0.0.0.0 workhorsefunds.com
+0.0.0.0 workingeagle.com
 0.0.0.0 workoperation.com
 0.0.0.0 workplace.ricoh.co.uk
 0.0.0.0 workplace.ricoh.de

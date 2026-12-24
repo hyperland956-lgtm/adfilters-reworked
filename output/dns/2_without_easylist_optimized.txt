@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-23T11:07:25Z
+# Version: 2026-12-24T11:08:18Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 14,701
+# Domains: 14,702
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -2570,6 +2570,7 @@
 0.0.0.0 afppcvyfyjs.com
 0.0.0.0 afrdtech.com
 0.0.0.0 ag.yekantv.com
+0.0.0.0 agentlik.az
 0.0.0.0 agl003.com
 0.0.0.0 agl004.fun
 0.0.0.0 agl008.shop

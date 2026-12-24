@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-23T11:07:25Z
+! Version: 2026-12-24T11:08:18Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -131,8 +131,6 @@ algemeiner.com##.formnews
 all3dp.com##+js(rc, root-modal-container-open, body, stay)
 allevents.in##.bottom-right-subscribe
 allmusic.com,texasattorneygeneral.gov,theconversation.com,usrtk.org##.promo
-allrecipes.com,cruisecritic.com,foodandwine.com,kob.com,seriouseats.com,shape.com,simplyrecipes.com,southernliving.com,thespruceeats.com,travelandleisure.com,tripsavvy.com,verywellhealth.com,verywellmind.com##.preloaded_lightbox
-allrecipes.com,cruisecritic.com,foodandwine.com,seriouseats.com,shape.com,simplyrecipes.com,southernliving.com,thespruceeats.com,travelandleisure.com,tripsavvy.com,verywellhealth.com,verywellmind.com##.fb_lightbox-overlay
 allrecipes.com,foodandwine.com,seriouseats.com,shape.com,simplyrecipes.com,southernliving.com,thespruceeats.com,travelandleisure.com,tripsavvy.com,verywellhealth.com,verywellmind.com##html,body:style(overflow: auto !important; position: initial !important;)
 almanac.com##.block-listraksubscribe-block
 almanac.com##.newsletter-incontent
@@ -162,7 +160,6 @@ ar15.com##.notify
 arabnews.com,castanet.net,onmeda.de,tribalfootball.com##.mc_embed_signup
 arcamax.com##.channel-subscribe
 arrowheadpride.com,badlefthook.com,barcablaugranes.com,bavarianfootballworks.com,bleedinggreennation.com,bloggingtheboys.com,bloodyelbow.com,brightsideofthesun.com,cagesideseats.com,celticsblog.com,eater.com,goldenstateofmind.com,libertyballers.com,managingmadrid.com,mmafighting.com,mmamania.com,polygon.com,silverscreenandroll.com,sounderatheart.com##.c-toaster
-artnet.com,bandt.com.au,bellhelmets.com,bibleportal.com,boredpanda.com,fermatslibrary.com,insauga.com,lensculture.com,media4growth.com,moneycontrol.com,moroccoworldnews.com,nycgo.com,patch.com,pbsamerica.co.uk,projectcbd.org,thecradle.co,thepostmillennial.com,uinterview.com,vegnews.com,wateronline.com,worlddogfinder.com,zorbabooks.com##.modal
 artnet.com,bandt.com.au,bellhelmets.com,bibleportal.com,boredpanda.com,fermatslibrary.com,insauga.com,lensculture.com,media4growth.com,moneycontrol.com,moroccoworldnews.com,nycgo.com,patch.com,pbsamerica.co.uk,projectcbd.org,thecradle.co,thepostmillennial.com,uinterview.com,vegnews.com,wateronline.com,worlddogfinder.com,zorbabooks.com##body:style(overflow: auto !important;)
 artribune.com##+js(set-cookie, m6e-newsletter, 1)
 as.com##.nwl
@@ -627,6 +624,7 @@ nymag.com,thecut.com,vulture.com##.text-form-wrapper
 oag.ca.gov###ag-newsletter
 oantagonista.com.br##.assine-newsletter
 observer.com##.wp-block-observer-newsletters
+officeworks.com.au##.ow-signup
 oglobo.globo.com##.news-container
 oled-info.com##+js(set-cookie, awpopup_501941328, 1)
 oneesports.gg##html,body:style(overflow: auto !important; position: initial !important;)
@@ -789,6 +787,8 @@ theatlantic.com##div[class^="BottomLeaflets_newsletter_"]
 thebarentsobserver.com##+js(set-cookie, mm_f_45691, true)
 theblaze.com###inarticle-sponsored-headline
 thebudgetsavvybride.com##.savvy-target
+thecanadianpressnews.ca##.tnt-section-newsletters
+thecanadianpressnews.ca##.tnt-share-link
 thechurchnews.com##.form__wrapper
 theckb.com##.bottom-form-box
 thecooldown.com##.cool_gallery__main
@@ -842,9 +842,9 @@ tonkosti.ru##.journal-subscribe
 topgear.com##[data-testid="NewsletterFooter"]
 topuniversities.com##.subscribe_news_letter
 tp-link.com##.tp-follow-container
+tracxn.com##.txn--midpage-cta-wrapper-v4
 triblive.com##.related
 trip.com##.h5-subscribe-card-con
-tsunagujapan.com##html,body:style(overflow: auto !important; position: initial !important;)
 tuta.com##.blog-cta
 tweaktown.com###tt-daily-prompt
 tweaktown.com##+js(rc, modal-open, body, stay)

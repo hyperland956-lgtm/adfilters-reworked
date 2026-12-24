@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-23T11:07:25Z
+! Version: 2026-12-24T11:08:18Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,621
+! Rules: 1,616
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -528,7 +528,6 @@ abc.net.au##.ShareBanner_container__OX63I
 abc.net.au##div[data-component="ShareUtility"]
 abc13.com,akkogear.com.vn,allears.net,alternet.org,andreagaleazzi.com,asmartbear.com,awfulannouncing.com,blackamericaweb.com,blogdoiphone.com,bottradionetwork.com,bukvy.org,casaegiardino.it,cbsnews.com,changer4u.com,coindesk.com,conservativebrief.com,cuevanahd.net,davidwalsh.name,dcrainmaker.com,der-bank-blog.de,deraktionaer.de,digitalinformationworld.com,diskacompanhantes.com.br,docker.com,dreambigtravelfarblog.com,esquerdaonline.com.br,foxnews.com,foxweather.com,frankenpost.de,frommers.com,futurity.org,glas-javnosti.rs,ijr.com,insuedthueringen.de,investmentexecutive.com,iranintl.com,jihlavske-listy.cz,jobportal.die-kuriere.info,justthenews.com,knowledge.wharton.upenn.edu,letras.mus.br,lettera22.it,lexisnexis.com,liliputing.com,luzmedia.co,metsul.com,nasa.gov,nazk.gov.ua,ndmais.com.br,neonyxcruises.com,netflu.com.br,netgear.com,newsreleases.sandia.gov,noataque.com.br,np-coburg.de,nypost.com,observer.com,orf.at,outkick.com,pelisplus2.ai,pink.rs,prinspetfoods.com,ptinews.com,publicdomainreview.org,radio.cz,remindmagazine.com,rozhlas.cz,saucemagazine.com,screenshot-media.com,spiked-online.com,sportintv.eu,superporn.com,tedi.com,the-decoder.com,thechunkychef.com,thegrayzone.com,therover.ca,thetoyinsider.com,thewindowsclub.com,ticketnews.com,trtafrika.com,trtarabi.com,trtbalkan.com,trtdeutsch.com,trtfrancais.com,trtrussian.com,ugames.tv,unitednews.sr,upolitics.com,usports.org,utrips.com,voetbalkrant.com,whiskeyriff.com,wielerkrant.be##.social-icons
 abc7ny.com,lineageos.org,morbidology.com,topuniversities.com,westpac.com.au##.footer-icons
-abcnews.com##.Byline__GooglePreferredSource
 abebooks.com,americanbanker.com,koaa.com,kosu.org,nbcsports.com,newatlas.com,nhpr.org,pitchbook.com,refractor.io,scrippsnews.com##.ActionBar
 abebooks.com,atlasobscura.com###footer-social-list
 abplive.com,almayadeen.net,businesstoday.in,catracalivre.com.br,gamesindustry.biz,ilmeteo.it,news18.com##.social_share
@@ -547,7 +546,6 @@ adme.media#@#.article-social
 adme.media#@#.gallery-social
 adn40.mx##.ListSiguenos-SocialStrip
 adnkronos.com,stuff.co.nz##.tik4-sharing
-adrenaline.com.br,bonsfluidos.com.br,bossip.com,brasil.perfil.com,glamurama.com.br,insidehpc.com,maisnovela.com.br,manequim.com.br,marciapiovesan.com.br,mundoconectado.com.br,sportsbusinessjournal.com,vivasaudedigital.com.br##.social-networks
 adslzone.net##.comments-social-share
 advego.com,figshare.com#@#.share-block
 advocate.com,comicsands.com#@#.sticky-share
@@ -782,6 +780,7 @@ dailymail.com###mol-fe-social-bar-share-footer
 dailymail.com###mol-fe-social-bar-share-header
 dailymail.com##.dms-puff
 dailymail.com##.share-snapchat
+dailysabah.com,gmanetwork.com,pnn.ps##.social_media
 dataconomy.com,dexerto.com,digitaltrends.com,driveteslacanada.ca,gizmodo.com,mothership.sg##[href^="https://www.google.com/preferences/"]
 davinotti.com##.social__variant
 deccanherald.com###follow-us-card
@@ -830,7 +829,6 @@ em.com.br##.edm-bottom-social
 emol.com###cuDetalle_cuBarraSocial_redesSociales
 empflix.com,tnaflix.com###share-dropdown
 engage.it#@#.block-social
-enternity.gr###enternity_social_dialog
 eporner.com###footsocbuttons
 essentiallysports.com##.brand-share-article-section_container__8e0V8
 estadao.com.br##.button-share-icon
@@ -920,6 +918,7 @@ glas-javnosti.rs##.row.pt-4.pb-4
 globalnews.ca###footer-social
 globalnews.ca##.c-googlePreferredSourceCta
 globalnews.ca##.c-socialShare
+gmanetwork.com##.hdr-social-links
 gmanetwork.com#@#.page-share
 gmx.net##ui-social
 goal.com##.component-share
@@ -949,6 +948,7 @@ hp.com##.share-action-button
 hp.com##.ul_media_links
 hrw.org##.hrw-share
 ibtimes.co.in##.share-btn-wrp
+iclnoticias.com.br##.alerts-call
 ida2at.com#@#.share-holder
 idnes.cz,lidovky.cz,metro.cz##.artsum-social
 ifeng.com##div[class^="index_share_box_"]
@@ -1221,8 +1221,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 pmc.ncbi.nlm.nih.gov##.ncbi-footer__icon-section
 podbean.com#@#.share-podcast
 poder360.com.br##.fixed-list
-poiein.gr##.widget_custom_html:has(.facebook-like-box)
-poiein.gr##.widget_custom_html:has(.widget-social-follow)
 politico.com##.social-tools__list
 politico.eu##.navigation-simple__list
 polygon.com##.w-sharing-bottom
@@ -1282,9 +1280,9 @@ securityweek.com##.zox-post-soc-list
 securityweek.com##.zox-top-soc-wrap
 sfgate.com##[aria-label="Share from Email"]
 sheknows.com,spy.com##.o-social-list__item
-shironet.mako.co.il##.FBLikeWrapper
 sibnet.ru###telegram_push
 sicnoticias.pt##.share-toggle-wrapper
+siliconera.com##.site-footer__section:has(.social-list)
 simpleflying.com##.header-preferred-source
 skidrowreloaded.com###communication
 slashdot.org##.nav-social
@@ -1435,9 +1433,6 @@ windowslatest.com##.wl-floatbar
 windowsreport.com##.follow-more-news
 windowsreport.com##.reader-action-panel
 windowsreport.com##.shareMobile
-wionews.com##.googleCTAContainer
-wionews.com##.googleTrustedContainer-mid
-wionews.com##.socialShare_shareFixed__xNEGI
 wired.com##div[class^="StickyBoxWrapper"]
 wired.it#@#.sharebox
 wnep.com##.article__sharing

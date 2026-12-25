@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-24T11:08:18Z
+! Version: 2026-12-25T11:17:13Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,007
+! Rules: 1,008
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -200,6 +200,7 @@ blog.mozilla.org,blog.nightly.mozilla.org###newsletter-subscribe
 blog.youtube##.yt-newsletter-toast
 bloomberg.com##.inline-newsletter-top
 bonappetit.com##.persistent-bottom
+bookforum.com,fairplanet.org,monstersandcritics.com,ny1.com,realclearpolitics.com,realclearscience.com,tubefilter.com,zentrum-der-gesundheit.de##.overlay
 booking.com##.gta-link-track
 boredpanda.com,todayonline.com##.subscription-block
 borsonline.hu,faroutmagazine.co.uk,magyarnemzet.hu,metropol.hu,ripost.hu,thecaterer.com,veol.hu,vg.hu##.subscription-box
@@ -347,6 +348,7 @@ euroweeklynews.com##.subscribe-for-news
 expansion.mx##.widgetMC
 expressvpn.com##.wrap-subscribe
 extendoffice.com##.eo-subscribe
+fairplanet.org##.newsletter_popup
 fanatical.com##.small-usp-bar
 fastweb.it##.tuplus-newsletter
 filhub.gr##+js(abort-on-property-read, pum_popups)
@@ -414,7 +416,6 @@ goldmansachs.com##.gs-subscribe
 golem.de##.go-newsletter-box-container
 goodrx.com###placement-replace-newsletter-inline
 gourmetfoodstore.com##+js(set-cookie, SuppressInterstitial, true, , reload, 1)
-greynoise.io##.sidebar-subscribe-box
 gtaservers.org##+js(set-local-storage-item, np-west-signup-seen-2, 1)
 guidingtech.com##.home-form
 guinnessworldrecords.com###newsletter-wrap-b2c
@@ -485,7 +486,6 @@ jocooks.com##.block-media-feature-image
 jointhefollowup.com,lowpass.cc,objectivebayesian.com,readergrev.com##+js(set-cookie, popup_closed, true)
 jpost.com###premium-link
 justgeek.fr##.cs-entry__subscribe
-justjared.com,theblast.com##.tpd-newsletter-card
 kcrw.com##.CTAnewsletter
 kermitlynch.com##+js(set-cookie, hidePopUp, true)
 keychron.com##.footer-col--newsletter
@@ -715,6 +715,7 @@ seattletimes.com##+js(set-cookie, st_newsletter_splash_desktop_seen, true)
 securityweek.com##+js(rc, pum-open-overlay, body, stay)
 securityweek.com##.security-newsletter-container
 securityweek.com##.sw-newsletter
+semafor.com###inline-technology-form
 semafor.com##+js(set-session-storage-item, floating-sign-up-dismissed, true)
 sentinelone.com##.widget_s1_signup
 sfgate.com##[href="https://link.sfgate.com/join/signup-sfgate"]

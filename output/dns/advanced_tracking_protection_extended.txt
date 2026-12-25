@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-24T11:08:18Z
+# Version: 2026-12-25T11:17:13Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 155,157
+# Domains: 155,171
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -41455,6 +41455,7 @@
 0.0.0.0 friends.hyll.com
 0.0.0.0 friendshipmale.com
 0.0.0.0 frihcl.jothencosmetics.com
+0.0.0.0 friskyfever.com
 0.0.0.0 fritq.thatasset.com
 0.0.0.0 friwft.vox.pl
 0.0.0.0 frkdu.minibardelivery.com
@@ -41633,6 +41634,7 @@
 0.0.0.0 fullcircleinsights.com
 0.0.0.0 fullerton-app.hotdoc.com.au
 0.0.0.0 fulllab.com.br
+0.0.0.0 fullpeek.com
 0.0.0.0 fullrestore.net
 0.0.0.0 fullstory.com
 0.0.0.0 fulltango.com
@@ -41649,8 +41651,10 @@
 0.0.0.0 functionalfeather.com
 0.0.0.0 functions.raabkarcher.de
 0.0.0.0 fund.eloqua.org
+0.0.0.0 fundguidebook.com
 0.0.0.0 fundraising.centuryresources.com
 0.0.0.0 fundraising.vogelschutz-komitee.de
+0.0.0.0 fundsrevealed.com
 0.0.0.0 funil.webjasper.com.br
 0.0.0.0 funkedigital.de
 0.0.0.0 funkpit.com
@@ -41665,6 +41669,7 @@
 0.0.0.0 funnelytics.io
 0.0.0.0 funny.grupomontalvao.com.br
 0.0.0.0 funny.shopvalley.fr
+0.0.0.0 funnyhobby.com
 0.0.0.0 funoverbored.com
 0.0.0.0 funoverflow.com
 0.0.0.0 funsdata.com
@@ -68719,6 +68724,7 @@
 0.0.0.0 log.rutube.ru
 0.0.0.0 log.scanqrcodedesign.live
 0.0.0.0 log.seekda.com
+0.0.0.0 log.shortbread.analytics.console.aws.a2z.com
 0.0.0.0 log.shortbread.aws.dev
 0.0.0.0 log.shortbread.console.api.aws
 0.0.0.0 log.shufoo.net
@@ -70330,6 +70336,7 @@
 0.0.0.0 manilazoo.com
 0.0.0.0 maniteka.com
 0.0.0.0 manrm.greencompassglobal.com
+0.0.0.0 mansempire.com
 0.0.0.0 mantis-intelligence.com
 0.0.0.0 manufacturing.autodeskcommunications.com
 0.0.0.0 manus-analytics.com
@@ -82456,6 +82463,7 @@
 0.0.0.0 next.maispassagens.com.br
 0.0.0.0 next.nextdoorbaby.com
 0.0.0.0 nextclick.pl
+0.0.0.0 nextfemale.com
 0.0.0.0 nextjscms-sgtm-staging.1800gotjunk.com
 0.0.0.0 nextjscms-sgtm.1800gotjunk.com
 0.0.0.0 nextperformance.com
@@ -88508,6 +88516,7 @@
 0.0.0.0 pos.baidu.com
 0.0.0.0 posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com
 0.0.0.0 posgrados.unisabana.edu.co
+0.0.0.0 poshtubs.com
 0.0.0.0 positional-bucket.com
 0.0.0.0 positional.ai
 0.0.0.0 positiva.limpacrm.com.br
@@ -92756,6 +92765,7 @@
 0.0.0.0 rotator.adjuggler.com
 0.0.0.0 roterfaden.naehmaschinen.com
 0.0.0.0 roterfaden.naehwelt-flach.de
+0.0.0.0 rotproof.com
 0.0.0.0 rottenray.com
 0.0.0.0 rotunda.ncsl.org
 0.0.0.0 rougthatsidhe.org
@@ -105062,6 +105072,7 @@
 0.0.0.0 showcase.inhaabit.com
 0.0.0.0 showheroes.com
 0.0.0.0 showmeinn.com
+0.0.0.0 showntour.com
 0.0.0.0 shows.anticipate-event.com
 0.0.0.0 shows.anticipate-london.com
 0.0.0.0 showsteel.com
@@ -132509,6 +132520,7 @@
 0.0.0.0 summer.meblemakarowski.pl
 0.0.0.0 summerhamster.com
 0.0.0.0 summerobject.com
+0.0.0.0 summerroofer.com
 0.0.0.0 summit.edm.globalsources.com
 0.0.0.0 summit.ubm-licensing.com
 0.0.0.0 summitmedia.co.uk
@@ -138030,6 +138042,7 @@
 0.0.0.0 tools.ricoh.ie
 0.0.0.0 tools.ricoh.no
 0.0.0.0 tools.rottne.com
+0.0.0.0 tools.shortbread.analytics.console.aws.a2z.com
 0.0.0.0 tools.shortbread.panorama.console.api.aws
 0.0.0.0 tools.velpa.pl
 0.0.0.0 tools.vpscash.nl
@@ -149013,6 +149026,7 @@
 0.0.0.0 voicepins.com
 0.0.0.0 voicestar.com
 0.0.0.0 voicewinds.com
+0.0.0.0 voidcolor.com
 0.0.0.0 voidgoo.com
 0.0.0.0 voipbuster.com
 0.0.0.0 voiply.actonservice.com

@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection
 ! Description: AdGuard Tracking Protection, EasyPrivacy, AdGuard URL Tracking ($removeparam), AdGuard Mail Tracking, DDG TDS (core tracking categories), Ghostery Tracker DB (advertising/analytics/pornvertising), Privacy Badger (filtered), Disconnect.me (core tracking).
-! Version: 2026-12-24T11:08:18Z
+! Version: 2026-12-25T11:17:13Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 586,095
+! Rules: 586,114
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -27538,7 +27538,6 @@ $removeparam=ysclid
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
 ://datalayer-*.sky.com^$domain=sky.com
-://dd.*/tags.js
 ://dwh-prod.*/de.npg/
 ://e.*/open?$image
 ://edge-client/$domain=barrons.com
@@ -28545,7 +28544,6 @@ $removeparam=ysclid
 @@||dcf.espn.com/TWDC-DTCI/prod/code/$script,domain=disney.*
 @@||dcf.espn.com/TWDC-DTCI/prod/serverComponent.php$domain=disney.*
 @@||dcinfos.abtasty.com/geolocAndWeather.php^$domain=tf1.fr
-@@||dd.auspost.com.au/tags.js$script,~3p
 @@||dd.blackhawknetwork.com.first-party-js.datadome.co^$domain=redeem.rewardlink.com
 @@||dd.goflink.com.first-party-js.datadome.co^$domain=goflink.com
 @@||dd.jaycar.com.au.first-party-js.datadome.co^$script,3p,domain=jaycar.com.au
@@ -416375,6 +416373,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||a.wing.st^
 ||a.wishabi.com/track.gif?
 ||a.wishabi.com^$3p
+||a.www.walmart.com/analytics
 ||a.youlong.icu^
 ||a.zahnarzttermin-hamm.de^
 ||a.zahnarzttermin-hannover.de^
@@ -427867,6 +427866,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.atelierafapicolotto.com.br^
 ||api.atlassian.com/metal/ingest
 ||api.atmosvere.eu/api/*/traffic/*/collect-update
+||api.atomicmail.io/v*/nudges/visit
+||api.atomicmail.io/v*/users/analytics/
 ||api.atrax.com.br^
 ||api.atriadedoconstrutor.com.br^
 ||api.auchan.fr/tracking/
@@ -427969,6 +427970,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.brilla.ro^
 ||api.brinkedos.com.br^
 ||api.brontoz.com^
+||api.browser.lol/*/client/logs
 ||api.brunacassane.com^
 ||api.brunch.co.kr/v1/front-log
 ||api.brunoacosta.com^
@@ -459625,6 +459627,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ezoicanalytics.com^
 ||ezpls.wearerasa.com^
 ||ezrcd.uniforms4healthcare.com^
+||ezremove.ai/common/js/ga.js
 ||ezrqqa.gocar.be^
 ||ezsok.mokumono.com^
 ||ezstat.ru^
@@ -462309,6 +462312,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||friends2follow.com/f2fi.php^
 ||friendshipmale.com^$third-party
 ||frihcl.jothencosmetics.com^
+||friskyfever.com^
 ||fritq.thatasset.com^
 ||friwft.vox.pl^
 ||frkdu.minibardelivery.com^
@@ -462515,6 +462519,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fullcircleinsights.com^$3p
 ||fullerton-app.hotdoc.com.au^
 ||fulllab.com.br^$3p
+||fullpeek.com^
 ||fullrestore.net^
 ||fullscreen.nz/v1/tracking/$domain=threenow.co.nz
 ||fullstory.com/s/fs.js
@@ -462537,9 +462542,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||functionalfeather.com^
 ||functions.raabkarcher.de^
 ||fund.eloqua.org^
+||fundguidebook.com^
 ||fundingchoicesmessages.google.com
 ||fundraising.centuryresources.com^
 ||fundraising.vogelschutz-komitee.de^
+||fundsrevealed.com^
 ||funil.webjasper.com.br^
 ||funkedigital.de^$third-party
 ||funkpit.com^
@@ -462555,6 +462562,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||funnelytics.io^$third-party
 ||funny.grupomontalvao.com.br^
 ||funny.shopvalley.fr^
+||funnyhobby.com^
 ||funoverbored.com^
 ||funoverflow.com^
 ||funsdata.com^
@@ -466729,6 +466737,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gtagmax.stape.dev^
 ||gtags.net^$3p
 ||gtagstape.myyogateacher.com^
+||gtahub.st/_r/api/track|
 ||gtbpy.jennikayne.com^
 ||gtbvre.vapza.com.br^
 ||gtcntr.enamya.me^
@@ -492208,6 +492217,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||log.rutube.ru^
 ||log.scanqrcodedesign.live^
 ||log.seekda.com^
+||log.shortbread.analytics.console.aws.a2z.com^
 ||log.shortbread.aws.dev^
 ||log.shortbread.console.api.aws^
 ||log.shufoo.net^
@@ -494028,6 +494038,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||manoramaonline.com/acd/api/*/authorize/json?brand=*&ev_sid=
 ||manrm.greencompassglobal.com^
 ||manscaped.com/rud-dataplane/
+||mansempire.com^
 ||mantan-web.jp^$removeparam=ext_m
 ||mantis-intelligence.com^$third-party
 ||manua.ls/gtag
@@ -507123,6 +507134,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nextdoor.com/events/
 ||nextdoor.com^$third-party,domain=~nextdoor.ca|~nextdoor.co.uk|~nextdoor.de|~nextdoor.nl
 ||nextech.sk/site/visitStore/
+||nextfemale.com^
 ||nextgov.com^$removeparam=oref
 ||nextjscms-sgtm-staging.1800gotjunk.com^
 ||nextjscms-sgtm.1800gotjunk.com^
@@ -512994,6 +513006,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pix.telekom-dienste.de^
 ||pix.telekom.com^
 ||pix.telekom.de^
+||pix11.com/CvbtpUrj/init.js
 ||pix2.services.tvn.pl^
 ||pixad.com.tr^$3p
 ||pixad.com.tr^$third-party
@@ -514189,6 +514202,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com^
 ||posgrados.unisabana.edu.co^
 ||poshmark.com/trck/
+||poshtubs.com^
 ||positional-bucket.com^
 ||positional.ai^
 ||positiva.limpacrm.com.br^
@@ -519271,6 +519285,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rotator.adjuggler.com^
 ||roterfaden.naehmaschinen.com^
 ||roterfaden.naehwelt-flach.de^
+||rotproof.com^
 ||rottenray.com^
 ||rotunda.ncsl.org^
 ||rou.video/js/yd.js
@@ -532324,6 +532339,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||showcase.inhaabit.com^
 ||showheroes.com^$3p
 ||showmeinn.com^$third-party
+||showntour.com^
 ||shows.anticipate-event.com^
 ||shows.anticipate-london.com^
 ||showsteel.com^
@@ -560701,6 +560717,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||summer.meblemakarowski.pl^
 ||summerhamster.com^
 ||summerobject.com^
+||summerroofer.com^
 ||summit.edm.globalsources.com^
 ||summit.ubm-licensing.com^
 ||summitmedia.co.uk^$third-party
@@ -566954,6 +566971,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tools.ricoh.ie^
 ||tools.ricoh.no^
 ||tools.rottne.com^
+||tools.shortbread.analytics.console.aws.a2z.com^
 ||tools.shortbread.panorama.console.api.aws^
 ||tools.velpa.pl^
 ||tools.vpscash.nl/webcams/promo/
@@ -578939,6 +578957,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||voicewinds.com^
 ||voicy.jp^$removeparam=share.ref
 ||void.nicopr.fr/rec$method=POST
+||voidcolor.com^
 ||voidemail.org/js/track.js
 ||voidgoo.com^
 ||voipbuster.com^$third-party

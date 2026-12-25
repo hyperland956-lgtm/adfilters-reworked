@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-24T11:08:18Z
+! Version: 2026-12-25T11:17:13Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 764
+! Rules: 767
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -202,6 +202,7 @@ ebay.com##.pc-dweb
 ebay.com##html:style(overflow: auto !important; position: initial !important;)
 eksisozluk.com##body,html:style(overflow: auto !important; position: initial !important;)
 eltiempo.es##.elt-fb-popup
+emailnator.com##.top-banner
 epark.jp##.header_app_banner
 expedia.at,expedia.co.id,expedia.co.in,expedia.co.jp,expedia.co.kr,expedia.co.nz,expedia.co.th,expedia.co.uk,expedia.com,expedia.com.ar,expedia.com.au,expedia.com.hk,expedia.com.sg,expedia.de,expedia.dk,expedia.es,expedia.fi,expedia.fr,expedia.it,expedia.nl,expedia.no,expedia.se,hotels.com##body,html:style(overflow: auto !important; position: initial !important;)
 expedia.at,expedia.co.id,expedia.co.in,expedia.co.jp,expedia.co.kr,expedia.co.nz,expedia.co.th,expedia.co.uk,expedia.com,expedia.com.ar,expedia.com.au,expedia.com.hk,expedia.com.sg,expedia.de,expedia.dk,expedia.es,expedia.fi,expedia.fr,expedia.it,expedia.nl,expedia.no,expedia.se,hotels.com,vrbo.com##.customer-notification-container
@@ -239,6 +240,8 @@ hindustantimes.com##.app__link
 hindustantimes.com##.openAppButtonEcho
 iclarified.com##.pushmodal
 imgur.com###getAppButton
+imgur.com##.PopUpDownloadApp
+imgur.com##.PopUpMobile-backdrop
 imgur.com##.SmartAppBanner-wrapper
 inews.hket.com##+js(rc, no-scroll, html, stay)
 insider-gaming.com###ig-app-cta

@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection
 ! Description: AdGuard Tracking Protection, EasyPrivacy, AdGuard URL Tracking ($removeparam), AdGuard Mail Tracking, DDG TDS (core tracking categories), Ghostery Tracker DB (advertising/analytics/pornvertising), Privacy Badger (filtered), Disconnect.me (core tracking).
-! Version: 2026-12-25T11:17:13Z
+! Version: 2026-12-27T10:55:36Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 586,114
+! Rules: 585,462
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -554,6 +554,7 @@ $removeparam=ysclid
 .backblaze.com/e2t/$image
 .backcountry.com/o/$image
 .bahn.de/op/$image
+.baitoru.com/c/*.gif
 .beacon.min.js
 .benchurl.com/c/o?$image
 .bhphotovideo.com/mo/
@@ -734,6 +735,7 @@ $removeparam=ysclid
 .nordvpn.com/q/$image
 .oculus.com/collect/
 .online.costco.com/t?$image
+.openbank.com//r/?id=$image
 .outbound-links.file-downloads.js
 .outbound-links.tagged-events.js
 .pageview-props.*js$script
@@ -812,6 +814,7 @@ $removeparam=ysclid
 .vzbv.de/-open2/$image
 .vzbv.de/-open3/$image
 .warehousefashion.com/warehouse/e/$image
+.webcas.net/mail/u/l?
 .webex.com/q/
 .wix.com/_api/ping/
 .yahoo.co.jp^$removeparam=cpt_c
@@ -2020,6 +2023,7 @@ $removeparam=ysclid
 /elqscr.js
 /elt.gif?
 /eluminate?
+/em.lycbiz.com/trk?$image
 /email-link.adtidy.org/open/*$image
 /email-pixel?
 /email.t.*/o/*$image
@@ -2317,6 +2321,7 @@ $removeparam=ysclid
 /getlog.gif
 /getstats.js.php
 /ghost-stats.min.js
+/gif.mb.softbank.jp/img.gif?cid=$image
 /gigyaGAIntegration.js
 /gingeranalytics.min.js
 /github.com/notifications/beacon=$image
@@ -2523,6 +2528,7 @@ $removeparam=ysclid
 /indextools.js
 /ingest/*ip=*&ver=
 /ingest/array/*/config.js
+/ingest/e/*$~3p,xhr
 /ingest/i/v0/*
 /init?*&fallbackUserId=
 /inline-pixel.js
@@ -3394,6 +3400,7 @@ $removeparam=ysclid
 /quant.js
 /quantcast.js
 /r.gif?
+/r.rakuten.co.jp/*.gif$image
 /r.rnc?
 /r/?id=$image
 /r/collect?
@@ -3676,7 +3683,7 @@ $removeparam=ysclid
 /smartTag.bundle.js
 /smartpixel-1.js
 /smartpixel.
-/smartpixel.$domain=~smartpixel.com|~smartpixel.tv
+/smartpixel.$domain=~smartpixel.com|~smartpixel.com.do|~smartpixel.tv
 /smarttag-prod.js
 /smarttag.js
 /smarttag.js$domain=faz.net|heute.de|zdf.de|zdfinfo.de|zdfkultur.de|zdfneo.de|zdfsport.de
@@ -4213,6 +4220,7 @@ $removeparam=ysclid
 /umami/script.js
 /umg-analytics.min.js
 /umg-analytics/umgaal.min.js
+/ums.jejuair.net/tms-msg-api/tracking?$image
 /umt.gif?
 /unagi.amazon.
 /unbxdAnalytics.js
@@ -4362,6 +4370,7 @@ $removeparam=ysclid
 /web-pixel-shopify-app-pixel@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
+/web-reports?context=
 /web-vitals-analytics.js
 /web-vitals-ga4.js
 /web-vitals-tracker.js
@@ -4502,6 +4511,7 @@ $removeparam=ysclid
 /wwwcount.cgi?
 /wxhawkeye.js
 /wysistat.js
+/x.com/scribe/ibis?
 /x.gif?
 /x0k461/e6c1b/xc9
 /x_track.php?
@@ -27530,6 +27540,7 @@ $removeparam=ysclid
 ://cmpworker.
 ://collect.*/pageview
 ://collector.*/event
+://cp.*/now.js
 ://ct1.*.com/sc/
 ://ct1.*.jp/sc/
 ://ct2.*.com/sc/
@@ -31695,7 +31706,7 @@ bingo.webspecmail.com$image
 biologianet.com##+js(set-constant, UOLPD, {})
 biologianet.com##+js(set-constant, UOLPD.dataLayer, {})
 biologianet.com##+js(set-constant, __configuredDFPTags, {})
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com,walterfootball.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 bismarck.townsquaremedia.info$image
 bitdefender.com##body[style="opacity: 0;"]:style(opacity: 1 !important;)
 biteki.com##.slick-slide > div[id] + script:upward(1):remove()
@@ -395252,6 +395263,7 @@ gd-link.venuspest.com$image
 gdowebapp.verwin.com$image
 geinoukame.com##.ninja-recommend-block + br
 geinoukame.com##.ninja-recommend-block + hr
+geiriadur.ac.uk##+js(set-constant, get_fingerprint, noopFunc)
 gendai.media##.elementSectionHeadingsWithSuffix:has(+ div[id^="taboola-below-article-thumbnails-gendai_biz-desktop"])
 geteml.com$image
 getmatch.ru##+js(set-local-storage-item, ca_landing_anon_id, $remove$)
@@ -414976,27 +414988,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||*launches.appsflyersdk.com^
 ||*register.appsflyersdk.com^
 ||*report.wc.yahoodns.net/cs/
-||-084-gls-223-www-9-k-0brasil.net.daraz.com^
-||-access-logs-1.net.daraz.com^
-||-access-logs-3apropmdeizy9vjf.net.daraz.com^
-||-access-logs-acc.net.daraz.com^
-||-access-logs.net.daraz.com^
-||-access-logsactive.net.daraz.com^
-||-azure.net.daraz.com^
-||-car21.net.daraz.com^
-||-car2101-echo-tls.net.daraz.com^
-||-chef.net.daraz.com^
-||-client-1.net.daraz.com^
-||-client-20141223.net.daraz.com^
-||-clienta.net.daraz.com^
-||-cloudapp-car10.net.daraz.com^
-||-demo.net.daraz.com^
-||-lib-ln-1.net.daraz.com^
-||-prod.net.daraz.com^
-||-production10537981.net.daraz.com^
-||-productionacc.net.daraz.com^
-||-productionnfreya.net.daraz.com^
-||-tmp.net.daraz.com^
 ||.112.2o7.net^$3p
 ||.122.2o7.net^$3p
 ||0.0.0.0^$3p,domain=~0.0.0.0|~127.0.0.1|~[::1]|~[::]|~local|~localhost
@@ -415371,12 +415362,10 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||12mlbe.com^
 ||13js1lbtbj3.sparkloop.app^
 ||13p76nnir.de^$3p
-||14.net.easyjet.com^
 ||1414.hexa.su/script.js
 ||1414.hexa.su^
 ||1438976156.recolution.de^
 ||143flix.com^$third-party
-||144.net.easyjet.com^
 ||157.230.3.9.sslip.io^
 ||15gifts.com^$3p
 ||15min.lt/cached/tgif$~3p
@@ -420726,7 +420715,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||access.sunpower.com^
 ||access2.ipro.net^
 ||accessi.it^$3p
-||accessibilite.net.home24.fr^
 ||accessintel.com^$3p
 ||accessories.ubmfashion.com^
 ||accessplug.com^
@@ -420876,7 +420864,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||act.firstdata.com^
 ||act.generacionpentecostal.com^
 ||act.lanap.com^
-||act.net.home24.fr^
 ||act.online.engineering.nyu.edu^
 ||act.pivotpointsecurity.com^
 ||act.plumvoice.com^
@@ -421914,7 +421901,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||admin.guide-rank.com/guiderank-tracking/
 ||admin.healthinsurancesolutions.org^
 ||admin.microsoft.com/api/instrument/logclient
-||admin.net.anwalt.de^
 ||admin.net.fidorbank.uk^
 ||admin.rottne.com^
 ||admin.smart.com.au^
@@ -422850,7 +422836,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||aerezb.nepamall.com^
 ||aerialapps.com^
 ||aerifymedia.com^$third-party
-||aerio1.net.anwalt.de^
 ||aerjv.essentialelementsnutrition.com^
 ||aerlingus.com/ahktqsewxjhguuxe.js
 ||aeromark.actonservice.com^
@@ -423261,7 +423246,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||afi.biyou.web-marketing.ai^
 ||afi.iino.life^
 ||afi.iryou.web-marketing.ai^
-||afi.lendon.pl^
 ||afi.school.web-marketing.ai^
 ||afi.sougou.web-marketing.ai^
 ||afi.ssl.gmobb.jp^
@@ -423429,6 +423413,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||aha.ihosairaala.fi^
 ||ahachi.dietnavi.com^
 ||ahachi.dreamdenki.jp^
+||ahaphim.com^
 ||ahasde.megafood.com^
 ||ahatm12od.top^
 ||ahbyjm.fiever.com.br^
@@ -423554,7 +423539,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||aimerce.ai^$3p
 ||aimp.ru/data/counter.html
 ||aimroas.com^$third-party
-||aimspc.net.anwalt.de^
 ||aimtell.com^
 ||aimvaa.gulet.at^
 ||aincrd.champstudy.com^
@@ -423637,6 +423621,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||airtory.com^$third-party
 ||airunit.taobao.com/tracker.*.gif^
 ||airvpn.org^$removeparam=referred_by
+||airwallex.com/airtracker/
 ||aisdr.com^$third-party
 ||aiservice.vn^$third-party
 ||aisgt.herbaloasis.com^
@@ -427722,7 +427707,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api-router.kaspersky-labs.com/logger2^
 ||api-sdk-tracking.beaconbank.jp^
 ||api-sdk.beaconbank.jp^
-||api-shrek.net.jumia.com.gh^
 ||api-stage.route.com/*/analytics/
 ||api-staging.sitelytics.tech/pixel/core/api/send-event
 ||api-stape.bennimoda.com.br^
@@ -427772,7 +427756,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.advocaciajacobi.com.br^
 ||api.aeloracare.com^
 ||api.afettodesign.com^
-||api.affiliate.logitravel.com^
 ||api.aflordeamor.com.br^
 ||api.afterstoree.com.br^
 ||api.agenciailuck.com.br^
@@ -428133,6 +428116,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.dasports.com.br^
 ||api.data-analytics.pokemon.com^
 ||api.data.pt.mcclatchy.com/events
+||api.data.pt.mcclatchy.com^
 ||api.datahub-srgssr.ch^
 ||api.datinghelp.dk^
 ||api.datingxperten.de^
@@ -428711,7 +428695,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.natacho.com^
 ||api.nelioabtesting.com^
 ||api.nertley.com^
-||api.net.idealo-partner.com^
 ||api.net5gfibraoptica.com.br^
 ||api.netmera.com/event^
 ||api.nettix.fi/counter/$image
@@ -428962,6 +428945,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.scotchpos.com^
 ||api.scrinko.com^
 ||api.sdk.letscooee.com/v*/event/
+||api.sdk.letscooee.com/v1/event/track-page-unload
 ||api.searchdataapi.com/v1/rum/
 ||api.searchlinks.com^
 ||api.sec.miui.com^
@@ -429050,6 +429034,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.taboola.com/2.0/json/*/recommendations.$redirect=noop.txt,domain=azby.fmworld.net,image,media,subdocument,stylesheet,script,xhr,other
 ||api.taboola.sve.cc^
 ||api.tacotax.fr/v2/amplitude_trackers
+||api.tagembed.com/embed/log-uri
 ||api.tagging-control-adt.site^
 ||api.taggrs.io^
 ||api.taijistore.com.br^
@@ -431454,6 +431439,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||assistancetrack.changehealthcare.com^
 ||assistant.dg1.com^
 ||assistant.watson.appdomain.cloud/analytics/
+||assistingauto.com^
 ||assoc-amazon.ca^
 ||assoc-amazon.co.uk^$third-party,domain=~365bywholefoods.com|~6pm.com|~a.co|~a2z.com|~aiv-cdn.net|~aiv-delivery.net|~alexa.com|~alexametrics.com|~amazon-adsystem.com|~amazon-dss.com|~amazon.ae|~amazon.ca|~amazon.cl|~amazon.cn|~amazon.co.jp|~amazon.co.uk|~amazon.co.za|~amazon.com|~amazon.com.au|~amazon.com.be|~amazon.com.br|~amazon.com.co|~amazon.com.mx|~amazon.com.ng|~amazon.com.tr|~amazon.de|~amazon.dev|~amazon.eg|~amazon.es|~amazon.eu|~amazon.fr|~amazon.ie|~amazon.in|~amazon.it|~amazon.jobs|~amazon.lu|~amazon.nl|~amazon.pl|~amazon.sa|~amazon.se|~amazon.sg|~amazon.work|~amazonadsystem.com|~amazonalexa.com|~amazonappservices.com|~amazonaws.com|~amazonforum.com|~amazonmusic.com|~amazonpay.com|~amazontrust.com|~amazonvideo.com|~amazonwebservices.com|~amz.onl|~amzn.asia|~amzn.co.uk|~amzn.com|~amzn.eu|~amzn.in|~amzn.to|~api.aws|~assoc-amazon.com|~assoc-amazon.de|~assoc-amazon.jp|~associates-amazon.com|~audible.ca|~audible.co.uk|~audible.com|~audible.de|~aws.dev|~awsapps.com|~awsevents.com|~awsstatic.com|~awswaf.com|~boxofficemojo.com|~cloudfront.net|~dpreview.com|~elasticbeanstalk.com|~forgecdn.net|~goodreads.com|~gr-assets.com|~graphiq.com|~images-amazon.com|~imdb.com|~imdbws.com|~img-dpreview.com|~jtvnw.net|~kindle.com|~media-amazon.com|~media-imdb.com|~mturk.com|~payments-amazon.com|~peer39.com|~peer39.net|~prime.com|~primevideo.com|~ring.com|~s3-accelerate.amazon|~serving-sys.com|~siege-amazon.com|~signin.aws|~sizmek.com|~skillbuilder.aws|~ssl-images-amazon.com|~ttvnw.net|~twitch.tv|~twitchcdn.net|~twitchsvc.net|~wfm.com|~wholecitiesfoundation.org|~wholefoodsmarket.com|~wholekidsfoundation.org|~wholeplanetfoundation.org|~woot.com|~z.cn|~zappos.com|~zapposcouture.com
 ||assoc-amazon.com^$third-party,domain=~365bywholefoods.com|~6pm.com|~a.co|~a2z.com|~aiv-cdn.net|~aiv-delivery.net|~alexa.com|~alexametrics.com|~amazon-adsystem.com|~amazon-dss.com|~amazon.ae|~amazon.ca|~amazon.cl|~amazon.cn|~amazon.co.jp|~amazon.co.uk|~amazon.co.za|~amazon.com|~amazon.com.au|~amazon.com.be|~amazon.com.br|~amazon.com.co|~amazon.com.mx|~amazon.com.ng|~amazon.com.tr|~amazon.de|~amazon.dev|~amazon.eg|~amazon.es|~amazon.eu|~amazon.fr|~amazon.ie|~amazon.in|~amazon.it|~amazon.jobs|~amazon.lu|~amazon.nl|~amazon.pl|~amazon.sa|~amazon.se|~amazon.sg|~amazon.work|~amazonadsystem.com|~amazonalexa.com|~amazonappservices.com|~amazonaws.com|~amazonforum.com|~amazonmusic.com|~amazonpay.com|~amazontrust.com|~amazonvideo.com|~amazonwebservices.com|~amz.onl|~amzn.asia|~amzn.co.uk|~amzn.com|~amzn.eu|~amzn.in|~amzn.to|~api.aws|~assoc-amazon.co.uk|~assoc-amazon.de|~assoc-amazon.jp|~associates-amazon.com|~audible.ca|~audible.co.uk|~audible.com|~audible.de|~aws.dev|~awsapps.com|~awsevents.com|~awsstatic.com|~awswaf.com|~boxofficemojo.com|~cloudfront.net|~dpreview.com|~elasticbeanstalk.com|~forgecdn.net|~goodreads.com|~gr-assets.com|~graphiq.com|~images-amazon.com|~imdb.com|~imdbws.com|~img-dpreview.com|~jtvnw.net|~kindle.com|~media-amazon.com|~media-imdb.com|~mturk.com|~payments-amazon.com|~peer39.com|~peer39.net|~prime.com|~primevideo.com|~ring.com|~s3-accelerate.amazon|~serving-sys.com|~siege-amazon.com|~signin.aws|~sizmek.com|~skillbuilder.aws|~ssl-images-amazon.com|~ttvnw.net|~twitch.tv|~twitchcdn.net|~twitchsvc.net|~wfm.com|~wholecitiesfoundation.org|~wholefoodsmarket.com|~wholekidsfoundation.org|~wholeplanetfoundation.org|~woot.com|~z.cn|~zappos.com|~zapposcouture.com
@@ -432117,9 +432103,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||avantlink.com^
 ||avapartner.com^$3p
 ||avaqb.twobrosbows.com^
-||avas.net.mydays.de^
 ||avasgtest.branch.rocks^
-||avatar2zh1.net.mydays.de^
 ||avavmz.bodylab.nl^
 ||avaya-engage.avaya.com^
 ||avaz.ba/update/hits/
@@ -432712,7 +432696,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bach.promusica-hannover.de^
 ||bach.wdk-koeln.de^
 ||bachecaannunci.it/statins3.php?
-||back.affiliate.logitravel.com^
 ||back.ipeptides24.store^
 ||back.marketing^$3p
 ||back.purityresearch.is^
@@ -432989,6 +432972,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||batchlogging*-eu.truecaller.com^
 ||batchlogging*-noneu.truecaller.com^
 ||bathandbodyworks.com/lsXlyYa5/init.js
+||bathchannel.com
+||bathchannel.com^
 ||batiactu.com/cap_
 ||batmobile.com.tw^$3p
 ||baton.cuetv.online^
@@ -433402,7 +433387,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bei.amstelwood.nl^
 ||beinsports.com/hitcountservice^
 ||bekannt-im-web.de^$3p
-||belanger.net.anwalt.de^
 ||belboon.com^$third-party
 ||belboon.de^$3p
 ||belgium.wolterskluwer.com^
@@ -433438,7 +433422,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||benchlamp.com^
 ||benchtag2.co^$3p
 ||bencxa.findkapoor.com^
-||bendavenportpic.net.mydays.de^
 ||bendingspoonsapps.com/v4/web-events
 ||beneficios.davivienda.hn^
 ||beneficios.davivienda.sv^
@@ -433482,7 +433465,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bescore.com^$third-party
 ||besoccerapps.com^$third-party
 ||besstahete.info^$third-party
-||best-casino-malaysia-reviews.net.mydays.de^
 ||best-top.de^$3p
 ||best-top.ro^$3p
 ||best.bertsdecorating.co.uk^
@@ -433540,7 +433522,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||beta-link.liilix.com^
 ||beta.elitemalewellness.com^
 ||beta.morningstar.com^
-||beta.net.mydays.de^
 ||beta.reconciledaccounts.com.au^
 ||beta.rottne.com^
 ||beta.simpel.nl^
@@ -433993,11 +433974,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bid.ctv.house^
 ||bid.g.doubleclick.net/xbbe
 ||bid.run^
-||bid46m3.net.mydays.de^
-||bid46nu.net.mydays.de^
-||bid473e.net.mydays.de^
-||bid47pi.net.mydays.de^
-||bid47qk.net.mydays.de^
 ||bidagent.xad.com^
 ||bidberry.net^$third-party
 ||bidbpo.dr-10.com^
@@ -434210,7 +434186,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||birdsend.email/pixel
 ||birdsend.net/pixel
 ||birdskeeper.com^
-||birnbaum.net.anwalt.de^
 ||birthbox.hypnobirthing-positive-birth.com^
 ||birthdaybelief.com^
 ||bis.org/metrics/web.gif?
@@ -434378,7 +434353,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||blackfire.io^$third-party
 ||blackhawknetwork.com^$third-party
 ||blackjack.abzorbagames.com^
-||blackjack.net.anwalt.de^
 ||blacklabelads.com^$third-party
 ||blackmesh.actonservice.com^
 ||blacknose.floks.co.uk^
@@ -435041,7 +435015,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bownow.jp/js/*/trace.js?referer=
 ||bownow.jp^$3p
 ||bowrww.titlenine.com^
-||box-staff.net.mydays.de^
 ||box.bossdata.be^
 ||box.com/data/ptm.gif/
 ||box.com/index.php?rm=box_gen204_batch_record
@@ -435322,8 +435295,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||brand.eruvana.com^
 ||brand.net^$third-party,domain=~mxptint.net|~valassis.com|~valassis.eu|~valassisdigital.com
 ||brandaffinity.net^
-||brandbeaufix.net.anwalt.de^
-||brandcalb.net.mydays.de^
 ||brandcasters.com^
 ||brandcdn.com/pixel/
 ||brandcdn.com^$third-party
@@ -435360,7 +435331,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||brazzers.com^$removeparam=ats
 ||brazzersnetwork.com/_ats/eta/events
 ||brbez.stevemadden.com^
-||brbilling-playground-lqf5aj.net.mydays.de^
 ||brbnm.bmimd.com^
 ||brbristoltruckrentals.eccocar.com^
 ||brc.aigrammar.net^
@@ -435440,7 +435410,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bridge.montessorispace.com^
 ||bridge.ooafit.com^
 ||bridge.vidiq.com^
-||bridgeathletic-1.net.mydays.de^
 ||bridged.media^$3p
 ||bridgetrack.com/a/s/
 ||bridgetrack.com/track
@@ -435467,7 +435436,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||brigl.tryfernes.com^
 ||brilig.com^$3p
 ||brille24.de/fileadmin/tracking
-||brillen.demarketing.net.brillen.pl^
 ||brilliantchap.com^$third-party
 ||brilliantcollector.com^$3p
 ||brilliantcollector.com^$third-party
@@ -435514,7 +435482,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bronxvanilla.openapp.link^
 ||bronze.bygg.com.br^
 ||brooklynway.openapp.link^
-||brotherhoodpic.net.mydays.de^
 ||brotherslocket.com^
 ||brow.si^
 ||brownboxgroup.com^
@@ -435727,9 +435694,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bubglm.daniel-moquet.com^
 ||bubilet.com.tr/metrics/
 ||bubilet.com.tr^$removeparam=ref
-||bucheroldis.net.mydays.de^
-||bucketcar40.net.anwalt.de^
-||bucketcsr11.net.jumia.com.gh^
 ||bucketlistbob.com^
 ||bucklemail.com/a/$image
 ||buckridge.link^$third-party
@@ -435745,12 +435709,10 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bug.onlinedating.de^
 ||bugathon.prod.test.ajo.adobe.com^
 ||bugdsm.buffalo-boots.com^
-||bugfix.net.mydays.de^
 ||bugherd.com^$3p
 ||bugherd.com^$third-party
 ||bugjyl.jkattire.co.uk^
 ||bugpizza.com^
-||bugs.net.anwalt.de^
 ||bugsnag.com^
 ||bugsnag.shopbop.amazon.dev^
 ||buhdv.rizebotanicals.com^
@@ -435793,7 +435755,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bundle.9gtb.com^
 ||bundle.app/js/PushAnalyticsEvent.js
 ||bundle.dyn-rev.app^
-||bundlelagi.net.anwalt.de^
 ||bundlemoviepumice.com^$third-party
 ||bundles-stats.kachingappz.app/impressions
 ||bungeesleeves.com^
@@ -435888,7 +435849,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||buukm.asarai.com^
 ||buwkmtzo.www.quntis.com^
 ||buy-eu.piano.io/checkout/offer/trackShow$domain=lalibre.be
-||buy-tee-designs.net.mydays.de^
 ||buy.at^$third-party
 ||buy.shoppassiverebel.com^
 ||buy.thepassiverebel.com^
@@ -436141,7 +436101,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||c-date.it^*/tracking2/tr.js
 ||c-dsp.vpadn.com/segment
 ||c-dsp.vpadn.com^
-||c-git.net.mydays.de^
 ||c-i.as^
 ||c-o-u-n-t.com^$3p
 ||c-on-text.com^
@@ -436394,7 +436353,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cabnnr.com^$third-party,domain=~ackcdn.net|~adynsrv.com|~afcdn.net|~aucdn.net|~dynsrvazg.com|~dynsrvazh.com|~dynsrvtbg.com|~dynsrvtyu.com|~exdynsrv.com|~exoclick.com|~exosrv.com|~notifysrv.com|~orbsrv.com|~pix-cdn.org|~realsrv.com|~wpncdn.com|~zog.link
 ||cabstrategy.com^
 ||cac.runna.com^
-||cache-ldschurch1.net.mydays.de^
 ||cache.btrll.com^$3p
 ||cache.ltn.com.tw/js/c.js
 ||cache.prebid-server.com^
@@ -436490,8 +436448,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||calendar.velpa.pl^
 ||calendly.com/api/booking/analytics/track
 ||calendly.com/telemetry.js
-||calendrier.net.home24.fr^
-||calevo.net.mydays.de^
 ||calgary-content.cresa.com^
 ||cali.urgenttow.co^
 ||caliberco.actonservice.com^
@@ -436745,7 +436701,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cap.gmrpeptides.com^
 ||cap.ravenbeakads.com^
 ||capcom.gg^$third-party
-||capcush.net.anwalt.de^
 ||capi.2020taxresolution.com^
 ||capi.3rdstory.com.au^
 ||capi.4wdsupacentre.com.au^
@@ -437373,7 +437328,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||capsula.nutravy.com.br^
 ||captainstick.com^
 ||captcha-delivery.com^$third-party,domain=~datado.me|~datadome.co
-||captcha3.net.mydays.de^
 ||capterra.com/*/b/s|
 ||capterra.com/*/collector
 ||capterra.com^$third-party
@@ -437408,26 +437362,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||car.hortonexecutivepark.co.uk^
 ||car.sunnahbhesojcare.com^
 ||car.walltouchbd.com^
-||car21-ci.net.abomix.de^
-||car21-monitor.net.jumia.com.gh^
-||car21-scm.net.jumia.com.gh^
-||car21-testing1.net.anwalt.de^
-||car21-www.net.anwalt.de^
-||car21.admin.net.abomix.de^
-||car21.pre1.net.mydays.de^
-||car21.sentinel.net.abomix.de^
-||car21gray.net.abomix.de^
-||car21lab.net.anwalt.de^
-||car21preview.net.mydays.de^
-||car21ut.net.jumia.com.gh^
-||car40-lb.net.abomix.de^
-||car40-sandbox.net.jumia.com.gh^
-||car40.chef.net.mydays.de^
-||car40.docker.net.mydays.de^
-||car40.git.net.jumia.com.gh^
-||car40.test.net.anwalt.de^
-||car40.test1.net.anwalt.de^
-||car40gitlab.net.mydays.de^
 ||caradonna.actonservice.com^
 ||carambo.la/analytics/
 ||carambo.la/logging/
@@ -437460,7 +437394,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cardlytics.com^
 ||cardmethod.com^
 ||cardproducer.com^
-||cards-clnxml-services.net.mydays.de^
 ||care.advancedscare.com^
 ||care.alaricong.com^
 ||care.castletonhomecare.com^
@@ -437848,7 +437781,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ccwtz.mindgrasp.ai^
 ||ccztgy.elgiganten.dk^
 ||cd-ladsp-com.s3.amazonaws.com/script/pixel.js
-||cd-us-west-1.net.mydays.de^
 ||cd.7xo.com.au^
 ||cd.chemistanddruggist.co.uk^
 ||cd.earwax.earful.co.uk^
@@ -438472,7 +438404,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cdnmaster.com/sitemaster/sm360.js
 ||cdnmaster.com^
 ||cdnopw.com^$3p
-||cdnpartner.net.anwalt.de^
 ||cdnplanet.com/static/rum/rum.js
 ||cdnral.com^
 ||cdns.brsrvr.com^
@@ -438576,7 +438507,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cejehd.eurohomme.co.kr^
 ||cejor.sonandbear.com^
 ||cekvhkqq.uitgeverij-deviant.nl^
-||cela.net.mydays.de^
 ||celebros-analytics.com^$3p
 ||celebrus.com/9567/handler9/session.js
 ||celebrus.com/javascriptinsert.js
@@ -438698,14 +438628,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cfcpee.lascana.ch^
 ||cfcyht.century21.jp^
 ||cfdjvhjr.stape.dev^
-||cffs04.net.mydays.de^
-||cfg-bey.net.mydays.de^
-||cfg-bruno-krug-wanderfuehrer.net.mydays.de^
-||cfg-lvs1.net.mydays.de^
 ||cfg-pages.concoursefinancial.com^
 ||cfg.cml.ksmobile.com^
 ||cfg.imtt.qq.com^
-||cfg.kfrb110c.net.mydays.de^
 ||cflbu.cuddledown.com^
 ||cfloa.themayfairgroupllc.com^
 ||cfm.kt.com/js/GA/staticsLogcodeBuilder.js
@@ -438715,7 +438640,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cfmediaview.com/API/MV_Visit.ashx
 ||cfmediaview.com^$3p
 ||cfparequest.pcpartpicker.com/api/event
-||cfpproxyaws-pre-production-69vkqq.net.mydays.de^
 ||cfpwood.actonservice.com^
 ||cfqkop.jaked.com^
 ||cfrnyp.kars4kids.org^
@@ -438852,7 +438776,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||chaseherbalpasty.com/chaseherbalpasty.com/sn/ps/$third-party
 ||chaseherbalpasty.com/chaseherbalpasty.com/solid.gif$third-party
 ||chaseherbalpasty.com/chaseherbalpasty.com/t/9/fret/meow4/1975730/6b343bfd.js$third-party
-||chassis.net.mydays.de^
 ||chat.asset-recoovery.com^
 ||chat.bestfreeai.com^
 ||chat.bot.check24.de/faro/collect
@@ -438897,7 +438820,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||chaturbate.com/api/adblocker/
 ||chaturbate.com^$removeparam=/tour|campaign/,~3p
 ||chatwoot.com^$third-party
-||chatws-28.net.mydays.de^
 ||chaynikam.info/php/*pagestat.phtml
 ||chdpl.mypiada.com^
 ||cheapcinema.club^$all
@@ -438996,7 +438918,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||chgvlw.eider.com^
 ||chgwwj.klimate.nl^
 ||chhav.oneractive.com^
-||chiara-zupp.net.mydays.de^
 ||chibanippo.co.jp/api/page-tracker
 ||chibi.sh^$3p
 ||chickadee.mikebifulco.com^
@@ -439011,7 +438932,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||chiefexecutive.actonservice.com^
 ||chiefinvestmentofficer.strategic-i.com^
 ||chihiro.nostalgie.fr^
-||chikswhipsnkicks.net.anwalt.de^
 ||chil-chil.net/cpAdShow/
 ||childlikecrowd.com^
 ||childlikeexample.com^
@@ -439025,9 +438945,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||chimpanzee.designerdailyreport.com^
 ||chimpstatic.com/mcjs-connected/js/
 ||chimpstatic.com^$third-party,domain=~ckapis.com|~creditkarma.com|~docstoccdn.com|~eep.io|~intuit.ca|~intuit.com|~intuitcdn.net|~intuitconnect.com|~list-manage.com|~mailchi.mp|~mailchimp.com|~mailchimpapp.com|~mint.com|~payroll.com|~quickbooks.com|~quickbooksonline.com|~tradegecko.com|~turbotax.com
-||chin.net.mydays.de^
 ||china.pikomart.com^
-||chinazsjy.net.mydays.de^
 ||chinchilla.68keys.io^
 ||chinesean.com^
 ||chingovernment.com^
@@ -439056,7 +438974,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||choicebump.com^
 ||choices.trustarc.com/get?
 ||choicestream.com^
-||chomp-staging-pay.net.jumia.com.gh^
 ||choose.405dentalaesthetics.com^
 ||choose.adelaide.edu.au^
 ||choose.nu.edu^
@@ -439087,7 +439004,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cht.com.tw^$removeparam=Identifier
 ||cht.com.tw^$removeparam=Source
 ||chtbl.com^$script,3p,xhr
-||chtnwvle-ems.net.mydays.de^
 ||chubbycreature.com^
 ||chubbyexemplaryhardiness.com^$third-party
 ||chunichi.co.jp^$removeparam=rct
@@ -439121,7 +439037,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||chxql.landsend.co.uk^
 ||chyfq.researchlabs.com^
 ||chyomb.vertbaudet.pt^
-||ci-com.edgekey.login.net.easyjet.com^
 ||ci.corus.org^
 ||ci.digitalinsight.com^
 ||ci.elizabethwill.com.ng^
@@ -439143,7 +439058,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cidvz.clearstemskincare.com^
 ||ciehv.shopboldr.com^
 ||cifrs.maxfitmeals.com^
-||cig1w273-stmts.net.mydays.de^
 ||cihac.ubmmexico.com^
 ||cihdcr.kasa.co.kr^
 ||ciimiw.ateliergs.nl^
@@ -439172,7 +439086,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cinemabonus.com^
 ||cinemafair.com^
 ||cinematoday.jp^$removeparam=g_clk
-||cinemaulakam.net.anwalt.de^
 ||cinestar.de/collect/
 ||cinevid.st/tracker.js
 ||cinrv.genuinestyle.com^
@@ -439191,7 +439104,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cirrus-full-snapshots-track-csv-v1-0-na-prod.s3.amazonaws.com^
 ||cis.harris.com^
 ||cis.schibsted.com^
-||cisco-capwap-controller.net.iberostar.com^
 ||cisco-eagle.actonservice.com^
 ||cisco.com/c/dam/cdc/j/at.js
 ||cisco.com/c/dam/cdc/t/
@@ -439215,7 +439127,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||citizensvoice.com/logger/p.gif
 ||citlekci.com.tr/*/sendEventV2|
 ||citrusad.net^$3p
-||citsnmdc01.net.mydays.de^
 ||city-news.it^$third-party
 ||city.cityattirebd.com^
 ||city.kamakura.kanagawa.jp/shared/renewal/js/ga.js
@@ -439802,7 +439713,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||clients.hermes-investment.com^
 ||clients.intact.ca^
 ||clients.nbc-insurance.ca^
-||clients.net.anwalt.de^
 ||clients.rainkingonline.com^
 ||clients.rottne.com^
 ||clik.by^$3p
@@ -440126,7 +440036,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||clownfish.philipkiely.com^
 ||clownfish.wrestlingiq.com^
 ||clp-mms.cloudpro.co.uk^
-||clr1-a-sat.net.mydays.de^
 ||clrci.canadagoose.com^
 ||clrt.ai^
 ||cls.rambler.ru/api/*/events
@@ -440215,7 +440124,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cmk.abogadosde1800cantaso.com^
 ||cmk.iqiyi.com/pixel^$3p
 ||cmm.service-public.gouv.fr^
-||cmmaven.net.mydays.de^
 ||cmmd.camomillaitalia.com^
 ||cmme.actonservice.com^
 ||cmmeglobal.com/evt?
@@ -440224,7 +440132,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cmmeglobal.com^*/page-view?
 ||cmmqmezg.goodlabs.com^
 ||cmmqq.modgents.com^
-||cmmz.net.mydays.de^
 ||cmnoe.saadaa.in^
 ||cmnxd.kontrolledinsanity.com^
 ||cmo.gulfacademysafety.com^
@@ -440238,7 +440145,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cmoa.jp^$removeparam=site
 ||cmon.congress.gov^
 ||cmp-cdn.ghostery.com^
-||cmp-mason-stag-ext-com.net.mydays.de^
 ||cmp.audi.be^
 ||cmp.audifinance.be^
 ||cmp.courrierinternational.com^
@@ -440288,14 +440194,12 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cmrcustomer.americanexpress.es^
 ||cmrhvx.lojapegada.com.br^
 ||cmrkkqvk.attipas.pl^
-||cms-csr21.net.mydays.de^
 ||cms-stats-view.vitrinabox.com^
 ||cms.1sec.email/api/analytics-track
 ||cms.c1exchange.com/cookie/match/adv/adx/seed
 ||cms.grandcloud.cn^$3p
 ||cms.hardloopaanbiedingen.nl^
 ||cms.lv^$3p
-||cms.net.abomix.de^
 ||cms.rottne.com^
 ||cms.static.btv.bg/microsites/btvnovinite/js/ga360.js
 ||cms.velpa.pl^
@@ -440481,7 +440385,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||coca-cola.com^$removeparam=openExternalBrowser
 ||coccoc.com/log
 ||coccoc.com/log?
-||cochin.net.anwalt.de^
 ||cocjl.statefortyeight.com^
 ||cockatielcafe.com^
 ||cockpitdcbaima.carte-gr.total.fr^
@@ -440610,7 +440513,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||collab.zdravetricko.cz^
 ||collab9.actonservice.com^
 ||collaborate.blackboard.com^
-||collagen-skin-gummies-offer.net.mydays.de^
 ||collagen.renewskinco.com^
 ||collarity.com^$3p
 ||collarity.com^$third-party
@@ -441118,7 +441020,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||combcompetition.com^
 ||combo.honimix.com^
 ||combotag.com^$third-party,domain=~cheq.ai|~cheqzone.com|~clickcease.com|~defybrick.com
-||combrand.v1.edgekey.net.easyjet.com^
 ||comcast.net/measurements/
 ||comclick.com^
 ||comdirect.de/cp/log/
@@ -441306,7 +441207,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||components2.corriereobjects.it/rcs_data-tracking/
 ||components2.corriereobjects.it/rcs_tag-manager/v*/index.min.js
 ||components2.rcsobjects.it/rcs_tracking-service/
-||compoundservices-g.net.mydays.de^
 ||compreloss.compreloya.co^
 ||compress-or-die.com/hokuspokus
 ||compshare.cn^$removeparam=ytag
@@ -441429,8 +441329,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||confirmglobal.com^
 ||confirmit.com/wix/inline.aspx?
 ||confirmit.com^
-||confluence.affiliate.logitravel.com^
-||confluencejenkins-devaccountgcp-elasticbeanstalkbackup.net.mydays.de^
 ||confusedcart.com^
 ||congstar.de^
 ||conhitbd.contenthitbd.com^
@@ -441885,7 +441783,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||contadorvisitasgratis.com/private/counter.js
 ||contadorvisitasgratis.com^
 ||contadorweb.com^$3p
-||container-lucene.net.anwalt.de^
 ||container.copymastery.nl^
 ||container.guitarloopgod.com^
 ||container.hoog.design^
@@ -442355,7 +442252,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||core-features.cambridge.org/proxy/client/metrics
 ||core-wucgw.aaaenroll.com^
 ||core-wucgw.claimmysavings.com^
-||core-ze-qa1-m01.net.mydays.de^
 ||core.abdteam.com^
 ||core.afz.gov.ae^
 ||core.airbridge.io^
@@ -442699,7 +442595,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cowboyskid.com^
 ||cowhmc.docmorris.de^
 ||coxdigitalsolutions.com^$third-party
-||coxswain.net.mydays.de^
 ||coyizl.embracon.com.br^
 ||coyote.gnx.cloud^
 ||coyote.pbnbuilds.com^
@@ -442733,7 +442628,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cpa.kuper.ru/api/tracker/
 ||cpaevent.ru^$3p
 ||cpalead.com^$third-party
-||cpanle.net.mydays.de^
 ||cpaqj.callawaygolfpreowned.com^
 ||cpatrk.net^
 ||cpb.esprit.*/91405.js
@@ -443044,7 +442938,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||crowdtwist.com/trck/
 ||crowdtwist.com/trck/$script
 ||crozdesk.com/tracker/
-||crph030as0.net.mydays.de^
 ||crrm.onjoyri.de^
 ||crs-event.line.me^
 ||crs-hometab-event.line.me^
@@ -443191,13 +443084,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||csplog.kwai-pro.com^
 ||cspmkl.gruppal.com^
 ||csr.onet.pl^
-||csr11-i.net.anwalt.de^
 ||csr11.net.asambeauty.com^
-||csr12-work.net.anwalt.de^
-||csr12.net.penny.de^
-||csr12stats.net.anwalt.de^
-||csr21-ids.net.anwalt.de^
-||csr31test1.net.anwalt.de^
 ||css.euroformulas.com.br^
 ||css.topfact.de^
 ||cssbu.childbirthinjuries.com^
@@ -443780,13 +443667,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||customerlobby.com/ctrack-
 ||customerrelations.theinstitutes.org^
 ||customers-capitalbank-jo-877029.p06.elqsandbox.com^
-||customers-m.net.mydays.de^
 ||customers.edgetag.io^
 ||customers.happyfilter.de^
 ||customers.xray-superpixel.com^
 ||customerservice.invacare.eu.com^
 ||customersucceed.nanophase.com^
-||customersvn.net.mydays.de^
 ||customfingerprints.bablosoft.com/clientsafe.js
 ||customfingerprints.bablosoft.com^
 ||customize.titanfactorydirect.com^
@@ -444765,6 +444650,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||d1304a2026h1123.spadaciniveterinaria.com.br^
 ||d13082025.deltaconsertodegeladeiras.com.br^
 ||d1404a2026h1554.rmn.log.br^
+||d142xaskhyz56v.cloudfront.net^
 ||d14pdm1b7fi5kh.cloudfront.net/script.js
 ||d14pdm1b7fi5kh.cloudfront.net^
 ||d169bbxks24g2u.cloudfront.net^
@@ -451762,7 +451648,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dcniko1cv0rz.cloudfront.net/realytics-1.2.min.js
 ||dcnkrd.baseballsavings.com^
 ||dco.coupang.com^
-||dcoe-ordering.net.mydays.de^
 ||dcogcf.sinnersattire.com^
 ||dcp.further.ai^
 ||dcpezaco.frigg.com^
@@ -451946,7 +451831,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||debug-r.rover.com^
 ||debug.euroansa.it^
 ||debug.onofficeom.com^
-||debugauthsslvpnhelpdesk.net.mydays.de^
 ||debugbear.com^$third-party
 ||dec.sitefinity.com/collect/
 ||decagon.ai^$third-party
@@ -452050,7 +451934,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||def-service.net^
 ||def.bayer04.de^
 ||defabc.black-label-coffee.de^
-||defaultcrmorigin.net.mydays.de^
 ||defeatedbadge.com^
 ||defenseone.com^$removeparam=oref
 ||defensevest.com^
@@ -452224,12 +452107,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||descarga.veikul.com^
 ||descargar.billeteramango.com^
 ||descargar.telocompro.com.bo^
-||deschutes-ex.net.anwalt.de^
-||deschutes-priv.net.anwalt.de^
-||deschutescvs.net.anwalt.de^
-||deschutesfw.net.anwalt.de^
-||deschutesprod.net.anwalt.de^
-||deschuteswww.net.anwalt.de^
 ||desertgates.com^
 ||design.informabi.com^
 ||design.nanawall.com^
@@ -452241,7 +452118,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||desipearl.com^$third-party
 ||desirebucket.com^
 ||desiredirt.com^
-||desktopcorreoshowcase.net.mydays.de^
 ||desmos.com/analytics/js/
 ||dessertwhiskey.com^
 ||dessit.gumb.app^
@@ -452407,7 +452283,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dev.tracking.refinitiv.com^
 ||dev.turbologo.com^
 ||dev.turbologo.ru^
-||dev.us05.net.mydays.de^
 ||dev.ventisec.com^
 ||dev.visualwebsiteoptimizer.com/*/track-
 ||dev.visualwebsiteoptimizer.com/apm
@@ -452441,9 +452316,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||development.tcby.com^
 ||developpementdurable.ricoh.fr^
 ||developpez.com/public/js/log.js
-||developproxybilling.net.mydays.de^
 ||devhipaa.duke.edu^
-||devhttps-fonts-googleapis-com7.net.mydays.de^
 ||device-metrics-*.amazon.com^
 ||device-metrics-us*.amazon.com^
 ||device9.com^$3p
@@ -453135,7 +453008,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||discreetquarter.com^
 ||discusfishinfo.com^
 ||dismas.novusordowatch.org^
-||disney.net.mydays.de^
 ||dispatcher.upmc.uc.cn^
 ||dispatchunique.com^
 ||dispeldesign.com^
@@ -453201,20 +453073,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||djyhpt.forceofnatureclean.com^
 ||djzooj.planetahuerto.es^
 ||dk-go.experian.com^
-||dk-psa.com-docs.edgekey.net.easyjet.com^
-||dk-psa.com.cdnkey.net.easyjet.com^
-||dk-psa.com.edgekey-ex.net.easyjet.com^
-||dk-psa.com.edgekey.alpha.net.easyjet.com^
-||dk-psa.com.edgekeycdn.net.easyjet.com^
-||dk-psa.com.mirroredgekey.net.easyjet.com^
-||dk-psa.com.newkey.net.easyjet.com^
-||dk-psa.com.notificationsedgekey.net.easyjet.com^
-||dk-psa.com.page.edgekey.net.easyjet.com^
-||dk-psa.com.production-edgekey.net.easyjet.com^
-||dk-psa.com.uat-edgekey.net.easyjet.com^
-||dk-psa.data.com.edgekey.net.easyjet.com^
-||dk-psa.mavencom.edgekey.net.easyjet.com^
-||dk-psa.staticcom.edgekey.net.easyjet.com^
 ||dk.contact.alphabet.com^
 ||dk.dikasa.com.co^
 ||dkabdsfb.www.mitforsikringstjek.dk^
@@ -453376,7 +453234,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dm-event.net^
 ||dm-target.fishersci.com^
 ||dm-target.thermofisher.com^
-||dm-us-dr.net.mydays.de^
 ||dm.blueraycargo.id^
 ||dm.costarrosaclub.com^
 ||dm.danessamyricksbeauty.eu^
@@ -453523,10 +453380,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dnrobx.maskshop.ru^
 ||dnrrc.nixxit.com^
 ||dnryprkw.fruchtalarm.de^
-||dns-apps.net.mydays.de^
 ||dns-clientinfo.cbsivideo.com^
 ||dns-clientinfo.vtg.paramount.tech^
-||dns-tunnel-check.googlezip.net.iberostar.com^
 ||dns1.rottne.com^
 ||dnsdelegation.io^
 ||dnt-userreport.com^
@@ -453654,7 +453509,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||domainbntest.branchcustom.xyz^
 ||domaincolumn.com^
 ||domaincontrol.rottne.com^
-||domaincontrolcsr12.net.anwalt.de^
 ||domainit.com/scripts/track.js
 ||domaintools.com/buffer.pgif?
 ||domatv.dnevnik.hr/bin/usrtrck-new.php
@@ -453721,7 +453575,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dormouse.consentkit.com^
 ||dormtherapy.com/jAYekY18/init.js
 ||dorsalapp.com^
-||dossierportal.net.mydays.de^
 ||doswwi.caringlasses.com^
 ||dot-com-stats.sladewatkins.net^
 ||dot.superfrete.com^
@@ -453781,7 +453634,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dove.com*/Assets/JS/udm.js
 ||dove.hoku.nz^
 ||downeconomywp.advancedtech.com^
-||download-4-8.net.mydays.de^
 ||download-staging.planify.io^
 ||download-stats.mozilla.org^
 ||download.amd.com/OneTrust/consent/
@@ -453804,7 +453656,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||download.joingofree.com^
 ||download.kesh5.co.il^
 ||download.kuailefun.com^
-||download.mail.net.zooroyal.at^
 ||download.milkpot.com^
 ||download.mozilla.org^$removeparam=attribution_code
 ||download.mozilla.org^$removeparam=attribution_sig
@@ -453864,7 +453715,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dpm.demdex.net/id$redirect=noop.txt,important,domain=stuff.co.nz|bt.com|nhl.com|business.hsbc.uk,image,media,subdocument,stylesheet,script,xhr,other
 ||dpm.zebestof.com/*/tag.js$script,redirect=noop.js,important,domain=commentcamarche.net
 ||dpmsrv.com^
-||dpoftest-service-z8d5nc-eu-west-1.net.mydays.de^
 ||dpool.sina.com.cn/iplookup/iplookup.php
 ||dpovcw.the-body-shop.co.jp^
 ||dppesulohfqre.cloudfront.net^
@@ -453909,6 +453759,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dr.raviveplasticsurgery.com^
 ||dr6vcclmzwk74.cloudfront.net^
 ||dra.dragonwash.ro^
+||draftsbox.com^
 ||dragate-in-dc.heytapmobile.com^
 ||dragate.dc.oppomobile.com^
 ||dragcal.com^
@@ -454002,9 +453853,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dropboxstatic.com/static/metaserver/static/js/ux_analytics/
 ||dropboxusercontent.com^$third-party
 ||drpep.crossoversymmetry.com^
-||drs.net.mydays.de^
 ||drsbf.hannaandersson.com^
-||drspare.net.mydays.de^
 ||drudgereport.com/204.png
 ||drugs.com/*/js/module/log.js$script,redirect=noop.js
 ||drugs.com/api/log/
@@ -454148,7 +453997,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dsz.alpha4wd.com.au^
 ||dszapy.onivino.com.br^
 ||dszdtt.drawelry.com^
-||dt-ops-sandbox.net.mydays.de^
 ||dt-tracker.mamikos.com^
 ||dt.afvalbakdirect.nl^
 ||dt.airtrackfactory.com^
@@ -454348,7 +454196,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dtstrm.avantec.ch^
 ||dttin.inhhair.com^
 ||dttrk.com^
-||dtvdmgrcom.net.mydays.de^
 ||dtwfcizn.konner-sohnen.at^
 ||dtwfcizn.konner-sohnen.be^
 ||dtwfcizn.konner-sohnen.bg^
@@ -454387,7 +454234,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dualstack-cgicol.amap.com^
 ||dualstack-collection.rong-edge.com^
 ||dualstack-logs.amap.com^
-||dub-hotac-bluekey.ex.net.easyjet.com^
 ||dubai.shadahotels.com^
 ||dubcdn.com/analytics/
 ||dubcdn.com^$3p
@@ -455144,7 +454990,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||e2.sy-d.io^
 ||e20d8e38992b.o3n.io^
 ||e220.dailyfreeman.com^
-||e23smtp05.net.mydays.de^
 ||e246.pandasuite.io^
 ||e2e.mashable.com^
 ||e2ma.net/track/
@@ -455168,7 +455013,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||e77lmzbqou0n-a.akamaihd.net^
 ||e7a5b5e6-9c27-42ce-ad41-71c0dd885339.random.velpa.pl^
 ||e7cod.com^$third-party
-||e8lh4qiqzf-dsn.net.mydays.de^
 ||e993.wlky.com^
 ||e9cc44d3cb.route.brainpod.io^
 ||ea-mct-live.com/revsdk.kes.KinesisEvent/
@@ -455357,37 +455201,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||easyhash.de^$3p
 ||easyhash.io^$3p
 ||easyhitcounters.com^$3p
-||easyjet.business-com.edgekey.net.easyjet.com^
-||easyjet.com-dub-hotac-blue.edgekey.net.easyjet.com^
-||easyjet.com.edgekey-ei-api-sit1.net.easyjet.com^
-||easyjet.com.edgekey-grafana.net.easyjet.com^
-||easyjet.com.edgekey-production.net.easyjet.com^
-||easyjet.com.edgekey.admin.net.easyjet.com^
-||easyjet.com.edgekey.org.net.easyjet.com^
-||easyjet.com.ei-elastic-test-amq-1a-116.net.easyjet.com^
-||easyjet.com.fra-paymentapi-v1.net.easyjet.com^
-||easyjet.com.lb.rg-psa.net.easyjet.com^
-||easyjet.com.rg-psa.uat.net.easyjet.com^
-||easyjet.com.tpe.mediacentre.net.easyjet.com^
-||easyjet.combrand.edgekey.net.easyjet.com^
-||easyjet.combrand.tpe.net.easyjet.com^
-||easyjet.comei-elastic-test-amq-1a-083.edgekey.net.easyjet.com^
-||easyjet.comids.edgekey.net.easyjet.com^
-||easyjet.docscom.rg-psa.net.easyjet.com^
-||easyjet.elasticcom.tpe.net.easyjet.com^
-||easyjet.inner.com.edgekey.net.easyjet.com^
-||easyjet.org.com.rg-psa.net.easyjet.com^
-||easyjet.pde-api-uat-com.edgekey.net.easyjet.com^
-||easyjet.pre-com.tpe.net.easyjet.com^
-||easyjet.prodcom.rg-psa.net.easyjet.com^
-||easyjet.spiritawards-test-com.edgekey.net.easyjet.com^
-||easyjet.staff.com.edgekey.net.easyjet.com^
-||easyjet.stage1.com.edgekey.net.easyjet.com^
-||easyjet.testingcom.edgekey.net.easyjet.com^
-||easyjetei-elastic-test-amq-1a-036.com.edgekey.net.easyjet.com^
-||easyjetelasticbeanstalk.com.edgekey.net.easyjet.com^
-||easyjetgit-uat.com.edgekey.net.easyjet.com^
-||easyjetxholidays.com.edgekey.net.easyjet.com^
 ||easyresearch.se^$3p
 ||easysecurity.net^
 ||easysol.net^$3p
@@ -455401,7 +455214,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||eat.newtrina.com^
 ||eat9.thebeat925.ca^
 ||eatablesquare.com^
-||eatgreen.net.mydays.de^
 ||eatinglate.com^
 ||eatjav.ekosport.fr^
 ||eatmgo.stylenoriter.co.kr^
@@ -455491,11 +455303,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ebgfyn.zenden.ru^
 ||ebh.eggbackhome.com^
 ||ebhjhw.bonprix.es^
-||ebhs-129-33-160-20.net.mydays.de^
-||ebhs-129-33-163-54.net.mydays.de^
-||ebhs-129-33-163-55.net.mydays.de^
-||ebhs-129-33-164-87.net.mydays.de^
-||ebhs-129-33-168-86.net.mydays.de^
 ||ebikes.ca^$removeparam=___from_store
 ||ebikes.ca^$removeparam=___store
 ||ebirzw.expe.fr^
@@ -455708,11 +455515,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ecn-analytics-nssl.emc.com^
 ||ecn-analytics.emc.com^
 ||ecn-ldr.de^
-||ecn15csr-store.net.mydays.de^
 ||eco-tag.jp^
 ||eco.tgpsicologia.com.br^
 ||eco.useescuta.com^
-||ecoenzyme.net.mydays.de^
 ||ecom.bambe.ma^
 ||ecom.nazariomarketing.com^
 ||ecom.saibai.com.br^
@@ -455729,7 +455534,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||econda-monitor.de^
 ||econnect.actonservice.com^
 ||economicadvantage.midamerican.com^
-||economiccom.net.mydays.de^
 ||economies.adp.ca^
 ||economx.hu/ident-fingerprint/
 ||economysoil.com^
@@ -455742,7 +455546,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ecsv2.roblox.com^
 ||ect.elkcreektrailers.com^
 ||ect.ensmann.com^
-||ectif-ukraine-69.net.mydays.de^
 ||ectjr.knotfest.com^
 ||ectkbq.wakacje.pl^
 ||ecu.hagerty.com^
@@ -455800,8 +455603,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||edfaba3a.eulerian.io^
 ||edfyqv.x-moda.ru^
 ||edga.eco2-douche.com^
-||edge-extern-shv-01-bog1.net.mydays.de^
-||edge-fblite-tcp-mini-shv-02-nrt1.net.mydays.de^
 ||edge-hls.doppiocdn.com/ping
 ||edge-hls.doppiocdn.live/ping
 ||edge-hls.doppiocdn.net/ping
@@ -455991,7 +455792,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||edge.mylifetimetv.ca^
 ||edge.naviomd.com^
 ||edge.ncaa.com^
-||edge.net.jumia.com.gh^
 ||edge.nickcanada.com^
 ||edge.norisbank.de^
 ||edge.nusalayer.com^
@@ -456093,7 +455893,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||edgeadx.net^$3p
 ||edgedc.falabella.com^
 ||edgedc.ibm.com^
-||edgemqtt-mini-shv-01-sin6.net.mydays.de^
 ||edgetag.io/edgetag.io/load$third-party
 ||edgetrksvc.ebay.
 ||edgrmtracking.com^$3p
@@ -456293,7 +456092,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||egocdn.com^$third-party
 ||egoi.site^
 ||egotisticexcavateplywood.com^$third-party
-||egr3-259-pda.net.mydays.de^
 ||egret.chankaryik.com^
 ||egret.hairproject.ch^
 ||egswvw.hanrousa.com^
@@ -456340,24 +456138,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ehzcn.4thandreckless.com^
 ||ehzlb.jivenu.com^
 ||ehzlg.lorenzo.world^
-||ei-api.gwy.easyjet-customercharter.com.edgekey.net.easyjet.com^
-||ei-api.gwy.easyjet.com.businessrelationshipregistrationkey.net.easyjet.com^
-||ei-api.gwy.easyjet.com.edgekey-ei-elastic-test-amq-1a-048.net.easyjet.com^
-||ei-api.gwy.ei-elastic-test-amq-1a-006.easyjet.com.edgekey.net.easyjet.com^
-||ei-api.gwy.ei-elastic-test-amq-1a-129.com.edgekey.net.easyjet.com^
-||ei-api.systemtest-dub-avl-greengwy.easyjet.com.edgekey.net.easyjet.com^
 ||ei-api.testlb-gwy.easyjet.com.edgekey.net.easyjet.com^
-||ei-apicom-prod.edgekey.net.easyjet.com^
-||ei-apicom.alphakey.net.easyjet.com^
-||ei-apicom.edgekey.cvs.net.easyjet.com^
-||ei-apicom.edgekeyapp.net.easyjet.com^
-||ei-apicom.europe-edgekey.net.easyjet.com^
-||ei-apicom.scanedgekey.net.easyjet.com^
-||ei-elastic-test-amq-1a-006.edgekey.net.easyjet.com^
-||ei-elastic-test-amq-1a-072gwy.easyjet.com.edgekey.net.easyjet.com^
-||ei-elastic-test-amq-1a-194.net.easyjet.com^
-||ei-elastic-test-amq-1a-208.internal-api.net.easyjet.com^
-||ei-elastic-test-amq-1a-229.net.easyjet.com^
 ||ei.monday.com^
 ||eia.apps.iocnt.de^
 ||eick.it/statistics/
@@ -456388,7 +456169,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||eipqr.rythmhealth.com^
 ||eipuan.knockaround.com^
 ||eirci.kafene.com^
-||eirprovisioning.net.mydays.de^
 ||eisdog.shape.com^
 ||eisif.greenleafblends.se^
 ||eit3.destinia.nl^
@@ -456462,11 +456242,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||elalane.edge48.testandtarget.omniture.com^
 ||eland-tech.com^$3p
 ||elasticad.net^
-||elasticbeanstalk-backup.net.mydays.de^
-||elasticbeanstalk-users-int.net.mydays.de^
 ||elasticbeanstalk.com/toysrus/m/sidekick.js
 ||elasticbeanstalk.com^$third-party,domain=~365bywholefoods.com|~6pm.com|~a.co|~a2z.com|~aiv-cdn.net|~aiv-delivery.net|~alexa.com|~alexametrics.com|~amazon-adsystem.com|~amazon-dss.com|~amazon.ae|~amazon.ca|~amazon.cl|~amazon.cn|~amazon.co.jp|~amazon.co.uk|~amazon.co.za|~amazon.com|~amazon.com.au|~amazon.com.be|~amazon.com.br|~amazon.com.co|~amazon.com.mx|~amazon.com.ng|~amazon.com.tr|~amazon.de|~amazon.dev|~amazon.eg|~amazon.es|~amazon.eu|~amazon.fr|~amazon.ie|~amazon.in|~amazon.it|~amazon.jobs|~amazon.lu|~amazon.nl|~amazon.pl|~amazon.sa|~amazon.se|~amazon.sg|~amazon.work|~amazonadsystem.com|~amazonalexa.com|~amazonappservices.com|~amazonaws.com|~amazonforum.com|~amazonmusic.com|~amazonpay.com|~amazontrust.com|~amazonvideo.com|~amazonwebservices.com|~amz.onl|~amzn.asia|~amzn.co.uk|~amzn.com|~amzn.eu|~amzn.in|~amzn.to|~api.aws|~assoc-amazon.co.uk|~assoc-amazon.com|~assoc-amazon.de|~assoc-amazon.jp|~associates-amazon.com|~audible.ca|~audible.co.uk|~audible.com|~audible.de|~aws.dev|~awsapps.com|~awsevents.com|~awsstatic.com|~awswaf.com|~boxofficemojo.com|~cloudfront.net|~dpreview.com|~forgecdn.net|~goodreads.com|~gr-assets.com|~graphiq.com|~images-amazon.com|~imdb.com|~imdbws.com|~img-dpreview.com|~jtvnw.net|~kindle.com|~media-amazon.com|~media-imdb.com|~mturk.com|~payments-amazon.com|~peer39.com|~peer39.net|~prime.com|~primevideo.com|~ring.com|~s3-accelerate.amazon|~serving-sys.com|~siege-amazon.com|~signin.aws|~sizmek.com|~skillbuilder.aws|~ssl-images-amazon.com|~ttvnw.net|~twitch.tv|~twitchcdn.net|~twitchsvc.net|~wfm.com|~wholecitiesfoundation.org|~wholefoodsmarket.com|~wholekidsfoundation.org|~wholeplanetfoundation.org|~woot.com|~z.cn|~zappos.com|~zapposcouture.com
-||elasticbeanstalkcsr11.net.anwalt.de^
 ||elasticchange.com^
 ||elastoproxy.actonservice.com^
 ||elastx.net^$3p
@@ -456494,12 +456271,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||electroverse.com/api/z|
 ||electroverse.com/view/insights/script.js
 ||electroverse.com/view/speed-insights/script.js
-||electuresdevelopment.net.mydays.de^
 ||elegantboulevard.com^
 ||elegv.wisdomfoods.com.au^
-||element-1h.net.mydays.de^
 ||elementagames.com/server/index.php/home/point$xhr
-||elementfleet51.net.mydays.de^
 ||elements.video/tr/
 ||elementwidget.com^$third-party
 ||elenl.anacondafightwear.co^
@@ -456544,12 +456318,10 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||elladafb.grekisklivs.se^
 ||elle.com.hk/assets/js/ur.js
 ||ellypsio.net.jumia.com.ng^
-||elm-200-33.net.mydays.de^
 ||elm.325kent.com^
 ||elm.brunobed.nl^
 ||elm.twotreesny.com^
 ||elmasistatistik.com.tr^$3p
-||elmcqa.net.mydays.de^
 ||elmir.ua/response/stats.php
 ||elmjzm.hbb24.nl^
 ||eln3ax.com^$third-party
@@ -457226,7 +456998,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||email.wirexapp.com^
 ||email.zumaoffice.com^
 ||email1.strava.com^
-||email79.net.mydays.de^
 ||emailct.enfavr.com^
 ||emailer45.clovinfo.com^
 ||emailhoteldevelopment.ihg.com^
@@ -457278,6 +457049,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||embedly.com/widgets/xcomm.html^$3p
 ||embedly.com^
 ||embedme.top/embed/extra
+||embedo.cc/api/beacon
 ||embeds.beehiiv.com/attribution.js
 ||embellishedmeadow.com^
 ||ember.hoodsly.com^
@@ -458023,7 +457795,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||es.sharpmarketing.eu^
 ||esa-reg-eup.myoppo.com^
 ||esales.ycc.sa^
-||esapepbench.net.mydays.de^
 ||esca-test.mno.link^
 ||esca.mno.link^
 ||escalated.io^$3p
@@ -458034,7 +457805,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||escolarofficebrasil.euvou.events^
 ||esd.energie-schwaben.de^
 ||esd5.espacestdenis.com^
-||esdlepicdb05.net.mydays.de^
 ||esdstz.raydel.co.kr^
 ||esearchvision.com^$3p
 ||eseesetebr.hokobox.com.ar^
@@ -458100,8 +457870,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||essaygiants.com^
 ||essayplanet.com^
 ||essayspin.com^
-||essdmtcl2.net.mydays.de^
-||esseecs05.net.mydays.de^
 ||essencereferencetummy.com^$third-party
 ||essential-apps-analytics.herokuapp.com^
 ||essmnx.edreams.ch^
@@ -458137,7 +457905,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||estatisticas.raioxfii.com.br^
 ||estats.globus.de^
 ||estcp.vibekayaks.ca^
-||esteelauderanr.net.mydays.de^
 ||estore.biscoind.com^
 ||estore.interstatebatteries.com^
 ||estore.jp/beacon/
@@ -458365,7 +458132,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||eu-stsdk.vivoglobal.com^
 ||eu-survey.com^$3p
 ||eu-tracks.trackingplan.com^
-||eu-west-1-cluster1.net.mydays.de^
 ||eu.bus-exclusive.com^
 ||eu.business.samsung.com^
 ||eu.cignaglobalhealth.com^
@@ -458518,11 +458284,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||euronews.com^$removeparam=webPushId
 ||europagerank.com^$3p
 ||europe-west1-sonorous-dragon-276210.cloudfunctions.net^
-||europe.pc1456.net.anwalt.de^
 ||europe1.fr/assets/europe1/estat.
 ||europe1.fr/build/e1/tracking.
 ||european-alternatives.eu/api/event
-||europecsr31.net.jumia.com.gh^
 ||europehog.com^
 ||europuls.eu^$3p
 ||europuls.net^$3p
@@ -459018,7 +458782,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||events.paramount.tech^
 ||events.parcelbox4you.com^
 ||events.patrickrileyservices.com^
-||events.pc1456.net.anwalt.de^
 ||events.pella.com^
 ||events.petcamp.com.br^
 ||events.petcshop.com.br^
@@ -459291,7 +459054,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||exch.universedoors.nl^
 ||exch.zittu.nl^
 ||exch.zuid.com^
-||exchange-lrcbtc-ws.net.mydays.de^
 ||exchange.carte-gr.total.fr^
 ||exchange.eulerian.io^
 ||exchange.happ.social^
@@ -459480,7 +459242,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||exponea.com/exponea.com/webxp/streams/be1f5c80-6672-4729-8625-ce063dc0bdbc/script/new/modifications.min.js$third-party
 ||exponential.com/exponential.com/tags/$third-party
 ||exporntoons.net/api/stats?
-||export.affiliate.logitravel.com^
 ||export.newscube.de^$~subdocument
 ||exportdialog.com^
 ||exposebox.com^$3p
@@ -459499,12 +459260,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ext.bhol.co.il^$ping
 ||ext.chtbl.com/trackable.js
 ||ext.clickstream.sberbank.ru/metrics/
-||ext.csr11.net.jumia.com.gh^
 ||ext.goguardian.com^
 ||ext.gronard.de^
 ||ext.host-tracker.com^
-||ext.www.net.anwalt.de^
-||extbasicgphub10.net.mydays.de^
 ||extend.tv^
 ||extendoffice.com/analytics.js
 ||extendyourreach.actonservice.com^
@@ -459701,7 +459459,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||f3o683f9.eulerian.io^
 ||f44yzfddus.casino-extranjero.es^
 ||f4h.feeling4home.de^
-||f4mr.net.mydays.de^
 ||f5.track-mv-01.com^
 ||f703.twincities.com^
 ||f71hr4.thestorytime.pl^
@@ -459805,7 +459562,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fadewaves.com^$third-party
 ||fadkra.footway.pt^
 ||faellesboserver.faellesbo.dk^
-||fafaclothing.net.mydays.de^
 ||fafvertizing.crazygames.com/*-prebid-
 ||fagdrgfd.mammut-aktenvernichtung.de^
 ||fagtgb.acorn.com^
@@ -459934,7 +459690,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fapi.xxtcorporation.com.br^
 ||fapic.borntobesassy.com^
 ||fapnt.bissingers.com^
-||faq.affiliate.logitravel.com^
 ||faqtjp.redley.com.br^
 ||far.dishalifestylebd.com^
 ||far.tribabd.com^
@@ -460128,7 +459883,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fb.shoots.no^
 ||fb.wallststocktrends.com^
 ||fb_servpub-a.akamaihd.net^
-||fba-inbound-uiss-console-eu.net.mydays.de^
 ||fbalc.bodology.co^
 ||fbapi-agt.queroevoluir.com.br^
 ||fbapi-ano-masc.queroevoluir.com.br^
@@ -460149,7 +459903,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fbapi.mariamontt.com^
 ||fbapi.polirpro.com^
 ||fbapi.terapeutasdonovomundo.com.br^
-||fbartschi.net.mydays.de^
 ||fbbho.smalls.com^
 ||fbc1.fullblastcreative.ca^
 ||fbcapi.avent-media.fr^
@@ -460165,7 +459918,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fbcapi.susthayon.gonaturebd.com^
 ||fbcapi.tasa.com.bd^
 ||fbcapi.timemachinebd.com^
-||fbcdn.net.iberostar.com^
 ||fbd.firstbrickindubai.com^
 ||fbebz.comfrt.com^
 ||fbfxcf.pyrenex.com^
@@ -460196,7 +459948,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fbthirdpartypixel.com^$3p
 ||fbtracking.extraspace.com^
 ||fbtrck.thermana.si^
-||fbtz1-1.net.mydays.de^
 ||fbu8.hoteldeparismontecarlo.com^
 ||fbu8.hotelhermitagemontecarlo.com^
 ||fbu8.monte-carlo-beach.com^
@@ -460322,7 +460073,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||featherstage.com^
 ||feathr.co^$3p
 ||feathr.co^$third-party
-||feature-fix.net.mydays.de^
 ||feature-flag-edge.live.clickbus.net^
 ||feature.rottne.com^
 ||featureassets.org^$third-party
@@ -460331,7 +460081,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||featureflags.grubhub.com/v1/events
 ||featuregates.org^
 ||featurelink.com^
-||featurerunalltestsalways.net.mydays.de^
 ||feavq.freeeasemd.com^
 ||febcyv.joshi-spa.jp^
 ||febtqp.heidimode.com^
@@ -460345,8 +460094,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fedsched.actonservice.com^
 ||fedy.io^$third-party
 ||feeblestamp.com^
-||feed-management.net.mydays.de^
-||feed-teljesfilmonline-magyar.net.mydays.de^
 ||feed.comfyballs.dev^
 ||feed.informer.com/fdstats
 ||feedad.com^$third-party
@@ -460462,7 +460209,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||feu.alldent-zahnzentrum-hamburg.de^
 ||feuduofc.givsport.si^
 ||feuqzl.woolrich.com^
-||fevernote9.net.mydays.de^
 ||fewjuice.com^
 ||fewkittens.com^
 ||fewo-direkt.de/tagging-client
@@ -460595,7 +460341,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fieldconfig.com^
 ||fiena17.elitemassagebali.com^
 ||fieqk.hotelcollection.mx^
-||fiev18-1.net.mydays.de^
 ||fifa.com^$third-party
 ||fifef.gohaus.com^
 ||fiftyt.com^$third-party
@@ -460644,7 +460389,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||files.casinosmbway.com^
 ||files.cassinoportugalonline.com^
 ||files.cdn.spilcloud.com/*_adomic_hb_analytic.js
-||files.csr11.net.anwalt.de^
 ||files.envoke.com^*_nvk_tracking.js
 ||files.fmc-apgspec.com^
 ||files.haurakipayouts.nz^
@@ -460718,7 +460462,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||findmatches.com/tri?tid=
 ||findme.ru/Counter$3p
 ||findpenny.com^
-||findpeople.net.mydays.de^
 ||findthetruth.allergyai.com^
 ||findyourdelight.com^
 ||findyourinfluence.actonservice.com^
@@ -461306,7 +461049,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fluff.stape.com.ua^
 ||fluffy-analytics.vercel.app^
 ||fluffybirds.com^
-||fluffyscompleatbouti.net.mydays.de^
 ||flugladen.de/checkout/metalanding$removeparam=af
 ||flugladen.de/checkout/metalanding$removeparam=ci
 ||flugladen.de/checkout/metalanding$removeparam=cmp
@@ -461388,7 +461130,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fmqidg.letras.com^
 ||fmqidg.letras.mus.br^
 ||fmqidg.ouvirmusica.com.br^
-||fmr21.net.mydays.de^
 ||fmrqbi.volkswagengroupfirenze.it^
 ||fms.fastighetsbyran.com^
 ||fmsdb.palmcovegolf.com^
@@ -461556,8 +461297,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||foresee.com/foresee.com/code/6.1.2-mp/mpathy-modern.js$third-party
 ||foresee.com/foresee.com/sites/$third-party
 ||foreseeresults.com^$3p
-||foresightenergy.net.mydays.de^
-||foresightretail.net.mydays.de^
 ||forest.florestaempe.com.br^
 ||forest.zelt24.de^
 ||foretellfifth.com^
@@ -462028,7 +461767,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fpkph.cdnpk.net^
 ||fples-pref-stg.stage-mail.fplhome.com^
 ||fpmypm.loveless-shop.jp^
-||fpnh10-1.net.mydays.de^
 ||fpnpmcdn.net/v*/*/loader_*.js$script,redirect=noop.js,domain=member.neofinancial.com
 ||fpnpmcdn.net^
 ||fpoe.at/tracker/
@@ -462038,7 +461776,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fprnt.com^$3p
 ||fps.greenthumbdepot.com^
 ||fps.peakprimalwellness.com^
-||fpsperfaws-ttm.net.mydays.de^
 ||fpss.allsmart.gr^
 ||fpssl-monitor-dal.omniture.com^
 ||fpssl-monitor-sj.omniture.com^
@@ -462071,7 +461808,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fpvsxs.ropping.tv-asahi.co.jp^
 ||fpxewa.ilmeteo.it^
 ||fpxuov.euroconference.it^
-||fpyfmm37pg-service.net.mydays.de^
 ||fq9vy0muyqi3.www.madrigalmaps.com^
 ||fqbbd.simplyorganicbamboo.com^
 ||fqbdn.footprintusa.co^
@@ -462118,7 +461854,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||framasoft.org/framasoft.org/nav/nav.js$third-party
 ||framebanana.com^
 ||framer.com^$third-party
-||fran-10.net.mydays.de^
 ||fran.pro^
 ||francais.rt.com/nbc-stats/
 ||france.alphabet.com^
@@ -462158,7 +461893,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||franoppnetwork.actonservice.com^
 ||franticroof.com^
 ||frantro.de^
-||frasiperaems1.net.mydays.de^
 ||fraud.adjoe.zone^
 ||fraud.blockifyapp.com/s/api/block/update-time
 ||fraud0.com^$3p
@@ -462168,7 +461902,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fraudjs.io^$3p
 ||fraudjs.io^$third-party
 ||fraudmetrix.cn^
-||fravininternationalbv.net.mydays.de^
 ||fraysystems.com^
 ||frbdzc.goguynet.jp^
 ||frbmdx.fwrd.com^
@@ -462273,8 +462006,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||freeweblogger.com^$3p
 ||freewheel.tv^$third-party,domain=~fwmrm.net|~stickyadstv.com
 ||freezingbuilding.com^
-||fremont-11-12.net.mydays.de^
-||fremont-27-14.net.mydays.de^
 ||french-stream.net/hists/
 ||frenchgerleman.actonservice.com^
 ||frequentflesh.com^
@@ -462346,7 +462077,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||frontierconsul02.tsunagaru-office.com^
 ||frontiermetal.actonservice.com^
 ||frontlineshop.com/ev/co/frontline?*&uid=
-||frontpagecsr41.net.abomix.de^
 ||fronttoad.com^
 ||froomle.com/api/*/events
 ||froomle.com^$3p
@@ -462448,7 +462178,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ftecq.juicycouture.com^
 ||fterz.onestopplus.com^
 ||ftfnews.actonservice.com^
-||ftg3ppp04u-3.net.mydays.de^
 ||ftgqp.mybeautyexchange.com^
 ||fthga.fuckthehustle.co^
 ||ftimg.net/js/log.js?
@@ -462532,7 +462261,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fully.bregje.nl^
 ||fulmar.net.anwalt.de^
 ||fumblingform.com^
-||fumee-perfume-and-cosmetics.net.mydays.de^
 ||fun-hits.com^$3p
 ||fun.datads.io^
 ||fun.financeadvisors.com^
@@ -462569,6 +462297,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||funstage.com^$3p
 ||funtoyplanet.com^
 ||funtoyplanet.com^$redirect=noop.js,script
+||funwithamber.com^
 ||fuooms.aetrex.com^
 ||fuoqr.comfortorthowear.com^
 ||fupa.net/fupa/api.php?p=besucher_klick
@@ -462666,7 +462395,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fvzva.frankandeileen.com^
 ||fw-ad.jp^$3p
 ||fw-cdn.com^$3p
-||fw-csr11.net.abomix.de^
 ||fw.tv/embed/impressions
 ||fw2.velpa.pl^
 ||fwc.footballwallcharts.com^
@@ -462779,7 +462507,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fzqjvw.oakandluna.com^
 ||fztwv.casabey.com^
 ||fzu4.bysidecar.com^
-||g-a0.net.mydays.de^
 ||g-br-cdn.kwai.net.iberostar.com^
 ||g-fallback.whatsapp.net.iberostar.com^
 ||g-scale.org/scripts/EventLog.js
@@ -463145,7 +462872,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gallupnet.fi^$3p
 ||galop.leferacheval-saintcloud.com^
 ||galrsv.centralar.com.br^
-||gambito-de-dama.net.mydays.de^
 ||game-advertising-online.com^
 ||game-i.daa.jp/?cmd=ad_mode$removeparam=cmd
 ||game-i.daa.jp/skin/analytics.php
@@ -463238,7 +462964,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gate.com/api/web/v*/marketing-tools/growth-placement/record-view
 ||gate.datacaciques.com^
 ||gate.heymemos.com^
-||gate.hockeyapp.net.iberostar.com^
 ||gate.kiilto.com^
 ||gate.kiilto.dk^
 ||gate.kiilto.ee^
@@ -463257,7 +462982,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gate.rvc.cl^
 ||gate.upclick.com/btn/visitor.min.js
 ||gatehousemedia.com/wickedlocal/ip.js
-||gateway-csr21.net.mydays.de^
 ||gateway-uk.groundhandling.com^
 ||gateway.2rracing.it^
 ||gateway.aderbracksklinikerna.se^
@@ -463333,7 +463057,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gazetkapromocyjna.com.pl/api/track
 ||gazisoft.com/alexa/
 ||gazisoft.com/counter.php
-||gazpacho.net.mydays.de^
 ||gazzetta.it^*/stats.php?
 ||gazzettaobjects.it/*/js/tracking/
 ||gazzettaobjects.it^*/tracking/
@@ -463384,7 +463107,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gbuuc.plushforher.com^
 ||gbvrgf.hibarai.com^
 ||gbxreport-*.wf.com^
-||gc-uat.net.mydays.de^
 ||gc.acut3.net^
 ||gc.grokhard.com^
 ||gc.masqueid.app^
@@ -463413,7 +463135,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gcdgdw.gastroplus24.de^
 ||gcdsdk.appsflyer.com^
 ||gceat.theproteinworks.com^
-||gcemyasvrt16.net.mydays.de^
 ||gceqq.cariuma.com^
 ||gcfsq.50northyachts.com^
 ||gcga.whettravel.com^
@@ -463429,7 +463150,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gcnoc.freakyshoes.com^
 ||gcobf.hillcountrychocolate.com^
 ||gcoiys.cutsclothing.com^
-||gcore-sbx02-app02.net.mydays.de^
 ||gcowhi.thesalarycalculator.co.uk^
 ||gcp.api.snapchat.com/web-blizzard/web/send^
 ||gcp.bo-house.com^
@@ -463510,7 +463230,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gear-hub.ru^$third-party
 ||gear.clevany.com^
 ||gear.echovisuals.com^
-||gearbestkorea.net.mydays.de^
 ||gearbubbles.com^
 ||gebav.urbanbarn.com^
 ||gebjrr.ironstudios.com.br^
@@ -463635,7 +463354,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||geo.wpforms.com^
 ||geo.xcel.io^
 ||geo.yahoo.com^
-||geo1-dgt-cdc2-mfasapwc.net.mydays.de^
 ||geoads.com^$third-party
 ||geobar.ziffdavisinternational.com^
 ||geobeacon.ign.com^
@@ -464265,9 +463983,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ggxt.net^$3p
 ||ggzfqn.mynerdlife.com^
 ||gh.atlasspineclinic.ca^
-||gh.car21.net.mydays.de^
 ||gh.fanatical.com^
-||gh.studiesbangladesh.net.anwalt.de^
 ||gh.vsee.me^
 ||ghacks.net/statics/px.gif
 ||ghasvae.gastro13.dk^
@@ -464344,7 +464060,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gigya.com^*/cimp.gif?
 ||gihosoft.com/wp-content/themes/gihosoft/js/gatrack.js
 ||giiuxm.partioaitta.fi^
-||gik86mok.net.mydays.de^
 ||gikpnm.medmartonline.com^
 ||gil.pininfarina.campinas.br^
 ||gillette.com/index.php?action=track_
@@ -464374,7 +464089,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||giran.ziipstick.com^
 ||girini.ligadivanov.ru^
 ||girlsofdesire.org/images/girlsofdesire.org/analytics.js
-||gisdt1b-temp.net.mydays.de^
 ||gismeteo.ru/stat.js
 ||gist.ai^$third-party
 ||gistbecause.com^
@@ -464382,7 +464096,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gitcrumbs.com^
 ||gitfut.com/*/view
 ||gitgrub.pro^$third-party
-||github-8-0.net.mydays.de^
 ||github.com/_private/browser/stats
 ||github.com/_stats
 ||github.com/hydro_browser_events
@@ -464407,7 +464120,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||givebutter.com^$third-party
 ||givefreely.com/ingest/
 ||givemelink.cc^$third-party
-||givesyouwings.net.mydays.de^
 ||givevacation.com^
 ||givjdd.tilelife.co.jp^
 ||givoiq.nichiigakkan-careerplus.jp^
@@ -464502,12 +464214,10 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||glamour.com/hotzones/src/pixelpropagate.js
 ||glancecdn.net^$3p,domain=~glance.net
 ||glanceguide.com^
-||glanzmanufaktur.net.mydays.de^
 ||glas.nachtmann.com^
 ||glas.overkappingmetglas.nl^
 ||glas.riedel.com^
 ||glas.spiegelau.com^
-||glass-confluence-staging.net.mydays.de^
 ||glass.autovistagroup.com^
 ||glass.hibridesignstudio.com^
 ||glassbox-hlx-igw.bankofamerica.com^
@@ -464521,7 +464231,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||glassesusa.com/scripts/|
 ||glassguide-au.autovistagroup.com^
 ||glassmoni.researchgate.net^
-||glasweld.net.mydays.de^
 ||glaulps.glaumartins.com.br^
 ||glavnoe.in.ua/wp-json/views/v*/increment/
 ||glbgox.djoser.de^
@@ -464538,7 +464247,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gleaminghaven.com^
 ||gleamingtrade.com^
 ||gleams.dev/api/customers/usage-beacon
-||glee.net.mydays.de^
 ||glessorgoum.com^$third-party
 ||glftr.hotelcollectionofficial.de^
 ||glgpx.dermelect.com^
@@ -464667,7 +464375,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gmdcft.vsemayki.ru^
 ||gmdci.pastease.com^
 ||gmdigital.it/vtrack-staging.js
-||gmeimet.net.mydays.de^
 ||gmetrics.getbeamer.com^
 ||gmfss.inergytek.com^
 ||gmfuf.nobullproject.com^
@@ -465793,7 +465500,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||goblue.ope.engin.umich.edu^
 ||gocertiport.pearsonvue.com^
 ||gocjj.tiffany.ca^
-||goconnect.net.mydays.de^
 ||gocp.stroeermediabrands.de^
 ||gocpi.quadrant.gg^
 ||gocuxy.baycrews.jp^
@@ -465856,6 +465562,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||goldfishgrowth.com^
 ||goldgay.tv/analytics.js
 ||goldgay.tv/stats.gif^
+||goldrevue.com^
 ||goldsilbershop.de/go.cgi?
 ||goldspotmedia.com^$third-party
 ||goldstats.com^$3p
@@ -466277,7 +465984,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gpm-mon-va.byteoversea.com^
 ||gpm-ssp.ru^$third-party
 ||gpmdata.ru^$third-party
-||gpmstip-dr.net.mydays.de^
 ||gpofwj.crucerosonline.cl^
 ||gppact.rub-lab.com^
 ||gpplus-app.hotdoc.com.au^
@@ -466360,16 +466066,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||granlite.com^
 ||grape.media^$third-party
 ||grapeshot.co.uk^$third-party,domain=~addthis.com|~addthiscdn.com|~addthisedge.com|~adrsp.net|~atgsvcs.com|~bkrtx.com|~bluekai.com|~bm23.com|~bronto.com|~clearspring.com|~compendium.com|~compendiumblog.com|~custhelp.com|~datalogix.com|~eloqua.com|~en25.com|~estara.com|~homeip.net|~java.com|~java.net|~livelook.com|~maxymiser.net|~moat.com|~moatads.com|~moatpixel.com|~mysql.com|~netbeans.org|~netsuite.com|~nexac.com|~oracle.com|~oraclecloud.com|~oracleimg.com|~oracleinfinity.com|~oracleinfinity.io|~oracleoutsourcing.com|~q-go.net|~responsys.net|~rightnow.com|~rightnowtech.com|~rnengage.com|~univide.com|~virtualbox.org
-||graph-9-1.net.mydays.de^
 ||graph.facebook.com/*/activities?access_token=&event=
 ||graph.facebook.com/*?fields=supports_implicit_sdk_logging
 ||graph.facebook.com/?ids=*&callback=$script,3p
 ||graph.facebook.com/logging_client_events
 ||graph.instagram.com/logging_client_events
-||graph0-8-0.net.mydays.de^
-||graph1-01.net.mydays.de^
-||graph2-6-2.net.mydays.de^
-||graph3-7.net.mydays.de^
 ||graphcomment.com/api/thread/*/stats
 ||grapheffect.com^$3p
 ||graphenedigitalanalytics.in^$third-party
@@ -466381,7 +466082,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gratis-counter-gratis.de^$3p
 ||gratis.com/ccstoreui/*/analytics/visitorsMetric
 ||grauw.skwheel.com^
-||gravel.net.mydays.de^
 ||gravir.jantech.sk^
 ||gravitec.net^$3p
 ||gravitec.net^$third-party
@@ -466392,7 +466092,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gravitykick.com^
 ||gravitypics.com^
 ||gravityrd-services.com^
-||gray-csr12.net.abomix.de^
 ||graychalk.com^
 ||graylog.prod.cams.run^
 ||grayoranges.com^
@@ -466502,7 +466201,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||groupondata.com/tracky
 ||groupondata.com/trest
 ||groups.heatexperience.com^
-||groupwise-csr11.net.anwalt.de^
 ||grouse.i21.co^
 ||grouse.textile.io^
 ||grouse.ultimateballistics.com^
@@ -466620,7 +466318,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gsouxd.missetam.nl^
 ||gsp1.baidu.com^
 ||gsp10.apple-mapkit.com/mw/v1/report
-||gsp18-kittyhawk-st14-pod02.net.mydays.de^
 ||gspjom.3balls.com^
 ||gspqch.cake.jp^
 ||gspwicky.watery.be^
@@ -472731,7 +472428,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gw.vlcapi.net/init
 ||gwa.reedbusiness.net^$3p
 ||gwallet.com^$third-party,domain=~1rx.io|~allmovie.com|~allmusic.com|~burstnet.com|~po.st|~rhythmone.com|~sidereel.com|~yume.com|~yumenetworks.com
-||gwd06nob5m-cloud.net.mydays.de^
 ||gwddp.iltutto.com.au^
 ||gwdsyh.toyotacenter.ru^
 ||gwfyn.ptmassagespringfieldmo.com^
@@ -472749,7 +472445,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gwrvwf.andaseat.ca^
 ||gws.agenzia-sole.it^
 ||gws.hotelrenania.it^
-||gwsfintst.net.mydays.de^
 ||gwt.3dzlatnictvo.sk^
 ||gwt.amonis.v-b.site^
 ||gwt.businessheroes.io^
@@ -472779,8 +472474,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gwwgqw.shoppingnature.com^
 ||gwx.gwxadikul.com^
 ||gwxmed.raven-fishing.pl^
-||gwy.easyjet-ei-elastic-test-amq-1a-029.com.edgekey.net.easyjet.com^
-||gwy.easyjet.comei-elastic-test-amq-1a-251.edgekey.net.easyjet.com^
 ||gwzpb.liberator.com^
 ||gx-target-experiments-frontend-api.gx.nvidia.com^
 ||gx.idg.se^
@@ -472853,12 +472546,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gzxjk.brucebolt.us^
 ||gzzdf.pulsetv.com^
 ||gzzknj.beleuchtungdirekt.at^
-||h-135-197-255-72.net.mydays.de^
-||h-135-207-10-7.net.mydays.de^
-||h-135-207-103-56.net.mydays.de^
-||h-135-207-105-63.net.mydays.de^
-||h-135-207-231-40.net.mydays.de^
-||h-135-207-254-80.net.mydays.de^
 ||h-adashx.ut.alibaba.com^
 ||h-adashx4ae.ut.taobao.com^
 ||h-adashx4id.ut.taobao.com^
@@ -472894,13 +472581,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||h2tcbox.baidu.com^
 ||h353.ncadvertiser.com^
 ||h4k5.com^
-||h5-csr12.net.abomix.de^
 ||h5.analytics.126.net^
 ||h5.eagllwin.com^$3p
 ||h516.thereporteronline.com^
 ||h559.stamfordadvocate.com^
 ||h562.pasadenastarnews.com^
-||h5car21.net.jumia.com.gh^
 ||h5collector.miyoushe.com^
 ||h5f1s8.musiqa.ro^
 ||h5log-api-dualstack.miyoushe.com^
@@ -473036,7 +472721,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||harrenmedianetwork.com^$third-party
 ||harrier.haircation.com^
 ||harrier.progress.fyi^
-||harriers.net.mydays.de^
 ||harris.ni.com^
 ||harryrosen.com/analytics/
 ||hartgeld.com/cgi-sys/Count.cgi?
@@ -473152,7 +472836,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||havasedge.com^$3p
 ||havasedge.com^$third-party
 ||haveamint.com^$3p
-||haveaseat.net.mydays.de^
 ||havjz.accessorize.com^
 ||hawk.makroskop.eu^
 ||hawk.techradar.com/js/*/analytics-library-entry-getCustomTrackingId.js
@@ -473197,7 +472880,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hbo5.concours-pass.com^
 ||hboaop.harpreplacement.com^
 ||hbol.jp^$removeparam=cx_clicks_art_mdl
-||hbot.net.mydays.de^
 ||hbp.sproutwelldecor.com.au^
 ||hbpfwa.kerusso.com^
 ||hbpvm.lapolicegear.com^
@@ -473365,6 +473047,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||heartbreakingmind.com^
 ||heartflow.actonservice.com^
 ||hearthow.com^
+||heateon.com^
 ||heathstyle.com^
 ||heatmap-events-collector.instapage.com^
 ||heatmap-tracking-do-to-s3-worker-prod.flipdesk.workers.dev^
@@ -473547,7 +473230,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||herbstarsbuilding.com^
 ||heredomain.stape.dev^
 ||hermes-api.learnings.ai^
-||hermes-api.net.mydays.de^
 ||hermes.allo-media.net^
 ||hermes.jd.com^
 ||hernandescapi.reformadigital.org^
@@ -473599,6 +473281,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hey.tanqueo.com^
 ||heyaxr.fashiondays.bg^
 ||heycomputers.com^
+||heycrate.com^
 ||heyday.io/idx/
 ||heyday.io^$third-party
 ||heyflow.co/pixel/
@@ -473887,6 +473570,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hitcountersonline.com^$3p
 ||hitcounterstats.com^$3p
 ||hitcrypt.
+||hiteast.net^
 ||hitfm.ru/*yandex-metrika.js
 ||hitfm.ru/uploads/vk-pixel.js
 ||hitgelsin.com^$3p
@@ -473966,7 +473650,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hiuyxv.manhattanshop.it^
 ||hive.rckbusiness.digital^
 ||hivedx.com^
-||hiveid.net.mydays.de^
 ||hivlgfxx.fundustry.nl^
 ||hiway.actonservice.com^
 ||hiwxcm.clarins.com.hk^
@@ -474180,7 +473863,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hola.org^$removeparam=ref
 ||hola.xebel.co^
 ||holahupa.com^$third-party
-||holden-500-4.net.mydays.de^
 ||holder.com.ua^$3p
 ||holdonstranger.com^$3p
 ||holi.morgenisnu.nl^
@@ -474300,11 +473982,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||host*.polaroid.com^
 ||host*.rigbyandpeller.com^
 ||host*.rvshare.com^
-||host-213-248-194-67.net.mydays.de^
-||host-213-248-202-17.net.mydays.de^
-||host-213-248-206-36.net.mydays.de^
-||host-213-248-210-42.net.mydays.de^
-||host-213-248-211-10.net.mydays.de^
 ||host-tracker.com^$3p
 ||host.entimio.com^
 ||host.gamerg.gg^
@@ -474315,7 +473992,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||host.welleatable.com^
 ||host.zoodipistoia.it^
 ||host11.traffic-builders.com^
-||host82ss.net.mydays.de^
 ||hostchutney.com^
 ||hostcontent.live^$3p
 ||hosteagle.club/t.js
@@ -474328,6 +474004,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hostinger.com^$third-party
 ||hostip.info^$3p
 ||hostmaster.undiaenlausj.com^
+||hostwaves.com^
 ||hot-count.com^$3p
 ||hot-india.com^$third-party
 ||hotel-marketing.hrs.com^
@@ -474476,7 +474153,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hqxbuy.rugs-direct.com^
 ||hr.adp.ca^
 ||hr.cigna.com^
-||hr.ssh.csr21.net.easyjet.com^
 ||hr411.adpinfo.com^
 ||hra.nyp.org^
 ||hraovo.lezalez.com^
@@ -474647,19 +474323,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||httjs.davidscookies.com^
 ||http-inputs-itv.splunkcloud.com/services/collector
 ||http-intake.logs.datadoghq.com^
-||http-m--internet--org-tokopedia-com-04.net.mydays.de^
-||http-m--internet--org-tokopedia-com2-8.net.mydays.de^
-||http-m--internet--org-tokopedia-com63.net.mydays.de^
-||http-m-jobstreet-com-ph0-4.net.mydays.de^
-||http-m-wikihow-com08.net.mydays.de^
-||http-uk-ask-com9-5.net.mydays.de^
-||http-www-bing-com1-4.net.mydays.de^
-||http-www-espn-com20.net.mydays.de^
-||http-www-siicex-gob-pe.net.mydays.de^
 ||httpool.com^
-||https-encrypted-google-com84.net.mydays.de^
 ||httpsd.info^
-||httpshttp-www-googlehiphop-com-38.net.mydays.de^
 ||httpstatus.io/analytics/api/send
 ||httr.redskins.com^
 ||htxnb.aidenandoak.com^
@@ -474892,13 +474557,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hutkse.wecandoo.fr^
 ||huuto.net/js/analytic/
 ||huzjg.ancientnutrition.com^
-||hv-static.net.mydays.de^
 ||hvac.goodcoinc.com^
 ||hvac.solutions.jci.com^
 ||hvbdw.yepoda.com^
 ||hvbkb.dosaze.com^
 ||hvbsmv.limeroad.com^
-||hvd-rtp12.net.mydays.de^
 ||hvesuc.fitwinkel.nl^
 ||hvfcq.hunterbellnyc.com^
 ||hvher.murdycreative.co^
@@ -474969,7 +474632,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hxzjiz.msckreuzfahrten.at^
 ||hyaeao.bildeleshop.dk^
 ||hyb.werkholm.pl^
-||hybrid-mgmt01.net.mydays.de^
 ||hybrid.ai/hybrid.ai/Pixel/GetSubstitute$third-party
 ||hybrid.ai/hybrid.ai/Pixel/Track2$third-party
 ||hybrid.ai/hybrid.ai/Pixel/TrackTp$third-party
@@ -475005,7 +474667,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hypebeast.com/firebase-messaging-sw.js
 ||hypelab.com^$third-party
 ||hypemarketing.pl/cdn/fhmm-tracker.js
-||hyper-boundary-gate.net.mydays.de^
 ||hyperactivate.com^$3p
 ||hypercarart.com^
 ||hypercomments.com/widget/*/analytics.html
@@ -475258,8 +474919,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ibxfwx.guhada.com^
 ||ic-live.com^
 ||ic.dentsu.de^$3p
-||ic.net.mydays.de^
-||ic0f53yd.net.mydays.de^
 ||icahealth.actonservice.com^
 ||icarasia.com^$third-party
 ||icas.ikea.com^
@@ -475270,6 +474929,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||icboasol.legendarylootlocker.com^
 ||icclient.rottne.com^
 ||icdtet.sportnetit.com^
+||icebinder.com^
 ||icecat.biz/stats/scripts/live-stats.js
 ||iceglamk.aoworkwear.dk^
 ||iceglamk.aoworkwear.se^
@@ -475463,7 +475123,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||iegvm.threadwallets.com^
 ||iegwze.goldcar.es^
 ||iehim.earthbreeze.com^
-||ielabsdg-dc.net.mydays.de^
 ||ielts.arifacademy.com^
 ||iemiq.com^
 ||iemtz.admsport.com^
@@ -475487,6 +475146,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ifactz.com^$3p
 ||ifbmqi.dental-worker.com^
 ||ifcgh.lifestride.com^
+||ifcmarkets.com/m59p/
 ||ifdmetrics.intoinfinitedata.com^
 ||ifdmsntw.www.ancestra.es^
 ||ifdo.co.kr^
@@ -475520,11 +475180,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ifyane.balaan.co.kr^
 ||ifyfqt.oukorea.com^
 ||ig-store.ru/site/record-modal-event
-||ig.cubegroup.pl^
 ||ig.ig.com^
 ||ig.igmarkets.com^
 ||ig.nadex.com^
-||igadget.net.mydays.de^
 ||igaming.biz^$3p
 ||igaw.io^$third-party
 ||igb.indiglob.com^
@@ -475676,7 +475334,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ik8uf01fm7neloo9.edge41.testandtarget.omniture.com^
 ||ikaclo.jp/api/admin/access_logs
 ||ikaot.wisdomofthewombonline.com^
-||ikaria-lean-belly-juice-official-1.net.mydays.de^
 ||ikarishintou.com/js/outLoging*.js
 ||ikbqsd.lachambreparis.com^
 ||ikcor.orukayak.com^
@@ -475744,7 +475401,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ilsemedia.nl/tag
 ||ilsemedia.nl^
 ||iltcaf.immobilienscout24.de^
-||iltcl1-extranet-gw2-v666-hsrp.net.mydays.de^
 ||iltrovatore.it/vp.htm
 ||ilvgn.johnnyjanosik.com^
 ||ilvqos.lyst.es^
@@ -476425,7 +476081,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||imfernsehen.de/z/z.inc.php
 ||img*.en25.com/i/elqCfg.min.js
 ||img-static.com/CERISE.gif?
-||img.affiliate.logitravel.com^
 ||img.aonunited.com^
 ||img.axxondigital.com^
 ||img.biospace.com^
@@ -476685,6 +476340,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||incisive.actonservice.com^
 ||includemodal.global.ssl.fastly.net/sp.js
 ||inco.clinicaincorpus.com.br^
+||incogni.com/api/web-vitals
 ||incogni.com/fpomup/
 ||incogni.com^$removeparam=aff_sub
 ||incogni.com^$removeparam=affiliate_id
@@ -476746,7 +476402,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||indianexpress.com/wp-content/themes/indianexpress/js/ie-events-all.js
 ||indianexpress.com^$removeparam=ref
 ||indianpornvideotube.com/incnt
-||indiantripster.net.mydays.de^
 ||indiatimes.com/personalisation/logdata/
 ||indiatimes.com/pixel?
 ||indiatimes.com/savelogs?
@@ -476757,7 +476412,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||indiegogo.com/speclayer/stdfp.js
 ||indieskills.com^
 ||indigitall.com/v1/browser?
-||indio.net.mydays.de^
 ||indir.boowetr.com^
 ||indir.pembepanjur.com^
 ||indiv.indivmedia.com^
@@ -477967,7 +477621,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||information.skillsoft.com^
 ||information.specialoccasionlinen.com^
 ||information.teamonenetwork.com^
-||informationlackbeeprofiles.net.mydays.de^
 ||informatique.ricoh.fr^
 ||informazione.it/detroitchicago/cmb.js
 ||informer.com/ajax/article_log.php
@@ -478013,7 +477666,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||infox.sg^$third-party
 ||infpol.ru/statistics.js
 ||infra-api.us-east-1.prod.mrc-sunrise.marketing.aws.dev/custom-metric
-||infra-chat59.net.mydays.de^
 ||infraep.annettenails.ro^
 ||infraep.direca.ro^
 ||infraep.facematmosfera.ro^
@@ -478202,7 +477854,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ins.wolterskluwerfs.com^
 ||insbergs.lv/ins_statistics/
 ||insectmacros.com^
-||insee.net.mydays.de^
 ||insene.de/tag/$3p
 ||insent.ai^
 ||insgb.cleftday.com^
@@ -478294,6 +477945,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||insight.wittkieffer.com^
 ||insight.youthfuljournal.com^
 ||insight.zwolftermann.com^
+||insightech.com^$3p
 ||insightera.com^$3p
 ||insightexpress.com^$third-party
 ||insightexpressai.com/insightexpressai.com/adServer/adServerESI.aspx$third-party
@@ -478446,7 +478098,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||inspire.relationshipone.com^
 ||inspire.ubmfashion.com^
 ||inspirebees.com^
-||inspiredbyelizabeth.net.mydays.de^
 ||inspsearchapi.com^
 ||inst.platform.bing.com/api/log
 ||instabridge.com/i3ex/
@@ -478847,14 +478498,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||iopqct.drogasil.com.br^
 ||iopxiu.wingly.io^
 ||ioqjqu.lativ.com.tw^
-||iorg-fba-edge-shv-02-cgk1.net.mydays.de^
-||iorgfba-edge-shv-01-nrt1.net.mydays.de^
 ||iorin.psimiami.com^
 ||iorltr.klingel.nl^
 ||iorzh.sokolovelaw.com^
 ||ios.asktagapp.com^
 ||ios.bugly.qq.com^
-||ios04-9.net.mydays.de^
 ||iosxbl.hotshapers.com^
 ||iot-business.vodafone.com^
 ||iot-eu-logser.realme.com^
@@ -478893,7 +478541,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ip.prvtx.net^
 ||ip.up66.ru^
 ||ip.xindong.com^
-||ip123.net.mydays.de^
 ||ip2c.landscape.co.jp^
 ||ip2c.net^$third-party
 ||ip2c.org^$3p
@@ -478903,7 +478550,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ip3x4.deplay.nl^
 ||ip3x4.deplaykindertablet.de^
 ||ip7prksb2muxvmmh25t6rxl2te0tfulc.lambda-url.eu-west-1.on.aws^
-||ip84.net.home24.fr^
 ||ipada.cafe.naver.com^$xhr
 ||ipadd-path.com/js
 ||ipadd-path.com^
@@ -479029,9 +478675,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ipuqsk.mistral.com.br^
 ||ipv3.landing.ni.com^
 ||ipv4-c006-mid001-telmex-isp.1.oca.nflxvideo.net.iberostar.com^
-||ipv4-c012-hmo001-telmex-isp.net.mydays.de^
 ||ipv4-c024-mia006-ix.1.oca.nflxvideo.net.iberostar.com^
-||ipv4-c030-poa001-ix.net.mydays.de^
 ||ipv4-cs.intsig.net.iberostar.com^
 ||ipv4.art/claim
 ||ipv4.games/claim
@@ -479260,7 +478904,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||isyaux.dr-4ten.com^
 ||isyght.lensa.ro^
 ||it-business.vodafone.com^
-||it-csr11.net.jumia.com.gh^
 ||it-go.experian.com^
 ||it.adpinfo.com^
 ||it.contact.alphabet.com^
@@ -479541,7 +479184,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||jackalsmovie.com^
 ||jackofftome.com^$third-party
 ||jackpot.cashoomo.com^
-||jacky.net.mydays.de^
 ||jacsg.belaro.ro^
 ||jads.co^$third-party,domain=~adxpansion.com|~juicyads.com
 ||jaeger.netmonet.co^
@@ -479768,8 +479410,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||jectst.jectaesthetics.ca^
 ||jeedmact.sc.com^
 ||jeeng.com^
-||jeeters-color.net.mydays.de^
-||jeeverett.net.mydays.de^
 ||jeffersonawards.actonservice.com^
 ||jefff.usalab.com^
 ||jeflrvle.facialteam.eu^
@@ -479968,11 +479608,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||jins.com/*/ga.js
 ||jinx.skullctf.com^
 ||jiohog.regalopublicidad.com^
-||jira-test.edgekey-partner.net.easyjet.com^
-||jira-test.edgekeyplus.net.easyjet.com^
-||jira-test.edgekeyst.net.easyjet.com^
-||jira-test.gateway-edgekey.net.easyjet.com^
-||jira-test.production.edgekey.net.easyjet.com^
 ||jirafe.com^
 ||jirnxq.guud.com^
 ||jis.jayaindostore.com^
@@ -480080,7 +479715,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||jmacqo.viata.es^
 ||jmcnwr.bricoprive.com^
 ||jme.jmesales.com^
-||jmeyer-bmw.net.mydays.de^
 ||jmfgxq.vitalsleep.com^
 ||jmfjw.paige.com^
 ||jmfpb.barefaced.com^
@@ -480088,7 +479722,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||jmgam.drschollsshoes.com^
 ||jmhconnect.jemooistehuid.com^
 ||jmhdz.nativepath.com^
-||jmis.net.mydays.de^
 ||jmlp.app^
 ||jmman.virtuehealthcandles.com^
 ||jmnhd.luminancemilano.com^
@@ -480172,7 +479805,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||john.digitalbadi.com^
 ||john.johnmarzulloteam.com^
 ||johnlewis.com/browser-performance/
-||johnston.net.mydays.de^
 ||joias.dibalijoias.com^
 ||joias.pistacheacessorios.com.br^
 ||join-staging.kloaked.app^
@@ -480652,7 +480284,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||judek.jenny-bird.ca^
 ||judge.me^$third-party
 ||judge.transactions.wtinternal-sandbox.com^
-||juegos-y-mi-pagina-web.net.mydays.de^
 ||juemd.parikart.com^
 ||jufhxk.audienhearing.com^
 ||jugjjr.vonmaehlen.com^
@@ -480671,7 +480302,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||juicyt.juicysms.com^
 ||jujrwt.kasseler-jobanzeiger.de^
 ||jujtcq.amnibus.com^
-||julia001help.net.mydays.de^
 ||julius.ai/monitoring
 ||jumbo.zomato.com^
 ||jumbochalk.com^
@@ -480695,12 +480325,10 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||junior-a8cv.techacademy.jp^
 ||junior-shine.com^$third-party
 ||junior.cursoauxiliardeveterinario.com.br^
-||junko-pastel.net.mydays.de^
 ||juno.com/start/javascript.do?message=
 ||junqk.rockemsocks.com^
 ||jupiterhealth-app.hotdoc.com.au^
 ||jupki.sokolovelaw.com^
-||jupyter-dev.net.mydays.de^
 ||juris.met.vgwort.de^
 ||juris.pedroburak.com^
 ||just.playvici.com^
@@ -480801,7 +480429,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||jxpjsamd.mobilis-vaud.ch^
 ||jxpsrh.casamundo.co.uk^
 ||jxreqj.agentprovocateur.ru^
-||jxs80khu8p.net.mydays.de^
 ||jxsjb.pursuefitness.com^
 ||jxsmzz.mytrauringstore.de^
 ||jxtgg.silverjeans.com^
@@ -480922,7 +480549,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||k7v3q2.vinted.com^
 ||k7vq2mx9pa.moebel-jack.de^
 ||k864.orovillemr.com^
-||k8s-int.net.mydays.de^
 ||k8s.rottne.com^
 ||k8sing.edge47.testandtarget.omniture.com^
 ||ka.ilius.net^
@@ -481047,7 +480673,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kascb.jamsworld.com^
 ||kasemato.net/wp-content/themes/kasemato/assets/access-analytics.js
 ||kasemato.net/wp-content/themes/kasemato/assets/frame-stats.js
-||kashdevfix.net.mydays.de^
 ||kaspersky-labs.com/cld_track?
 ||kaspersky.$removeparam=icid
 ||kaspersky.com/assets/logSender.
@@ -481270,7 +480895,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kf.karinnaforlenza.com.br^
 ||kf.kingfashionuni.com^
 ||kf.vinthentic.com^
-||kfc-csr21.net.jumia.com.gh^
 ||kfcu.fmservice.com^
 ||kfdduc.superstari.co.kr^
 ||kfeel.modaoperandi.com^
@@ -481542,7 +481166,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kjgza.smithoptics.com^
 ||kjhkt.parikart.com^
 ||kjibn.warpedsense.com^
-||kjihgfedcbabaijialez.net.mydays.de^
 ||kjjfyt.futunatura.it^
 ||kjjuuy.icaniwill.fi^
 ||kjliul.skorzana.com^
@@ -481741,7 +481364,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||knaqsn.okuta.com^
 ||knbbb.diesel.com^
 ||kndtax.footway.fi^
-||knee-hip-replacement-in-bangalore.net.mydays.de^
 ||knet.cn^$third-party
 ||knewpenny.com^
 ||knewz.com/api/event
@@ -481834,7 +481456,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kodik.cc/stats
 ||kodik.info/stats|
 ||kodo.getbionicsmile.com^
-||koduweb-int.net.mydays.de^
 ||koekje.rapidprototyping.nl^
 ||koekje.smaakverkenners.nl^
 ||koekje.valenciadeventer.nl^
@@ -481871,7 +481492,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kokteyl.com^$third-party
 ||kolayik.com/gjyo/
 ||kolektif.kolektiftasarim.com^
-||kolemik.net.mydays.de^
 ||kolesa.kz/ms/rum/v1/send
 ||kolivo.id/api/v1/track/event
 ||kollabo.id/*/vitals
@@ -482046,6 +481666,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kroger.com/*/clickstream/
 ||kroger.com/clickstream/
 ||kroger.com/resources/*/collect
+||kron4.com/CvbtpUrj/init.js
 ||krone.at/hps/data/test/md_track.php
 ||kropka.onet.pl^
 ||krorq.heckinunicorn.com^
@@ -482194,7 +481815,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kvfunf.factorydirect.ca^
 ||kvfvd.alicelanehome.com^
 ||kvkik.pelacase.com^
-||kvlfqp4ooxkleecs4.net.mydays.de^
 ||kvnkjd.kaigoshoku.mynavi.jp^
 ||kvolo.sokolovelaw.com^
 ||kvomsq.packoplock.se^
@@ -482553,7 +482173,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||labs.science-labs.com^
 ||labs.verticurl.com^
 ||lac.chiaracelani.it^
-||lacantina.net.mydays.de^
 ||lacenocturne.com^$third-party
 ||lacentrale.fr/collect
 ||lacentrale.fr/static/fragment-sentry/lc-sentry.js
@@ -482727,10 +482346,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||laserconcepts.actonservice.com^
 ||laserstat.com^$3p
 ||laserveradedomaina.com^$3p
-||laserwriter1-gray.net.anwalt.de^
-||laserwriter1-v2.net.anwalt.de^
-||laserwriter1.inner.net.anwalt.de^
 ||lashoko-ss.checkoutera.com^
+||lashparlor.com^
 ||lasicka.chranimeprirodu.cz^
 ||lasicka.hnutiduha.cz^
 ||lasioy.lafarmaciaonline.com^
@@ -482753,7 +482370,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||latehush.com^$third-party
 ||latifur.goladora.com^
 ||latimes.activate.ensighten.com^
-||latin-csr31.net.abomix.de^
 ||latinon.com^$third-party
 ||lattuga.fuocus.org^
 ||laudle.sonatural.co.kr^
@@ -483148,11 +482764,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||leech.fuchsegg.at^
 ||leech.stargate-project.de^
 ||leecompany.actonservice.com^
-||lef7-2-pdc.net.mydays.de^
 ||lefkvi.sanpou-s.net^
 ||lefoq.freshlypicked.com^
 ||leftliquid.com^
-||legacy-car21.net.abomix.de^
 ||legacy.com/globalscripts/tracking/
 ||legacy.com^*/unicaclicktracking.js?
 ||legal.fashionresource.com^
@@ -483258,12 +482872,12 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||leqrh.codispoti-law.com^
 ||lern.jobfinderportal.de^
 ||leroymerlin.co.za/fokt/
-||lert-api-shv-02-frx5.net.mydays.de^
 ||les-experts.com^$3p
 ||les.kup-drevo.cz^
 ||leserservice-tracking.de^$3p
 ||lespresso.it/js/gtm-helper.js
 ||lespresso.it/js/usercentrics-helper.js
+||lessongoods.com^
 ||lessonsnetwork.com^
 ||let.lansumelena.com^
 ||let1.devialet.com^
@@ -483444,7 +483058,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||liadm.com^$third-party,domain=~liveintent.com
 ||lib-3pas.admatrix.jp/3pas/js/admatrixanalyze.min.js
 ||lib-cdn.8pod.com^
-||lib-oa-9.net.iberostar.com^
 ||lib.aniakruk.pl^
 ||lib.animalisland.eu^
 ||lib.dewmda.net^
@@ -484332,6 +483945,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||linkoffers.net^
 ||linkort.insights.md^
 ||linkortdev.insights.md^
+||linkpremiere.com^
 ||linkprice.com^
 ||linkprod.sprive.com^
 ||linkpulse.com^$3p
@@ -492060,7 +491674,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||log-va*.capcutapi.com^
 ||log-va.tiktokv.com^
 ||log-verify.mob.com^
-||log-zr5eepmtug.net.mydays.de^
 ||log.51changdu.com^
 ||log.ablyft.com^
 ||log.abrechnungsfuchs.de^
@@ -492379,7 +491992,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||login.sooplive.com^$removeparam=szFrom
 ||login.velpa.pl^
 ||login.yahoo.com/config/loga?pad=
-||login4-8.net.mydays.de^
 ||logincdn.msauth.net/shared/*/chunks/oneds-analytics-js*.js$domain=login.live.com
 ||loginfra.com^$3p
 ||loginside.co.kr^
@@ -492522,7 +492134,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lookfantastic.ie/track
 ||lookit.cz^$3p
 ||lookmy.info^$3p
-||looksmart.net.mydays.de^
 ||loom.cityshade.com^
 ||loom.com/metrics/graphql
 ||loom.namat.io^
@@ -492999,6 +492610,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lrwmjfmq.prioritystdtesting.com^
 ||lrytas.lt/counter/
 ||ls.advisaonline.com.br^
+||ls.dycdn.net^
 ||ls.luxeshineprofessional.co.nz^
 ||ls.srvcs.tumblr.com^
 ||lsbeim.mediamart.vn^
@@ -493019,7 +492631,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lspvo.weldernation.com^
 ||lsrke.marcos.com^
 ||lsrot.renefurtererusa.com^
-||lsrp.net.home24.fr^
 ||lss.nfpa.org^
 ||lsss.lomestar.de^
 ||lstigc.luisaspagnoli.it^
@@ -493097,10 +492708,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lub-links.eyecue.io^
 ||lucanet.actonservice.com^
 ||lucas.tduidui.com^
-||lucene-gh.net.jumia.com.gh^
-||lucene.sit.net.mydays.de^
-||lucene.svc.net.jumia.com.gh^
-||luceneai.net.anwalt.de^
 ||luchn.melin.com^
 ||lucid.mjhassoc.com^
 ||lucida.su/api/event
@@ -493269,7 +492876,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lvpsm.durobumps.com^
 ||lvpzpk.friendsdiaper.in^
 ||lvsats.gardner-white.com^
-||lvspsn-test-sb1.net.mydays.de^
 ||lvsyaa.souqstore.com.br^
 ||lvula.4joypaddles.com^
 ||lvuti.sokolovelaw.com^
@@ -493356,7 +492962,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lylfwoiscdn.wildturkeybourbon.com^
 ||lyncdiscoverinternal.rottne.com^
 ||lynchpin.com^$third-party
-||lyncwc-dublin.net.mydays.de^
 ||lyngro.com^$3p
 ||lyngsat.com/system/loadclick.js
 ||lynjbq.sizeofficial.nl^
@@ -493424,6 +493029,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||m-stratovibe.prod.suno.com^$xhr,redirect-rule=noop.json
 ||m-t.io^$3p
 ||m-t.topya.com^
+||m-tag.tver.jp^
 ||m-test.papertrail.io^
 ||m.11st.co.kr/MW/js/statistics/$script
 ||m.1313xlife.tw^
@@ -493649,7 +493255,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||m869.presstelegram.com/script.js
 ||m886.kmbc.com^
 ||ma-adx.ctrip.com^
-||ma-iphsubmp-lapp50.net.mydays.de^
 ||ma-petite-recette.fr/visites
 ||ma-sdk-api-sg.engagelab.com/ma-report/sdk/h5/app/v3/event
 ||ma-tag.com^
@@ -493997,6 +493602,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||manaus.ondec.com.br^
 ||manaus2026.ondec.com.br^
 ||manauslidera2026.ondec.com.br^
+||mandalafairy.com^
 ||mandant.net.anwalt.de^
 ||mandatory.com^$third-party
 ||mandc.pwc.no^
@@ -494227,7 +493833,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||marketing.advicemedia.com^
 ||marketing.advisorsres.com^
 ||marketing.aefonline.org^
-||marketing.affiliate.logitravel.com^
 ||marketing.afterschoolallstars.org^
 ||marketing.agencybrokerage.com^
 ||marketing.agerightcareathome.com^
@@ -495323,16 +494928,13 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||marketing.nelsonjobs.com^
 ||marketing.net.asambeauty.com^
 ||marketing.net.beate-uhse-movie.com^
-||marketing.net.brillen.at^
 ||marketing.net.brillen.com^
 ||marketing.net.brillen.de^
 ||marketing.net.brillen.pl^
 ||marketing.net.daraz.lk^
 ||marketing.net.daraz.pk^
-||marketing.net.dinlokaleoptiker.dk^
 ||marketing.net.elogia.net^
 ||marketing.net.fidor.de^
-||marketing.net.focus.versicherung^
 ||marketing.net.gafas.es^
 ||marketing.net.home24.at^
 ||marketing.net.home24.be^
@@ -495348,17 +494950,12 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||marketing.net.idealo-partner.com^$removeparam=smc2
 ||marketing.net.idealo-partner.com^$removeparam=smc5
 ||marketing.net.jumia.co.ke^
-||marketing.net.jumia.com.eg^
 ||marketing.net.jumia.com.gh^
 ||marketing.net.jumia.com.ng^
 ||marketing.net.jumia.ma^
-||marketing.net.mydays.de^
 ||marketing.net.occhiali24.it^
-||marketing.net.specsfactory.co.uk^
-||marketing.net.steiner-vision.it^
 ||marketing.net.vsgamers.es^
 ||marketing.net.x24factory.com^
-||marketing.net.zooroyal.at^
 ||marketing.net3technology.net^
 ||marketing.netafim.cn^
 ||marketing.netafim.com.br^
@@ -499079,7 +498676,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mdxprod.io/analytics.js
 ||mdxtz.lorex.com^
 ||mdzcc.flydancefitness.com^
-||me-east-208-console-dev.net.mydays.de^
 ||me-gay.com/analytics.js
 ||me-gay.com/stats.gif^
 ||me-qr.com/metrics/
@@ -499389,7 +498985,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||media-servers.net^$third-party
 ||media-stat.mail.ru^
 ||media-trend.mail.ru/pixel/
-||media.affiliate.logitravel.com^
 ||media.alvoradajogospt.com^
 ||media.annavirgili.com^
 ||media.antoniewicz.actor^
@@ -499583,7 +499178,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mediego.com^
 ||medietall.no^$third-party
 ||medifonews.com/weblog/gtracker.js
-||medimaging.net.mydays.de^
 ||mediniku.viessmann.lt^
 ||medipartner.jp^$3p
 ||medisante.actonservice.com^
@@ -499739,7 +499333,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||memorias.familiajubarte.com.br^
 ||memorizematch.com^
 ||memorizeneck.com^
-||memu.net.mydays.de^
 ||men.mendyklawnandlandscape.com^
 ||mengelke.de/Pub/img/ads/werbebanner/adserv.gif
 ||mengis-linden.org^$3p
@@ -503595,13 +503188,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mexico.balluff.com^
 ||meylercapital.actonservice.com^
 ||meypeg.videdressing.com^
-||mezzanine-dev-snapshot-b32.net.mydays.de^
 ||mezzobit.com^$3p
 ||mf.edge44.testandtarget.omniture.com^
 ||mf.militairefaction.com^
 ||mfadsrvr.com^$third-party,domain=~bidswitch.com|~bidswitch.net|~iponweb.com|~iponweb.net|~perf-serving.com
 ||mfamcw.sodexobeneficios.com.br^
-||mfasa-qa7.net.mydays.de^
 ||mfasa.chase.com/auth/js/jpmc_bb_check.js
 ||mfbmc.shopmilano.com^
 ||mfcdp.headwallcreative.com^
@@ -503609,7 +503200,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mfd.myfirstdressing.com^
 ||mff.fairconstruction.com^
 ||mff.messefrankfurt.com^
-||mffhsse.net.mydays.de^
 ||mffjt.nuethix.com^
 ||mffmbv.cabaia.fr^
 ||mfga.myfreight.com.au^
@@ -503624,7 +503214,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mfmqk.redbubble.com^
 ||mfqdo.jpcycles.com^
 ||mfrmls.actonservice.com^
-||mft.net.home24.fr^
 ||mftkh.trustcache.com^
 ||mfwmud.winelivery.com^
 ||mfxtlm.mobiup.ro^
@@ -503806,7 +503395,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mieru-ca.com^$3p
 ||miexbc.nurse-senka.com^
 ||miexgq.forevernew.co.nz^
-||migcreport.net.mydays.de^
 ||mightyspiders.com^
 ||migman.stape.dev^
 ||migros.com.tr/analytics/
@@ -504401,7 +503989,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||moat.com^$third-party,domain=~addthis.com|~addthiscdn.com|~addthisedge.com|~adrsp.net|~atgsvcs.com|~bkrtx.com|~bluekai.com|~bm23.com|~bronto.com|~clearspring.com|~compendium.com|~compendiumblog.com|~custhelp.com|~datalogix.com|~eloqua.com|~en25.com|~estara.com|~grapeshot.co.uk|~homeip.net|~java.com|~java.net|~livelook.com|~maxymiser.net|~moatads.com|~moatpixel.com|~mysql.com|~netbeans.org|~netsuite.com|~nexac.com|~oracle.com|~oraclecloud.com|~oracleimg.com|~oracleinfinity.com|~oracleinfinity.io|~oracleoutsourcing.com|~q-go.net|~responsys.net|~rightnow.com|~rightnowtech.com|~rnengage.com|~univide.com|~virtualbox.org
 ||moatads.com^$third-party,domain=~addthis.com|~addthiscdn.com|~addthisedge.com|~adrsp.net|~atgsvcs.com|~bkrtx.com|~bluekai.com|~bm23.com|~bronto.com|~clearspring.com|~compendium.com|~compendiumblog.com|~custhelp.com|~datalogix.com|~eloqua.com|~en25.com|~estara.com|~grapeshot.co.uk|~homeip.net|~java.com|~java.net|~livelook.com|~maxymiser.net|~moat.com|~moatpixel.com|~mysql.com|~netbeans.org|~netsuite.com|~nexac.com|~oracle.com|~oraclecloud.com|~oracleimg.com|~oracleinfinity.com|~oracleinfinity.io|~oracleoutsourcing.com|~q-go.net|~responsys.net|~rightnow.com|~rightnowtech.com|~rnengage.com|~univide.com|~virtualbox.org
 ||moatpixel.com^$third-party,domain=~addthis.com|~addthiscdn.com|~addthisedge.com|~adrsp.net|~atgsvcs.com|~bkrtx.com|~bluekai.com|~bm23.com|~bronto.com|~clearspring.com|~compendium.com|~compendiumblog.com|~custhelp.com|~datalogix.com|~eloqua.com|~en25.com|~estara.com|~grapeshot.co.uk|~homeip.net|~java.com|~java.net|~livelook.com|~maxymiser.net|~moat.com|~moatads.com|~mysql.com|~netbeans.org|~netsuite.com|~nexac.com|~oracle.com|~oraclecloud.com|~oracleimg.com|~oracleinfinity.com|~oracleinfinity.io|~oracleoutsourcing.com|~q-go.net|~responsys.net|~rightnow.com|~rightnowtech.com|~rnengage.com|~univide.com|~virtualbox.org
-||mob.affiliate.logitravel.com^
 ||mob2.bpt.apprevork.com^
 ||mob2.cactus-bp.com^
 ||mob2.healthapplines.com^
@@ -504464,7 +504051,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mobilefuse.com^$third-party
 ||mobilelog.upqzfile.com^
 ||mobilelog.ws.pho.to^
-||mobileportalvpn.net.mydays.de^
 ||mobilestorm.com^$third-party
 ||mobiletelemetry.ebay.com^
 ||mobiletest.aspensnowmass.com^
@@ -504495,7 +504081,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||models.rottne.com^
 ||moderate.cleantalk.org/ct-bot-detector-wrapper.js
 ||modernus.is^$3p
-||modeso.net.mydays.de^
 ||modifiedchaos.com^
 ||modoro360.com^$third-party
 ||modth.habrokathletics.com^
@@ -504831,7 +504416,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||moto.povmounts.com^
 ||motogonki.ru/js/google_service.js
 ||motoin.de/Scripts/emstrack.js
-||motointegrator.net.mydays.de^
 ||motomo.zigota.hu^
 ||motor-talk.de/tracking/AjaxTracking.action^
 ||motor-talk.de^$third-party
@@ -505201,7 +504785,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mssdk.tiktokw.us^
 ||mssdk16-normal-us-ttp.capcutapi.us^
 ||mssfv.aspinaloflondon.com^
-||mssql-bime-andrewf-uxr3accoon.net.mydays.de^
 ||mst.*.de/g/collect
 ||mst.physiotherapie-mobili.de^
 ||mst.rnd.de^
@@ -505234,7 +504817,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mt1.agence-acd.fr^
 ||mt3.maisontheatre.com^
 ||mt48.net^
-||mta53.net.mydays.de^
 ||mtag-*.wedevs.com^
 ||mtag.markopolo.ai^
 ||mtag.mman.kr^
@@ -505335,7 +504917,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mtm.qdqmedia.com
 ||mtm.sbcdnsb.com^
 ||mtm.walls.io^
-||mtn94.net.mydays.de^
 ||mtnng.nonstopdogwear.com^
 ||mto.podcast.de^
 ||mtouif.bastideleconfortmedical.com^
@@ -505429,7 +505010,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mtv.it/flux/trackingcodes/
 ||mtvema.com/media/module/ENT_Reporting
 ||mtvgxt.partirpascher.com^
-||mtvlab-cba2.net.mydays.de^
 ||mtvnbq.infopraca.pl^
 ||mtvnservices.com/aria/projectX/
 ||mtvnservices.com/aria/uuid.html
@@ -505651,7 +505231,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mx2.happ.social^
 ||mx2.rottne.com^
 ||mx7.hayaisushi.com.br^
-||mx9.net.mydays.de^
 ||mxana.tacool.com^
 ||mxanalytics.youruncensoredai.workers.dev^
 ||mxapis.com^$3p
@@ -505691,7 +505270,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||my-staging.villa.ge^
 ||my-style.livingforstyle.com.au^
 ||my-testing.tsgo.io^
-||my-varonisstg.net.mydays.de^
 ||my.11teamsports.bg^
 ||my.11teamsports.com^
 ||my.11teamsports.cy^
@@ -505916,7 +505494,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mygostore.com/api/log
 ||myhealth.ssmhealth.com^
 ||myhixel.com/apps/awin/
-||myholiday.net.mydays.de^
 ||myhome.nifty.com/buy/assets/js/tracking.min.js
 ||myhome.nifty.com/column/js/tracking.js
 ||myhome.nifty.com/smp/js/trackPageview.js
@@ -506212,6 +505789,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nasscom.epoise.com^
 ||nasscomtest.epoise.com^
 ||nastydollars.com/trk/
+||nasubi-no-oniwa.com/daitai/measure.js
 ||nasza-klasa.pl^*/pp_gemius
 ||natal.portoalegreencantada.com.br^
 ||natalie.mu^$removeparam=place
@@ -506669,52 +506247,30 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||net.bananafingers.com^
 ||net.brillen.de^
 ||net.cadeautjes.nl^
-||net.carrefour.es^
 ||net.chordie.ai^
 ||net.contorion.de^
 ||net.daraz.com.bd^
 ||net.daraz.com^
-||net.daraz.lk^
-||net.daraz.pk^
 ||net.deine-arena.de^
-||net.depauli.com^
 ||net.edgekey.net/net.edgekey.net/cdn-accom-web/js/assets/browser-bundle/ADSEFF-1308=A/2795-e1dfc8aac493.js$third-party
 ||net.edgekey.net/net.edgekey.net/data-layer/$third-party
 ||net.edgekey.net/net.edgekey.net/data-layer/datalayer-commercial-dtm-slim.min.js$third-party
-||net.elogia.net^
 ||net.epictv.com^
 ||net.fashionsisters.de^
-||net.gafas.es^
 ||net.haier.com^
-||net.home24.at^
-||net.home24.be^
 ||net.home24.ch^
 ||net.home24.com^
-||net.home24.de^
 ||net.home24.it^
-||net.home24.nl^
 ||net.hr/static/required/js/se_ads.js
 ||net.iberia.com^
-||net.jockey.de^
-||net.jumia.ci^
-||net.jumia.co.ke^
 ||net.jumia.com.eg^
 ||net.jumia.com^
-||net.jumia.ma^
-||net.jumia.sn^
-||net.jumia.ug^
 ||net.kampus.ro^
-||net.mydays.at^
 ||net.mydays.ch^
-||net.rewe.de^
 ||net.shop.com.mm^
-||net.steiner-vision.at^
 ||net.steiner-vision.de^
-||net.steiner-vision.es^
 ||net.tradeers.de^
 ||net.voopter.com.br^
-||net.wink.es^
-||net.zooroyal.cz^
 ||net.zooroyal.de^
 ||net1.netski.com^
 ||net4ever.graciaflamenca.es^
@@ -506896,7 +506452,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||newelements.de/tracker/
 ||newfreedomst.mywellnessoffer.com^
 ||newgtm.cholenkini.com^
-||newhey.net.mydays.de^
 ||newjersey-content.cresa.com^
 ||newjersey.pgaofamericagolf.com^
 ||newlog.overwolf.com^
@@ -507189,7 +506744,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nfnwlxil.elektronikspecialisten.dk^
 ||nfptar.giordanoshop.com^
 ||nfqeriji.venerafactory.com^
-||nfree.net.mydays.de^
 ||nfs.britishseniors.co.uk^
 ||nfs.checkmycost.ca^
 ||nfs.coverdirect.ca^
@@ -507710,7 +507264,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||norstatsurveys.com^
 ||north.aida.dk^
 ||north.charityright.org.uk^
-||northamerica.csr21.net.anwalt.de^
 ||northbeam.io^$3p
 ||northbeam.io^$third-party
 ||northplains.actonservice.com^
@@ -507861,6 +507414,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||npjgm.petersheppard.com.au^
 ||nplden.legionathletics.com^
 ||nplexmedia.com^
+||npmcache.com^
 ||npmeflfn.kelvelo.com^
 ||npnyn.lindafinegold.com^
 ||npo-data.nl/tag/v3/npotag.js
@@ -508058,7 +507612,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nsnxw.thepaintshed.com^
 ||nspcapi.nationalschoolspartnership.com^
 ||nspmotion.com^
-||nsqualification.net.mydays.de^
 ||nsr.nekfi.com^
 ||nsrhd.familylovetree.com^
 ||nss.fazendaresorts.com.br^
@@ -508351,11 +507904,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nxypkw.ecco-verde.at^
 ||ny-east.boxncase.com^
 ||ny.frontpush.com.br^
-||ny10p01lppmta258.affiliate.logitravel.com^
 ||ny11725.boxncase.com^
-||ny6p01lppmta258.affiliate.logitravel.com^
 ||ny77jj.washingtonpost.com^
-||ny7p2lpebmd227.affiliate.logitravel.com^
 ||nyafsn.ledakcia.sk^
 ||nyan.astericy.com^
 ||nybfae.face-factory.com^
@@ -508406,7 +507956,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nzbhg.gelblaster.com^
 ||nzbnv.colehaan.com^
 ||nzbusiness.vodafone.co.nz^
-||nzchr1fwlco01.net.mydays.de^
 ||nzfbv.topline.com^
 ||nzherald.co.nz/pf/resources/scripts/tracking/data-ref.js
 ||nzhgy.farrow-ball.com^
@@ -508490,7 +508039,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||o68c.sfr.fr^
 ||o69cab6a.eulerian.io^
 ||o8.hyatt.com^
-||o8qexd.net.mydays.de^
 ||o9tt6h08li.execute-api.eu-west-1.amazonaws.com^
 ||oa.helenandmary.com^
 ||oa.posti.com^
@@ -508822,7 +508370,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ogdez.beauty-heroes.com^
 ||oggqq.deposhotlawsuit.com^
 ||oghub.io^$3p
-||ogloszenia.net.mydays.de^
 ||ognjrx.whosgirl.co.kr^
 ||ognunn.chavesnamao.com.br^
 ||ogovvy.lisujob.com^
@@ -509915,7 +509462,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||operationsports.com/plow-lite-bundle
 ||operationsports.com/wp-json/navy/v1/tag?pid=
 ||operatorclaimassignment.e.epiqnotification.com^
-||operatorspic.net.mydays.de^
 ||operawise.com^
 ||opfjj.vivobarefoot.com^
 ||oph7o.montecarlosbm-corporate.com^
@@ -510246,7 +509792,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||origin-smetrics.go365.com^
 ||origin-target.humana.com^
 ||origin.dumond.com.br^
-||origin.lucene.net.jumia.com.gh^
 ||origin.rottne.com^
 ||origin.tst.healthtechproducts.philips.com^
 ||origin.www.consumerlifestyle.philips.com^
@@ -510261,8 +509806,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||origin.www.webinar.healthcare.philips.com^
 ||originblocks.com^
 ||origo.hu^$third-party
-||oriient-prod-sdkconfig-westus2.net.mydays.de^
-||orinet.net.mydays.de^
 ||oriol.pro^$third-party
 ||orion.bendingspoons.com^
 ||orion.heroacademy.gg^
@@ -510344,7 +509887,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||osnksi.czytam.pl^
 ||osoblx.ena.travel^
 ||osozg.wearkenner.com^
-||osquarulda.net.mydays.de^
 ||oss.weread.qq.com^
 ||ostjob.ch/public/statistic/teaser/hit/
 ||ostkcdn.com/js/ostk-user-tracking-*.js
@@ -510529,7 +510071,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||outhulem.net^
 ||outletpeople.com^
 ||outlook-1.cdn.office.net/owamini/*/resources/analytics-ping.js
-||outlook.apicsr12.net.easyjet.com^
 ||outpro.net^
 ||outreach.allmy-data.com^
 ||outreach.connectednation.org^
@@ -510550,7 +510091,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ouzav.essenzshop.rs^
 ||ouzoi.shoprumored.com^
 ||ov.yahoo.co.jp^
-||ov1zodfmda-3.net.mydays.de^
 ||oval.id/tracker/
 ||oval.id^$third-party
 ||ovbxpk.nabytek-bogart.cz^
@@ -510580,7 +510120,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ovvrlo.parfym.se^
 ||ovyerus.com/js/script.js
 ||ovzxhc.meritocracy.is^
-||owa-inside.net.mydays.de^
 ||owa.any.run^
 ||owa.carhartt.com^
 ||owata-net.com/js/ga.js
@@ -510892,12 +510431,10 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||p329.si.com^
 ||p3ter.fr/modules/statistics/
 ||p3tq.pandasuite.io^
-||p48-ckcoderouter.net.mydays.de^
 ||p543.inquirer.com^
 ||p593.seattlepi.com^
 ||p5mcwdbu.ginzo-buy.jp^
 ||p644.thereporter.com^
-||p71-escrowproxy.net.mydays.de^
 ||p769.wgal.com^
 ||p7cloud.net^
 ||p7h1silo3f.app.cainthus.com^
@@ -511276,7 +510813,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pantherssl.com^$third-party
 ||panxo-sys.com^$third-party
 ||pao.puropedaco.com.br^
-||pap.net.mydays.de^
 ||pap.qualityunit.com^$3p
 ||papamug.com^
 ||papaya.heykleo.com^
@@ -511364,7 +510900,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||partner.aeriumshop.nl^
 ||partner.aeriumshop.pl^
 ||partner.affilbox.com^
-||partner.affiliate.logitravel.com^
 ||partner.affilkit.sk^
 ||partner.airbobags.com^
 ||partner.alesio.cz^
@@ -511619,7 +511154,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||partner.ne-io.com^
 ||partner.nejlepsi-darecky.cz^
 ||partner.net.idealo-partner.com^
-||partner.net.performance360.de^
 ||partner.neviditelnepradlo.cz^
 ||partner.newplace.cz^
 ||partner.nextprobio.cz^
@@ -512014,7 +511548,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||patriot.cs.pp.cn^
 ||patron.heathfield.co.uk^
 ||patuv.aroma360.no^
-||paul62.net.mydays.de^
 ||paupud.meillandrichardier.com^
 ||pausible.flaq.ai^
 ||pautina.net/images/$3p
@@ -512157,9 +511690,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pc.personalcreations.com^
 ||pc.service.wheelworks.net^
 ||pc1.io^$3p
-||pc1456-eureka.net.anwalt.de^
-||pc1456intra.net.anwalt.de^
-||pc1456jenkins.net.anwalt.de^
 ||pc161021.com/scripts/noui/StatProvider.js
 ||pc161021.com/scripts/noui/eventlogger.js
 ||pc3.vanmoof.com^
@@ -512236,7 +511766,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pdffiller.com/funnel.php?
 ||pdffiller.com/mpages/track/
 ||pdfforge.org/api/kd-gdpr-cc
-||pdflower.net.mydays.de^
 ||pdftfe.thekooples.com^
 ||pdg.pauldavidsguitar.com^
 ||pdheo.thechocolateworkshop.co.uk^
@@ -512392,7 +511921,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||peres.naechstenpflege.ch^
 ||perf-events.cloud.unity3d.com^
 ||perf-serving.com^$3p
-||perf.af.eficads.com^
 ||perf.bblmw.com^
 ||perf.hsforms.com^
 ||perf.mouser.com^
@@ -512591,7 +512119,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pgsgtm.djuronaset.com^
 ||pgsgtm.villadjurohall.com^
 ||pgt1.voyage-prive.es^
-||pgtest.net.mydays.de^
 ||pgtrh.alicelanehome.com^
 ||pgugfm.bevilles.com.au^
 ||pgvqla.lagerhaus.no^
@@ -512687,6 +512214,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||photohints.com^
 ||photorank.me^$3p
 ||photorank.me^$third-party,domain=~fonts.com|~fonts.net|~linotype.com|~monotype.com|~monotypeimaging.com
+||photos.pixlee.co^
 ||photospace.life^$all
 ||photosubscribe.com^
 ||photovault.pics^$all
@@ -513699,6 +513227,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||playdigo.com/playdigo.com/8003fe224b2b72d51befe0430ee7d28a.gif$third-party
 ||playdigo.com/playdigo.com/dd3f91b3168664e47ebd1aec9512abd4.gif$third-party
 ||playdigo.com^$3p
+||playdynamo.com^
 ||playep.pro/pl/vendor/stat.min.js
 ||player-analytics.mp.lura.live^
 ||player-api.instaread.co/api/metrics/
@@ -513921,12 +513450,10 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pmrzoo.fruttaebacche.it^
 ||pms.planejamento.marketing^
 ||pmseimhw.lifevac.net^
-||pmt.net.mydays.de^
 ||pmtqp.wyndhamdestinations.com^
 ||pmvwva.grandeline.com^
 ||pmweb.com.br^$third-party
 ||pmzfri.fitnessboutique.fr^
-||pn-141-61.net.mydays.de^
 ||pn.growaiagency.io^
 ||pn.tickets.openroadsrally.com^
 ||pn.vg^$3p
@@ -514172,7 +513699,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||porsche.euroshop.com.pe^
 ||porsche.nabooda-auto.com^
 ||porshia.craftorabyporshia.com^
-||port-stagios-stager.net.mydays.de^
 ||portaal.vroeg-clubben.nl^
 ||portabliss-ss.checkoutera.com^
 ||portal-ec.metropolitan-touring.com^
@@ -514332,7 +513858,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ppmakl.oscarcalcados.com.br^
 ||ppnat.ivamfg.com^
 ||ppp7.destinia.kr^
-||pppcsr21.net.anwalt.de^
 ||pppsrd.gastrosteel.nl^
 ||ppqim.jimmiswim.com^
 ||ppro.de^$3p
@@ -514645,7 +514170,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||prismtest.epoise.com^
 ||pristinecanyon.com^
 ||pristinegale.com^
-||priv-csr31.net.anwalt.de^
 ||priv.bico.ch^
 ||priv.comdesk.de^
 ||priv.feine-farben.de^
@@ -514760,9 +514284,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||privatbank.ua^$removeparam=utm_addrid
 ||privatbank.ua^$removeparam=utm_jeref
 ||privatbank.ua^$removeparam=utm_positionUrl
-||private-chef-sslvpn-m.net.mydays.de^
-||private-csr21.net.easyjet.com^
-||private-zw3hsxtzklstpryj.net.mydays.de^
 ||private.cervicalcancer-risk.com^
 ||private.internal.amadeus.com^
 ||private.roche.com^
@@ -514771,6 +514292,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||privatestats.whatsapp.net^
 ||privy.io^$third-party
 ||privymktg.com^$3p
+||privyrecords.com^
 ||prjjk.braincare-usa.com^
 ||prkhda.ezakaz.ru^
 ||prktrf.fashionfriends.ch^
@@ -514786,7 +514308,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||prnewswire.com^$third-party
 ||prnx.net^
 ||prnzxf.glamira.se^
-||pro-car21.net.mydays.de^
 ||pro-market.net^$third-party,domain=~almondnet.com|~datonics.com|~iiqapps.com|~intentiq.com
 ||pro-testing.mektri.com^
 ||pro-web-metrics.alias.s24cloud.net^$3p
@@ -514903,13 +514424,10 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||prod-js.aws.y-track.com^
 ||prod-landing-page-preset.marketing.racq.com.au^
 ||prod-mhaa.mhtr.be^
-||prod-stjohnson.net.mydays.de^
 ||prod-ue1-metrics.hingeprod.net^
-||prod-westus2-exotic-gazelle.net.mydays.de^
 ||prod.accdab.net/beacon/
 ||prod.adobeccstatic.com/unav/*/AnalyticsProvider.
 ||prod.benchmarkemail.com/tracker.bundle.js
-||prod.csr21.net.jumia.com.gh^
 ||prod.danawa.com/info/ajax/getAdSmartProductList.ajax.php
 ||prod.empathy.co/public/visit
 ||prod.eulerian.io^
@@ -514917,7 +514435,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||prod.events.mwm-publishing-platform.mwmwebapis.com^
 ||prod.ew.srp.navigacloud.com^
 ||prod.fennec.atp.fox^
-||prod.lon3-prexcass-a8.net.mydays.de^
 ||prod.nitrosniffer.ottogroup.io^
 ||prod.otel.kaizen.nvidia.com^
 ||prod.report.nacustomerexperience.citi.com^
@@ -514956,10 +514473,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||producthunt.com^$third-party
 ||production-bq-lambda-stack.production.yummly.com/event
 ||production-link-ccontact.focuscura.com^
-||production.car40.net.anwalt.de^
 ||production.gtm.inscale.net^
 ||production.rottne.com^
-||production.sdk25-5.net.mydays.de^
 ||productionprinting.ricoh.ch^
 ||productionprinting.ricoh.co.uk^
 ||productionprinting.ricoh.ie^
@@ -515187,7 +514702,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||proxy.adiktaty.sk^
 ||proxy.dzeio.com^
 ||proxy.feed.hellominds.ai^
-||proxy.net.mydays.de^
 ||proxy.telemetry.us-ashburn-1.oci.oraclecloud.com^
 ||proxy.tproger.ru/yandex-metrika.js
 ||proxy.trysavvy.com^
@@ -515230,6 +514744,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ps.azurewaf.microsoft.com/event
 ||ps.ex.co/cookie_sync
 ||ps.eyeota.net/pixel^
+||ps.log.rw^
 ||ps.parisaint.com^
 ||ps.plant-supervision.com^
 ||ps.plasticossanpablo.com^
@@ -515366,7 +514881,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||puadf.spanx.ca^
 ||puahg.wanderpackers.com^
 ||pub-api.*.check24.*/*/shared-identifier
-||pub-cfg.secu100.net.iberostar.com^
 ||pub-fit.com^
 ||pub.network^$third-party,domain=~freestar.com|~t13.io
 ||pub.olx.com.br/detect-adblocker.js
@@ -515377,7 +514891,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pub.toku-tag.jp^$3p
 ||pubadx.one^$third-party
 ||pubbug.com^
-||pubcsr12.confluence.net.easyjet.com^
 ||pubdirecte.com^
 ||pubdream.com^$3p
 ||pubexchange.com^$3p
@@ -515390,7 +514903,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pubimgs.com^
 ||pubimgs.net/main.gif?
 ||public-data-api.miyoushe.com^
-||public-example.net.mydays.de^
 ||public.9gtb.com^
 ||public.api.nexon.com/nxlog-collect/apne2/client.all
 ||public.api.nexon.com^
@@ -515968,7 +515480,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||q8m3v7k2.seleneshop.net^
 ||qa-branch-app.liketoknow.it^
 ||qa-brc.emails.rakuten.com^
-||qa-connect-advisorsuggestionfuncapp.net.mydays.de^
 ||qa-events-schema.viacom.tech^
 ||qa-go.ebat.es^
 ||qa-link.californiapsychics.com^
@@ -515997,7 +515508,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||qaili.kennyflowers.com^
 ||qajnn.green-bubble.com^
 ||qajxks.unagiscooters.com^
-||qal-alfprocessor.net.mydays.de^
 ||qal0.destinia.gr^
 ||qamnyl.bever.nl^
 ||qapolf.partylights.com^
@@ -516287,7 +515797,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||qkhhjm.autoscout24.nl^
 ||qkinm.be-clinical.com^
 ||qkitfp.voyage-prive.es^
-||qknhp8tc3yweb.net.mydays.de^
 ||qkphb.catherines.com^
 ||qkpkzb.iace.co.jp^
 ||qksbin.nocturne.com.tr^
@@ -516317,7 +515826,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||qldmga.criteo.work^
 ||qldvnj.purepara.com^
 ||qleamb.climbing247.se^
-||qlink.net.mydays.de^
 ||qlitics.com^$3p
 ||qlitics.com^$third-party
 ||qljiop.allabout.co.jp^
@@ -516606,7 +516114,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||qstmn.getevo.ai^
 ||qsuper.ecomms.qsuper.qld.gov.au^
 ||qswdme.modnakiecka.pl^
-||qt4ltiscl1.net.mydays.de^
 ||qt5jl7r111h7.allesvoormijnvakantie.nl^
 ||qtami.thegoodstuffbotanicals.com^
 ||qtaocw.shadestation.co.uk^
@@ -517013,7 +516520,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||r2b2.io^$third-party
 ||r2pnq.montecarlovirtualtour.com^
 ||r2r.utas.edu.au^
-||r2scft32et-manager.net.mydays.de^
 ||r3.mail.ru/k?fver=
 ||r3.mail.ru/k?sign=
 ||r34tube.com/clk/c|
@@ -517059,7 +516565,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||racket.metzler.it^
 ||rackforstorage.com^
 ||racoon.amazingtoys.ch^
-||radar-web2.net.mydays.de^
 ||radar.alaimtiaz.com^
 ||radar.cloudflare.com/api/analytics
 ||radar.direitocomprado.com.br^
@@ -517738,6 +517243,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||redditstream.arborapps.io^
 ||reddwarf.till-sanders.de^
 ||redeal.se^
+||redefinethe.net^
 ||redexecs.com^
 ||redfast.com/ping/
 ||redfastlabs.com^$3p
@@ -517756,7 +517262,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||redirectdemoqpay.2c2p.com^
 ||redirectify.app/script_tags/tracking.js
 ||redirectingat.com^$third-party,domain=~skimlinks.com|~skimresources.com
-||redirectvirusgoogle.net.mydays.de^
 ||redistats.com^$3p
 ||redlandsdailyfacts.com/script.js
 ||redlion.actonservice.com^
@@ -518311,7 +517816,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||researchnow.com/t/beacon$3p
 ||researchnow.com^
 ||reservationday.com/metrics/
-||reset.net.home24.fr^
 ||resetdigital.co^$3p
 ||resetdigital.co^$third-party
 ||resetpassword.surepetcare.io^
@@ -518516,7 +518020,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||retentionscience.com^$3p
 ||retently.com/api/remote/tracking/
 ||rethink.adp.com^
-||retire.net.mydays.de^
 ||retirement-living.com^$third-party
 ||retirement.aonunited.com^
 ||retirement.newyorklifeannuities.com^
@@ -518782,7 +518285,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rhinoseo.com^$3p
 ||rhinowebgroup.actonservice.com^
 ||rhksxx.nencinisport.it^
-||rhl.net.anwalt.de^
 ||rhlctb.jjkeller.com^
 ||rhmpc.drmartens.com^
 ||rhnsd.splendid.com^
@@ -518919,7 +518421,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||riundo.bonprix.no^
 ||rivcash.com/*/event/page_visit
 ||rivcash.com/ajax/log_js_error.php
-||riverworkflowdesigner-integ.net.mydays.de^
 ||rivnepost.rv.ua/wp-admin/admin-ajax.php?action=rbcollect
 ||rivo.vin/api/*/view
 ||rivo.vin/rivo-stealer/
@@ -519254,7 +518755,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rook.flowlens.com^
 ||rook.grithix.com^
 ||roolv.jewlr.com^
-||roombooktest.net.mydays.de^
 ||roomie.tw/metrics
 ||rooms.itsme.cool^
 ||rooms.itsme.video^
@@ -521166,7 +520666,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||s2448.sc.origins.en25.com^
 ||s2517.com^$third-party
 ||s2564.sc.origins.en25.com^
-||s2cr.net.mydays.de^
 ||s2d6.com^
 ||s2dudu.b2x.bet.br^
 ||s2s.adjust.com^
@@ -522552,7 +522051,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||scatteredstream.com^
 ||scc.carouselchecks.com^
 ||sccbpw.dress4less.bg^
-||sccdchb.net.mydays.de^
 ||scctrkom.creditcards.com^
 ||scd.iraniborkahaya.com^
 ||scd.zdg.com.br^
@@ -522575,7 +522073,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||scha.formbote.de^
 ||scheduling.qualifi.hr^
 ||scheels.com/metrics/
-||schema-registry-cloudstation-us-east-2.net.mydays.de^
 ||schemaapp.com/pagecount
 ||schetu.net^
 ||schibsted.com/autoTracker
@@ -522709,6 +522206,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||screechingstocking.com^
 ||screechingstove.com^
 ||screen13.com^$image
+||screenandhire.com^
 ||screenphotos.com^
 ||screenpopper.com/screenpopper.com/jsapi/v1.js$third-party
 ||screenpopper.com/screenpopper.com/s-hub/3739/5597/8bf39367509d252ad7d5b3c15a0cea64/8017/megascript.js$third-party
@@ -523635,7 +523133,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||securecookiesdustininfo.dustinhome.nl^
 ||securecookiesdustininfo.dustinhome.no^
 ||securecookiesdustininfo.dustinhome.se^
-||securecsr21.net.jumia.com.gh^
 ||secured.avon-news.com^
 ||secured.bitcoinira.com^
 ||secured.online.avon.com^
@@ -523802,7 +523299,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||securityannex.net/securityannex.net/static/q3buie0fw758dc9mp.min.js$third-party
 ||securityannex.net/securityannex.net/static/qerhjy4sclf05e76wvvt_j.app.js$third-party
 ||securityannex.net^
-||securitycsr31.net.jumia.com.gh^
 ||securityins.actonservice.com^
 ||securityintelligence.verint.com^
 ||securitymetrics.com^$3p
@@ -524056,6 +523552,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||seniorliving.wyndemerelcs.com^
 ||seniors.fairportbaptisthomes.org^
 ||senlvg.secretsdujeu.com^
+||senscal.com^
 ||sense.cliexa.com^
 ||sense.wearerasa.com^
 ||senser.the-wote.com^
@@ -524109,7 +523606,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||seo.tkc110.jp^
 ||seoab.io^
 ||seogift.ru^$3p
-||seologistics.net.mydays.de^
 ||seomonitor.ro^$3p
 ||seomoz.org^$3p
 ||seon.io^$3p
@@ -524125,7 +523621,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sephora-qa.branchstaging.com^
 ||sephora.com/js/ufe/isomorphic/thirdparty/fp.min.js
 ||sepialine.linkdsg.com^
-||sepidrabbit.net.mydays.de^
 ||sepvbm.fromyouflowers.com^
 ||sepyra.com^
 ||sequel.io^$third-party
@@ -528170,7 +527665,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||service-ad-image-ga-weighted.prd.pluto.tv^
 ||service-ad-impression-proxy-use1-1.prd.pluto.tv^
 ||service-api.flarelane.com^
-||service-deschutes.net.anwalt.de^
 ||service-umami.di4cpc.easypanel.host^
 ||service-webmaster.fr/cpt-visites/$3p
 ||service.account.adobe.com/log|
@@ -528178,7 +527672,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||service.athlon.com^
 ||service.bambus-parkett.de^
 ||service.bechtle.com^
-||service.belboon.com^
 ||service.charitiesaidfoundation.org.uk^
 ||service.collarity.com^
 ||service.ebusinessit.com^
@@ -528222,7 +527715,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||service4refresh.info^$third-party
 ||serviceacc.stape.dog^
 ||servicebell.com^$third-party
-||servicemgr-prfws.net.mydays.de^
 ||servicenotifications.lseg.com^
 ||serviceo.comcast.net^
 ||serviceo.xfinity.com^
@@ -532066,7 +531558,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||shieldlamp-ss.checkoutera.com^
 ||shiftdelete.net/api/olay|
 ||shiftdigitalapps.io^$third-party
-||shifttoafiles.net.mydays.de^
 ||shigotech.io^$third-party
 ||shimotsuke.co.jp^$removeparam=newsletter
 ||shimotsuke.co.jp^$removeparam=rankinghour
@@ -532435,7 +531926,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sierrakermit.com^
 ||siewif.mechacomi.jp^
 ||siewmi.uncommongoods.com^
-||sifhaafifah.net.mydays.de^
 ||sifik.muckbootcompany.com^
 ||sifomedia.se^$3p
 ||sift.com^$3p
@@ -532492,9 +531982,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||signalszone.com^
 ||signaltest-domain.stape.dev^
 ||signaturepod.com^
-||signed.csr12.net.anwalt.de^
-||signedcar21.net.jumia.com.gh^
-||signedpc1456.net.anwalt.de^
 ||signifyd.com/signifyd.com/api/company_toolkit.js$third-party
 ||signifyd.com/signifyd.com/bigcommerce/script-tag.js$third-party
 ||signifyd.com/signifyd.com/fp-web$third-party
@@ -532534,7 +532021,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||silkworm.westwoodmbc.org^
 ||silkyslumber.com^
 ||sillyscrew.com^
-||silver-cheetah.net.mydays.de^
 ||silverfish.djordjevanjek.com^
 ||silvergames.com/div/g.php?
 ||silvermob.com^$third-party
@@ -533053,7 +532539,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sl.sst.southlandcasino.com^
 ||sl.trycircle.com^
 ||sl4.signelaval.com^
-||slack-5-0-4.net.mydays.de^
 ||slack-edge.com/bv1-10/slack_beacon.
 ||slack.com/beacon/
 ||slack.com/clog/track/
@@ -533134,7 +532619,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||slipperyslope.mjolner.dk^
 ||slipstream.skyscanner.net^
 ||sljhc.lorex.ca^
-||slkr-development.net.mydays.de^
 ||slm1.leministere.ca^
 ||slogantrend.de^$3p
 ||slopesoap.com^
@@ -533219,7 +532703,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||smart-id.ca^$third-party
 ||smart-ip.net^$3p
 ||smart-pixl.com^$3p
-||smart-vue-7.net.mydays.de^
 ||smart-widget-assets.ekomiapps.de^$3p
 ||smart.boxtone.com^
 ||smart.homemadeliving.dk^
@@ -538800,7 +538283,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sohu.com^$removeparam=_trans_
 ||sohu.com^$removeparam=scm
 ||sohu.com^$removeparam=spm
-||soict.net.mydays.de^
 ||soilcontent.com^
 ||soilphotos.com^
 ||soimnu.nivki-park.com.ua^
@@ -539435,6 +538917,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sourcecode.pro^$3p
 ||sourcecodeapp.com^
 ||sourcecodeinfo.com^
+||sourceforge.net/software/visit?
 ||sourceforge.net/tracker/$~xhr
 ||sourceoak.com^
 ||sourcepoint-mms.aetv.com^
@@ -539724,7 +539207,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||special.matchtv.ru/fonbetkoef/assets/sportbox.js
 ||special.matchtv.ru^
 ||specialevent.informaengage.com^
-||specialized-support.net.mydays.de^
 ||specialreview.net^
 ||specialscissors.com^
 ||specialstat.com^$3p
@@ -539950,7 +539432,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sportsmansguide.com/scripts/vendor/at_
 ||sportsnearby.com^
 ||sportsseoul.com/news/site_log/
-||sportswebapi.net.mydays.de^
 ||sportswidows.com^
 ||sportybrains.com^
 ||sportyforum.com^
@@ -540021,7 +539502,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sproutinc.com^$third-party
 ||sproutingbag.com^
 ||sprtnd.com^
-||spruce-goose-bd.net.mydays.de^
 ||spruce.rapleaf.com^$3p
 ||sprysummit.com^
 ||spscah.hitachi-solutions.co.jp^
@@ -540041,6 +539521,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sptga.laduree.com^
 ||sptva.cancoq.com.br^
 ||sptva.rioestacion.app.br^
+||spudgap.com^
 ||spuhsswm.smiletrain.ph^
 ||spuriousair.com^
 ||spurioussquirrel.com^
@@ -544836,7 +544317,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ssl-zeit.met.vgwort.de^
 ||ssl.aafp.org^
 ||ssl.aafpfoundation.org^
-||ssl.affiliate.logitravel.com^
 ||ssl.appliedclinicaltrialsonline.com^
 ||ssl.brandlicensing.eu^
 ||ssl.cbinet.com^
@@ -552647,7 +552127,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stage.service.tiresplus.com^
 ||stage2.apps.iocnt.de^
 ||stage2.lebull.pl^
-||stage5.net.mydays.de^
 ||stageapplink.reki.tv^
 ||stagelink.lola.com^
 ||stagelink.supershare.com^
@@ -552663,7 +552142,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||staging-*.ispot.tv^
 ||staging-api.rottne.com^
 ||staging-c.vcty.co^
-||staging-car40.net.abomix.de^
 ||staging-go.getsquire.com^
 ||staging-link-ccontact.focuscura.com^
 ||staging-link.docyt.com^
@@ -552676,7 +552154,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||staging.findeck.link^
 ||staging.link.findeck.de^
 ||staging.narrateapp.com^
-||staging.payment.net.easyjet.com^
 ||staging.refer.wagr.us^
 ||staging.sazed2.embed3d.io^
 ||staging.velpa.pl^
@@ -556386,6 +555863,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||statad.ru/tracker.js
 ||statad.ru^$3p
 ||statad.ru^$third-party
+||statcatch.com^
 ||statclick.nate.com^
 ||statcollector.sidearmsports.com^$3p
 ||statcounter.com/counter/*.js
@@ -556403,7 +555881,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stathat.com^
 ||stathound.com^$3p
 ||static-*.plista.com/async.js$3p
-||static-798c79e.net.mydays.de^
 ||static-ads.zaloapp.com^
 ||static-assets.vanvast.nl^
 ||static-assets.vinted.com/datadome/
@@ -559546,7 +559023,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||steepsister.com^
 ||steepsquirrel.com^
 ||steepto.com^
-||stegarev.net.mydays.de^
 ||stehly.justfashionnow.com^
 ||stehz.bullybunches.ca^
 ||steiledema.boxnow.gr^$removeparam=/^lkws_/
@@ -559608,7 +559084,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stg-bnc-papago.naver.com^
 ||stg-data-collector.playbuzz.com^
 ||stg-deeplink.ring.md^
-||stg.beaufix.net.anwalt.de^
 ||stg.droctaviogrecco.com.br^
 ||stg.hutanwakaf.org^
 ||stg.norte-verde.cl^
@@ -559681,7 +559156,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stlog*-local.kakao.com^
 ||stlog.d.dmkt-sp.jp^
 ||stlog.dmarket.docomo.ne.jp^
-||stlsmo09.net.mydays.de^
 ||stm.aboutnet.gr^
 ||stm.auxis.com^
 ||stm.bellavia.gr^
@@ -559706,7 +559180,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stm.sunsetmusicshop.com.br^
 ||stm.thechedielgouna.com^
 ||stm.vanglaze.uk^
-||stmarys.net.mydays.de^
 ||stmetrics.bbva.com.ar^
 ||stmetrics.bbva.com.co^
 ||stmetrics.bbva.de^
@@ -560373,9 +559846,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||studeersnel.nl/27m703Hm/init.js
 ||student.drphiliptisdall.com^
 ||studentadvantage.actonservice.com^
-||studiesbangladesh-swagger.net.anwalt.de^
-||studiesbangladesh.www.net.anwalt.de^
-||studiesbangladeshsre.net.anwalt.de^
 ||studio-api.prod.suno.com/api/statsig/
 ||studio.impactsoundworks.com^
 ||studio.innovativemediagroupllc.com^
@@ -560384,6 +559854,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||studio.osstudio.dk^
 ||studioalkaline.com^
 ||studioibi.ibijus.com^
+||studioportray.com^
 ||studiostack.com^$3p
 ||studocu.com/27m703Hm/init.js
 ||study.jcu.edu.au^
@@ -561073,7 +560544,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sw.sherwoodkids.com^
 ||sw.stilewo.de^
 ||sw.vidmoly.
-||sw2.net.mydays.de^
 ||sw88.24kitchen.bg^
 ||sw88.24kitchen.com.hr^
 ||sw88.24kitchen.com.tr^
@@ -561662,7 +561132,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||system.affiliate-marketing-hamburg.de^
 ||system.j5media.de^
 ||system.nefiber.com^
-||system.netsalesmedia.pl^
 ||systemed.fr/itya.js
 ||systemone.net^
 ||systemssummit.com^
@@ -563034,7 +562503,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||taco.wahaca.co.uk^
 ||tacoda.net^
 ||tacojournal.com^
-||tacsc.net.anwalt.de^
 ||tacticalrepublic.com^
 ||tad.tygem.com^
 ||tadex.id^$third-party
@@ -563877,7 +563345,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||takin.cors.digital^
 ||takingbackjuly.com^
 ||takqyi.laurenhi.jp^
-||tala.net.anwalt.de^
 ||taldpq.francfranc.com^
 ||talent-stage.intuit.com^
 ||talent.aonunited.com^
@@ -565125,7 +564592,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tellystick-ss.checkoutera.com^
 ||tellystick-ss.topashopo.com^
 ||tellytuner-ss.checkoutera.com^
-||telnet8.net.mydays.de^
 ||telsmith.actonservice.com^
 ||telstra.com.au^$third-party
 ||telstraphonewords.actonservice.com^
@@ -565322,11 +564788,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||test-lp-helloconsumercellularcom.hello.consumercellular.com^
 ||test-lp-preset.ssb.test.ajo.adobe.com^
 ||test-lp.m2.disneydestinations.com^
-||test-proj-qa-kp8hsy.net.mydays.de^
-||test-proj-qa-m4rpvl.net.mydays.de^
-||test-proj-qa-nh53ir.net.mydays.de^
-||test-proj-qa-qviwo4.net.mydays.de^
-||test-proj-qa-yg7rvw.net.mydays.de^
 ||test-share.glorify-app.com^
 ||test-ss.wyld.health^
 ||test-stape.bootsschule4.de^
@@ -565391,7 +564852,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||test.takedwn.ws^
 ||test.tdc.dev.cjmadobe.com^
 ||test.test.unia.ch^
-||test.testing1.net.easyjet.com^
 ||test.thei.co^
 ||test.thomsonreuters.com^
 ||test.torrentfreak.com^
@@ -565439,7 +564899,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||testing.news.hims.com^
 ||testing.ricoh-europe.com^
 ||testing.stape.monster^
-||testing1-csr21.net.abomix.de^
 ||testing123.inbound.e2e.cjmadobe.com^
 ||testing123.s.pnc.com^
 ||testingmetriksbre.ru^
@@ -565458,7 +564917,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||testnginxrequest.stape.dev^
 ||testreferral.upay.lk^
 ||testsocial.eduthrill.com^
-||testsystem.net.easyjet.com^
 ||testtarget.jeep.com^
 ||testz.ps.test.ajo.adobe.com^
 ||tetd.disapo.de^
@@ -565869,7 +565327,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||thrive.berlowrahman.scot^
 ||thrive.metagenics.com^
 ||thrivingmarketplace.com^
-||thrombus.net.anwalt.de^
 ||thron.com/shared/plugins/tracking/
 ||thronecdn.com/analytics/
 ||thrtle.com/thrtle.com/insync$third-party
@@ -565895,7 +565352,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tiara.gl.kakao.com^
 ||tiara.kakao.com^
 ||tiava.com/js/analytics
-||tic.net.anwalt.de^
 ||tick.builtnoble.dev^
 ||tick.kidfriendly.ai^
 ||tick.sculch.app^
@@ -566027,7 +565483,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||time.com^$removeparam=iid
 ||time.is/img/nod.png
 ||time.metimespain.com^
-||time.net.anwalt.de^
 ||time1.me^$3p
 ||time4shopping.com.ua/api/api.php/stat
 ||timeclock.mytoolr.com^
@@ -566048,7 +565503,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||timo.hotel-winzer.at^
 ||timon.zijieapi.com^
 ||timsinsider.loyalty.timhortons.ca^
-||timult.net.mydays.de^
 ||tinb.net^$3p
 ||tingfm.com^$removeparam=from
 ||tingot.com^$third-party
@@ -566853,7 +566307,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||todeye.southernhomes.com.au^
 ||todeye2.saqualityhomeimprovements.com.au^
 ||todomercadoweb.es/pixel
-||todor1.net.mydays.de^
 ||toekmm.llud.co.kr^
 ||toeopa.doutornature.com^
 ||tof.perfectworld.com/public/js/stat-tof-perfectworld-
@@ -567067,11 +566520,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||toptracker.ru/buttons/counter.gif
 ||toptracker.ru^$3p
 ||topu.rangdhonubd.com^
-||tor341-385-gra.net.mydays.de^
-||tor360-489-pda.net.mydays.de^
-||tor45-77-gre.net.mydays.de^
-||tor46-62-pdd.net.mydays.de^
-||tor80-107-pda.net.mydays.de^
 ||torbit.com^$3p
 ||torbobit.net/js/analytics/
 ||torhosting.net^
@@ -567148,7 +566596,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||toyokeizai.net/op/analytics.js
 ||toyota.com/analytics/
 ||toyota.jp/pages/contents/include/common/js/tjp_beacon.js
-||toyotacf.net.mydays.de^
 ||toys.kongessloejd.be^
 ||toys.kongessloejd.ch^
 ||toys.kongessloejd.com^
@@ -568216,7 +567663,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tr.nati02d.espmp-aufr.net^
 ||tr.nespresso.com^
 ||tr.nespresso.mailsservices.com^
-||tr.netsalesmedia.pl^
 ||tr.networkpropertybuyers.co.uk^
 ||tr.new.offres-cartegie.fr^
 ||tr.news-abweb.com^
@@ -570950,7 +570396,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tracking.cslesim.com^
 ||tracking.csob.cz^
 ||tracking.cspire.com^
-||tracking.csr12.net.easyjet.com^
 ||tracking.culliganakroncanton.com^
 ||tracking.culturalinsurance.com^
 ||tracking.cumaskincare.com^
@@ -572283,7 +571728,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||trackingssl.vivay.be^
 ||trackingssl.yongo.be^
 ||trackingsst.der-grashuepfer-shop.de^
-||trackingstaff-cacheeuw-meet-git.net.mydays.de^
 ||trackingstape.chicoplay.com.br^
 ||trackingstape.lifechill.com.br^
 ||trackingtm.usecigadesign.com.br^
@@ -572624,6 +572068,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||trailheadapp.com^$3p
 ||trailinvestigator.com/js
 ||trailinvestigator.com^
+||trailsec.com^
 ||train.jtryonconsulting.com^
 ||training.hager.co.uk^
 ||training.hager.com^
@@ -572674,7 +572119,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||transportation.external.conduent.com^
 ||transportation.external.xerox.com^
 ||transporter.makemytrip.global^
-||trantri.net.mydays.de^
 ||trap.skype.com^
 ||trappcloudservices.trapptechnology.com^
 ||trapptech.actonservice.com^
@@ -574109,7 +573553,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||trovo-tag.com^
 ||troypoint.com/wp-admin/admin-ajax.php?action=geoip_detect
 ||trozr.bulltru.com^
-||trpkktzakr.easyjet.com.cpanel.net.easyjet.com^
 ||trpzjj.hrkgame.com^
 ||trr.go.shanedutka.com^
 ||trrk.flirtbate.com^
@@ -574163,7 +573606,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||trumba.com^
 ||truoptik.com^
 ||trupda.m3automacao.com.br^
-||trust-offline.net.mydays.de^
 ||trust-provider.com^*/trustlogo.js$3p
 ||trust.flexpay.io^
 ||trust.mitutoyo.com^
@@ -574206,7 +573648,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||trustx.org^
 ||trusty-shovel-1234.paul-f22.workers.dev^$domain=sfist.com
 ||trustzonevpn.info/r.php$removeparam=RID
-||truth.net.mydays.de^
 ||truthsocial.com/instance/innovid.js
 ||truthsocial.com^$third-party
 ||truvidplayer.com^$third-party,domain=~trvdp.com
@@ -574499,7 +573940,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tst-link-ccontact.focuscura.com^
 ||tst.reinke-photovoltaik.de^
 ||tst.smartdiet.bg^
-||tst39.net.mydays.de^
 ||tstmh.eatmezcla.com^
 ||tsu.finbeam.ch^
 ||tsu.rileygrey.com^
@@ -574765,7 +574205,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||turbovpn.com/api/mms/analytics/v1/events|
 ||turkcell.com.tr/static_lib/assets/scripts/turkcell/google-analytics^
 ||turkey.tella.tv^
-||turkish.net.anwalt.de^
 ||turkiyegazetesi.com.tr/item/hit?
 ||turn.com^$3p
 ||turn.com^$third-party,domain=~amgdgt.com|~tidaltv.com
@@ -575016,7 +574455,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tycollectproxy.tiyalive.com^
 ||tycys.wayfarersd.com^
 ||tygem.com/js/tad/tadlog.min.js
-||tyger.net.anwalt.de^
 ||tygxrhaf.mestreemantepastos.com^
 ||tyjspv.bakalavr-magistr.ru^
 ||tykecl.niche-a-chien.com^
@@ -575188,7 +574626,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||uamhf.livesans.com^
 ||uampxb.bronnitsy.com^
 ||uamult.biboya.com.tr^
-||uandmyfuture.net.anwalt.de^
 ||uanhlb.jacquie.com.au^
 ||uanoa.rebelstork.com^
 ||uanxss.klingel.cz^
@@ -575202,7 +574639,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||uat-client.belairdirect.com^
 ||uat-client.intact.ca^
 ||uat-client.nbc-insurance.ca^
-||uat-dub-sc1-green.tc-nonprod.net.easyjet.com^
 ||uat-link.covve.com^
 ||uat-scanner-link.covve.com^
 ||uat-stape.andertons.co.uk^
@@ -575217,7 +574653,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||uatrewards-my.greateasternlife.com^
 ||uatrewards-sg.greateasternlife.com^
 ||uatshare.entertainment.com^
-||uauline.net.mydays.de^
 ||uauwsp.warentuin.nl^
 ||uawefo.guylook.co.kr^
 ||uawuau.thejulius.co.kr^
@@ -575287,7 +574722,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ubykct.teufel.ch^
 ||ubyutmey.www.idolcam.com^
 ||ubzdk.opopop.com^
-||uc-cucm-tftp3-ap.net.mydays.de^
 ||uc-file.at.ua/stat/$3p
 ||uc.cn/collect?
 ||uc.shiprocket.in/v1/track/
@@ -575307,7 +574741,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ucguq.shopsaloncity.com^
 ||uchai.beprepared.com^
 ||ucheba.ru/js/webstat.js
-||uchiyama.net.anwalt.de^
 ||uchnm.sugarbabiesinc.com^
 ||uciservice.com/adinfo^
 ||ucjmncxp.apollofinans.no^
@@ -575565,7 +574998,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||uhmpda.sunlocation.com^
 ||uhmzr.andcollar.com^
 ||uhn9.up-france.fr^
-||uhnec.net.mydays.de^
 ||uhngoc.revolveclothing.es^
 ||uhoh.etke.cc^
 ||uhpio.activatedyou.com^
@@ -575580,7 +575012,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ui-portal.de/prompt/permission/latest/tracking.min.js
 ||ui-portal.de^
 ||ui.belboon.com^
-||ui.net.idealo-partner.com^
 ||ui.rottne.com^
 ||uiadz.fajastributo.com^
 ||uibmlt.blankclothing.ca^
@@ -576013,7 +575444,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||unanimis.co.uk^
 ||unarmedindustry.com^
 ||unative.com^$3p
-||unauthorized-58.net.mydays.de^
 ||unav.mycollegeoptions.org^
 ||unbcky.gloeilampgoedkoop.nl^
 ||unbecominghall.com^
@@ -576043,7 +575473,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||uncocleypercha.com^$third-party
 ||uncommonalias.com^
 ||uncoveredexpert.com^
-||uncoveripn.net.mydays.de^
 ||uncrj.organicbasics.com^
 ||und-cdns.truefitcorp.com/fitrec/und/js/fitrec.js
 ||underdogmedia.com^$third-party
@@ -576243,7 +575672,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||update.purina.com^
 ||update.taptarget.io^
 ||update.tcsg.edu^
-||updateaccesssmokeplanet.net.mydays.de^
 ||updates.aem.org^
 ||updates.conexpoconagg.com^
 ||updates.gaylordhotels.com^
@@ -576255,7 +575683,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||upeoxa.fashionroom.gr^
 ||upfmqr.carmensteffens.com.br^
 ||upgrad.com^$removeparam=UTM_MEDIUM
-||upgrade-debugassetsjira-start-clients.net.mydays.de^
 ||upgradeyoga.com^
 ||upi.com/story/stat/
 ||upl.daytodate.com^
@@ -576469,17 +575896,13 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||us.onkyo.actonservice.com^
 ||us.pdc.micloud.xiaomi.net.iberostar.com^
 ||us.ricoh-usa.com^
-||us.ssh.csr21.net.easyjet.com^
 ||us.tags.newscgp.com^
 ||us.urbansoccer.fr^
 ||us.verlori.com^
 ||us.web3-lab.com*/*/stats
 ||us.wingsfit1.com^
 ||us.wwoous.com^
-||us01siphk0b.net.mydays.de^
-||us01xmpp-ngxsrv13.net.mydays.de^
 ||us04logfiles.zoom.us^
-||us15cnst2.net.mydays.de^
 ||us2widget.nimblecommerce.com^$3p
 ||us3widget.nimblecommerce.com^$3p
 ||usa.asset.d5techs.com/script/track.min.js
@@ -576614,7 +576037,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||usivbt.qoo10.com^
 ||usizy.com/external/pageview
 ||usjjt.belfurniture.com^
-||uskeladc01.net.mydays.de^
 ||uslandingpage.ajo20us.adls.adobevlab.com^
 ||uslandingpage.ajo22us.adls.adobevlab.com^
 ||uslandingpage.ajo24us.adls.adobevlab.com^
@@ -577435,7 +576857,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||v*.astar.bz/*/ping.gif
 ||v*.sitecounter.site^$3p
 ||v-collector.dp.aws.charter.com^
-||v-ecam.net.mydays.de^
 ||v-t.topya.com^
 ||v.aboutsmile.lt^
 ||v.adblockultimate.net^
@@ -577482,8 +576903,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||v12group.com^
 ||v13n2rn8qk4zp.10-4.dk^
 ||v16m-default.akamaized.net.iberostar.com^
-||v2-dbs-git.net.mydays.de^
-||v2-elasticbeanstalkconfig22.net.mydays.de^
 ||v2.afilio.com.br/lead.php
 ||v2.afilio.com.br^
 ||v2.diva.sa^
@@ -577522,7 +576941,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||vale.valevaleriapottery.com^
 ||valencia-beacons.xumo.com^
 ||valentin.cool-shoe.com^
-||valet-p1-ksc1b.net.mydays.de^
 ||validate.appsflyer.com^
 ||validate.onecount.net/js/v_sb.js
 ||validate.onecount.net/onecount/automation/a.php?__cuuid=
@@ -577697,7 +577115,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||vdhzt.bigassluxuries.com^
 ||vdijpo.famm.us^
 ||vdivrv.gift-shop.jp^
-||vdjhgg.net.mydays.de^
 ||vdjkkr.quiksilver.com.br^
 ||vdkhv.lacoste.com^
 ||vdkjfd.hottopic.com^
@@ -577827,11 +577244,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||veqvek.thebeaverton.com^
 ||veqvek.theloop.ca^
 ||veqvek.tsn.ca^
-||ver-cuevana3-creed3-pelicula-online-y-latino.net.mydays.de^
 ||ver.ocontabil.com^
 ||veradata.network^
 ||veranstaltungen.ligaderroboter.de^
-||veravatar2elsentidodelagua1.net.mydays.de^
 ||verbacademy.com^
 ||verbraucherzentrale.de/plugins/HeatmapSessionRecording/
 ||vercel-analytics.com^$3p
@@ -577873,7 +577288,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||veritas.invivohealthcare.com^
 ||verizon-branch.locationlabs.com^
 ||verizonmedia.com^$third-party,domain=~24-7.pet|~247.vacations|~5min.com|~5to1.com|~aabacosmallbusiness.com|~ad.com|~adap.tv|~adsonar.com|~adtech.de|~adtechjp.com|~adtechus.com|~advertising.com|~ahoo.com|~alephd.com|~alfrasha.com|~alltheweb.com|~altavista.com|~anyprice.com|~aol.ca|~aol.co.uk|~aol.com|~aol.de|~aol.fr|~aol.jp|~aolcdn.com|~aolp.jp|~aolsearch.com|~atdn.net|~athenz.cloud|~athenz.io|~athenz.net|~athenz.org|~atwola.com|~autoblog.com|~autos.parts|~autos24-7.com|~baby.guide|~blogsmithmedia.com|~bluelithium.com|~brightroll.com|~btrll.com|~buildseries.com|~cashay.com|~chowist.com|~citypedia.com|~contactnumberyahoosupport.com|~contactyahoosupport.com|~contactyahoosupport.us|~convertro.com|~couponbear.com|~diylife.com|~dvd4arab.com|~engadget.com|~enow.com|~fashion.life|~fast.rentals|~find.furniture|~flurry.com|~foodbegood.com|~furniture.deals|~gamer.site|~geocities.com|~glamorbank.com|~going.com|~golocal.guru|~greendaily.com|~health.zone|~health247.com|~homesessive.com|~hostingprod.com|~housingwatch.com|~insurance24-7.com|~intoautos.com|~job-sift.com|~joystiq.com|~js7k.com|~jsyk.com|~kimo.com|~kimo.com.tw|~kitchepedia.com|~know-legal.com|~launch.com|~learn-247.com|~lexity.com|~love.com|~luminate.com|~luxist.com|~majdah.com|~makers.com|~makersconference.com|~maktoob.com|~maktoobblog.com|~money-a2z.com|~mqcdn.com|~mybloglog.com|~mydaily.com|~netdeals.com|~netfind.com|~netscape.com|~nexage.com|~oath.cloud|~oath.com|~oathadplatform.com|~oathadplatforms.com|~oathssp.com|~ouroath.com|~overture.com|~parentdish.ca|~pets.world|~pictela.net|~pollster.com|~pulsemgr.com|~rivals.com|~rmxads.com|~rocketmail.com|~ryot.org|~ryotlab.com|~ryotstudio.co.uk|~ryotstudio.com|~searchjam.com|~see-it.live|~shelterpop.com|~shopfone.com|~sport-king.com|~sport4ever.com|~sre-perim.com|~streampad.com|~stylelist.com|~tastefullyoffensive.com|~teamaol.com|~tech24.deals|~tech247.co|~techcrunch.cn|~techcrunch.com|~tecnoactual.net|~thatsfit.ca|~thegifts.co|~think24-7.com|~thisisoath.com|~travel4arab.com|~uplynk.com|~verizonmedia.co.nz|~verizonmedia.com.au|~videovore.com|~vidible.tv|~viral.site|~vzbuilders.com|~when.com|~wmconnect.com|~wow.com|~wretch.cc|~y7mail.com|~yahoo.bg|~yahoo.ca|~yahoo.cn|~yahoo.co.in|~yahoo.co.nz|~yahoo.co.th|~yahoo.co.uk|~yahoo.com|~yahoo.com.ar|~yahoo.com.au|~yahoo.com.br|~yahoo.com.cn|~yahoo.com.es|~yahoo.com.hk|~yahoo.com.mx|~yahoo.com.my|~yahoo.com.ph|~yahoo.com.sg|~yahoo.com.tw|~yahoo.com.vn|~yahoo.de|~yahoo.ee|~yahoo.es|~yahoo.finance|~yahoo.fr|~yahoo.hk|~yahoo.hu|~yahoo.ie|~yahoo.in|~yahoo.it|~yahoo.mx|~yahoo.net|~yahoo.ph|~yahoo.pt|~yahoo.sg|~yahoo.tw|~yahoo7.com.au|~yahooapis.com|~yahoobillboard.com|~yahoodns.net|~yahooemailsupport.us|~yahoofinance.com|~yahoofs.com|~yahoohealth.com|~yahoomail.com|~yahoomusic.com|~yahooosupport.com|~yahoosandbox.com|~yahoosearch.com|~yahoosmallbusiness.com|~yahoosportsbook.com|~yahoostyle.com|~yahootechsupportnumber.com|~ycorpblog.com|~yho.com|~yieldmanager.com|~yieldmanager.net|~yimg.com|~ymail.com|~yqlblog.net|~ysearchblog.com|~yusercontent.com|~zenfs.com
-||versatrans62.net.mydays.de^
 ||verseballs.com^
 ||versioncheck.addons.mozilla.org^$xhr,removeparam=appID
 ||versium.com^$third-party
@@ -578327,7 +577741,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||vipimo.accessbdd.com^
 ||vipimo.hohenlohe.de^
 ||vipimo.oplayo.com^
-||vipredirectaccept-domain.net.mydays.de^
 ||vipsj.zgallerie.com^
 ||vipstatic.com/mars/
 ||vipwao.nutrimuscle.com^
@@ -578347,7 +577760,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||virbe.sokolovelaw.com^
 ||virgilio.it/clientinfo.gif?
 ||virgilio.it/js/web-vitals-evnt/tracking.js
-||virgin1.net.mydays.de^
 ||virgingames.com/tracker/
 ||virginmedia.co.uk^$third-party
 ||virginmedia.com^*/analytics/
@@ -578702,7 +578114,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||vivocha.com^$3p
 ||vivociti.com/images/$3p
 ||vivodemisrentas.net^$third-party
-||vivpic.net.mydays.de^
 ||vixenlive.com/api/metrics
 ||vizcloud.co/ping/
 ||vizisense.net^$3p
@@ -578922,7 +578333,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||vnqtp.ziptowntees.com^
 ||vnqwpv.i-nobori.com^
 ||vnrcl.axistelaviv.com^
-||vnsd26.net.mydays.de^
 ||vntsm.com^
 ||vnufd.mixedupnutbutter.com^
 ||vnuqu.fentybeauty.co.uk^
@@ -578962,7 +578372,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||voidgoo.com^
 ||voipbuster.com^$third-party
 ||voiply.actonservice.com^
-||voipytecnologia.net.mydays.de^
 ||voiqe.nursinghomeabusecenter.com^
 ||vois.vodafone.com^
 ||voisetech.com^$third-party
@@ -578997,7 +578406,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||voluumtlkrnarketing.com^$3p
 ||voluumtrk3.com^
 ||volvelle.tech^
-||volvotrucks-io.net.mydays.de^
 ||von.sexylib.com^
 ||vonagebusiness.telesphere.com^
 ||vonazon.actonservice.com^
@@ -579286,7 +578694,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||vukhnk.parfuemerie-pieper.de^
 ||vukqyo.lecoqfuneraire.fr^
 ||vulcmk.lapomme.co.kr^
-||vulnerabilitiespic.net.mydays.de^
 ||vulture.bettershore.com^
 ||vulture.lagosdesaliencia.com^
 ||vunem.tentree.ca^
@@ -579654,7 +579061,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wahid.elementorit.com^
 ||wahoha.com^$third-party
 ||wait.re^
-||waitinglistsale.net.mydays.de^
 ||waitingnumber.com^
 ||waitrose.com/gDaVC7/
 ||waixpa.supriagora.com.br^
@@ -579662,6 +579068,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wal.wolfram.com^
 ||walbusch.de^$ping
 ||walgreens.sc.omtrdc.net^
+||walkingsmiles.com^
 ||walkourworld.com^
 ||walla.co.il/CountsHP.asp?
 ||walla.co.il/impression/
@@ -579750,7 +579157,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||washbanana.com^
 ||washing.livingstonpressurewashing.com^
 ||washingtonpost.com^$removeparam=itid
-||washio.net.mydays.de^
 ||washlaundry.actonservice.com^
 ||wasiz.com^
 ||wasm.stream
@@ -580043,7 +579449,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||web-sdk-cdn.singular.net^
 ||web-sdk.aptrinsic.com^
 ||web-sdk.aptrinsic.com^3p
-||web-seo05.net.mydays.de^
 ||web-stat.com^
 ||web-stat.fr^$3p
 ||web-stat.net^$3p
@@ -580408,7 +579813,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||webapp.post.sb1sornorge.no^
 ||webapp.post.sr-bank.no^
 ||webapp.uat.test.sparebank1.no^
-||webappdnewzoo.net.mydays.de^
 ||webassign.net/services/cubby/bff/analytics
 ||webaus.dw-shop.de^
 ||webaus.test.dw-shop.de^
@@ -580420,7 +579824,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||webc2s.pubgw.yahoo.com^
 ||webcamsbabe.com/js/s.js
 ||webcare.byside.com/agent/usert_agent.php
-||webcast16-normal-probe-useast1a.net.mydays.de^
 ||webcasts.de.ni.com^
 ||webcasts.partnermcafee.com^
 ||webclarion.com^
@@ -580626,7 +580029,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||weblog.zdnet.co.kr^
 ||weblog2.eseoul.go.kr^
 ||weblogger-wss.cool*cloud.com^
-||webmaeurekal.net.mydays.de^
 ||webmail.carte-gr.total.fr^
 ||webmail.eyecarebeautytips.com^
 ||webmail.happ.social^
@@ -580680,7 +580082,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||webpushstat-sgp.engagelab.com^
 ||webpushstat.api.engagelab.cc^
 ||webrazzi.com/api/post/stats
-||webrecetasculinarias.net.mydays.de^
 ||webreports.nature.org^
 ||webreseau.com/impression.asp?
 ||webs.hammacher.com^
@@ -581082,7 +580483,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wellsfargo.com/jenny/
 ||wellsfargo.com/tas|
 ||wellsfargo.com/tracking/
-||welltok.net.mydays.de^
 ||welove.craftinglove.com^
 ||welove.deiters.de^
 ||welove.foto-mundus.de^
@@ -581222,7 +580622,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||whatif.se.adobe.com^
 ||whatif.uk.adobe.com^
 ||whatismyip.win^$3p
-||whatsapp-chatd-msgr-p4-edge-shv-01-frx5.net.mydays.de^
 ||whatsinforme.theaclub.de^
 ||whattomine.com/stats
 ||whcmij.altitude-sports.com^
@@ -581393,7 +580792,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wifi.inflightinternet.com/abp/rest/v1/data
 ||wifi.inflightinternet.com/app/analytics/dynatrace.js^
 ||wifionboard.com^
-||wifix-config.net.mydays.de^
 ||wigetmedia.com^
 ||wiggydogshop-ss.checkoutera.com^
 ||wigkxx.jetcost.com^
@@ -581433,7 +580831,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wimi.brashstudios.com^
 ||win.staticstuff.net^
 ||win.tanglego.com^
-||win33.affiliate.logitravel.com^
 ||windbeetle.com^
 ||windflamesky.com^
 ||winding-hurt.com^$third-party
@@ -581463,7 +580860,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||winstonsalembusinesssettlement.e.epiqnotification.com^
 ||winsurbox.com^
 ||winter.mebelelite.pl^
-||winter.net.penny.de^
 ||wintorrents.ru/templates/WinTorentsNew/images/gp.jpg
 ||wioaavu.enkay.com^
 ||wipe.de^
@@ -581680,7 +581076,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wolf-327b.com^$third-party
 ||wolf.novel.io^
 ||wolf.samarasousa.com^
-||wolfen.net.anwalt.de^
 ||wolfram.com/common/javascript/analytics.js
 ||wolfram.com/common/javascript/wal/latest/walLoad.js
 ||wolterskluwer.met.vgwort.de^
@@ -581741,7 +581136,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||woqcfy.sony.ru^
 ||wordchip.com^
 ||wordpress.com/geo/
-||wordpress.csr21.net.home24.fr^
 ||wordsthatfit.com^
 ||wordstream.com^$third-party
 ||worek.littleloft.ch^
@@ -581777,7 +581171,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||workplacewellbeingshow.ubm-events.com^
 ||workshop.stronde.com^
 ||workshop.workshop.adobesandbox.com^
-||workshoprestore.net.mydays.de^
 ||workspace.velpa.pl^
 ||workspacesolutions.gos1.com^
 ||workwithdrones.com^
@@ -582115,7 +581508,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ww0s.airtours.de^
 ||ww0s.robinson.com^
 ||ww0s.tui.com^
-||ww1.net.home24.fr^
 ||ww11.kohls.com^
 ||ww2.ads-on-line.com^
 ||ww2.businessgrouphealth.org^
@@ -582156,12 +581548,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www-110.aig.com^
 ||www-171.aig.com^
 ||www-172.aig.com^
-||www-20-3.net.mydays.de^
 ||www-adobe.384.co.jp^
 ||www-backend.strinova.com/api/common/uid
 ||www-backend.strinova.com/api/common/uid|
-||www-container.net.anwalt.de^
-||www-devops.net.mydays.de^
 ||www-ebis.384.co.jp^
 ||www-ebis.surpasslog.com^
 ||www-google-analytics.l.google.com^
@@ -582205,7 +581594,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www.adgtrk.com^
 ||www.adpinfo.com^
 ||www.adtrkvc.com^
-||www.affiliate.logitravel.com^
 ||www.afternoonmeeting.com^
 ||www.agile-company-247.com^
 ||www.agile-company-365.com^
@@ -582233,7 +581621,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www.anritsu-apsr-response.com^
 ||www.aonunited.com^
 ||www.ape78cn2.com^
-||www.appassets.androidplatform.net.iberostar.com^
 ||www.apps.iocnt.de^
 ||www.aqedsw4.com^
 ||www.aran9midi.com^
@@ -582426,7 +581813,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www.eventcapture06.com^
 ||www.eventim.*/orchestra/
 ||www.ever-track-51.com^
-||www.exing.net.jumia.com.gh^
 ||www.explore-123.com^
 ||www.eyecarebeautytips.com^
 ||www.fasttrack.fr^
@@ -582447,7 +581833,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www.formulrr.co.uk^
 ||www.fovissstejavercancun.com^
 ||www.frog9alea.com^
-||www.front.net.anwalt.de^
 ||www.futureofcoffee.com^
 ||www.galaxus.de^$removeparam=pcscpId
 ||www.game9time.com^
@@ -582553,7 +581938,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www.jody0sora.com^
 ||www.josh7cuba.com^
 ||www.jsnzoe301m.com^
-||www.kantoneng.com.websitedesignroom.net.mydays.de^
 ||www.keet1liod.com^
 ||www.keyade.fr^
 ||www.kick1pore.com^
@@ -582679,7 +582063,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www.nepinplainsight.com^
 ||www.net.asambeauty.com^
 ||www.net.kg^$3p
-||www.net.spanien.de^
 ||www.network-handle.com^
 ||www.newscatalanaoccidente.com^
 ||www.newsgrupocatalanaoccidente.com^
@@ -582710,7 +582093,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www.okc-5191.com^
 ||www.omcservicessales.com^
 ||www.on24-webinars.co.uk^
-||www.online.net.anwalt.de^
 ||www.operationintelligence7.com^
 ||www.optimum-xyz.com^
 ||www.orionkeraily.fi^
@@ -582994,9 +582376,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www.zcbmn14.com^
 ||www.zmxncb5.com^
 ||www.zxcvb23.com^
-||www0-49.net.mydays.de^
 ||www002.commutil.kr/adlog/adlog_arrviewset.php
-||www1-6-1.net.mydays.de^
 ||www1.3dcent.com^
 ||www1.autopartscorner.com^
 ||www1.autopartsdeal.com^
@@ -583163,13 +582543,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||www91.intel.in^
 ||www91.intel.la^
 ||www91.intel.pl^
-||wwwgewinnspiel.net.abomix.de^
 ||wwwmetricssl.visitflorida.com^
 ||wwwpromoter.com^
 ||wwwstat.rz.uni-leipzig.de^
 ||wwww.kickasst.help^
 ||wwzdid.adzuna.de^
-||wx.net.anwalt.de^
 ||wxaaqr.plusdental.de^
 ||wxbaal.ecosa.com.hk^
 ||wxebye.aboutyou.hu^
@@ -583372,12 +582750,10 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||xcafe.com/track/impression?
 ||xcar.com.cn/exp/
 ||xcedwa.contactsdirect.com^
-||xcelsior.net.anwalt.de^
 ||xcenxmcm.qctradgard.se^
 ||xcgmuc.autotie.fi^
 ||xcgpdf.beautygarage.jp^
 ||xcgzme.mnogomebeli.com^
-||xchangehub.net.mydays.de^
 ||xchhxn.kitchenaid.com.br^
 ||xcjxbn.campingdelocean.fr^
 ||xckxrn.endriss.de^
@@ -583656,7 +583032,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||xnasldata-63224ea7ba.apps.iocnt.de^
 ||xnbjsc.travelwith.jp^
 ||xncyme.chungsosin.com^
-||xnectionposs.net.mydays.de^
 ||xnewsletter.de/count/counter.php?
 ||xngjk.bfreeaustralia.com.au^
 ||xnkcgu.bussgeldkatalog.de^
@@ -583908,7 +583283,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||xxjviddttde.trailerdeleshop.dk^
 ||xxkjak.reddoorz.com^
 ||xxlcj.dfdancestudio.com^
-||xxljob-csr31.net.jumia.com.gh^
 ||xxlrk.discountfilters.com^
 ||xxmckl.proidee.co.uk^
 ||xxonub.careofcarl.no^
@@ -584040,7 +583414,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||y194.asics.com^
 ||y197.standardspeaker.com^
 ||y2down.cc/cdn-cgi/trace
-||y35wrujasg-ldap.net.mydays.de^
 ||y494.wdsu.com^
 ||y4e04gql5o1b.www.nookgaming.com^
 ||y5kvsuy8wr7c.com^
@@ -584295,7 +583668,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ydzlen.mebloo.pl^
 ||ye.dun.163yun.com^
 ||yebvpc.gardengoodsdirect.com^
-||yed.net.mydays.de^
 ||yeet.slackmojai.com^
 ||yefktd.avito.ru^
 ||yegegn.ecareerfa.jp^
@@ -584867,7 +584239,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ytsa.net^$third-party
 ||ytwtxi.beautybio.com^
 ||ytxpnx.shokunosoyokaze.com^
-||ytyzjsxd7qj4.net.mydays.de^
 ||ytzjwq.eskcare.com^
 ||ytzsc.mermaidoffduty.com^
 ||ytzvdp.sc.or.kr^
@@ -584880,7 +584251,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||yume.com^$third-party,domain=~1rx.io|~allmovie.com|~allmusic.com|~burstnet.com|~gwallet.com|~po.st|~rhythmone.com|~sidereel.com|~yumenetworks.com
 ||yumenetworks.com/dynamic
 ||yumenetworks.com^$third-party,domain=~1rx.io|~allmovie.com|~allmusic.com|~burstnet.com|~gwallet.com|~po.st|~rhythmone.com|~sidereel.com|~yume.com
-||yumeu20.net.mydays.de^
 ||yummylink.funcapital.com^
 ||yummymacaroni.com^
 ||yumpu.com^$third-party
@@ -584894,7 +584264,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||yuno.sordux.com^
 ||yuno2.at3na.com^
 ||yuno2.kiuvix.com^
-||yunsou.net.mydays.de^
 ||yuoyan.finanzen.de^
 ||yupoyh.fashionforhome.de^
 ||yupp.ai/api/log-event
@@ -585076,7 +584445,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||yzyzh.milkshakehairpro.com^
 ||yzyzh7twaa3j3lg2.undiaenlausj.com^
 ||yzzqza.vanillashu.co.kr^
-||z-p3-rupload-ecv.net.mydays.de^
 ||z.aigirlfriends.ai^
 ||z.auvik.com^
 ||z.barkertime.com^
@@ -585141,7 +584509,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zahlen.olereissmann.de^
 ||zahlen.tours-finder.com^
 ||zahlenbitte.jmwiarda.de^
-||zahn.net.anwalt.de^
 ||zahodi-ka.ru/ic/index_cnt.fcgi?
 ||zahodi-ka.ru^*/schet.cgi?
 ||zahyqcrd.goboat.co.uk^
@@ -585164,7 +584531,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zakelijke-betalingsoplossingen.americanexpress.nl^
 ||zakelijke-oplossingen-nld.americanexpress.nl^
 ||zakelijkemarkt.vattenfall.nl^
-||zakmario77.net.mydays.de^
 ||zalando-lounge.*/api/tracking/
 ||zalando-prive.*/api/tracking/
 ||zalando.$removeparam=/^cd\d+/
@@ -585217,7 +584583,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zarkph.lacotto.jp^
 ||zarvsr.carredartistes.com^
 ||zasdinbo.ems-urology.com^
-||zatesdizen.net.mydays.de^
 ||zatnoh.com^$third-party
 ||zatodr.trenbe.com^
 ||zatong.icaniwill.se^
@@ -585336,7 +584701,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zeabur.hiyai.org^
 ||zebestof.com^
 ||zebra.derayasjpg.com^
-||zebra.net.home24.fr^
 ||zebza.jamcruise.com^
 ||zed.dev/_vercel/insights/view
 ||zed.dev/api/send_page_event
@@ -585347,7 +584711,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zeelool.com/*-metrics/
 ||zeerat.com^$3p
 ||zefpks.dealdonkey.com^
-||zego-qa-compare-quotes-refactor.net.mydays.de^
 ||zeit.de/cre-*/tracking^
 ||zeit.met.vgwort.de^
 ||zejzj.yourinvestorleads.com^
@@ -585363,7 +584726,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zenaps.com^$removeparam=bId
 ||zenaps.com^$removeparam=cookie
 ||zenback.jp^*/tracking.html
-||zendesk-integration.net.mydays.de^
 ||zendesk.com/embeddable_blip?type=analytics&data=
 ||zendesk.com/frontendevents/$xhr
 ||zenedge.actonservice.com^
@@ -585654,11 +585016,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zlautcso.lucasnagringa.com^
 ||zlcukd.tekwind.co.jp^
 ||zldqcc.dodenhof.de^
-||zlecdyh4asdnfbc01.net.mydays.de^
 ||zlfjbr.florsheim.com^
 ||zlgkpr.lottehotel.com^
 ||zlgpqh.rikorda.it^
-||zlift.net.mydays.de^
 ||zline0.com^$third-party
 ||zlink0.com^$third-party
 ||zlink7.com^$third-party
@@ -585778,24 +585138,13 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zoom.us/*/fingerprintjs-
 ||zoom.us/user/anonymous/telemetry
 ||zoomanalytics.co^$3p
-||zoomdv241sbc.net.mydays.de^
-||zoomdvc214mmr.net.mydays.de^
 ||zoomengage.com^$3p
 ||zoomg.camp.sabavision.com/advert
-||zoomhkn234mmr.net.mydays.de^
-||zoomhkn8mmr.net.mydays.de^
 ||zoominfo.actonservice.com^
 ||zoominfo.com/osx7m0dx/init.js
 ||zoominfo.com/pixel/
 ||zoominfo.com^
 ||zoomino.com^$3p
-||zoommb219mmr.net.mydays.de^
-||zoomnyg240sbc.net.mydays.de^
-||zoomnym84mmr.net.mydays.de^
-||zoomscc97mmr.net.mydays.de^
-||zoomscs198mmr.net.mydays.de^
-||zoomscs81tg.net.mydays.de^
-||zoomtr33mmr.net.mydays.de^
 ||zooplus.de/om/pxl/
 ||zooplus.io/static/js/tracking-min.js
 ||zoosk.com/cs/tp.png?
@@ -585822,7 +585171,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zozwyc.moscot.com^
 ||zpashl.amgakuin.co.jp^
 ||zpcrc.1md.org^
-||zpft7f2fwnmarket.net.mydays.de^
 ||zpfwfd.freiburger-jobanzeiger.de^
 ||zpfwkb.polus-kodate.com^
 ||zpihe.seintofficial.com^

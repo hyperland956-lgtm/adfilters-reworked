@@ -1,12 +1,11 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-25T11:17:13Z
+# Version: 2026-12-27T10:55:36Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 134,433
+# Domains: 133,654
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
-0.0.0.0 0.net.easyjet.com
 0.0.0.0 0186141170.apps.iocnt.de
 0.0.0.0 02ip.ru
 0.0.0.0 07.go.thermofisher.com
@@ -16,7 +15,6 @@
 0.0.0.0 0sbm.consobaby.co.uk
 0.0.0.0 0srhzn032t.kempfkuechen.de
 0.0.0.0 0stats.com
-0.0.0.0 0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com
 0.0.0.0 1-cl0ud.com
 0.0.0.0 1.ccm-trk.com
 0.0.0.0 1.tracktrack.org
@@ -319,9 +317,7 @@
 0.0.0.0 123xyz.marketlytics.com
 0.0.0.0 13js1lbtbj3.sparkloop.app
 0.0.0.0 13p76nnir.de
-0.0.0.0 14.net.easyjet.com
 0.0.0.0 1414.hexa.su
-0.0.0.0 144.net.easyjet.com
 0.0.0.0 157.230.3.9.sslip.io
 0.0.0.0 15gifts.com
 0.0.0.0 16ao.mathon.fr
@@ -534,7 +530,6 @@
 0.0.0.0 5xxvm.celebratevitamins.sk
 0.0.0.0 5zb0xuoeglfx.cit-dev.stylumia.com
 0.0.0.0 6.tracktrack.org
-0.0.0.0 63-217-112-145.static.pccwglobal.net.iberostar.com
 0.0.0.0 66.228.52.30
 0.0.0.0 66hao.cc
 0.0.0.0 67.228.151.70
@@ -2759,7 +2754,6 @@
 0.0.0.0 access.hikaritv.net
 0.0.0.0 access.rottne.com
 0.0.0.0 access.shadowaffiliatesecret.com
-0.0.0.0 accessibilite.net.home24.fr
 0.0.0.0 accessintel.com
 0.0.0.0 accessories.ubmfashion.com
 0.0.0.0 accessplug.com
@@ -2835,7 +2829,6 @@
 0.0.0.0 act.davistech.edu
 0.0.0.0 act.firstdata.com
 0.0.0.0 act.generacionpentecostal.com
-0.0.0.0 act.net.home24.fr
 0.0.0.0 act.online.engineering.nyu.edu
 0.0.0.0 act.pivotpointsecurity.com
 0.0.0.0 act.plumvoice.com
@@ -3387,7 +3380,6 @@
 0.0.0.0 admin.dbzboutique.fr
 0.0.0.0 admin.growthwithhasan.com
 0.0.0.0 admin.healthinsurancesolutions.org
-0.0.0.0 admin.net.anwalt.de
 0.0.0.0 admin.rottne.com
 0.0.0.0 admin.smart.com.au
 0.0.0.0 admin.smartgroup.com.au
@@ -3622,7 +3614,6 @@
 0.0.0.0 adsettings.com
 0.0.0.0 adsgno.tuinexpress.nl
 0.0.0.0 adskom.com
-0.0.0.0 adsmatcher.com
 0.0.0.0 adsmeasurement.com
 0.0.0.0 adsmetadata.mobileadexchange.net
 0.0.0.0 adsmoloco.com
@@ -3813,7 +3804,6 @@
 0.0.0.0 aerc.fyxer.com
 0.0.0.0 aerezb.nepamall.com
 0.0.0.0 aerialapps.com
-0.0.0.0 aerio1.net.anwalt.de
 0.0.0.0 aerjv.essentialelementsnutrition.com
 0.0.0.0 aests.aesthency.com
 0.0.0.0 aet.spotify.com
@@ -4146,7 +4136,6 @@
 0.0.0.0 afi.biyou.web-marketing.ai
 0.0.0.0 afi.iino.life
 0.0.0.0 afi.iryou.web-marketing.ai
-0.0.0.0 afi.lendon.pl
 0.0.0.0 afi.school.web-marketing.ai
 0.0.0.0 afi.sougou.web-marketing.ai
 0.0.0.0 afi.ssl.gmobb.jp
@@ -4258,6 +4247,7 @@
 0.0.0.0 aha.ihosairaala.fi
 0.0.0.0 ahachi.dietnavi.com
 0.0.0.0 ahachi.dreamdenki.jp
+0.0.0.0 ahaphim.com
 0.0.0.0 ahasde.megafood.com
 0.0.0.0 ahatm12od.top
 0.0.0.0 ahbyjm.fiever.com.br
@@ -4320,7 +4310,6 @@
 0.0.0.0 ai-sentiment.foundryco.app
 0.0.0.0 ai.idg.se
 0.0.0.0 ai.mist.com
-0.0.0.0 ai.net.anwalt.de
 0.0.0.0 ai.thermo.com
 0.0.0.0 ai.thermofisher.com
 0.0.0.0 aia.ashharry.com
@@ -4354,7 +4343,6 @@
 0.0.0.0 aimco.cos.com
 0.0.0.0 aimediagroup.com
 0.0.0.0 aimerce.ai
-0.0.0.0 aimspc.net.anwalt.de
 0.0.0.0 aimtell.com
 0.0.0.0 aimvaa.gulet.at
 0.0.0.0 aincrd.champstudy.com
@@ -4449,7 +4437,6 @@
 0.0.0.0 ajur.info
 0.0.0.0 ajvhe.1800petmeds.com
 0.0.0.0 ajvzis.triumph.com
-0.0.0.0 ak-br-cdn.kwai.net.iberostar.com
 0.0.0.0 ak.nuits.nl
 0.0.0.0 ak0gsh40.com
 0.0.0.0 aka.asiae.co.kr
@@ -4490,7 +4477,6 @@
 0.0.0.0 aktigzkm.haveglad.dk
 0.0.0.0 aktrack.pubmatic.com
 0.0.0.0 akutagawa.consumer.gopuff.com
-0.0.0.0 akv2-br-cdn.kwai.net.iberostar.com
 0.0.0.0 akviv.snagtights.eu
 0.0.0.0 akwiqx.jdsports.be
 0.0.0.0 akxmxr.lazzulijoias.com.br
@@ -4682,8 +4668,6 @@
 0.0.0.0 algveiub.ecommpagedron.shop
 0.0.0.0 alhiop.thehandsome.com
 0.0.0.0 alhpdp.petsupplies4less.com
-0.0.0.0 ali-pro-origin-pull.kwai.net.iberostar.com
-0.0.0.0 ali-pro-pull.kwai.net.iberostar.com
 0.0.0.0 ali-stats.jpush.cn
 0.0.0.0 alias.cloud-marketing.dimensiondata.com
 0.0.0.0 aliasanvil.com
@@ -4859,7 +4843,6 @@
 0.0.0.0 am3s622gcd6m.tt.live
 0.0.0.0 ama.tsysmerchantsolutions.com
 0.0.0.0 amadesa.com
-0.0.0.0 amahami.net.anwalt.de
 0.0.0.0 amarh.coniferkingdom.com
 0.0.0.0 amavalet.com
 0.0.0.0 amazing.tagpeak.com
@@ -4977,7 +4960,6 @@
 0.0.0.0 ana.tv5unis.ca
 0.0.0.0 ana.uhyou.com
 0.0.0.0 anacleto.wekele.com
-0.0.0.0 anaconda.net.anwalt.de
 0.0.0.0 anaconda.venturearc.io
 0.0.0.0 anaconda.webitizeicts.com
 0.0.0.0 anaconda.zephyrus.gg
@@ -5141,6 +5123,7 @@
 0.0.0.0 analytics-fe.digital-cloud.medallia.com
 0.0.0.0 analytics-fe.digital-cloud.medallia.eu
 0.0.0.0 analytics-gateway.delta.dp.lightricks.com
+0.0.0.0 analytics-helper.com
 0.0.0.0 analytics-ingestion-production.tubitv.com
 0.0.0.0 analytics-ingestion-v3.main-production-custom.production.k8s.tubi.io
 0.0.0.0 analytics-ingestion.pbpms.de
@@ -6472,7 +6455,6 @@
 0.0.0.0 analytics.neontraum.de
 0.0.0.0 analytics.neoogilvy.uy
 0.0.0.0 analytics.neruzksa.com
-0.0.0.0 analytics.net.dz.jumia.com
 0.0.0.0 analytics.netkeiba.com
 0.0.0.0 analytics.netpoint.systems
 0.0.0.0 analytics.netronline.dev
@@ -7692,7 +7674,6 @@
 0.0.0.0 api-pixels.easyadsapp.com
 0.0.0.0 api-sdk-tracking.beaconbank.jp
 0.0.0.0 api-sdk.beaconbank.jp
-0.0.0.0 api-shrek.net.jumia.com.gh
 0.0.0.0 api-stape.bennimoda.com.br
 0.0.0.0 api-stape.biancastore.com.br
 0.0.0.0 api-stape.helpfacil.com.br
@@ -7722,7 +7703,6 @@
 0.0.0.0 api.advocaciajacobi.com.br
 0.0.0.0 api.aeloracare.com
 0.0.0.0 api.afettodesign.com
-0.0.0.0 api.affiliate.logitravel.com
 0.0.0.0 api.aflordeamor.com.br
 0.0.0.0 api.afterstoree.com.br
 0.0.0.0 api.agenciailuck.com.br
@@ -7775,7 +7755,6 @@
 0.0.0.0 api.antirebote.com.br
 0.0.0.0 api.antivademecum.marcosbritoo.com
 0.0.0.0 api.apicesaude.com
-0.0.0.0 api.apiok.net.iberostar.com
 0.0.0.0 api.apm.cn
 0.0.0.0 api.apoiopedagogico.com
 0.0.0.0 api.app.viabrasilconsultoria.com.br
@@ -7993,6 +7972,7 @@
 0.0.0.0 api.darienseguros.com.br
 0.0.0.0 api.dasports.com.br
 0.0.0.0 api.data-analytics.pokemon.com
+0.0.0.0 api.data.pt.mcclatchy.com
 0.0.0.0 api.datahub-srgssr.ch
 0.0.0.0 api.datinghelp.dk
 0.0.0.0 api.datingxperten.de
@@ -8479,7 +8459,6 @@
 0.0.0.0 api.nanniswim.com
 0.0.0.0 api.natacho.com
 0.0.0.0 api.nertley.com
-0.0.0.0 api.net.idealo-partner.com
 0.0.0.0 api.net5gfibraoptica.com.br
 0.0.0.0 api.nettjek24.dk
 0.0.0.0 api.neurosintonia.com.br
@@ -9027,7 +9006,6 @@
 0.0.0.0 app.chaarmant.at
 0.0.0.0 app.charlotte49ers.com
 0.0.0.0 app.chartwayarena.com
-0.0.0.0 app.chat.global.xiaomi.net.iberostar.com
 0.0.0.0 app.cimarketing.aig.com
 0.0.0.0 app.cincinnatiarts.org
 0.0.0.0 app.cityspringstheatre.com
@@ -9513,7 +9491,6 @@
 0.0.0.0 appdata.agoratopia.com
 0.0.0.0 appdynamics.com
 0.0.0.0 appelq.event.riseexpo.com
-0.0.0.0 appfloor.appcpi.net.iberostar.com
 0.0.0.0 appgax.optica-optima.com
 0.0.0.0 appia.com
 0.0.0.0 appier.net
@@ -9999,6 +9976,7 @@
 0.0.0.0 assinatura.marketingbmg.bancobmg.com.br
 0.0.0.0 assist.jdlighting.com.au
 0.0.0.0 assistancetrack.changehealthcare.com
+0.0.0.0 assistingauto.com
 0.0.0.0 association.locktonaffinity.net
 0.0.0.0 assoctrac.com
 0.0.0.0 asssyy.icook.hk
@@ -10183,7 +10161,6 @@
 0.0.0.0 atinternet.com
 0.0.0.0 atjai.sentierfragrance.com
 0.0.0.0 atjsq.ironhorsevineyards.com
-0.0.0.0 atl-b24-link.ip.twelve99.net.iberostar.com
 0.0.0.0 atlas.atsptp.com
 0.0.0.0 atlas.dignite-international.org
 0.0.0.0 atlas1.krone.at
@@ -10418,8 +10395,6 @@
 0.0.0.0 avalonalbum.com
 0.0.0.0 avantlink.com
 0.0.0.0 avaqb.twobrosbows.com
-0.0.0.0 avas.net.mydays.de
-0.0.0.0 avatar2zh1.net.mydays.de
 0.0.0.0 avavmz.bodylab.nl
 0.0.0.0 avaya-engage.avaya.com
 0.0.0.0 avazudsp.net
@@ -10481,8 +10456,6 @@
 0.0.0.0 awrgkd.1000farmacie.it
 0.0.0.0 awrgtm.awayresorts.co.uk
 0.0.0.0 aws-analytics.nmg.com.hk
-0.0.0.0 aws-br-cdn.kwai.net.iberostar.com
-0.0.0.0 aws-br-pic.kwai.net.iberostar.com
 0.0.0.0 aws.userlogsanalytics.com
 0.0.0.0 awsgttmm.blackandblanc-fleur.com
 0.0.0.0 awsuvx.lavprisvvs.dk
@@ -10821,7 +10794,6 @@
 0.0.0.0 bach.proarte.de
 0.0.0.0 bach.promusica-hannover.de
 0.0.0.0 bach.wdk-koeln.de
-0.0.0.0 back.affiliate.logitravel.com
 0.0.0.0 back.ipeptides24.store
 0.0.0.0 back.marketing
 0.0.0.0 back.purityresearch.is
@@ -10947,6 +10919,7 @@
 0.0.0.0 bat.bing.net
 0.0.0.0 bat.heelix.be
 0.0.0.0 bata.miletheory.com
+0.0.0.0 bathchannel.com
 0.0.0.0 batmobile.com.tw
 0.0.0.0 bats.video.yahoo.com
 0.0.0.0 batsavcdn.ksmobile.net
@@ -11095,7 +11068,6 @@
 0.0.0.0 bdt.dermatologie-winkel.nl
 0.0.0.0 bdt.kno-winkel.nl
 0.0.0.0 bdtelemetry.amazon
-0.0.0.0 bdtheque.net.jumia.com.gh
 0.0.0.0 bduhaq.ateliergs.fi
 0.0.0.0 bduhb.audienhearing.com
 0.0.0.0 bdvmetricas.banvenez.com.ve
@@ -11246,7 +11218,6 @@
 0.0.0.0 beholdthyson.com
 0.0.0.0 bei.amstelwood.nl
 0.0.0.0 bekannt-im-web.de
-0.0.0.0 belanger.net.anwalt.de
 0.0.0.0 belgium.wolterskluwer.com
 0.0.0.0 beliebtestewebseite.de
 0.0.0.0 belong.curtin.edu.au
@@ -11263,7 +11234,6 @@
 0.0.0.0 ben.crxmouse.com
 0.0.0.0 benchlamp.com
 0.0.0.0 bencxa.findkapoor.com
-0.0.0.0 bendavenportpic.net.mydays.de
 0.0.0.0 beneficios.davivienda.hn
 0.0.0.0 beneficios.davivienda.sv
 0.0.0.0 benefitboys.com
@@ -11288,7 +11258,6 @@
 0.0.0.0 berrytots.com
 0.0.0.0 berserkhydrant.com
 0.0.0.0 bersq.theadventurechallenge.com
-0.0.0.0 best-casino-malaysia-reviews.net.mydays.de
 0.0.0.0 best-top.de
 0.0.0.0 best.bertsdecorating.co.uk
 0.0.0.0 best.bsbazarbd.com
@@ -11319,7 +11288,6 @@
 0.0.0.0 besucherzaehler.org
 0.0.0.0 beta.elitemalewellness.com
 0.0.0.0 beta.morningstar.com
-0.0.0.0 beta.net.mydays.de
 0.0.0.0 beta.reconciledaccounts.com.au
 0.0.0.0 beta.rottne.com
 0.0.0.0 beta.simpel.nl
@@ -11725,11 +11693,6 @@
 0.0.0.0 bicp-analytics.postscript.io
 0.0.0.0 bid.ctv.house
 0.0.0.0 bid.run
-0.0.0.0 bid46m3.net.mydays.de
-0.0.0.0 bid46nu.net.mydays.de
-0.0.0.0 bid473e.net.mydays.de
-0.0.0.0 bid47pi.net.mydays.de
-0.0.0.0 bid47qk.net.mydays.de
 0.0.0.0 bidbpo.dr-10.com
 0.0.0.0 bidder.doceree.com
 0.0.0.0 bidder.dsp.outfit7.com
@@ -11819,7 +11782,6 @@
 0.0.0.0 bird.thechristmasfabric.com
 0.0.0.0 bird.webitizevoice.com
 0.0.0.0 birdskeeper.com
-0.0.0.0 birnbaum.net.anwalt.de
 0.0.0.0 birthbox.hypnobirthing-positive-birth.com
 0.0.0.0 birthdaybelief.com
 0.0.0.0 biscuit.enlighten.co.nz
@@ -11920,7 +11882,6 @@
 0.0.0.0 blackbird.docstation.co
 0.0.0.0 blackbook.coniferhealth.com
 0.0.0.0 blackcard-umami.netlify.app
-0.0.0.0 blackjack.net.anwalt.de
 0.0.0.0 blacknose.floks.co.uk
 0.0.0.0 blackrednecks.com
 0.0.0.0 blacktri-a.akamaihd.net
@@ -12253,7 +12214,6 @@
 0.0.0.0 bolhas.bubbles.com.br
 0.0.0.0 boloderolo.sintta.com.br
 0.0.0.0 bolshi.gorecon.com
-0.0.0.0 bolt-gcdn.sc-cdn.net.iberostar.com
 0.0.0.0 bolt.aztroenergy.com
 0.0.0.0 bombrw.netshoes.com.br
 0.0.0.0 bonfire.spklw.com
@@ -12315,7 +12275,6 @@
 0.0.0.0 bovid.neural.love
 0.0.0.0 bowlershut.com
 0.0.0.0 bowrww.titlenine.com
-0.0.0.0 box-staff.net.mydays.de
 0.0.0.0 box.creatye.com
 0.0.0.0 box.kryptotrejder.sk
 0.0.0.0 box.newtronic.dk
@@ -12406,8 +12365,6 @@
 0.0.0.0 brand.adp.ca
 0.0.0.0 brand.centrifuge-now.com
 0.0.0.0 brand.eruvana.com
-0.0.0.0 brandbeaufix.net.anwalt.de
-0.0.0.0 brandcalb.net.mydays.de
 0.0.0.0 brandcasters.com
 0.0.0.0 branding.catalystb2b.com
 0.0.0.0 brandlock.io
@@ -12425,7 +12382,6 @@
 0.0.0.0 braveglobal.tv
 0.0.0.0 brazi.brazibronze.com
 0.0.0.0 brbez.stevemadden.com
-0.0.0.0 brbilling-playground-lqf5aj.net.mydays.de
 0.0.0.0 brbnm.bmimd.com
 0.0.0.0 brcbr.trutechtools.com
 0.0.0.0 brcdn.com
@@ -12470,7 +12426,6 @@
 0.0.0.0 bridge.montessorispace.com
 0.0.0.0 bridge.ooafit.com
 0.0.0.0 bridge.vidiq.com
-0.0.0.0 bridgeathletic-1.net.mydays.de
 0.0.0.0 bridged.media
 0.0.0.0 bridgevine.com
 0.0.0.0 briexp.traningspartner.se
@@ -12483,7 +12438,6 @@
 0.0.0.0 brigitte.met.vgwort.de
 0.0.0.0 brigl.tryfernes.com
 0.0.0.0 brilig.com
-0.0.0.0 brillen.demarketing.net.brillen.pl
 0.0.0.0 brilliantcollector.com
 0.0.0.0 briskedge.net
 0.0.0.0 briskstorm.com
@@ -12501,7 +12455,6 @@
 0.0.0.0 broker.datazoom.io
 0.0.0.0 bronto.com
 0.0.0.0 bronze.bygg.com.br
-0.0.0.0 brotherhoodpic.net.mydays.de
 0.0.0.0 brotherslocket.com
 0.0.0.0 brownboxgroup.com
 0.0.0.0 browndogmanor.com
@@ -12535,7 +12488,6 @@
 0.0.0.0 brukuv.inkstation.com.au
 0.0.0.0 brunchforher.com
 0.0.0.0 brunostp.4d-pay.com
-0.0.0.0 bruny.net.anwalt.de
 0.0.0.0 brushedpoly.com
 0.0.0.0 brv0.bravomusique.com
 0.0.0.0 brvdn.thornbridgebrewery.co.uk
@@ -12543,7 +12495,6 @@
 0.0.0.0 brxdxu.ardennes-etape.nl
 0.0.0.0 brycys.24mx.se
 0.0.0.0 brzzj.mondaine.com
-0.0.0.0 bs-pro-origin-pull.kwai.net.iberostar.com
 0.0.0.0 bs.beautyshapeup.com
 0.0.0.0 bs.bienestar100.com
 0.0.0.0 bs.nakanohito.jp
@@ -12627,9 +12578,6 @@
 0.0.0.0 bubblestat.com
 0.0.0.0 bubblyaction.com
 0.0.0.0 bubglm.daniel-moquet.com
-0.0.0.0 bucheroldis.net.mydays.de
-0.0.0.0 bucketcar40.net.anwalt.de
-0.0.0.0 bucketcsr11.net.jumia.com.gh
 0.0.0.0 bucketlistbob.com
 0.0.0.0 bucsh.goodcatholic.com
 0.0.0.0 budapest.imprenditore-vero.com
@@ -12641,11 +12589,9 @@
 0.0.0.0 bug.onlinedating.de
 0.0.0.0 bugathon.prod.test.ajo.adobe.com
 0.0.0.0 bugdsm.buffalo-boots.com
-0.0.0.0 bugfix.net.mydays.de
 0.0.0.0 bugherd.com
 0.0.0.0 bugjyl.jkattire.co.uk
 0.0.0.0 bugpizza.com
-0.0.0.0 bugs.net.anwalt.de
 0.0.0.0 bugsnag.com
 0.0.0.0 buhdv.rizebotanicals.com
 0.0.0.0 buhhzaqp.casadalaura.com
@@ -12668,7 +12614,6 @@
 0.0.0.0 bumpermash.com
 0.0.0.0 bunc.ocean-forest.de
 0.0.0.0 bundle.9gtb.com
-0.0.0.0 bundlelagi.net.anwalt.de
 0.0.0.0 bungeesleeves.com
 0.0.0.0 bunyan.blueoxmusicfestival.com
 0.0.0.0 bup.bankofamerica.com
@@ -12710,7 +12655,6 @@
 0.0.0.0 buttonladybug.com
 0.0.0.0 buukm.asarai.com
 0.0.0.0 buwkmtzo.www.quntis.com
-0.0.0.0 buy-tee-designs.net.mydays.de
 0.0.0.0 buy.shoppassiverebel.com
 0.0.0.0 buy.thepassiverebel.com
 0.0.0.0 buyairabreeze-ss.topashopo.com
@@ -12893,7 +12837,6 @@
 0.0.0.0 bzvrue.listminut.be
 0.0.0.0 bzwkde.tswcos.com
 0.0.0.0 bzzvahnd.chapeudeviagem.com.br
-0.0.0.0 c-git.net.mydays.de
 0.0.0.0 c-o-u-n-t.com
 0.0.0.0 c-stat.eu
 0.0.0.0 c.ad-mv.de
@@ -13042,7 +12985,6 @@
 0.0.0.0 caamcs.julipet.it
 0.0.0.0 cabstrategy.com
 0.0.0.0 cac.runna.com
-0.0.0.0 cache-ldschurch1.net.mydays.de
 0.0.0.0 cache.prebid-server.com
 0.0.0.0 cache2.delvenetworks.com
 0.0.0.0 caclick.baidu.com
@@ -13106,8 +13048,6 @@
 0.0.0.0 calculator.growney.de
 0.0.0.0 calculatorstatement.com
 0.0.0.0 calendar.velpa.pl
-0.0.0.0 calendrier.net.home24.fr
-0.0.0.0 calevo.net.mydays.de
 0.0.0.0 cali.urgenttow.co
 0.0.0.0 calibration.ni.com
 0.0.0.0 call-tracking.by
@@ -13207,7 +13147,6 @@
 0.0.0.0 camtrixpro-ss.shopperbon.com
 0.0.0.0 can.cleaningpros.ca
 0.0.0.0 canada.deloitte-digital-engage.adobesandbox.com
-0.0.0.0 canadamarketing.travelsavers.com
 0.0.0.0 canadiandiscst.mywellnessoffer.com
 0.0.0.0 canal.bareloja.com.br
 0.0.0.0 canary.brkfree.com
@@ -13264,7 +13203,6 @@
 0.0.0.0 cap.flaviogoyon.com
 0.0.0.0 cap.gmrpeptides.com
 0.0.0.0 cap.ravenbeakads.com
-0.0.0.0 capcush.net.anwalt.de
 0.0.0.0 capi.2020taxresolution.com
 0.0.0.0 capi.3rdstory.com.au
 0.0.0.0 capi.4wdsupacentre.com.au
@@ -13880,7 +13818,6 @@
 0.0.0.0 caprofitx.com
 0.0.0.0 capsula.nutravy.com.br
 0.0.0.0 captainstick.com
-0.0.0.0 captcha3.net.mydays.de
 0.0.0.0 captify.co.uk
 0.0.0.0 captivate.ai
 0.0.0.0 captivatingcanyon.com
@@ -13903,26 +13840,6 @@
 0.0.0.0 car.hortonexecutivepark.co.uk
 0.0.0.0 car.sunnahbhesojcare.com
 0.0.0.0 car.walltouchbd.com
-0.0.0.0 car21-ci.net.abomix.de
-0.0.0.0 car21-monitor.net.jumia.com.gh
-0.0.0.0 car21-scm.net.jumia.com.gh
-0.0.0.0 car21-testing1.net.anwalt.de
-0.0.0.0 car21-www.net.anwalt.de
-0.0.0.0 car21.admin.net.abomix.de
-0.0.0.0 car21.pre1.net.mydays.de
-0.0.0.0 car21.sentinel.net.abomix.de
-0.0.0.0 car21gray.net.abomix.de
-0.0.0.0 car21lab.net.anwalt.de
-0.0.0.0 car21preview.net.mydays.de
-0.0.0.0 car21ut.net.jumia.com.gh
-0.0.0.0 car40-lb.net.abomix.de
-0.0.0.0 car40-sandbox.net.jumia.com.gh
-0.0.0.0 car40.chef.net.mydays.de
-0.0.0.0 car40.docker.net.mydays.de
-0.0.0.0 car40.git.net.jumia.com.gh
-0.0.0.0 car40.test.net.anwalt.de
-0.0.0.0 car40.test1.net.anwalt.de
-0.0.0.0 car40gitlab.net.mydays.de
 0.0.0.0 carbongarden.net
 0.0.0.0 carcare.protectplus.ae
 0.0.0.0 cardality-ss.checkoutera.com
@@ -13933,7 +13850,6 @@
 0.0.0.0 cardinal.zenting.app
 0.0.0.0 cardmethod.com
 0.0.0.0 cardproducer.com
-0.0.0.0 cards-clnxml-services.net.mydays.de
 0.0.0.0 care.advancedscare.com
 0.0.0.0 care.alaricong.com
 0.0.0.0 care.castletonhomecare.com
@@ -14028,7 +13944,6 @@
 0.0.0.0 cassatp.roadcases.com
 0.0.0.0 cassette.planetecycle.com
 0.0.0.0 cast-imp.jtbc.co.kr
-0.0.0.0 cast.net.anwalt.de
 0.0.0.0 castify-trk.playitviral.com
 0.0.0.0 castlereach.com
 0.0.0.0 casualphysics.com
@@ -14199,7 +14114,6 @@
 0.0.0.0 ccwdc.orveda.com
 0.0.0.0 ccwtz.mindgrasp.ai
 0.0.0.0 ccztgy.elgiganten.dk
-0.0.0.0 cd-us-west-1.net.mydays.de
 0.0.0.0 cd.7xo.com.au
 0.0.0.0 cd.chemistanddruggist.co.uk
 0.0.0.0 cd.earwax.earful.co.uk
@@ -14471,7 +14385,6 @@
 0.0.0.0 cdnlibjs.com
 0.0.0.0 cdnlogs.org
 0.0.0.0 cdnm.techpump.com
-0.0.0.0 cdnpartner.net.anwalt.de
 0.0.0.0 cdnral.com
 0.0.0.0 cdns.dotmc.com
 0.0.0.0 cdns.dotmcs.com
@@ -14551,7 +14464,6 @@
 0.0.0.0 cejehd.eurohomme.co.kr
 0.0.0.0 cejor.sonandbear.com
 0.0.0.0 cekvhkqq.uitgeverij-deviant.nl
-0.0.0.0 cela.net.mydays.de
 0.0.0.0 celebros-analytics.com
 0.0.0.0 celebrus.com
 0.0.0.0 celestialeuphony.com
@@ -14626,17 +14538,11 @@
 0.0.0.0 cfcpee.lascana.ch
 0.0.0.0 cfcyht.century21.jp
 0.0.0.0 cfdjvhjr.stape.dev
-0.0.0.0 cffs04.net.mydays.de
-0.0.0.0 cfg-bey.net.mydays.de
-0.0.0.0 cfg-bruno-krug-wanderfuehrer.net.mydays.de
-0.0.0.0 cfg-lvs1.net.mydays.de
 0.0.0.0 cfg-pages.concoursefinancial.com
 0.0.0.0 cfg.cml.ksmobile.com
 0.0.0.0 cfg.imtt.qq.com
-0.0.0.0 cfg.kfrb110c.net.mydays.de
 0.0.0.0 cflbu.cuddledown.com
 0.0.0.0 cfloa.themayfairgroupllc.com
-0.0.0.0 cfpproxyaws-pre-production-69vkqq.net.mydays.de
 0.0.0.0 cfqkop.jaked.com
 0.0.0.0 cfrnyp.kars4kids.org
 0.0.0.0 cfsaze.retailmenot.ca
@@ -14706,7 +14612,6 @@
 0.0.0.0 chartaca.com
 0.0.0.0 chartbeat.com
 0.0.0.0 chartbeat.net
-0.0.0.0 chassis.net.mydays.de
 0.0.0.0 chat.asset-recoovery.com
 0.0.0.0 chat.bestfreeai.com
 0.0.0.0 chat.forddirectdealers.com
@@ -14716,7 +14621,6 @@
 0.0.0.0 chat.securelifepath.com
 0.0.0.0 chatgpt.rottne.com
 0.0.0.0 chatgpt4.gymmembersnow.co
-0.0.0.0 chatws-28.net.mydays.de
 0.0.0.0 chdpl.mypiada.com
 0.0.0.0 check.buetzandbeats.de
 0.0.0.0 check.ddos-guard.net
@@ -14754,14 +14658,12 @@
 0.0.0.0 chgvlw.eider.com
 0.0.0.0 chgwwj.klimate.nl
 0.0.0.0 chhav.oneractive.com
-0.0.0.0 chiara-zupp.net.mydays.de
 0.0.0.0 chickadee.mikebifulco.com
 0.0.0.0 chickadee.serverlessfirst.com
 0.0.0.0 chicken.alpla.info
 0.0.0.0 chicken.clerklabs.com
 0.0.0.0 chicken.couleur.io
 0.0.0.0 chihiro.nostalgie.fr
-0.0.0.0 chikswhipsnkicks.net.anwalt.de
 0.0.0.0 childlikecrowd.com
 0.0.0.0 childlikeexample.com
 0.0.0.0 childlikeform.com
@@ -14770,9 +14672,7 @@
 0.0.0.0 childrensclub.ubmfashion.com
 0.0.0.0 chillingtofu.com
 0.0.0.0 chimpanzee.designerdailyreport.com
-0.0.0.0 chin.net.mydays.de
 0.0.0.0 china.pikomart.com
-0.0.0.0 chinazsjy.net.mydays.de
 0.0.0.0 chinchilla.68keys.io
 0.0.0.0 chingovernment.com
 0.0.0.0 chip.met.vgwort.de
@@ -14790,7 +14690,6 @@
 0.0.0.0 chnnlk.sinspot.co.kr
 0.0.0.0 chocolatine.apexlegendsstatus.com
 0.0.0.0 choicebump.com
-0.0.0.0 chomp-staging-pay.net.jumia.com.gh
 0.0.0.0 choose.405dentalaesthetics.com
 0.0.0.0 choose.adelaide.edu.au
 0.0.0.0 choosehobby.com
@@ -14809,7 +14708,6 @@
 0.0.0.0 chromatography.mac-mod.com
 0.0.0.0 chrooo.soccerandrugby.com
 0.0.0.0 chskcg.wolventhreads.com
-0.0.0.0 chtnwvle-ems.net.mydays.de
 0.0.0.0 chubbycreature.com
 0.0.0.0 chunkycactus.com
 0.0.0.0 churchillgcp.mywellnessoffer.com
@@ -14838,7 +14736,6 @@
 0.0.0.0 chxql.landsend.co.uk
 0.0.0.0 chyfq.researchlabs.com
 0.0.0.0 chyomb.vertbaudet.pt
-0.0.0.0 ci-com.edgekey.login.net.easyjet.com
 0.0.0.0 ci.corus.org
 0.0.0.0 ci.digitalinsight.com
 0.0.0.0 ci.elizabethwill.com.ng
@@ -14858,7 +14755,6 @@
 0.0.0.0 cidvz.clearstemskincare.com
 0.0.0.0 ciehv.shopboldr.com
 0.0.0.0 cifrs.maxfitmeals.com
-0.0.0.0 cig1w273-stmts.net.mydays.de
 0.0.0.0 cihdcr.kasa.co.kr
 0.0.0.0 ciimiw.ateliergs.nl
 0.0.0.0 cijfers.badenvloer.nl
@@ -14879,7 +14775,6 @@
 0.0.0.0 cinarra.com
 0.0.0.0 cinemabonus.com
 0.0.0.0 cinemafair.com
-0.0.0.0 cinemaulakam.net.anwalt.de
 0.0.0.0 cinrv.genuinestyle.com
 0.0.0.0 cintnetworks.com
 0.0.0.0 ciqds.geta33.com
@@ -14890,11 +14785,9 @@
 0.0.0.0 cirrus-full-snapshots-track-csv-v1-0-na-prod.s3.amazonaws.com
 0.0.0.0 cis.harris.com
 0.0.0.0 cis.schibsted.com
-0.0.0.0 cisco-capwap-controller.net.iberostar.com
 0.0.0.0 citiservi.es
 0.0.0.0 citizensactive.com
 0.0.0.0 citrusad.net
-0.0.0.0 citsnmdc01.net.mydays.de
 0.0.0.0 city.cityattirebd.com
 0.0.0.0 cityadstrack.com
 0.0.0.0 citydeal.net
@@ -15197,7 +15090,6 @@
 0.0.0.0 clientmetrics-augmentum.kik.com
 0.0.0.0 clientmetrics.kik.com
 0.0.0.0 clients.aon.com
-0.0.0.0 clients.net.anwalt.de
 0.0.0.0 clients.rainkingonline.com
 0.0.0.0 clients.rottne.com
 0.0.0.0 clik.by
@@ -15388,7 +15280,6 @@
 0.0.0.0 clownfish.onvard.de
 0.0.0.0 clownfish.philipkiely.com
 0.0.0.0 clownfish.wrestlingiq.com
-0.0.0.0 clr1-a-sat.net.mydays.de
 0.0.0.0 clrci.canadagoose.com
 0.0.0.0 clrt.ai
 0.0.0.0 cls2.clubsoda.ca
@@ -15418,7 +15309,6 @@
 0.0.0.0 cm.czaja-feuerschalen.de
 0.0.0.0 cm.g.doubleclick.net
 0.0.0.0 cm.informaengage.com
-0.0.0.0 cm.nordvpn.com
 0.0.0.0 cm.prodo.com
 0.0.0.0 cm8.co-motion.ca
 0.0.0.0 cmaii.letsgoyogi.com
@@ -15439,19 +15329,16 @@
 0.0.0.0 cmjob.lazyroyal.com
 0.0.0.0 cmk.abogadosde1800cantaso.com
 0.0.0.0 cmm.service-public.gouv.fr
-0.0.0.0 cmmaven.net.mydays.de
 0.0.0.0 cmmd.camomillaitalia.com
 0.0.0.0 cmmeglobal.com
 0.0.0.0 cmmqmezg.goodlabs.com
 0.0.0.0 cmmqq.modgents.com
-0.0.0.0 cmmz.net.mydays.de
 0.0.0.0 cmnoe.saadaa.in
 0.0.0.0 cmnxd.kontrolledinsanity.com
 0.0.0.0 cmo.gulfacademysafety.com
 0.0.0.0 cmo.gulfacademysafety.me
 0.0.0.0 cmon.congress.gov
 0.0.0.0 cmp-cdn.ghostery.com
-0.0.0.0 cmp-mason-stag-ext-com.net.mydays.de
 0.0.0.0 cmp.audi.be
 0.0.0.0 cmp.audifinance.be
 0.0.0.0 cmp.courrierinternational.com
@@ -15486,8 +15373,6 @@
 0.0.0.0 cmpv43o12z.nye-udenlandske-casinoer.dk
 0.0.0.0 cmrhvx.lojapegada.com.br
 0.0.0.0 cmrkkqvk.attipas.pl
-0.0.0.0 cms-csr21.net.mydays.de
-0.0.0.0 cms.net.abomix.de
 0.0.0.0 cms.rottne.com
 0.0.0.0 cms.velpa.pl
 0.0.0.0 cmslku.jetcost.it
@@ -15600,7 +15485,6 @@
 0.0.0.0 coavpecq.sklep.hellodogs.pl
 0.0.0.0 cobaltoverture.com
 0.0.0.0 cobge.rosewe.com
-0.0.0.0 cochin.net.anwalt.de
 0.0.0.0 cocjl.statefortyeight.com
 0.0.0.0 cockatielcafe.com
 0.0.0.0 cockroach.head4work.com.au
@@ -15664,7 +15548,6 @@
 0.0.0.0 colgui.vidaxl.pt
 0.0.0.0 coll.lovense.com
 0.0.0.0 collab.zdravetricko.cz
-0.0.0.0 collagen-skin-gummies-offer.net.mydays.de
 0.0.0.0 collagen.renewskinco.com
 0.0.0.0 collarity.com
 0.0.0.0 collect-ap2.attraqt.io
@@ -16098,7 +15981,6 @@
 0.0.0.0 combcattle.com
 0.0.0.0 combcompetition.com
 0.0.0.0 combo.honimix.com
-0.0.0.0 combrand.v1.edgekey.net.easyjet.com
 0.0.0.0 cometlytrack.com
 0.0.0.0 cometquote.com
 0.0.0.0 comfortablecheese.com
@@ -16203,7 +16085,6 @@
 0.0.0.0 compliance.coniferhealth.com
 0.0.0.0 compliance.govdocs.com
 0.0.0.0 complianceupdates.aem.org
-0.0.0.0 compoundservices-g.net.mydays.de
 0.0.0.0 compreloss.compreloya.co
 0.0.0.0 compteur-gratuit.org
 0.0.0.0 compteur.cc
@@ -16272,8 +16153,6 @@
 0.0.0.0 confirmational.com
 0.0.0.0 confirmationngbs.reedexpo.co.uk
 0.0.0.0 confirmglobal.com
-0.0.0.0 confluence.affiliate.logitravel.com
-0.0.0.0 confluencejenkins-devaccountgcp-elasticbeanstalkbackup.net.mydays.de
 0.0.0.0 confusedcart.com
 0.0.0.0 conhitbd.contenthitbd.com
 0.0.0.0 connect.99creative.co
@@ -16315,7 +16194,6 @@
 0.0.0.0 connect.care.wakemed.org
 0.0.0.0 connect.chamberlain.edu
 0.0.0.0 connect.chapman.com
-0.0.0.0 connect.chiropractic.ac.nz
 0.0.0.0 connect.ciena.com
 0.0.0.0 connect.clanm.com.br
 0.0.0.0 connect.clearonblack.com
@@ -16587,7 +16465,6 @@
 0.0.0.0 contadorgratis.es
 0.0.0.0 contadorvisitasgratis.com
 0.0.0.0 contadorweb.com
-0.0.0.0 container-lucene.net.anwalt.de
 0.0.0.0 container.copymastery.nl
 0.0.0.0 container.guitarloopgod.com
 0.0.0.0 container.hoog.design
@@ -16892,7 +16769,6 @@
 0.0.0.0 core-cen-54.com
 0.0.0.0 core-wucgw.aaaenroll.com
 0.0.0.0 core-wucgw.claimmysavings.com
-0.0.0.0 core-ze-qa1-m01.net.mydays.de
 0.0.0.0 core.abdteam.com
 0.0.0.0 core.afz.gov.ae
 0.0.0.0 core.airbridge.io
@@ -17121,7 +16997,6 @@
 0.0.0.0 cowbelltime.com
 0.0.0.0 cowboyskid.com
 0.0.0.0 cowhmc.docmorris.de
-0.0.0.0 coxswain.net.mydays.de
 0.0.0.0 coyizl.embracon.com.br
 0.0.0.0 coyote.gnx.cloud
 0.0.0.0 coyote.pbnbuilds.com
@@ -17145,7 +17020,6 @@
 0.0.0.0 cp2.cinemapublic.ca
 0.0.0.0 cpa.hh.ru
 0.0.0.0 cpaevent.ru
-0.0.0.0 cpanle.net.mydays.de
 0.0.0.0 cpaqj.callawaygolfpreowned.com
 0.0.0.0 cpatrk.net
 0.0.0.0 cpbain.activatedyou.com
@@ -17351,7 +17225,6 @@
 0.0.0.0 crowdedmass.com
 0.0.0.0 crowdscience.com
 0.0.0.0 crowdskout.com
-0.0.0.0 crph030as0.net.mydays.de
 0.0.0.0 crs-event.line.me
 0.0.0.0 crs-hometab-event.line.me
 0.0.0.0 crs.pa.br.de
@@ -17456,12 +17329,6 @@
 0.0.0.0 csplog.kwai-pro.com
 0.0.0.0 cspmkl.gruppal.com
 0.0.0.0 csr.onet.pl
-0.0.0.0 csr11-i.net.anwalt.de
-0.0.0.0 csr12-work.net.anwalt.de
-0.0.0.0 csr12.net.penny.de
-0.0.0.0 csr12stats.net.anwalt.de
-0.0.0.0 csr21-ids.net.anwalt.de
-0.0.0.0 csr31test1.net.anwalt.de
 0.0.0.0 css.euroformulas.com.br
 0.0.0.0 css.topfact.de
 0.0.0.0 cssbu.childbirthinjuries.com
@@ -17969,13 +17836,11 @@
 0.0.0.0 customerlabs.co
 0.0.0.0 customerrelations.theinstitutes.org
 0.0.0.0 customers-capitalbank-jo-877029.p06.elqsandbox.com
-0.0.0.0 customers-m.net.mydays.de
 0.0.0.0 customers.edgetag.io
 0.0.0.0 customers.happyfilter.de
 0.0.0.0 customers.xray-superpixel.com
 0.0.0.0 customerservice.invacare.eu.com
 0.0.0.0 customersucceed.nanophase.com
-0.0.0.0 customersvn.net.mydays.de
 0.0.0.0 customfingerprints.bablosoft.com
 0.0.0.0 customizejackets.com
 0.0.0.0 customserver.zerolabs.co
@@ -18826,6 +18691,7 @@
 0.0.0.0 d1304a2026h1123.spadaciniveterinaria.com.br
 0.0.0.0 d13082025.deltaconsertodegeladeiras.com.br
 0.0.0.0 d1404a2026h1554.rmn.log.br
+0.0.0.0 d142xaskhyz56v.cloudfront.net
 0.0.0.0 d14pdm1b7fi5kh.cloudfront.net
 0.0.0.0 d169bbxks24g2u.cloudfront.net
 0.0.0.0 d16fk4ms6rqz1v.cloudfront.net
@@ -25431,7 +25297,6 @@
 0.0.0.0 dc.waylet.es
 0.0.0.0 dc.zales.com
 0.0.0.0 dc.zalesoutlet.com
-0.0.0.0 dc01p-net-sslvpn0-ra.net.jumia.com.gh
 0.0.0.0 dc2.credit-suisse.com
 0.0.0.0 dc8na2hxrj29i.cloudfront.net
 0.0.0.0 dcbpm.suning.cn
@@ -25475,7 +25340,6 @@
 0.0.0.0 dcmn.com
 0.0.0.0 dcnkrd.baseballsavings.com
 0.0.0.0 dco.coupang.com
-0.0.0.0 dcoe-ordering.net.mydays.de
 0.0.0.0 dcogcf.sinnersattire.com
 0.0.0.0 dcp.further.ai
 0.0.0.0 dcpezaco.frigg.com
@@ -25590,7 +25454,6 @@
 0.0.0.0 debonairtree.com
 0.0.0.0 debug.euroansa.it
 0.0.0.0 debug.onofficeom.com
-0.0.0.0 debugauthsslvpnhelpdesk.net.mydays.de
 0.0.0.0 decdna.net
 0.0.0.0 decennale.franceassurance.fr
 0.0.0.0 decenthat.com
@@ -25623,7 +25486,6 @@
 0.0.0.0 def-platform.com
 0.0.0.0 def.bayer04.de
 0.0.0.0 defabc.black-label-coffee.de
-0.0.0.0 defaultcrmorigin.net.mydays.de
 0.0.0.0 defeatedbadge.com
 0.0.0.0 defensevest.com
 0.0.0.0 defygravity.convio.com
@@ -25707,19 +25569,12 @@
 0.0.0.0 derbypops.com
 0.0.0.0 des.dealersedge.com
 0.0.0.0 desafiotk.comoeducarcommusica.com.br
-0.0.0.0 deschutes-ex.net.anwalt.de
-0.0.0.0 deschutes-priv.net.anwalt.de
-0.0.0.0 deschutescvs.net.anwalt.de
-0.0.0.0 deschutesfw.net.anwalt.de
-0.0.0.0 deschutesprod.net.anwalt.de
-0.0.0.0 deschuteswww.net.anwalt.de
 0.0.0.0 desertgates.com
 0.0.0.0 design.rottne.com
 0.0.0.0 designdew.com
 0.0.0.0 designsgrid.com
 0.0.0.0 desirebucket.com
 0.0.0.0 desiredirt.com
-0.0.0.0 desktopcorreoshowcase.net.mydays.de
 0.0.0.0 dessertwhiskey.com
 0.0.0.0 dessit.gumb.app
 0.0.0.0 destrave.bonzaki.com.br
@@ -25768,7 +25623,6 @@
 0.0.0.0 dev-api.rottne.com
 0.0.0.0 dev-apigw.samsungdmroute.com
 0.0.0.0 dev-careers-1.0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com
-0.0.0.0 dev-cenam-mobilefirst.tmx-internacional.net.iberostar.com
 0.0.0.0 dev-landing-page-preset.racq.dev.cjmadobe.com
 0.0.0.0 dev-launch.ymcasd.org
 0.0.0.0 dev-lp-subdomain.carnival-uk-dev.test.ajo.adobe.com
@@ -25844,7 +25698,6 @@
 0.0.0.0 dev.tracking.refinitiv.com
 0.0.0.0 dev.turbologo.com
 0.0.0.0 dev.turbologo.ru
-0.0.0.0 dev.us05.net.mydays.de
 0.0.0.0 dev.ventisec.com
 0.0.0.0 dev.wowangel.com
 0.0.0.0 dev.zenlifegrounding.com
@@ -25861,9 +25714,7 @@
 0.0.0.0 development.rottne.com
 0.0.0.0 development.tcby.com
 0.0.0.0 developpementdurable.ricoh.fr
-0.0.0.0 developproxybilling.net.mydays.de
 0.0.0.0 devhipaa.duke.edu
-0.0.0.0 devhttps-fonts-googleapis-com7.net.mydays.de
 0.0.0.0 device9.com
 0.0.0.0 devilishdinner.com
 0.0.0.0 devisdirect.com
@@ -26375,7 +26226,6 @@
 0.0.0.0 discreetquarter.com
 0.0.0.0 discusfishinfo.com
 0.0.0.0 dismas.novusordowatch.org
-0.0.0.0 disney.net.mydays.de
 0.0.0.0 dispatcher.upmc.uc.cn
 0.0.0.0 dispeldesign.com
 0.0.0.0 displaymarketplace.com
@@ -26390,7 +26240,6 @@
 0.0.0.0 disturbedquiet.com
 0.0.0.0 disutgh7q0ncc.cloudfront.net
 0.0.0.0 dit.whatsapp.net
-0.0.0.0 dit.whatsapp.net.iberostar.com
 0.0.0.0 diuka.broadwaybeta.com
 0.0.0.0 divolution.com
 0.0.0.0 divorcehelp.marcysegal.com
@@ -26416,20 +26265,6 @@
 0.0.0.0 djyhpt.forceofnatureclean.com
 0.0.0.0 djzooj.planetahuerto.es
 0.0.0.0 dk-go.experian.com
-0.0.0.0 dk-psa.com-docs.edgekey.net.easyjet.com
-0.0.0.0 dk-psa.com.cdnkey.net.easyjet.com
-0.0.0.0 dk-psa.com.edgekey-ex.net.easyjet.com
-0.0.0.0 dk-psa.com.edgekey.alpha.net.easyjet.com
-0.0.0.0 dk-psa.com.edgekeycdn.net.easyjet.com
-0.0.0.0 dk-psa.com.mirroredgekey.net.easyjet.com
-0.0.0.0 dk-psa.com.newkey.net.easyjet.com
-0.0.0.0 dk-psa.com.notificationsedgekey.net.easyjet.com
-0.0.0.0 dk-psa.com.page.edgekey.net.easyjet.com
-0.0.0.0 dk-psa.com.production-edgekey.net.easyjet.com
-0.0.0.0 dk-psa.com.uat-edgekey.net.easyjet.com
-0.0.0.0 dk-psa.data.com.edgekey.net.easyjet.com
-0.0.0.0 dk-psa.mavencom.edgekey.net.easyjet.com
-0.0.0.0 dk-psa.staticcom.edgekey.net.easyjet.com
 0.0.0.0 dk.contact.alphabet.com
 0.0.0.0 dk.dikasa.com.co
 0.0.0.0 dkabdsfb.www.mitforsikringstjek.dk
@@ -26497,7 +26332,6 @@
 0.0.0.0 dlqxtm.sssports.com
 0.0.0.0 dlqycx.zenhotels.com
 0.0.0.0 dls-account.di.atlas.samsung.com
-0.0.0.0 dls-b23-link.ip.twelve99.net.iberostar.com
 0.0.0.0 dls-ddc.dqa.samsung.com
 0.0.0.0 dls2s.appsflyer.com
 0.0.0.0 dlso-ap96.macgamingdb.app
@@ -26515,7 +26349,6 @@
 0.0.0.0 dm-event.net
 0.0.0.0 dm-target.fishersci.com
 0.0.0.0 dm-target.thermofisher.com
-0.0.0.0 dm-us-dr.net.mydays.de
 0.0.0.0 dm.blueraycargo.id
 0.0.0.0 dm.costarrosaclub.com
 0.0.0.0 dm.danessamyricksbeauty.eu
@@ -26619,10 +26452,8 @@
 0.0.0.0 dnrobx.maskshop.ru
 0.0.0.0 dnrrc.nixxit.com
 0.0.0.0 dnryprkw.fruchtalarm.de
-0.0.0.0 dns-apps.net.mydays.de
 0.0.0.0 dns-clientinfo.cbsivideo.com
 0.0.0.0 dns-clientinfo.vtg.paramount.tech
-0.0.0.0 dns-tunnel-check.googlezip.net.iberostar.com
 0.0.0.0 dns1.rottne.com
 0.0.0.0 dnsdelegation.io
 0.0.0.0 dnt-userreport.com
@@ -26703,7 +26534,6 @@
 0.0.0.0 domain.stape.mantoyz.com
 0.0.0.0 domaincolumn.com
 0.0.0.0 domaincontrol.rottne.com
-0.0.0.0 domaincontrolcsr12.net.anwalt.de
 0.0.0.0 domdog.io
 0.0.0.0 domodomain.com
 0.0.0.0 domore.thetrappedoperator.com
@@ -26743,7 +26573,6 @@
 0.0.0.0 dormir.dormax.pt
 0.0.0.0 dormouse.consentkit.com
 0.0.0.0 dorsalapp.com
-0.0.0.0 dossierportal.net.mydays.de
 0.0.0.0 doswwi.caringlasses.com
 0.0.0.0 dot-com-stats.sladewatkins.net
 0.0.0.0 dot.superfrete.com
@@ -26763,12 +26592,10 @@
 0.0.0.0 dough.bowtiepizza.com
 0.0.0.0 dove.hoku.nz
 0.0.0.0 downeconomywp.advancedtech.com
-0.0.0.0 download-4-8.net.mydays.de
 0.0.0.0 download-stats.mozilla.org
 0.0.0.0 download.createyournextcustomer.com
 0.0.0.0 download.dnv.com
 0.0.0.0 download.gameanalytics.com
-0.0.0.0 download.mail.net.zooroyal.at
 0.0.0.0 downloads.advancedtech.com
 0.0.0.0 downloads.coface.com
 0.0.0.0 downloads.mcgladrey.com
@@ -26792,8 +26619,6 @@
 0.0.0.0 dpgnh.guessfactory.com
 0.0.0.0 dplhmvbt.halsobolaget.se
 0.0.0.0 dplp1.ibmnorthamerica.adobesandbox.com
-0.0.0.0 dpm.demdex.net.iberostar.com
-0.0.0.0 dpoftest-service-z8d5nc-eu-west-1.net.mydays.de
 0.0.0.0 dpovcw.the-body-shop.co.jp
 0.0.0.0 dppesulohfqre.cloudfront.net
 0.0.0.0 dpprm.braincare-usa.com
@@ -26832,6 +26657,7 @@
 0.0.0.0 dr.raviveplasticsurgery.com
 0.0.0.0 dr6vcclmzwk74.cloudfront.net
 0.0.0.0 dra.dragonwash.ro
+0.0.0.0 draftsbox.com
 0.0.0.0 dragate-in-dc.heytapmobile.com
 0.0.0.0 dragate.dc.oppomobile.com
 0.0.0.0 dragcal.com
@@ -26877,9 +26703,7 @@
 0.0.0.0 drongen.groeigroen.be
 0.0.0.0 drop.allsetcook.com
 0.0.0.0 drpep.crossoversymmetry.com
-0.0.0.0 drs.net.mydays.de
 0.0.0.0 drsbf.hannaandersson.com
-0.0.0.0 drspare.net.mydays.de
 0.0.0.0 drugtest.questdiagnostics.com
 0.0.0.0 druhu.amerisleep.com
 0.0.0.0 drumfills.com
@@ -26994,7 +26818,6 @@
 0.0.0.0 dsz.alpha4wd.com.au
 0.0.0.0 dszapy.onivino.com.br
 0.0.0.0 dszdtt.drawelry.com
-0.0.0.0 dt-ops-sandbox.net.mydays.de
 0.0.0.0 dt.afvalbakdirect.nl
 0.0.0.0 dt.airtrackfactory.com
 0.0.0.0 dt.alemi-zurich.ch
@@ -27172,7 +26995,6 @@
 0.0.0.0 dtstrm.avantec.ch
 0.0.0.0 dttin.inhhair.com
 0.0.0.0 dttrk.com
-0.0.0.0 dtvdmgrcom.net.mydays.de
 0.0.0.0 dtwfcizn.konner-sohnen.at
 0.0.0.0 dtwfcizn.konner-sohnen.be
 0.0.0.0 dtwfcizn.konner-sohnen.bg
@@ -27207,7 +27029,6 @@
 0.0.0.0 dualstack-cgicol.amap.com
 0.0.0.0 dualstack-collection.rong-edge.com
 0.0.0.0 dualstack-logs.amap.com
-0.0.0.0 dub-hotac-bluekey.ex.net.easyjet.com
 0.0.0.0 dubai.shadahotels.com
 0.0.0.0 dubcdn.com
 0.0.0.0 dubodfpd.irtish-honey.kz
@@ -27792,7 +27613,6 @@
 0.0.0.0 e2.sy-d.io
 0.0.0.0 e20d8e38992b.o3n.io
 0.0.0.0 e220.dailyfreeman.com
-0.0.0.0 e23smtp05.net.mydays.de
 0.0.0.0 e2e.mashable.com
 0.0.0.0 e2server.baselinefin.net
 0.0.0.0 e2server.blacktieplumbing.com
@@ -27809,7 +27629,6 @@
 0.0.0.0 e664.theoaklandpress.com
 0.0.0.0 e77lmzbqou0n-a.akamaihd.net
 0.0.0.0 e7a5b5e6-9c27-42ce-ad41-71c0dd885339.random.velpa.pl
-0.0.0.0 e8lh4qiqzf-dsn.net.mydays.de
 0.0.0.0 e993.wlky.com
 0.0.0.0 e9cc44d3cb.route.brainpod.io
 0.0.0.0 ea.armandthiery.fr
@@ -27948,37 +27767,6 @@
 0.0.0.0 easycounter.com
 0.0.0.0 easyhash.de
 0.0.0.0 easyhitcounters.com
-0.0.0.0 easyjet.business-com.edgekey.net.easyjet.com
-0.0.0.0 easyjet.com-dub-hotac-blue.edgekey.net.easyjet.com
-0.0.0.0 easyjet.com.edgekey-ei-api-sit1.net.easyjet.com
-0.0.0.0 easyjet.com.edgekey-grafana.net.easyjet.com
-0.0.0.0 easyjet.com.edgekey-production.net.easyjet.com
-0.0.0.0 easyjet.com.edgekey.admin.net.easyjet.com
-0.0.0.0 easyjet.com.edgekey.org.net.easyjet.com
-0.0.0.0 easyjet.com.ei-elastic-test-amq-1a-116.net.easyjet.com
-0.0.0.0 easyjet.com.fra-paymentapi-v1.net.easyjet.com
-0.0.0.0 easyjet.com.lb.rg-psa.net.easyjet.com
-0.0.0.0 easyjet.com.rg-psa.uat.net.easyjet.com
-0.0.0.0 easyjet.com.tpe.mediacentre.net.easyjet.com
-0.0.0.0 easyjet.combrand.edgekey.net.easyjet.com
-0.0.0.0 easyjet.combrand.tpe.net.easyjet.com
-0.0.0.0 easyjet.comei-elastic-test-amq-1a-083.edgekey.net.easyjet.com
-0.0.0.0 easyjet.comids.edgekey.net.easyjet.com
-0.0.0.0 easyjet.docscom.rg-psa.net.easyjet.com
-0.0.0.0 easyjet.elasticcom.tpe.net.easyjet.com
-0.0.0.0 easyjet.inner.com.edgekey.net.easyjet.com
-0.0.0.0 easyjet.org.com.rg-psa.net.easyjet.com
-0.0.0.0 easyjet.pde-api-uat-com.edgekey.net.easyjet.com
-0.0.0.0 easyjet.pre-com.tpe.net.easyjet.com
-0.0.0.0 easyjet.prodcom.rg-psa.net.easyjet.com
-0.0.0.0 easyjet.spiritawards-test-com.edgekey.net.easyjet.com
-0.0.0.0 easyjet.staff.com.edgekey.net.easyjet.com
-0.0.0.0 easyjet.stage1.com.edgekey.net.easyjet.com
-0.0.0.0 easyjet.testingcom.edgekey.net.easyjet.com
-0.0.0.0 easyjetei-elastic-test-amq-1a-036.com.edgekey.net.easyjet.com
-0.0.0.0 easyjetelasticbeanstalk.com.edgekey.net.easyjet.com
-0.0.0.0 easyjetgit-uat.com.edgekey.net.easyjet.com
-0.0.0.0 easyjetxholidays.com.edgekey.net.easyjet.com
 0.0.0.0 easyresearch.se
 0.0.0.0 easysecurity.net
 0.0.0.0 easysol.net
@@ -27990,7 +27778,6 @@
 0.0.0.0 eat.jero-globecroqueur.fr
 0.0.0.0 eat9.thebeat925.ca
 0.0.0.0 eatablesquare.com
-0.0.0.0 eatgreen.net.mydays.de
 0.0.0.0 eatinglate.com
 0.0.0.0 eatjav.ekosport.fr
 0.0.0.0 eatmgo.stylenoriter.co.kr
@@ -28013,11 +27800,6 @@
 0.0.0.0 ebgagg.novi.ba
 0.0.0.0 ebh.eggbackhome.com
 0.0.0.0 ebhjhw.bonprix.es
-0.0.0.0 ebhs-129-33-160-20.net.mydays.de
-0.0.0.0 ebhs-129-33-163-54.net.mydays.de
-0.0.0.0 ebhs-129-33-163-55.net.mydays.de
-0.0.0.0 ebhs-129-33-164-87.net.mydays.de
-0.0.0.0 ebhs-129-33-168-86.net.mydays.de
 0.0.0.0 ebirzw.expe.fr
 0.0.0.0 ebis-cname.mirai-japan.co.jp
 0.0.0.0 ebis-tracking.aoki-tsuyoshi.com
@@ -28199,11 +27981,9 @@
 0.0.0.0 ecn-analytics-nssl.emc.com
 0.0.0.0 ecn-analytics.emc.com
 0.0.0.0 ecn-ldr.de
-0.0.0.0 ecn15csr-store.net.mydays.de
 0.0.0.0 eco-tag.jp
 0.0.0.0 eco.tgpsicologia.com.br
 0.0.0.0 eco.useescuta.com
-0.0.0.0 ecoenzyme.net.mydays.de
 0.0.0.0 ecom.bambe.ma
 0.0.0.0 ecom.nazariomarketing.com
 0.0.0.0 ecom.saibai.com.br
@@ -28217,7 +27997,6 @@
 0.0.0.0 econa.met.vgwort.de
 0.0.0.0 econda-monitor.de
 0.0.0.0 economicadvantage.midamerican.com
-0.0.0.0 economiccom.net.mydays.de
 0.0.0.0 economies.adp.ca
 0.0.0.0 economysoil.com
 0.0.0.0 ecorp.eulerian.io
@@ -28227,7 +28006,6 @@
 0.0.0.0 ecsv2.roblox.com
 0.0.0.0 ect.elkcreektrailers.com
 0.0.0.0 ect.ensmann.com
-0.0.0.0 ectif-ukraine-69.net.mydays.de
 0.0.0.0 ectjr.knotfest.com
 0.0.0.0 ectkbq.wakacje.pl
 0.0.0.0 ecu.hagerty.com
@@ -28279,11 +28057,8 @@
 0.0.0.0 edfaba3a.eulerian.io
 0.0.0.0 edfyqv.x-moda.ru
 0.0.0.0 edga.eco2-douche.com
-0.0.0.0 edge-extern-shv-01-bog1.net.mydays.de
-0.0.0.0 edge-fblite-tcp-mini-shv-02-nrt1.net.mydays.de
 0.0.0.0 edge-metrics.base.be
 0.0.0.0 edge-metrics.telenet.be
-0.0.0.0 edge-mobile-static.azureedge.net.iberostar.com
 0.0.0.0 edge-stg.traumatologosatelite.com
 0.0.0.0 edge.1005freshradio.ca
 0.0.0.0 edge.1011bigfm.com
@@ -28452,7 +28227,6 @@
 0.0.0.0 edge.mylifetimetv.ca
 0.0.0.0 edge.naviomd.com
 0.0.0.0 edge.ncaa.com
-0.0.0.0 edge.net.jumia.com.gh
 0.0.0.0 edge.nickcanada.com
 0.0.0.0 edge.norisbank.de
 0.0.0.0 edge.nusalayer.com
@@ -28546,7 +28320,6 @@
 0.0.0.0 edge7.carmoj.com
 0.0.0.0 edgedc.falabella.com
 0.0.0.0 edgedc.ibm.com
-0.0.0.0 edgemqtt-mini-shv-01-sin6.net.mydays.de
 0.0.0.0 edgrmtracking.com
 0.0.0.0 edhpigbk.mobellageret.dk
 0.0.0.0 ediemidnightzombies.com
@@ -28688,7 +28461,6 @@
 0.0.0.0 eghrbf.immowelt.at
 0.0.0.0 egift.spectra-baby.com.au
 0.0.0.0 egkdj.skinnydiplondon.com
-0.0.0.0 egr3-259-pda.net.mydays.de
 0.0.0.0 egret.chankaryik.com
 0.0.0.0 egret.hairproject.ch
 0.0.0.0 egswvw.hanrousa.com
@@ -28731,24 +28503,6 @@
 0.0.0.0 ehzcn.4thandreckless.com
 0.0.0.0 ehzlb.jivenu.com
 0.0.0.0 ehzlg.lorenzo.world
-0.0.0.0 ei-api.gwy.easyjet-customercharter.com.edgekey.net.easyjet.com
-0.0.0.0 ei-api.gwy.easyjet.com.businessrelationshipregistrationkey.net.easyjet.com
-0.0.0.0 ei-api.gwy.easyjet.com.edgekey-ei-elastic-test-amq-1a-048.net.easyjet.com
-0.0.0.0 ei-api.gwy.ei-elastic-test-amq-1a-006.easyjet.com.edgekey.net.easyjet.com
-0.0.0.0 ei-api.gwy.ei-elastic-test-amq-1a-129.com.edgekey.net.easyjet.com
-0.0.0.0 ei-api.systemtest-dub-avl-greengwy.easyjet.com.edgekey.net.easyjet.com
-0.0.0.0 ei-api.testlb-gwy.easyjet.com.edgekey.net.easyjet.com
-0.0.0.0 ei-apicom-prod.edgekey.net.easyjet.com
-0.0.0.0 ei-apicom.alphakey.net.easyjet.com
-0.0.0.0 ei-apicom.edgekey.cvs.net.easyjet.com
-0.0.0.0 ei-apicom.edgekeyapp.net.easyjet.com
-0.0.0.0 ei-apicom.europe-edgekey.net.easyjet.com
-0.0.0.0 ei-apicom.scanedgekey.net.easyjet.com
-0.0.0.0 ei-elastic-test-amq-1a-006.edgekey.net.easyjet.com
-0.0.0.0 ei-elastic-test-amq-1a-072gwy.easyjet.com.edgekey.net.easyjet.com
-0.0.0.0 ei-elastic-test-amq-1a-194.net.easyjet.com
-0.0.0.0 ei-elastic-test-amq-1a-208.internal-api.net.easyjet.com
-0.0.0.0 ei-elastic-test-amq-1a-229.net.easyjet.com
 0.0.0.0 eia.apps.iocnt.de
 0.0.0.0 eicyds.qoo10.jp
 0.0.0.0 eidmlc.footway.lu
@@ -28772,7 +28526,6 @@
 0.0.0.0 eipqr.rythmhealth.com
 0.0.0.0 eipuan.knockaround.com
 0.0.0.0 eirci.kafene.com
-0.0.0.0 eirprovisioning.net.mydays.de
 0.0.0.0 eisdog.shape.com
 0.0.0.0 eisif.greenleafblends.se
 0.0.0.0 eit3.destinia.nl
@@ -28834,9 +28587,6 @@
 0.0.0.0 elade.mensuas.com
 0.0.0.0 elalane.edge48.testandtarget.omniture.com
 0.0.0.0 eland-tech.com
-0.0.0.0 elasticbeanstalk-backup.net.mydays.de
-0.0.0.0 elasticbeanstalk-users-int.net.mydays.de
-0.0.0.0 elasticbeanstalkcsr11.net.anwalt.de
 0.0.0.0 elasticchange.com
 0.0.0.0 elb.the-ozone-project.com
 0.0.0.0 elbfn.cliqproducts.com
@@ -28850,11 +28600,8 @@
 0.0.0.0 electronics.edm.globalsources.com
 0.0.0.0 electronics.sony-latin.com
 0.0.0.0 electronics.tradeshow.globalsources.com
-0.0.0.0 electuresdevelopment.net.mydays.de
 0.0.0.0 elegantboulevard.com
 0.0.0.0 elegv.wisdomfoods.com.au
-0.0.0.0 element-1h.net.mydays.de
-0.0.0.0 elementfleet51.net.mydays.de
 0.0.0.0 elenl.anacondafightwear.co
 0.0.0.0 elepc.notedaromas.co.uk
 0.0.0.0 elephant.superdense.com
@@ -28879,12 +28626,10 @@
 0.0.0.0 elk.ritterhilgerstuetz.de
 0.0.0.0 elk.techphotoguy.com
 0.0.0.0 elladafb.grekisklivs.se
-0.0.0.0 elm-200-33.net.mydays.de
 0.0.0.0 elm.325kent.com
 0.0.0.0 elm.brunobed.nl
 0.0.0.0 elm.twotreesny.com
 0.0.0.0 elmasistatistik.com.tr
-0.0.0.0 elmcqa.net.mydays.de
 0.0.0.0 elmjzm.hbb24.nl
 0.0.0.0 elnbz.qualitylogic.com
 0.0.0.0 elnnq.bugmd.com
@@ -29327,7 +29072,6 @@
 0.0.0.0 email.unsub.clippers-unsub.com
 0.0.0.0 email.voices.com
 0.0.0.0 email.zumaoffice.com
-0.0.0.0 email79.net.mydays.de
 0.0.0.0 emailhoteldevelopment.ihg.com
 0.0.0.0 emailmarketing.bluemountains.edu.au
 0.0.0.0 emailretargeting.com
@@ -29619,7 +29363,6 @@
 0.0.0.0 enhance.co.jp
 0.0.0.0 enhance.com
 0.0.0.0 enhencer.com
-0.0.0.0 eniac.net.jumia.com.gh
 0.0.0.0 enigma.missionroom.nl
 0.0.0.0 enigmaprint.com
 0.0.0.0 enigmaticcanyon.com
@@ -29693,7 +29436,6 @@
 0.0.0.0 entrysprint50.stape.dev
 0.0.0.0 entwurf.webseitenfreak.de
 0.0.0.0 envelope.aw.ca
-0.0.0.0 enviou.com.br
 0.0.0.0 enviousshape.com
 0.0.0.0 enviousthread.com
 0.0.0.0 enyfwgga.meeramore.com
@@ -29873,7 +29615,6 @@
 0.0.0.0 es.oddo-bhf.com
 0.0.0.0 esa-reg-eup.myoppo.com
 0.0.0.0 esales.ycc.sa
-0.0.0.0 esapepbench.net.mydays.de
 0.0.0.0 esca-test.mno.link
 0.0.0.0 esca.mno.link
 0.0.0.0 escape-ec.metropolitan-touring.com
@@ -29881,7 +29622,6 @@
 0.0.0.0 escolarofficebrasil.euvou.events
 0.0.0.0 esd.energie-schwaben.de
 0.0.0.0 esd5.espacestdenis.com
-0.0.0.0 esdlepicdb05.net.mydays.de
 0.0.0.0 esdstz.raydel.co.kr
 0.0.0.0 esearchvision.com
 0.0.0.0 eseesetebr.hokobox.com.ar
@@ -29919,8 +29659,6 @@
 0.0.0.0 essaygiants.com
 0.0.0.0 essayplanet.com
 0.0.0.0 essayspin.com
-0.0.0.0 essdmtcl2.net.mydays.de
-0.0.0.0 esseecs05.net.mydays.de
 0.0.0.0 essential-apps-analytics.herokuapp.com
 0.0.0.0 essmnx.edreams.ch
 0.0.0.0 esssm.littlepoppyco.com
@@ -29951,7 +29689,6 @@
 0.0.0.0 estatisticas.raioxfii.com.br
 0.0.0.0 estats.globus.de
 0.0.0.0 estcp.vibekayaks.ca
-0.0.0.0 esteelauderanr.net.mydays.de
 0.0.0.0 estore.biscoind.com
 0.0.0.0 estore.interstatebatteries.com
 0.0.0.0 estrack.net
@@ -30132,7 +29869,6 @@
 0.0.0.0 eu-stsdk.vivoglobal.com
 0.0.0.0 eu-survey.com
 0.0.0.0 eu-tracks.trackingplan.com
-0.0.0.0 eu-west-1-cluster1.net.mydays.de
 0.0.0.0 eu.bus-exclusive.com
 0.0.0.0 eu.cignaglobalhealth.com
 0.0.0.0 eu.groupondata.com
@@ -30250,8 +29986,6 @@
 0.0.0.0 euroads.dk
 0.0.0.0 eurocounter.com
 0.0.0.0 europe-west1-sonorous-dragon-276210.cloudfunctions.net
-0.0.0.0 europe.pc1456.net.anwalt.de
-0.0.0.0 europecsr31.net.jumia.com.gh
 0.0.0.0 europehog.com
 0.0.0.0 europuls.eu
 0.0.0.0 europuls.net
@@ -30671,7 +30405,6 @@
 0.0.0.0 events.paramount.tech
 0.0.0.0 events.parcelbox4you.com
 0.0.0.0 events.patrickrileyservices.com
-0.0.0.0 events.pc1456.net.anwalt.de
 0.0.0.0 events.pella.com
 0.0.0.0 events.petcamp.com.br
 0.0.0.0 events.petcshop.com.br
@@ -30899,7 +30632,6 @@
 0.0.0.0 exch.universedoors.nl
 0.0.0.0 exch.zittu.nl
 0.0.0.0 exch.zuid.com
-0.0.0.0 exchange-lrcbtc-ws.net.mydays.de
 0.0.0.0 exchange.eulerian.io
 0.0.0.0 excitingdates.com
 0.0.0.0 excitingtub.com
@@ -30986,18 +30718,14 @@
 0.0.0.0 expo.plbimportadora.com.br
 0.0.0.0 expo.ubm-licensing.com
 0.0.0.0 expo.youliq.de
-0.0.0.0 export.affiliate.logitravel.com
 0.0.0.0 exportdialog.com
 0.0.0.0 exposebox.com
 0.0.0.0 express.met.vgwort.de
 0.0.0.0 exqrzl.evcloset.com
 0.0.0.0 ext-inv-cdn.presage.io
-0.0.0.0 ext.csr11.net.jumia.com.gh
 0.0.0.0 ext.goguardian.com
 0.0.0.0 ext.gronard.de
 0.0.0.0 ext.host-tracker.com
-0.0.0.0 ext.www.net.anwalt.de
-0.0.0.0 extbasicgphub10.net.mydays.de
 0.0.0.0 external-api.impression-neo.naver.com
 0.0.0.0 external-promo-metrics.yandex.net
 0.0.0.0 external-tag.mysquadbeyond.com
@@ -31145,7 +30873,6 @@
 0.0.0.0 f3o683f9.eulerian.io
 0.0.0.0 f44yzfddus.casino-extranjero.es
 0.0.0.0 f4h.feeling4home.de
-0.0.0.0 f4mr.net.mydays.de
 0.0.0.0 f703.twincities.com
 0.0.0.0 f71hr4.thestorytime.pl
 0.0.0.0 f775.thehour.com
@@ -31180,7 +30907,6 @@
 0.0.0.0 fadedsnow.com
 0.0.0.0 fadkra.footway.pt
 0.0.0.0 faellesboserver.faellesbo.dk
-0.0.0.0 fafaclothing.net.mydays.de
 0.0.0.0 fagdrgfd.mammut-aktenvernichtung.de
 0.0.0.0 fahim.xn--gesundheit-schnheit-36b.com
 0.0.0.0 fahmta.accountingweb.co.uk
@@ -31263,7 +30989,6 @@
 0.0.0.0 fapi.xxtcorporation.com.br
 0.0.0.0 fapic.borntobesassy.com
 0.0.0.0 fapnt.bissingers.com
-0.0.0.0 faq.affiliate.logitravel.com
 0.0.0.0 faqtjp.redley.com.br
 0.0.0.0 far.dishalifestylebd.com
 0.0.0.0 far.tribabd.com
@@ -31395,7 +31120,6 @@
 0.0.0.0 fb.serupractice.com
 0.0.0.0 fb.shoots.no
 0.0.0.0 fb.wallststocktrends.com
-0.0.0.0 fba-inbound-uiss-console-eu.net.mydays.de
 0.0.0.0 fbalc.bodology.co
 0.0.0.0 fbapi-agt.queroevoluir.com.br
 0.0.0.0 fbapi-ano-masc.queroevoluir.com.br
@@ -31416,7 +31140,6 @@
 0.0.0.0 fbapi.mariamontt.com
 0.0.0.0 fbapi.polirpro.com
 0.0.0.0 fbapi.terapeutasdonovomundo.com.br
-0.0.0.0 fbartschi.net.mydays.de
 0.0.0.0 fbbho.smalls.com
 0.0.0.0 fbc1.fullblastcreative.ca
 0.0.0.0 fbcapi.avent-media.fr
@@ -31432,7 +31155,6 @@
 0.0.0.0 fbcapi.susthayon.gonaturebd.com
 0.0.0.0 fbcapi.tasa.com.bd
 0.0.0.0 fbcapi.timemachinebd.com
-0.0.0.0 fbcdn.net.iberostar.com
 0.0.0.0 fbd.firstbrickindubai.com
 0.0.0.0 fbebz.comfrt.com
 0.0.0.0 fbfxcf.pyrenex.com
@@ -31455,7 +31177,6 @@
 0.0.0.0 fbthirdpartypixel.com
 0.0.0.0 fbtracking.extraspace.com
 0.0.0.0 fbtrck.thermana.si
-0.0.0.0 fbtz1-1.net.mydays.de
 0.0.0.0 fbu8.hoteldeparismontecarlo.com
 0.0.0.0 fbu8.hotelhermitagemontecarlo.com
 0.0.0.0 fbu8.monte-carlo-beach.com
@@ -31564,12 +31285,10 @@
 0.0.0.0 feast-events.guardianapis.com
 0.0.0.0 featherstage.com
 0.0.0.0 feathr.co
-0.0.0.0 feature-fix.net.mydays.de
 0.0.0.0 feature-flag-edge.live.clickbus.net
 0.0.0.0 feature.rottne.com
 0.0.0.0 featured.bradyid.com
 0.0.0.0 featuregates.org
-0.0.0.0 featurerunalltestsalways.net.mydays.de
 0.0.0.0 feavq.freeeasemd.com
 0.0.0.0 febcyv.joshi-spa.jp
 0.0.0.0 febtqp.heidimode.com
@@ -31579,8 +31298,6 @@
 0.0.0.0 fedexfield.redskins.com
 0.0.0.0 fedlh.getrael.com
 0.0.0.0 feeblestamp.com
-0.0.0.0 feed-management.net.mydays.de
-0.0.0.0 feed-teljesfilmonline-magyar.net.mydays.de
 0.0.0.0 feed.comfyballs.dev
 0.0.0.0 feedandpurr.com
 0.0.0.0 feedback-c.zijieapi.com
@@ -31637,7 +31354,6 @@
 0.0.0.0 feu.alldent-zahnzentrum-hamburg.de
 0.0.0.0 feuduofc.givsport.si
 0.0.0.0 feuqzl.woolrich.com
-0.0.0.0 fevernote9.net.mydays.de
 0.0.0.0 fewjuice.com
 0.0.0.0 fewkittens.com
 0.0.0.0 fewptsgg.argonaudio.com
@@ -31755,7 +31471,6 @@
 0.0.0.0 fieldconfig.com
 0.0.0.0 fiena17.elitemassagebali.com
 0.0.0.0 fieqk.hotelcollection.mx
-0.0.0.0 fiev18-1.net.mydays.de
 0.0.0.0 fifef.gohaus.com
 0.0.0.0 figsprotein.com
 0.0.0.0 figurehunter.net
@@ -31784,7 +31499,6 @@
 0.0.0.0 files.casinopagamentorapido.com
 0.0.0.0 files.casinosmbway.com
 0.0.0.0 files.cassinoportugalonline.com
-0.0.0.0 files.csr11.net.anwalt.de
 0.0.0.0 files.fmc-apgspec.com
 0.0.0.0 files.haurakipayouts.nz
 0.0.0.0 files.heightslightsandthings.com
@@ -31828,11 +31542,9 @@
 0.0.0.0 financialservices.nada.org
 0.0.0.0 financialservices.teranet.ca
 0.0.0.0 find-ip-address.org
-0.0.0.0 find.api.micloud.xiaomi.net.iberostar.com
 0.0.0.0 findcalculator.com
 0.0.0.0 finderlocator.com
 0.0.0.0 findpenny.com
-0.0.0.0 findpeople.net.mydays.de
 0.0.0.0 findthetruth.allergyai.com
 0.0.0.0 findyourdelight.com
 0.0.0.0 fine.adhdsimple.co.nz
@@ -32295,7 +32007,6 @@
 0.0.0.0 fluff.stape.com.ua
 0.0.0.0 fluffy-analytics.vercel.app
 0.0.0.0 fluffybirds.com
-0.0.0.0 fluffyscompleatbouti.net.mydays.de
 0.0.0.0 fluid-player-analytics.sky.it
 0.0.0.0 fluidsurveys.com
 0.0.0.0 flurry.com
@@ -32349,7 +32060,6 @@
 0.0.0.0 fmqidg.letras.com
 0.0.0.0 fmqidg.letras.mus.br
 0.0.0.0 fmqidg.ouvirmusica.com.br
-0.0.0.0 fmr21.net.mydays.de
 0.0.0.0 fmrqbi.volkswagengroupfirenze.it
 0.0.0.0 fms.fastighetsbyran.com
 0.0.0.0 fmsdb.palmcovegolf.com
@@ -32450,8 +32160,6 @@
 0.0.0.0 forecast.nouvelobs.com
 0.0.0.0 forecasttiger.com
 0.0.0.0 foreseeresults.com
-0.0.0.0 foresightenergy.net.mydays.de
-0.0.0.0 foresightretail.net.mydays.de
 0.0.0.0 forest.florestaempe.com.br
 0.0.0.0 forest.zelt24.de
 0.0.0.0 foretellfifth.com
@@ -32829,7 +32537,6 @@
 0.0.0.0 fpkph.cdnpk.net
 0.0.0.0 fples-pref-stg.stage-mail.fplhome.com
 0.0.0.0 fpmypm.loveless-shop.jp
-0.0.0.0 fpnh10-1.net.mydays.de
 0.0.0.0 fpnpmcdn.net
 0.0.0.0 fppbin.arbowinkel.nl
 0.0.0.0 fpptmv.mrmarvis.co.uk
@@ -32837,7 +32544,6 @@
 0.0.0.0 fprnt.com
 0.0.0.0 fps.greenthumbdepot.com
 0.0.0.0 fps.peakprimalwellness.com
-0.0.0.0 fpsperfaws-ttm.net.mydays.de
 0.0.0.0 fpss.allsmart.gr
 0.0.0.0 fpssl-monitor-dal.omniture.com
 0.0.0.0 fpssl-monitor-sj.omniture.com
@@ -32867,7 +32573,6 @@
 0.0.0.0 fpvsxs.ropping.tv-asahi.co.jp
 0.0.0.0 fpxewa.ilmeteo.it
 0.0.0.0 fpxuov.euroconference.it
-0.0.0.0 fpyfmm37pg-service.net.mydays.de
 0.0.0.0 fqbbd.simplyorganicbamboo.com
 0.0.0.0 fqbdn.footprintusa.co
 0.0.0.0 fqbtn.tymekalawrence.com
@@ -32906,7 +32611,6 @@
 0.0.0.0 fragrance.poshfragrance.shop
 0.0.0.0 frailfruit.com
 0.0.0.0 framebanana.com
-0.0.0.0 fran-10.net.mydays.de
 0.0.0.0 franchise.101mobility.com
 0.0.0.0 franchise.fdfbrandz.com
 0.0.0.0 franchise.golfplay.ca
@@ -32933,12 +32637,10 @@
 0.0.0.0 franken-analytics.makeup.global
 0.0.0.0 franksfloral.com
 0.0.0.0 franticroof.com
-0.0.0.0 frasiperaems1.net.mydays.de
 0.0.0.0 fraud.adjoe.zone
 0.0.0.0 fraud0.com
 0.0.0.0 fraudjs.io
 0.0.0.0 fraudmetrix.cn
-0.0.0.0 fravininternationalbv.net.mydays.de
 0.0.0.0 fraysystems.com
 0.0.0.0 frbdzc.goguynet.jp
 0.0.0.0 frbmdx.fwrd.com
@@ -33006,8 +32708,6 @@
 0.0.0.0 freeusersonline.com
 0.0.0.0 freeweblogger.com
 0.0.0.0 freezingbuilding.com
-0.0.0.0 fremont-11-12.net.mydays.de
-0.0.0.0 fremont-27-14.net.mydays.de
 0.0.0.0 frequentflesh.com
 0.0.0.0 fresh.brightmeds.com
 0.0.0.0 fresh.wonkybox.nz
@@ -33046,7 +32746,6 @@
 0.0.0.0 frontier.capcutw.us
 0.0.0.0 frontier.musical.ly
 0.0.0.0 frontierconsul02.tsunagaru-office.com
-0.0.0.0 frontpagecsr41.net.abomix.de
 0.0.0.0 fronttoad.com
 0.0.0.0 frosmo.com
 0.0.0.0 frostnsullivan.advancedtech.com
@@ -33079,7 +32778,6 @@
 0.0.0.0 fsbou.sokolovelaw.com
 0.0.0.0 fsbozl.dillards.com
 0.0.0.0 fscookie.penetrator.jp
-0.0.0.0 fse.net.anwalt.de
 0.0.0.0 fse.piwikpro.pl
 0.0.0.0 fsegfy.lepoint.fr
 0.0.0.0 fserver.a1solarstore.com
@@ -33123,7 +32821,6 @@
 0.0.0.0 ftdvs.montkush.com
 0.0.0.0 ftecq.juicycouture.com
 0.0.0.0 fterz.onestopplus.com
-0.0.0.0 ftg3ppp04u-3.net.mydays.de
 0.0.0.0 ftgqp.mybeautyexchange.com
 0.0.0.0 fthga.fuckthehustle.co
 0.0.0.0 ftiwwp.klingel.sk
@@ -33143,7 +32840,6 @@
 0.0.0.0 ftryyy.ohkuraya.co.jp
 0.0.0.0 ftuart.chomedeynissan.com
 0.0.0.0 ftwmuaqu.kama-jelly.hu
-0.0.0.0 ftwnwght.net.anwalt.de
 0.0.0.0 ftwo-feedback.autohome.com.cn
 0.0.0.0 ftwo-receiver.autohome.com.cn
 0.0.0.0 ftysya.aboutyou.de
@@ -33184,9 +32880,7 @@
 0.0.0.0 fullrestore.net
 0.0.0.0 fullstory.com
 0.0.0.0 fully.bregje.nl
-0.0.0.0 fulmar.net.anwalt.de
 0.0.0.0 fumblingform.com
-0.0.0.0 fumee-perfume-and-cosmetics.net.mydays.de
 0.0.0.0 fun-hits.com
 0.0.0.0 fun.datads.io
 0.0.0.0 fun.financeadvisors.com
@@ -33214,6 +32908,7 @@
 0.0.0.0 funsdata.com
 0.0.0.0 funstage.com
 0.0.0.0 funtoyplanet.com
+0.0.0.0 funwithamber.com
 0.0.0.0 fuooms.aetrex.com
 0.0.0.0 fuoqr.comfortorthowear.com
 0.0.0.0 fupbi.gopurebeauty.com
@@ -33284,7 +32979,6 @@
 0.0.0.0 fvzva.frankandeileen.com
 0.0.0.0 fw-ad.jp
 0.0.0.0 fw-cdn.com
-0.0.0.0 fw-csr11.net.abomix.de
 0.0.0.0 fw2.velpa.pl
 0.0.0.0 fwc.footballwallcharts.com
 0.0.0.0 fwchf.omahasteakswine.com
@@ -33377,9 +33071,6 @@
 0.0.0.0 fzpjb.gardentowerproject.com
 0.0.0.0 fzqjvw.oakandluna.com
 0.0.0.0 fztwv.casabey.com
-0.0.0.0 g-a0.net.mydays.de
-0.0.0.0 g-br-cdn.kwai.net.iberostar.com
-0.0.0.0 g-fallback.whatsapp.net.iberostar.com
 0.0.0.0 g-stats.openhost.es
 0.0.0.0 g.ahmo.ai
 0.0.0.0 g.aline.co
@@ -33509,7 +33200,6 @@
 0.0.0.0 g.venit-lift.com
 0.0.0.0 g.welcometolapampa.de
 0.0.0.0 g.westkendalltoyota.com
-0.0.0.0 g.whatsapp.net.iberostar.com
 0.0.0.0 g.wikland.ch
 0.0.0.0 g.wire-insider.com
 0.0.0.0 g.wiser.day
@@ -33660,7 +33350,6 @@
 0.0.0.0 gallupnet.fi
 0.0.0.0 galop.leferacheval-saintcloud.com
 0.0.0.0 galrsv.centralar.com.br
-0.0.0.0 gambito-de-dama.net.mydays.de
 0.0.0.0 game.gainsforgamers.com
 0.0.0.0 gameanalytics.com
 0.0.0.0 gamefowl.emailforward.mx
@@ -33696,7 +33385,6 @@
 0.0.0.0 gatag.uplus.co.kr
 0.0.0.0 gate.datacaciques.com
 0.0.0.0 gate.heymemos.com
-0.0.0.0 gate.hockeyapp.net.iberostar.com
 0.0.0.0 gate.kiilto.com
 0.0.0.0 gate.kiilto.dk
 0.0.0.0 gate.kiilto.ee
@@ -33711,7 +33399,6 @@
 0.0.0.0 gate.mykite.com.ua
 0.0.0.0 gate.nordicpirates.com
 0.0.0.0 gate.rvc.cl
-0.0.0.0 gateway-csr21.net.mydays.de
 0.0.0.0 gateway-uk.groundhandling.com
 0.0.0.0 gateway.2rracing.it
 0.0.0.0 gateway.aderbracksklinikerna.se
@@ -33759,7 +33446,6 @@
 0.0.0.0 gayal.guter-plan.at
 0.0.0.0 gayal.maxmasnick.com
 0.0.0.0 gazelle.laurenagray.com
-0.0.0.0 gazpacho.net.mydays.de
 0.0.0.0 gb.asg.ia.br
 0.0.0.0 gb.ateliearagao.com.br
 0.0.0.0 gb.autordapropriasaude.com.br
@@ -33801,7 +33487,6 @@
 0.0.0.0 gbtracking.finning.com
 0.0.0.0 gbuuc.plushforher.com
 0.0.0.0 gbvrgf.hibarai.com
-0.0.0.0 gc-uat.net.mydays.de
 0.0.0.0 gc.acut3.net
 0.0.0.0 gc.grokhard.com
 0.0.0.0 gc.masqueid.app
@@ -33826,7 +33511,6 @@
 0.0.0.0 gcdgdw.gastroplus24.de
 0.0.0.0 gcdsdk.appsflyer.com
 0.0.0.0 gceat.theproteinworks.com
-0.0.0.0 gcemyasvrt16.net.mydays.de
 0.0.0.0 gceqq.cariuma.com
 0.0.0.0 gcfsq.50northyachts.com
 0.0.0.0 gcga.whettravel.com
@@ -33841,7 +33525,6 @@
 0.0.0.0 gcnoc.freakyshoes.com
 0.0.0.0 gcobf.hillcountrychocolate.com
 0.0.0.0 gcoiys.cutsclothing.com
-0.0.0.0 gcore-sbx02-app02.net.mydays.de
 0.0.0.0 gcowhi.thesalarycalculator.co.uk
 0.0.0.0 gcp.bo-house.com
 0.0.0.0 gcp.distriktstandvarden.se
@@ -33908,7 +33591,6 @@
 0.0.0.0 gdumfy.home-design.schmidt
 0.0.0.0 gdvup.altrroot.com
 0.0.0.0 gear.clevany.com
-0.0.0.0 gearbestkorea.net.mydays.de
 0.0.0.0 gearbubbles.com
 0.0.0.0 gebav.urbanbarn.com
 0.0.0.0 gebjrr.ironstudios.com.br
@@ -33973,7 +33655,6 @@
 0.0.0.0 geo.wpforms.com
 0.0.0.0 geo.xcel.io
 0.0.0.0 geo.yahoo.com
-0.0.0.0 geo1-dgt-cdc2-mfasapwc.net.mydays.de
 0.0.0.0 geobar.ziffdavisinternational.com
 0.0.0.0 geobeacon.ign.com
 0.0.0.0 geobytes.com
@@ -34340,9 +34021,7 @@
 0.0.0.0 ggvjk.beginhealth.com
 0.0.0.0 ggzfqn.mynerdlife.com
 0.0.0.0 gh.atlasspineclinic.ca
-0.0.0.0 gh.car21.net.mydays.de
 0.0.0.0 gh.fanatical.com
-0.0.0.0 gh.studiesbangladesh.net.anwalt.de
 0.0.0.0 ghasvae.gastro13.dk
 0.0.0.0 ghcnk.jackrogersusa.com
 0.0.0.0 ghdlry.greetz.nl
@@ -34395,7 +34074,6 @@
 0.0.0.0 gigeo.eniva.com
 0.0.0.0 gigkarma.com
 0.0.0.0 giiuxm.partioaitta.fi
-0.0.0.0 gik86mok.net.mydays.de
 0.0.0.0 gikpnm.medmartonline.com
 0.0.0.0 gil.pininfarina.campinas.br
 0.0.0.0 gimuci.psychobunny.jp
@@ -34412,17 +34090,14 @@
 0.0.0.0 giraffepiano.com
 0.0.0.0 giran.ziipstick.com
 0.0.0.0 girini.ligadivanov.ru
-0.0.0.0 gisdt1b-temp.net.mydays.de
 0.0.0.0 gistbecause.com
 0.0.0.0 gitcrumbs.com
-0.0.0.0 github-8-0.net.mydays.de
 0.0.0.0 github.gpuzelenograd.cloudns.be
 0.0.0.0 gitlab.algomoneo.com
 0.0.0.0 gitri.almondclear.com
 0.0.0.0 giu.alldent-zahnzentrum-mainz.de
 0.0.0.0 givalytics.thegiveme.com
 0.0.0.0 give.mcw-fhf.org
-0.0.0.0 givesyouwings.net.mydays.de
 0.0.0.0 givevacation.com
 0.0.0.0 givjdd.tilelife.co.jp
 0.0.0.0 givoiq.nichiigakkan-careerplus.jp
@@ -34493,12 +34168,10 @@
 0.0.0.0 gladysway.com
 0.0.0.0 glamhawk.com
 0.0.0.0 glamipixel.com
-0.0.0.0 glanzmanufaktur.net.mydays.de
 0.0.0.0 glas.nachtmann.com
 0.0.0.0 glas.overkappingmetglas.nl
 0.0.0.0 glas.riedel.com
 0.0.0.0 glas.spiegelau.com
-0.0.0.0 glass-confluence-staging.net.mydays.de
 0.0.0.0 glass.hibridesignstudio.com
 0.0.0.0 glassbox-hlx-igw.bankofamerica.com
 0.0.0.0 glassboxcdn.com
@@ -34506,7 +34179,6 @@
 0.0.0.0 glasscoyote.com
 0.0.0.0 glasses.decorise.pl
 0.0.0.0 glassmoni.researchgate.net
-0.0.0.0 glasweld.net.mydays.de
 0.0.0.0 glaulps.glaumartins.com.br
 0.0.0.0 glbgox.djoser.de
 0.0.0.0 glbt.giuliabasso.com
@@ -34517,7 +34189,6 @@
 0.0.0.0 gleamingcow.com
 0.0.0.0 gleaminghaven.com
 0.0.0.0 gleamingtrade.com
-0.0.0.0 glee.net.mydays.de
 0.0.0.0 glftr.hotelcollectionofficial.de
 0.0.0.0 glgpx.dermelect.com
 0.0.0.0 glhbd.nuudcare.it
@@ -34593,7 +34264,6 @@
 0.0.0.0 gmdatasecuritysettlement.e.epiqnotification.com
 0.0.0.0 gmdcft.vsemayki.ru
 0.0.0.0 gmdci.pastease.com
-0.0.0.0 gmeimet.net.mydays.de
 0.0.0.0 gmfss.inergytek.com
 0.0.0.0 gmfuf.nobullproject.com
 0.0.0.0 gmgsa.healthspanelite.co.uk
@@ -35295,7 +34965,6 @@
 0.0.0.0 goblue.ope.engin.umich.edu
 0.0.0.0 gocertiport.pearsonvue.com
 0.0.0.0 gocjj.tiffany.ca
-0.0.0.0 goconnect.net.mydays.de
 0.0.0.0 gocp.stroeermediabrands.de
 0.0.0.0 gocpi.quadrant.gg
 0.0.0.0 gocuxy.baycrews.jp
@@ -35322,6 +34991,7 @@
 0.0.0.0 goldfish.shingle.fi
 0.0.0.0 goldfish.untitledspreadsheet.com
 0.0.0.0 goldfishgrowth.com
+0.0.0.0 goldrevue.com
 0.0.0.0 goldstats.com
 0.0.0.0 goldstudies.com
 0.0.0.0 golem.met.vgwort.de
@@ -35424,7 +35094,6 @@
 0.0.0.0 gpm-mon-sg.byteoversea.com
 0.0.0.0 gpm-mon-va.bytegsdk.com
 0.0.0.0 gpm-mon-va.byteoversea.com
-0.0.0.0 gpmstip-dr.net.mydays.de
 0.0.0.0 gpofwj.crucerosonline.cl
 0.0.0.0 gppact.rub-lab.com
 0.0.0.0 gps.jvrconsultinginc.com
@@ -35477,11 +35146,6 @@
 0.0.0.0 grandfatherguitar.com
 0.0.0.0 grandkingdom.com
 0.0.0.0 granlite.com
-0.0.0.0 graph-9-1.net.mydays.de
-0.0.0.0 graph0-8-0.net.mydays.de
-0.0.0.0 graph1-01.net.mydays.de
-0.0.0.0 graph2-6-2.net.mydays.de
-0.0.0.0 graph3-7.net.mydays.de
 0.0.0.0 grapheffect.com
 0.0.0.0 graphql.rottne.com
 0.0.0.0 graphqletsy.edge46.testandtarget.omniture.com
@@ -35489,14 +35153,12 @@
 0.0.0.0 gratis-besucherzaehler.de
 0.0.0.0 gratis-counter-gratis.de
 0.0.0.0 grauw.skwheel.com
-0.0.0.0 gravel.net.mydays.de
 0.0.0.0 gravir.jantech.sk
 0.0.0.0 gravitec.net
 0.0.0.0 gravity4.com
 0.0.0.0 gravitygive.com
 0.0.0.0 gravitykick.com
 0.0.0.0 gravitypics.com
-0.0.0.0 gray-csr12.net.abomix.de
 0.0.0.0 graychalk.com
 0.0.0.0 grayoranges.com
 0.0.0.0 grayreceipt.com
@@ -35554,7 +35216,6 @@
 0.0.0.0 grouchypush.com
 0.0.0.0 groupevents.sixflags.com
 0.0.0.0 groups.heatexperience.com
-0.0.0.0 groupwise-csr11.net.anwalt.de
 0.0.0.0 grouse.i21.co
 0.0.0.0 grouse.textile.io
 0.0.0.0 grouse.ultimateballistics.com
@@ -35640,7 +35301,6 @@
 0.0.0.0 gsols.edm.globalsources.com
 0.0.0.0 gsouxd.missetam.nl
 0.0.0.0 gsp1.baidu.com
-0.0.0.0 gsp18-kittyhawk-st14-pod02.net.mydays.de
 0.0.0.0 gspjom.3balls.com
 0.0.0.0 gspqch.cake.jp
 0.0.0.0 gspwicky.watery.be
@@ -39234,7 +38894,6 @@
 0.0.0.0 gtm.movingfeedback.com
 0.0.0.0 gtm.movmix.com.br
 0.0.0.0 gtm.moyu-notebooks.com
-0.0.0.0 gtm.mozilla.org
 0.0.0.0 gtm.moziniadvocacia.com.br
 0.0.0.0 gtm.mpdias.com.br
 0.0.0.0 gtm.mpvidroseesquadrias.com.br
@@ -41686,7 +41345,6 @@
 0.0.0.0 gw.pro-alarm.nl
 0.0.0.0 gw.regalitos.com
 0.0.0.0 gw.stape.fr
-0.0.0.0 gwd06nob5m-cloud.net.mydays.de
 0.0.0.0 gwddp.iltutto.com.au
 0.0.0.0 gwdsyh.toyotacenter.ru
 0.0.0.0 gwfyn.ptmassagespringfieldmo.com
@@ -41703,7 +41361,6 @@
 0.0.0.0 gwrvwf.andaseat.ca
 0.0.0.0 gws.agenzia-sole.it
 0.0.0.0 gws.hotelrenania.it
-0.0.0.0 gwsfintst.net.mydays.de
 0.0.0.0 gwt.3dzlatnictvo.sk
 0.0.0.0 gwt.amonis.v-b.site
 0.0.0.0 gwt.businessheroes.io
@@ -41732,8 +41389,6 @@
 0.0.0.0 gwwgqw.shoppingnature.com
 0.0.0.0 gwx.gwxadikul.com
 0.0.0.0 gwxmed.raven-fishing.pl
-0.0.0.0 gwy.easyjet-ei-elastic-test-amq-1a-029.com.edgekey.net.easyjet.com
-0.0.0.0 gwy.easyjet.comei-elastic-test-amq-1a-251.edgekey.net.easyjet.com
 0.0.0.0 gwzpb.liberator.com
 0.0.0.0 gx-target-experiments-frontend-api.gx.nvidia.com
 0.0.0.0 gxcaxz.cresus.fr
@@ -41801,12 +41456,6 @@
 0.0.0.0 gzxjk.brucebolt.us
 0.0.0.0 gzzdf.pulsetv.com
 0.0.0.0 gzzknj.beleuchtungdirekt.at
-0.0.0.0 h-135-197-255-72.net.mydays.de
-0.0.0.0 h-135-207-10-7.net.mydays.de
-0.0.0.0 h-135-207-103-56.net.mydays.de
-0.0.0.0 h-135-207-105-63.net.mydays.de
-0.0.0.0 h-135-207-231-40.net.mydays.de
-0.0.0.0 h-135-207-254-80.net.mydays.de
 0.0.0.0 h-adashx.ut.alibaba.com
 0.0.0.0 h-adashx4ae.ut.taobao.com
 0.0.0.0 h-adashx4id.ut.taobao.com
@@ -41829,12 +41478,10 @@
 0.0.0.0 h1.hitchburger.com
 0.0.0.0 h2tcbox.baidu.com
 0.0.0.0 h353.ncadvertiser.com
-0.0.0.0 h5-csr12.net.abomix.de
 0.0.0.0 h5.eagllwin.com
 0.0.0.0 h516.thereporteronline.com
 0.0.0.0 h559.stamfordadvocate.com
 0.0.0.0 h562.pasadenastarnews.com
-0.0.0.0 h5car21.net.jumia.com.gh
 0.0.0.0 h5collector.miyoushe.com
 0.0.0.0 h5f1s8.musiqa.ro
 0.0.0.0 h5log-api-dualstack.miyoushe.com
@@ -41919,7 +41566,6 @@
 0.0.0.0 harmonywing.com
 0.0.0.0 harrier.haircation.com
 0.0.0.0 harrier.progress.fyi
-0.0.0.0 harriers.net.mydays.de
 0.0.0.0 harvest.graindata.com
 0.0.0.0 harvester.cms.markiza.sk
 0.0.0.0 harvester.hbpl.co.uk
@@ -42015,7 +41661,6 @@
 0.0.0.0 haval.admc-me.com
 0.0.0.0 havasedge.com
 0.0.0.0 haveamint.com
-0.0.0.0 haveaseat.net.mydays.de
 0.0.0.0 havjz.accessorize.com
 0.0.0.0 hawk.makroskop.eu
 0.0.0.0 haxddr.crocieraonline.com
@@ -42049,7 +41694,6 @@
 0.0.0.0 hbmjq.sunbum.com
 0.0.0.0 hbnqg.quickbeauty.com
 0.0.0.0 hboaop.harpreplacement.com
-0.0.0.0 hbot.net.mydays.de
 0.0.0.0 hbp.sproutwelldecor.com.au
 0.0.0.0 hbpfwa.kerusso.com
 0.0.0.0 hbpvm.lapolicegear.com
@@ -42174,6 +41818,7 @@
 0.0.0.0 heartbeats.prd.data.s.joyn.de
 0.0.0.0 heartbreakingmind.com
 0.0.0.0 hearthow.com
+0.0.0.0 heateon.com
 0.0.0.0 heathstyle.com
 0.0.0.0 heatmap-events-collector.instapage.com
 0.0.0.0 heatmap-tracking-do-to-s3-worker-prod.flipdesk.workers.dev
@@ -42276,7 +41921,6 @@
 0.0.0.0 herbal.naturegreenbd.com
 0.0.0.0 heredomain.stape.dev
 0.0.0.0 hermes-api.learnings.ai
-0.0.0.0 hermes-api.net.mydays.de
 0.0.0.0 hermes.allo-media.net
 0.0.0.0 hernandescapi.reformadigital.org
 0.0.0.0 hero.easy-tlush.co.il
@@ -42306,6 +41950,7 @@
 0.0.0.0 hey.tanqueo.com
 0.0.0.0 heyaxr.fashiondays.bg
 0.0.0.0 heycomputers.com
+0.0.0.0 heycrate.com
 0.0.0.0 heyhotshots.com
 0.0.0.0 heymatic.com
 0.0.0.0 heyss.azopy.com.au
@@ -42498,6 +42143,7 @@
 0.0.0.0 hitboxdesigns.com
 0.0.0.0 hitcount.dk
 0.0.0.0 hitcounterstats.com
+0.0.0.0 hiteast.net
 0.0.0.0 hitgelsin.com
 0.0.0.0 hitgraph.jp
 0.0.0.0 hitmaster.de
@@ -42541,7 +42187,6 @@
 0.0.0.0 hiuplq.tennis24.com
 0.0.0.0 hiuyxv.manhattanshop.it
 0.0.0.0 hive.rckbusiness.digital
-0.0.0.0 hiveid.net.mydays.de
 0.0.0.0 hivlgfxx.fundustry.nl
 0.0.0.0 hiwxcm.clarins.com.hk
 0.0.0.0 hiya.broono.pet
@@ -42712,7 +42357,6 @@
 0.0.0.0 hola.dekcoart.com
 0.0.0.0 hola.flyavaay.com
 0.0.0.0 hola.xebel.co
-0.0.0.0 holden-500-4.net.mydays.de
 0.0.0.0 holder.com.ua
 0.0.0.0 holi.morgenisnu.nl
 0.0.0.0 hollowafterthought.com
@@ -42778,11 +42422,6 @@
 0.0.0.0 hospitablehall.com
 0.0.0.0 hospitablehat.com
 0.0.0.0 hospitality.redbull.racing
-0.0.0.0 host-213-248-194-67.net.mydays.de
-0.0.0.0 host-213-248-202-17.net.mydays.de
-0.0.0.0 host-213-248-206-36.net.mydays.de
-0.0.0.0 host-213-248-210-42.net.mydays.de
-0.0.0.0 host-213-248-211-10.net.mydays.de
 0.0.0.0 host.entimio.com
 0.0.0.0 host.gamerg.gg
 0.0.0.0 host.gefmedica.it
@@ -42790,10 +42429,10 @@
 0.0.0.0 host.rocksolidveneers.com
 0.0.0.0 host.welleatable.com
 0.0.0.0 host.zoodipistoia.it
-0.0.0.0 host82ss.net.mydays.de
 0.0.0.0 hostchutney.com
 0.0.0.0 hostip.info
 0.0.0.0 hostmaster.undiaenlausj.com
+0.0.0.0 hostwaves.com
 0.0.0.0 hot-count.com
 0.0.0.0 hotel-marketing.hrs.com
 0.0.0.0 hotelcloset.com
@@ -42867,7 +42506,6 @@
 0.0.0.0 hqxbuy.rugs-direct.com
 0.0.0.0 hr.adp.ca
 0.0.0.0 hr.cigna.com
-0.0.0.0 hr.ssh.csr21.net.easyjet.com
 0.0.0.0 hr411.adpinfo.com
 0.0.0.0 hraovo.lezalez.com
 0.0.0.0 hrbwrg.costakreuzfahrten.at
@@ -42966,18 +42604,7 @@
 0.0.0.0 hts2.de
 0.0.0.0 httjs.davidscookies.com
 0.0.0.0 http-intake.logs.datadoghq.com
-0.0.0.0 http-m--internet--org-tokopedia-com-04.net.mydays.de
-0.0.0.0 http-m--internet--org-tokopedia-com2-8.net.mydays.de
-0.0.0.0 http-m--internet--org-tokopedia-com63.net.mydays.de
-0.0.0.0 http-m-jobstreet-com-ph0-4.net.mydays.de
-0.0.0.0 http-m-wikihow-com08.net.mydays.de
-0.0.0.0 http-uk-ask-com9-5.net.mydays.de
-0.0.0.0 http-www-bing-com1-4.net.mydays.de
-0.0.0.0 http-www-espn-com20.net.mydays.de
-0.0.0.0 http-www-siicex-gob-pe.net.mydays.de
-0.0.0.0 https-encrypted-google-com84.net.mydays.de
 0.0.0.0 httpsd.info
-0.0.0.0 httpshttp-www-googlehiphop-com-38.net.mydays.de
 0.0.0.0 httr.redskins.com
 0.0.0.0 htxnb.aidenandoak.com
 0.0.0.0 hu-business.vodafone.com
@@ -43155,13 +42782,11 @@
 0.0.0.0 hustlercoach.com
 0.0.0.0 hutkse.wecandoo.fr
 0.0.0.0 huzjg.ancientnutrition.com
-0.0.0.0 hv-static.net.mydays.de
 0.0.0.0 hvac.goodcoinc.com
 0.0.0.0 hvac.solutions.jci.com
 0.0.0.0 hvbdw.yepoda.com
 0.0.0.0 hvbkb.dosaze.com
 0.0.0.0 hvbsmv.limeroad.com
-0.0.0.0 hvd-rtp12.net.mydays.de
 0.0.0.0 hvesuc.fitwinkel.nl
 0.0.0.0 hvfcq.hunterbellnyc.com
 0.0.0.0 hvher.murdycreative.co
@@ -43226,7 +42851,6 @@
 0.0.0.0 hxzjiz.msckreuzfahrten.at
 0.0.0.0 hyaeao.bildeleshop.dk
 0.0.0.0 hyb.werkholm.pl
-0.0.0.0 hybrid-mgmt01.net.mydays.de
 0.0.0.0 hybrid.ai
 0.0.0.0 hybridburst.com
 0.0.0.0 hyc.kilomatic.de
@@ -43247,7 +42871,6 @@
 0.0.0.0 hymjlc.360cashmere.com
 0.0.0.0 hynjc.spacecampwellness.com
 0.0.0.0 hynptv.gourmetgiftbaskets.com
-0.0.0.0 hyper-boundary-gate.net.mydays.de
 0.0.0.0 hyperactivate.com
 0.0.0.0 hypercarart.com
 0.0.0.0 hyperfrost.net
@@ -43397,8 +43020,6 @@
 0.0.0.0 ibwhtu.hfbrazil.com.br
 0.0.0.0 ibxfwx.guhada.com
 0.0.0.0 ic-live.com
-0.0.0.0 ic.net.mydays.de
-0.0.0.0 ic0f53yd.net.mydays.de
 0.0.0.0 icas.ikea.com
 0.0.0.0 icas.ikea.net
 0.0.0.0 icaubf.casamundo.de
@@ -43406,6 +43027,7 @@
 0.0.0.0 icboasol.legendarylootlocker.com
 0.0.0.0 icclient.rottne.com
 0.0.0.0 icdtet.sportnetit.com
+0.0.0.0 icebinder.com
 0.0.0.0 iceglamk.aoworkwear.dk
 0.0.0.0 iceglamk.aoworkwear.se
 0.0.0.0 iceglamk.billig-arbejdstoj.dk
@@ -43528,7 +43150,6 @@
 0.0.0.0 iegvm.threadwallets.com
 0.0.0.0 iegwze.goldcar.es
 0.0.0.0 iehim.earthbreeze.com
-0.0.0.0 ielabsdg-dc.net.mydays.de
 0.0.0.0 ielts.arifacademy.com
 0.0.0.0 iemiq.com
 0.0.0.0 iemtz.admsport.com
@@ -43573,11 +43194,9 @@
 0.0.0.0 ifxnyp.troquer.com.mx
 0.0.0.0 ifyane.balaan.co.kr
 0.0.0.0 ifyfqt.oukorea.com
-0.0.0.0 ig.cubegroup.pl
 0.0.0.0 ig.ig.com
 0.0.0.0 ig.igmarkets.com
 0.0.0.0 ig.nadex.com
-0.0.0.0 igadget.net.mydays.de
 0.0.0.0 igaming.biz
 0.0.0.0 igb.indiglob.com
 0.0.0.0 igc0.destinia.at
@@ -43702,7 +43321,6 @@
 0.0.0.0 ijxptjzn.w8solucoes.host
 0.0.0.0 ik8uf01fm7neloo9.edge41.testandtarget.omniture.com
 0.0.0.0 ikaot.wisdomofthewombonline.com
-0.0.0.0 ikaria-lean-belly-juice-official-1.net.mydays.de
 0.0.0.0 ikbqsd.lachambreparis.com
 0.0.0.0 ikcor.orukayak.com
 0.0.0.0 ikdxfh.jollyroom.se
@@ -43755,7 +43373,6 @@
 0.0.0.0 ilqnef.whipbunny.jp
 0.0.0.0 ilrbgltq.skabditvarksted.dk
 0.0.0.0 iltcaf.immobilienscout24.de
-0.0.0.0 iltcl1-extranet-gw2-v666-hsrp.net.mydays.de
 0.0.0.0 ilvgn.johnnyjanosik.com
 0.0.0.0 ilvqos.lyst.es
 0.0.0.0 ilxqyjox.greatoutdoorsfoundation.org
@@ -44296,7 +43913,6 @@
 0.0.0.0 imetrix.it
 0.0.0.0 imev.ingrosso-mobili.it
 0.0.0.0 imfbyg.rosaski.com
-0.0.0.0 img.affiliate.logitravel.com
 0.0.0.0 img.aonunited.com
 0.0.0.0 img.axxondigital.com
 0.0.0.0 img.biospace.com
@@ -44461,11 +44077,9 @@
 0.0.0.0 indextools.com
 0.0.0.0 indexww.com
 0.0.0.0 indgq.simplyearth.com
-0.0.0.0 indiantripster.net.mydays.de
 0.0.0.0 indicative.com
 0.0.0.0 indicia.com
 0.0.0.0 indieskills.com
-0.0.0.0 indio.net.mydays.de
 0.0.0.0 indiv.indivmedia.com
 0.0.0.0 individuad.net
 0.0.0.0 indiyo.38-8931.com
@@ -44925,7 +44539,6 @@
 0.0.0.0 info.iwerk.com
 0.0.0.0 info.jabil.com
 0.0.0.0 info.jacksoncoker.com
-0.0.0.0 info.jacounter.aleragroup.com
 0.0.0.0 info.janiczek.com
 0.0.0.0 info.jccc.edu
 0.0.0.0 info.jensenhughes.com
@@ -45125,7 +44738,6 @@
 0.0.0.0 info.personable.com
 0.0.0.0 info.personalaidcenter.com
 0.0.0.0 info.pharmaseek.com
-0.0.0.0 info.philadelphia.aleragroup.com
 0.0.0.0 info.philadelphiaunion.com
 0.0.0.0 info.phsmobile.com
 0.0.0.0 info.pillartopost.com
@@ -45456,7 +45068,6 @@
 0.0.0.0 information.remploy.co.uk
 0.0.0.0 information.specialoccasionlinen.com
 0.0.0.0 information.teamonenetwork.com
-0.0.0.0 informationlackbeeprofiles.net.mydays.de
 0.0.0.0 informatique.ricoh.fr
 0.0.0.0 informer.yandex.ru
 0.0.0.0 informers.sinoptik.ua
@@ -45485,7 +45096,6 @@
 0.0.0.0 infotc.readingpartners.org
 0.0.0.0 infotul.readingpartners.org
 0.0.0.0 infox.sg
-0.0.0.0 infra-chat59.net.mydays.de
 0.0.0.0 infraep.annettenails.ro
 0.0.0.0 infraep.direca.ro
 0.0.0.0 infraep.facematmosfera.ro
@@ -45599,7 +45209,6 @@
 0.0.0.0 ins.oberpfalzmedien.de
 0.0.0.0 ins.wolterskluwerfs.com
 0.0.0.0 insectmacros.com
-0.0.0.0 insee.net.mydays.de
 0.0.0.0 insgb.cleftday.com
 0.0.0.0 inside-graph.com
 0.0.0.0 insideinspire.com
@@ -45669,6 +45278,7 @@
 0.0.0.0 insight.wittkieffer.com
 0.0.0.0 insight.youthfuljournal.com
 0.0.0.0 insight.zwolftermann.com
+0.0.0.0 insightech.com
 0.0.0.0 insightera.com
 0.0.0.0 insightgrit.com
 0.0.0.0 insights-categorizer-noneu.truecaller.com
@@ -45804,7 +45414,6 @@
 0.0.0.0 inspire.relationshipone.com
 0.0.0.0 inspire.ubmfashion.com
 0.0.0.0 inspirebees.com
-0.0.0.0 inspiredbyelizabeth.net.mydays.de
 0.0.0.0 install.orderwork.online
 0.0.0.0 install.rottne.com
 0.0.0.0 installtracker.com
@@ -45973,13 +45582,10 @@
 0.0.0.0 ioovrf.coen.co.jp
 0.0.0.0 iopqct.drogasil.com.br
 0.0.0.0 ioqjqu.lativ.com.tw
-0.0.0.0 iorg-fba-edge-shv-02-cgk1.net.mydays.de
-0.0.0.0 iorgfba-edge-shv-01-nrt1.net.mydays.de
 0.0.0.0 iorin.psimiami.com
 0.0.0.0 iorltr.klingel.nl
 0.0.0.0 iorzh.sokolovelaw.com
 0.0.0.0 ios.bugly.qq.com
-0.0.0.0 ios04-9.net.mydays.de
 0.0.0.0 iosxbl.hotshapers.com
 0.0.0.0 iot-business.vodafone.com
 0.0.0.0 iot-eu-logser.realme.com
@@ -46008,14 +45614,12 @@
 0.0.0.0 ip.prvtx.net
 0.0.0.0 ip.up66.ru
 0.0.0.0 ip.xindong.com
-0.0.0.0 ip123.net.mydays.de
 0.0.0.0 ip2c.landscape.co.jp
 0.0.0.0 ip2map.com
 0.0.0.0 ip2phrase.com
 0.0.0.0 ip3x4.deplay.nl
 0.0.0.0 ip3x4.deplaykindertablet.de
 0.0.0.0 ip7prksb2muxvmmh25t6rxl2te0tfulc.lambda-url.eu-west-1.on.aws
-0.0.0.0 ip84.net.home24.fr
 0.0.0.0 ipaddresslabs.com
 0.0.0.0 ipaemula.mcb.dk
 0.0.0.0 ipbpka.gruppi.hu
@@ -46076,11 +45680,6 @@
 0.0.0.0 iptmih.hifi-regler.de
 0.0.0.0 ipummv.pharao24.de
 0.0.0.0 ipuqsk.mistral.com.br
-0.0.0.0 ipv4-c006-mid001-telmex-isp.1.oca.nflxvideo.net.iberostar.com
-0.0.0.0 ipv4-c012-hmo001-telmex-isp.net.mydays.de
-0.0.0.0 ipv4-c024-mia006-ix.1.oca.nflxvideo.net.iberostar.com
-0.0.0.0 ipv4-c030-poa001-ix.net.mydays.de
-0.0.0.0 ipv4-cs.intsig.net.iberostar.com
 0.0.0.0 ipvhf.swingsetmall.com
 0.0.0.0 ipyjxs.chowsangsang.com
 0.0.0.0 iq.afterpay.com
@@ -46224,7 +45823,6 @@
 0.0.0.0 isyaux.dr-4ten.com
 0.0.0.0 isyght.lensa.ro
 0.0.0.0 it-business.vodafone.com
-0.0.0.0 it-csr11.net.jumia.com.gh
 0.0.0.0 it-go.experian.com
 0.0.0.0 it.adpinfo.com
 0.0.0.0 it.contact.alphabet.com
@@ -46440,7 +46038,6 @@
 0.0.0.0 jackal.thetie.io
 0.0.0.0 jackalsmovie.com
 0.0.0.0 jackpot.cashoomo.com
-0.0.0.0 jacky.net.mydays.de
 0.0.0.0 jacsg.belaro.ro
 0.0.0.0 jaeger.netmonet.co
 0.0.0.0 jagnqc.annevaughandesigns.com
@@ -46625,8 +46222,6 @@
 0.0.0.0 jecqf.vivianfong.com
 0.0.0.0 jectst.jectaesthetics.ca
 0.0.0.0 jeedmact.sc.com
-0.0.0.0 jeeters-color.net.mydays.de
-0.0.0.0 jeeverett.net.mydays.de
 0.0.0.0 jefff.usalab.com
 0.0.0.0 jeflrvle.facialteam.eu
 0.0.0.0 jehfl.shoepalace.com
@@ -46790,11 +46385,6 @@
 0.0.0.0 jini.eminaobjects.com
 0.0.0.0 jinx.skullctf.com
 0.0.0.0 jiohog.regalopublicidad.com
-0.0.0.0 jira-test.edgekey-partner.net.easyjet.com
-0.0.0.0 jira-test.edgekeyplus.net.easyjet.com
-0.0.0.0 jira-test.edgekeyst.net.easyjet.com
-0.0.0.0 jira-test.gateway-edgekey.net.easyjet.com
-0.0.0.0 jira-test.production.edgekey.net.easyjet.com
 0.0.0.0 jirafe.com
 0.0.0.0 jirnxq.guud.com
 0.0.0.0 jis.jayaindostore.com
@@ -46841,7 +46431,6 @@
 0.0.0.0 jk.zxx.im
 0.0.0.0 jk78a.plnktn.com
 0.0.0.0 jkach.nurseyard.com
-0.0.0.0 jkanime.net.iberostar.com
 0.0.0.0 jkaqa.themodilawfirm.com
 0.0.0.0 jkbfu.americangolf.co.uk
 0.0.0.0 jkbklm.cbcrabcakes.com
@@ -46889,7 +46478,6 @@
 0.0.0.0 jm.customer-success-apac.adobe.com
 0.0.0.0 jmacqo.viata.es
 0.0.0.0 jme.jmesales.com
-0.0.0.0 jmeyer-bmw.net.mydays.de
 0.0.0.0 jmfgxq.vitalsleep.com
 0.0.0.0 jmfjw.paige.com
 0.0.0.0 jmfpb.barefaced.com
@@ -46897,7 +46485,6 @@
 0.0.0.0 jmgam.drschollsshoes.com
 0.0.0.0 jmhconnect.jemooistehuid.com
 0.0.0.0 jmhdz.nativepath.com
-0.0.0.0 jmis.net.mydays.de
 0.0.0.0 jmlp.app
 0.0.0.0 jmman.virtuehealthcandles.com
 0.0.0.0 jmnhd.luminancemilano.com
@@ -46962,7 +46549,6 @@
 0.0.0.0 johannes.voith.com
 0.0.0.0 john.digitalbadi.com
 0.0.0.0 john.johnmarzulloteam.com
-0.0.0.0 johnston.net.mydays.de
 0.0.0.0 joias.dibalijoias.com
 0.0.0.0 joias.pistacheacessorios.com.br
 0.0.0.0 join.anticipate-london.com
@@ -47238,7 +46824,6 @@
 0.0.0.0 juboiuler.swissdentalacademy.com
 0.0.0.0 judek.jenny-bird.ca
 0.0.0.0 judge.transactions.wtinternal-sandbox.com
-0.0.0.0 juegos-y-mi-pagina-web.net.mydays.de
 0.0.0.0 juemd.parikart.com
 0.0.0.0 jufhxk.audienhearing.com
 0.0.0.0 jugjjr.vonmaehlen.com
@@ -47251,7 +46836,6 @@
 0.0.0.0 juicyt.juicysms.com
 0.0.0.0 jujrwt.kasseler-jobanzeiger.de
 0.0.0.0 jujtcq.amnibus.com
-0.0.0.0 julia001help.net.mydays.de
 0.0.0.0 jumbochalk.com
 0.0.0.0 jumghz.durstexpress.de
 0.0.0.0 junaid.auraelectro.store
@@ -47261,10 +46845,8 @@
 0.0.0.0 junbi-tracker.com
 0.0.0.0 junior-a8cv.techacademy.jp
 0.0.0.0 junior.cursoauxiliardeveterinario.com.br
-0.0.0.0 junko-pastel.net.mydays.de
 0.0.0.0 junqk.rockemsocks.com
 0.0.0.0 jupki.sokolovelaw.com
-0.0.0.0 jupyter-dev.net.mydays.de
 0.0.0.0 juris.met.vgwort.de
 0.0.0.0 juris.pedroburak.com
 0.0.0.0 justconfig.com
@@ -47342,7 +46924,6 @@
 0.0.0.0 jxpjsamd.mobilis-vaud.ch
 0.0.0.0 jxpsrh.casamundo.co.uk
 0.0.0.0 jxreqj.agentprovocateur.ru
-0.0.0.0 jxs80khu8p.net.mydays.de
 0.0.0.0 jxsjb.pursuefitness.com
 0.0.0.0 jxsmzz.mytrauringstore.de
 0.0.0.0 jxtgg.silverjeans.com
@@ -47439,7 +47020,6 @@
 0.0.0.0 k7v3q2.vinted.com
 0.0.0.0 k7vq2mx9pa.moebel-jack.de
 0.0.0.0 k864.orovillemr.com
-0.0.0.0 k8s-int.net.mydays.de
 0.0.0.0 k8s.rottne.com
 0.0.0.0 k8sing.edge47.testandtarget.omniture.com
 0.0.0.0 ka.ilius.net
@@ -47505,7 +47085,6 @@
 0.0.0.0 karwegul.revcorerecovery.com
 0.0.0.0 kas.sleepypiglet.co.uk
 0.0.0.0 kascb.jamsworld.com
-0.0.0.0 kashdevfix.net.mydays.de
 0.0.0.0 kat.sprouties.ae
 0.0.0.0 kataribe.kataribecms.com
 0.0.0.0 kataweb.it
@@ -47677,7 +47256,6 @@
 0.0.0.0 kf.karinnaforlenza.com.br
 0.0.0.0 kf.kingfashionuni.com
 0.0.0.0 kf.vinthentic.com
-0.0.0.0 kfc-csr21.net.jumia.com.gh
 0.0.0.0 kfcu.fmservice.com
 0.0.0.0 kfdduc.superstari.co.kr
 0.0.0.0 kfeel.modaoperandi.com
@@ -47866,7 +47444,6 @@
 0.0.0.0 kjgza.smithoptics.com
 0.0.0.0 kjhkt.parikart.com
 0.0.0.0 kjibn.warpedsense.com
-0.0.0.0 kjihgfedcbabaijialez.net.mydays.de
 0.0.0.0 kjjfyt.futunatura.it
 0.0.0.0 kjjuuy.icaniwill.fi
 0.0.0.0 kjliul.skorzana.com
@@ -48022,7 +47599,6 @@
 0.0.0.0 knaqsn.okuta.com
 0.0.0.0 knbbb.diesel.com
 0.0.0.0 kndtax.footway.fi
-0.0.0.0 knee-hip-replacement-in-bangalore.net.mydays.de
 0.0.0.0 knewpenny.com
 0.0.0.0 knfaah.asustore.it
 0.0.0.0 knfkd.revzilla.com
@@ -48091,7 +47667,6 @@
 0.0.0.0 kobetu.grand1corp.com
 0.0.0.0 kobjs.sokolovelaw.com
 0.0.0.0 kodo.getbionicsmile.com
-0.0.0.0 koduweb-int.net.mydays.de
 0.0.0.0 koekje.rapidprototyping.nl
 0.0.0.0 koekje.smaakverkenners.nl
 0.0.0.0 koekje.valenciadeventer.nl
@@ -48116,7 +47691,6 @@
 0.0.0.0 kojns.sanfesoap.com
 0.0.0.0 kokos.marketup.cz
 0.0.0.0 kolektif.kolektiftasarim.com
-0.0.0.0 kolemik.net.mydays.de
 0.0.0.0 kommunicera.cision.se
 0.0.0.0 kommunizieren.cision.de
 0.0.0.0 kompas.qmatch.pl
@@ -48353,7 +47927,6 @@
 0.0.0.0 kvfumh.fairwaystyles.com
 0.0.0.0 kvfvd.alicelanehome.com
 0.0.0.0 kvkik.pelacase.com
-0.0.0.0 kvlfqp4ooxkleecs4.net.mydays.de
 0.0.0.0 kvnkjd.kaigoshoku.mynavi.jp
 0.0.0.0 kvolo.sokolovelaw.com
 0.0.0.0 kvomsq.packoplock.se
@@ -48576,7 +48149,6 @@
 0.0.0.0 labs.rottne.com
 0.0.0.0 labs.science-labs.com
 0.0.0.0 lac.chiaracelani.it
-0.0.0.0 lacantina.net.mydays.de
 0.0.0.0 lacenvda.peptilab.ca
 0.0.0.0 lacinfo.motorolasolutions.com
 0.0.0.0 ladghy.jcb.co.jp
@@ -48699,10 +48271,8 @@
 0.0.0.0 las.lasemo.be
 0.0.0.0 laser.pelanbali.com
 0.0.0.0 laserstat.com
-0.0.0.0 laserwriter1-gray.net.anwalt.de
-0.0.0.0 laserwriter1-v2.net.anwalt.de
-0.0.0.0 laserwriter1.inner.net.anwalt.de
 0.0.0.0 lashoko-ss.checkoutera.com
+0.0.0.0 lashparlor.com
 0.0.0.0 lasicka.chranimeprirodu.cz
 0.0.0.0 lasicka.hnutiduha.cz
 0.0.0.0 lasioy.lafarmaciaonline.com
@@ -48714,7 +48284,6 @@
 0.0.0.0 latdr.mycarpe.com
 0.0.0.0 latifur.goladora.com
 0.0.0.0 latimes.activate.ensighten.com
-0.0.0.0 latin-csr31.net.abomix.de
 0.0.0.0 lattuga.fuocus.org
 0.0.0.0 laudle.sonatural.co.kr
 0.0.0.0 laughcloth.com
@@ -48975,11 +48544,9 @@
 0.0.0.0 leech.carolgilabert.me
 0.0.0.0 leech.fuchsegg.at
 0.0.0.0 leech.stargate-project.de
-0.0.0.0 lef7-2-pdc.net.mydays.de
 0.0.0.0 lefkvi.sanpou-s.net
 0.0.0.0 lefoq.freshlypicked.com
 0.0.0.0 leftliquid.com
-0.0.0.0 legacy-car21.net.abomix.de
 0.0.0.0 legal.fashionresource.com
 0.0.0.0 leghe.tappycard.com
 0.0.0.0 legolas-media.com
@@ -49039,9 +48606,9 @@
 0.0.0.0 lepus.socialelite.pl
 0.0.0.0 leqrh.codispoti-law.com
 0.0.0.0 lern.jobfinderportal.de
-0.0.0.0 lert-api-shv-02-frx5.net.mydays.de
 0.0.0.0 les-experts.com
 0.0.0.0 les.kup-drevo.cz
+0.0.0.0 lessongoods.com
 0.0.0.0 lessonsnetwork.com
 0.0.0.0 let.lansumelena.com
 0.0.0.0 let1.devialet.com
@@ -49168,7 +48735,6 @@
 0.0.0.0 li3k4d70ig52.resourceya.com
 0.0.0.0 liadm.com
 0.0.0.0 lib-cdn.8pod.com
-0.0.0.0 lib-oa-9.net.iberostar.com
 0.0.0.0 lib.aniakruk.pl
 0.0.0.0 lib.animalisland.eu
 0.0.0.0 lib.dewmda.net
@@ -49210,7 +48776,6 @@
 0.0.0.0 lift.acquia.com
 0.0.0.0 lift.fasterfitness.com
 0.0.0.0 liftedknowledge.com
-0.0.0.0 lifterpopup.com
 0.0.0.0 light.analytics.memail.com
 0.0.0.0 lightdiner.com
 0.0.0.0 lighteatery.com
@@ -49309,6 +48874,7 @@
 0.0.0.0 linkconnector.com
 0.0.0.0 linkedin.ben.org.uk
 0.0.0.0 linkmil.com
+0.0.0.0 linkpremiere.com
 0.0.0.0 linkpulse.com
 0.0.0.0 links.asbury.org
 0.0.0.0 links.banking.scottishwidows.co.uk
@@ -56605,7 +56171,6 @@
 0.0.0.0 log-v4-insight.kaizenplatform.net
 0.0.0.0 log-va.tiktokv.com
 0.0.0.0 log-verify.mob.com
-0.0.0.0 log-zr5eepmtug.net.mydays.de
 0.0.0.0 log.51changdu.com
 0.0.0.0 log.ablyft.com
 0.0.0.0 log.abrechnungsfuchs.de
@@ -56879,7 +56444,6 @@
 0.0.0.0 login.cambiandotuvida92.site
 0.0.0.0 login.rottne.com
 0.0.0.0 login.velpa.pl
-0.0.0.0 login4-8.net.mydays.de
 0.0.0.0 loginfra.com
 0.0.0.0 loginside.co.kr
 0.0.0.0 logistics.dbschenker.com
@@ -56986,7 +56550,6 @@
 0.0.0.0 looker.duvet-koenig.ch
 0.0.0.0 lookery.com
 0.0.0.0 lookmy.info
-0.0.0.0 looksmart.net.mydays.de
 0.0.0.0 loom.cityshade.com
 0.0.0.0 loom.namat.io
 0.0.0.0 loon.analogjoe.com
@@ -57032,14 +56595,12 @@
 0.0.0.0 lowercases.com
 0.0.0.0 lowerthewatts.net
 0.0.0.0 loweskin-ss.checkoutera.com
-0.0.0.0 lowgxl.yokumoku.jp
 0.0.0.0 lowkeypalmtree.com
 0.0.0.0 lowlatencydata.com
 0.0.0.0 lowvolumes.com
 0.0.0.0 loxodo-analytics.ext.nile.works
 0.0.0.0 loxodo-ct.ext.nile.works
 0.0.0.0 loyaltymatrix.com
-0.0.0.0 lozano.net.anwalt.de
 0.0.0.0 lozjnq.stateandliberty.com
 0.0.0.0 lozqf.reef.com
 0.0.0.0 lp-dev.pal-dev.test.ajo.adobe.com
@@ -57395,6 +56956,7 @@
 0.0.0.0 lruiz.iedm.com
 0.0.0.0 lrwmjfmq.prioritystdtesting.com
 0.0.0.0 ls.advisaonline.com.br
+0.0.0.0 ls.dycdn.net
 0.0.0.0 ls.luxeshineprofessional.co.nz
 0.0.0.0 ls.srvcs.tumblr.com
 0.0.0.0 lsbeim.mediamart.vn
@@ -57413,7 +56975,6 @@
 0.0.0.0 lspvo.weldernation.com
 0.0.0.0 lsrke.marcos.com
 0.0.0.0 lsrot.renefurtererusa.com
-0.0.0.0 lsrp.net.home24.fr
 0.0.0.0 lss.nfpa.org
 0.0.0.0 lsss.lomestar.de
 0.0.0.0 lstigc.luisaspagnoli.it
@@ -57481,10 +57042,6 @@
 0.0.0.0 luaqlg.blissy.com
 0.0.0.0 luaqxb.rainso.com
 0.0.0.0 lucas.tduidui.com
-0.0.0.0 lucene-gh.net.jumia.com.gh
-0.0.0.0 lucene.sit.net.mydays.de
-0.0.0.0 lucene.svc.net.jumia.com.gh
-0.0.0.0 luceneai.net.anwalt.de
 0.0.0.0 luchn.melin.com
 0.0.0.0 lucid.mjhassoc.com
 0.0.0.0 lucidel.com
@@ -57619,7 +57176,6 @@
 0.0.0.0 lvpsm.durobumps.com
 0.0.0.0 lvpzpk.friendsdiaper.in
 0.0.0.0 lvsats.gardner-white.com
-0.0.0.0 lvspsn-test-sb1.net.mydays.de
 0.0.0.0 lvsyaa.souqstore.com.br
 0.0.0.0 lvula.4joypaddles.com
 0.0.0.0 lvuti.sokolovelaw.com
@@ -57697,7 +57253,6 @@
 0.0.0.0 lylfwoiscdn.theglengrant.com
 0.0.0.0 lylfwoiscdn.wildturkeybourbon.com
 0.0.0.0 lyncdiscoverinternal.rottne.com
-0.0.0.0 lyncwc-dublin.net.mydays.de
 0.0.0.0 lynjbq.sizeofficial.nl
 0.0.0.0 lynx.inovo.io
 0.0.0.0 lynx.lumy.network
@@ -57744,6 +57299,7 @@
 0.0.0.0 m-pathy.com
 0.0.0.0 m-store.gronard.de
 0.0.0.0 m-stratovibe.prod.suno.com
+0.0.0.0 m-tag.tver.jp
 0.0.0.0 m.1313xlife.tw
 0.0.0.0 m.1gr.cz
 0.0.0.0 m.aclk.jp
@@ -57864,7 +57420,6 @@
 0.0.0.0 m821.saratogian.com
 0.0.0.0 m886.kmbc.com
 0.0.0.0 ma-adx.ctrip.com
-0.0.0.0 ma-iphsubmp-lapp50.net.mydays.de
 0.0.0.0 ma-tag.com
 0.0.0.0 ma.a3.se
 0.0.0.0 ma.andent.al
@@ -58085,7 +57640,7 @@
 0.0.0.0 manaus.ondec.com.br
 0.0.0.0 manaus2026.ondec.com.br
 0.0.0.0 manauslidera2026.ondec.com.br
-0.0.0.0 mandant.net.anwalt.de
+0.0.0.0 mandalafairy.com
 0.0.0.0 mandc.pwc.no
 0.0.0.0 mandibula.resettfitness.com.br
 0.0.0.0 mandrill.castingcollective.net
@@ -58174,7 +57729,6 @@
 0.0.0.0 marketing-ap.mmc.co.jp
 0.0.0.0 marketing-company.getinsured.com
 0.0.0.0 marketing-de.contentguru.com
-0.0.0.0 marketing-fl.waterstonemortgage.com
 0.0.0.0 marketing-info.cargurus.com
 0.0.0.0 marketing-page.de
 0.0.0.0 marketing-reports.unikoo.be
@@ -58235,7 +57789,6 @@
 0.0.0.0 marketing.advectas.se
 0.0.0.0 marketing.advicemedia.com
 0.0.0.0 marketing.advisorsres.com
-0.0.0.0 marketing.affiliate.logitravel.com
 0.0.0.0 marketing.afterschoolallstars.org
 0.0.0.0 marketing.agencybrokerage.com
 0.0.0.0 marketing.agerightcareathome.com
@@ -59021,7 +58574,6 @@
 0.0.0.0 marketing.libertycompany.email
 0.0.0.0 marketing.libertyhomeequity.com
 0.0.0.0 marketing.libertyrent.com
-0.0.0.0 marketing.libertyreverse.com
 0.0.0.0 marketing.lift1428.com
 0.0.0.0 marketing.lightstreamin.com
 0.0.0.0 marketing.ligroup.ca
@@ -59050,7 +58602,6 @@
 0.0.0.0 marketing.madisonsports.org
 0.0.0.0 marketing.maes-media.be
 0.0.0.0 marketing.magnet.ie
-0.0.0.0 marketing.magnetrol.com
 0.0.0.0 marketing.maholi.fr
 0.0.0.0 marketing.mail.chasecenter.com
 0.0.0.0 marketing.mail.valkyries.com
@@ -59115,7 +58666,6 @@
 0.0.0.0 marketing.milesfinancialgroup.com
 0.0.0.0 marketing.millstonefinancial.net
 0.0.0.0 marketing.mimakiusa.com
-0.0.0.0 marketing.mindflowdesign.com
 0.0.0.0 marketing.miramarcap.com
 0.0.0.0 marketing.mirrorlaketamarackresort.com
 0.0.0.0 marketing.mixitusa.com
@@ -59175,26 +58725,13 @@
 0.0.0.0 marketing.neighborhoodloans.com
 0.0.0.0 marketing.nelsonjobs.com
 0.0.0.0 marketing.net.beate-uhse-movie.com
-0.0.0.0 marketing.net.brillen.at
-0.0.0.0 marketing.net.brillen.com
 0.0.0.0 marketing.net.brillen.de
 0.0.0.0 marketing.net.brillen.pl
-0.0.0.0 marketing.net.dinlokaleoptiker.dk
 0.0.0.0 marketing.net.elogia.net
-0.0.0.0 marketing.net.focus.versicherung
 0.0.0.0 marketing.net.home24.fr
 0.0.0.0 marketing.net.home24.nl
-0.0.0.0 marketing.net.iberostar.com
 0.0.0.0 marketing.net.idealo-partner.com
-0.0.0.0 marketing.net.jumia.com.eg
-0.0.0.0 marketing.net.jumia.com.gh
-0.0.0.0 marketing.net.jumia.com.ng
-0.0.0.0 marketing.net.mydays.de
 0.0.0.0 marketing.net.occhiali24.it
-0.0.0.0 marketing.net.specsfactory.co.uk
-0.0.0.0 marketing.net.steiner-vision.it
-0.0.0.0 marketing.net.vsgamers.es
-0.0.0.0 marketing.net.zooroyal.at
 0.0.0.0 marketing.net3technology.net
 0.0.0.0 marketing.netcel.com
 0.0.0.0 marketing.netqhealthcare.nl
@@ -59315,7 +58852,6 @@
 0.0.0.0 marketing.pentaho.com
 0.0.0.0 marketing.peppergroup.com
 0.0.0.0 marketing.perfectsurfaces.com
-0.0.0.0 marketing.performancepolymers.averydennison.com
 0.0.0.0 marketing.performantcorp.com
 0.0.0.0 marketing.periscopewealthadvisors.com
 0.0.0.0 marketing.permido.dk
@@ -62561,7 +62097,6 @@
 0.0.0.0 mdxhsj.batiproduits.com
 0.0.0.0 mdxtz.lorex.com
 0.0.0.0 mdzcc.flydancefitness.com
-0.0.0.0 me-east-208-console-dev.net.mydays.de
 0.0.0.0 me.coact.org.au
 0.0.0.0 me.edintattoo.co.uk
 0.0.0.0 me.golfclub-bruchsal.de
@@ -62823,10 +62358,7 @@
 0.0.0.0 medals.bizrate.com
 0.0.0.0 medanysew.com
 0.0.0.0 meddleplant.com
-0.0.0.0 media-atl3-1.cdn.whatsapp.net.iberostar.com
-0.0.0.0 media-cdg4-1.cdn.whatsapp.net.iberostar.com
 0.0.0.0 media-stat.mail.ru
-0.0.0.0 media.affiliate.logitravel.com
 0.0.0.0 media.alvoradajogospt.com
 0.0.0.0 media.annavirgili.com
 0.0.0.0 media.antoniewicz.actor
@@ -62845,7 +62377,6 @@
 0.0.0.0 media.everlastnordic.dk
 0.0.0.0 media.evolv.ai
 0.0.0.0 media.ferncashierbench.nz
-0.0.0.0 media.fmid5-1.fna.whatsapp.net.iberostar.com
 0.0.0.0 media.furnituredirectonline.co.uk
 0.0.0.0 media.gotham.com
 0.0.0.0 media.here2winlevantamentos.com
@@ -62913,7 +62444,6 @@
 0.0.0.0 medicion.gpvivienda.com
 0.0.0.0 medicion.peninsulaparkliving.com
 0.0.0.0 mediego.com
-0.0.0.0 medimaging.net.mydays.de
 0.0.0.0 medipartner.jp
 0.0.0.0 medlemskap.nof.no
 0.0.0.0 medrapi.dragonmark.vn
@@ -62974,7 +62504,6 @@
 0.0.0.0 meklo.kd-ueberdachung.de
 0.0.0.0 meklo.reis-alusysteme.de
 0.0.0.0 melda.koala.com
-0.0.0.0 mellamanjorge.net.anwalt.de
 0.0.0.0 mellow.tel
 0.0.0.0 mellowhush.com
 0.0.0.0 mellowtel.com
@@ -63002,7 +62531,6 @@
 0.0.0.0 memorias.familiajubarte.com.br
 0.0.0.0 memorizematch.com
 0.0.0.0 memorizeneck.com
-0.0.0.0 memu.net.mydays.de
 0.0.0.0 men.mendyklawnandlandscape.com
 0.0.0.0 mengis-linden.org
 0.0.0.0 mennoc.mezlan.com
@@ -66614,17 +66142,14 @@
 0.0.0.0 meuserv.daniyoung.online
 0.0.0.0 mevents.trusteer.com
 0.0.0.0 meypeg.videdressing.com
-0.0.0.0 mezzanine-dev-snapshot-b32.net.mydays.de
 0.0.0.0 mezzobit.com
 0.0.0.0 mf.edge44.testandtarget.omniture.com
 0.0.0.0 mf.militairefaction.com
-0.0.0.0 mfasa-qa7.net.mydays.de
 0.0.0.0 mfbmc.shopmilano.com
 0.0.0.0 mfcdp.headwallcreative.com
 0.0.0.0 mfcyy.revelationhealth.com
 0.0.0.0 mff.fairconstruction.com
 0.0.0.0 mff.messefrankfurt.com
-0.0.0.0 mffhsse.net.mydays.de
 0.0.0.0 mffjt.nuethix.com
 0.0.0.0 mffmbv.cabaia.fr
 0.0.0.0 mfga.myfreight.com.au
@@ -66636,7 +66161,6 @@
 0.0.0.0 mfmls.mikesbikes.com
 0.0.0.0 mfmqk.redbubble.com
 0.0.0.0 mfqdo.jpcycles.com
-0.0.0.0 mft.net.home24.fr
 0.0.0.0 mftkh.trustcache.com
 0.0.0.0 mfwmud.winelivery.com
 0.0.0.0 mfxtlm.mobiup.ro
@@ -66704,7 +66228,6 @@
 0.0.0.0 mhizzr.eurorelais.nl
 0.0.0.0 mhlls.lasteamclean.com
 0.0.0.0 mhmzhc.trysnow.com
-0.0.0.0 mholland.net.anwalt.de
 0.0.0.0 mhp.fifojobs.de
 0.0.0.0 mhprh.orientwatchusa.com
 0.0.0.0 mhrkxi.thetrybe.com.au
@@ -66751,7 +66274,6 @@
 0.0.0.0 mieru-ca.com
 0.0.0.0 miexbc.nurse-senka.com
 0.0.0.0 miexgq.forevernew.co.nz
-0.0.0.0 migcreport.net.mydays.de
 0.0.0.0 mightyspiders.com
 0.0.0.0 migman.stape.dev
 0.0.0.0 migstat.com
@@ -67085,7 +66607,6 @@
 0.0.0.0 mmf.mymedifriend.com
 0.0.0.0 mmfmes.rukodelov.ru
 0.0.0.0 mmfrn.stellarsleep.com
-0.0.0.0 mmg.whatsapp.net.iberostar.com
 0.0.0.0 mmga.mishumusic.com
 0.0.0.0 mmhhn.slayercalls.com
 0.0.0.0 mmi.bemobile.ua
@@ -67172,7 +66693,6 @@
 0.0.0.0 moa.mediaoutcast.com
 0.0.0.0 moai-dev-samsung.com
 0.0.0.0 moaiex.expocolchones.com
-0.0.0.0 mob.affiliate.logitravel.com
 0.0.0.0 mob2.bpt.apprevork.com
 0.0.0.0 mob2.cactus-bp.com
 0.0.0.0 mob2.healthapplines.com
@@ -67185,7 +66705,6 @@
 0.0.0.0 mobile-collector.newrelic.com
 0.0.0.0 mobile-electronics.edm.globalsources.com
 0.0.0.0 mobile-events.eservice.emarsys.net
-0.0.0.0 mobile-events.eservice.emarsys.net.iberostar.com
 0.0.0.0 mobile-production.content-square.net
 0.0.0.0 mobile-telemetry.multiball.forzafootball.net
 0.0.0.0 mobile.slgnt.eu
@@ -67196,7 +66715,6 @@
 0.0.0.0 mobileconfig.sascdn.com
 0.0.0.0 mobilelog.upqzfile.com
 0.0.0.0 mobilelog.ws.pho.to
-0.0.0.0 mobileportalvpn.net.mydays.de
 0.0.0.0 mobiletelemetry.ebay.com
 0.0.0.0 mobt.mastersofbamboo.com
 0.0.0.0 mobtop.az
@@ -67207,7 +66725,6 @@
 0.0.0.0 mod.leftnewsex.com
 0.0.0.0 model-api.learnings.ai
 0.0.0.0 models.rottne.com
-0.0.0.0 modeso.net.mydays.de
 0.0.0.0 modifiedchaos.com
 0.0.0.0 modth.habrokathletics.com
 0.0.0.0 modularmental.com
@@ -67243,7 +66760,6 @@
 0.0.0.0 moeez.wellnesslabsrx.com
 0.0.0.0 moengage.com
 0.0.0.0 mof.analyticsmania.com
-0.0.0.0 mohamed.net.anwalt.de
 0.0.0.0 moigv.spartan.com
 0.0.0.0 moin.alqasimbd.com
 0.0.0.0 moiwup.josefsteiner.de
@@ -67443,7 +66959,6 @@
 0.0.0.0 motionlessmeeting.com
 0.0.0.0 motm.adp.ca
 0.0.0.0 moto.povmounts.com
-0.0.0.0 motointegrator.net.mydays.de
 0.0.0.0 motomo.zigota.hu
 0.0.0.0 motorpresse-statistik.de
 0.0.0.0 motorsports.locktonaffinity.net
@@ -67674,7 +67189,6 @@
 0.0.0.0 mssdk.tiktokw.us
 0.0.0.0 mssdk16-normal-us-ttp.capcutapi.us
 0.0.0.0 mssfv.aspinaloflondon.com
-0.0.0.0 mssql-bime-andrewf-uxr3accoon.net.mydays.de
 0.0.0.0 mst.physiotherapie-mobili.de
 0.0.0.0 mst.rnd.de
 0.0.0.0 mstat.acestream.net
@@ -67700,7 +67214,6 @@
 0.0.0.0 mt.wexinoba.icu
 0.0.0.0 mt1.agence-acd.fr
 0.0.0.0 mt3.maisontheatre.com
-0.0.0.0 mta53.net.mydays.de
 0.0.0.0 mtag.markopolo.ai
 0.0.0.0 mtag.mman.kr
 0.0.0.0 mtaul.coverland.com
@@ -67791,7 +67304,6 @@
 0.0.0.0 mtm.motivonetwork.net
 0.0.0.0 mtm.sbcdnsb.com
 0.0.0.0 mtm.walls.io
-0.0.0.0 mtn94.net.mydays.de
 0.0.0.0 mtnng.nonstopdogwear.com
 0.0.0.0 mto.podcast.de
 0.0.0.0 mtouif.bastideleconfortmedical.com
@@ -67874,7 +67386,6 @@
 0.0.0.0 mtswui.b-stylejob.jp
 0.0.0.0 mtuwxh.inmod.com
 0.0.0.0 mtvgxt.partirpascher.com
-0.0.0.0 mtvlab-cba2.net.mydays.de
 0.0.0.0 mtvnbq.infopraca.pl
 0.0.0.0 mtx.belfius.be
 0.0.0.0 mtx.godo.com.au
@@ -68028,7 +67539,6 @@
 0.0.0.0 mx1.rottne.com
 0.0.0.0 mx2.rottne.com
 0.0.0.0 mx7.hayaisushi.com.br
-0.0.0.0 mx9.net.mydays.de
 0.0.0.0 mxana.tacool.com
 0.0.0.0 mxanalytics.youruncensoredai.workers.dev
 0.0.0.0 mxapis.com
@@ -68057,7 +67567,6 @@
 0.0.0.0 my-go.experian.com
 0.0.0.0 my-ranking.de
 0.0.0.0 my-style.livingforstyle.com.au
-0.0.0.0 my-varonisstg.net.mydays.de
 0.0.0.0 my.11teamsports.bg
 0.0.0.0 my.11teamsports.com
 0.0.0.0 my.11teamsports.cy
@@ -68227,7 +67736,6 @@
 0.0.0.0 mygift.pumpables.co
 0.0.0.0 mygoalsuccess.org
 0.0.0.0 myhealth.ssmhealth.com
-0.0.0.0 myholiday.net.mydays.de
 0.0.0.0 myhome.usg.com
 0.0.0.0 myhzhu.chicme.com
 0.0.0.0 myinfo.borland.com
@@ -68579,7 +68087,6 @@
 0.0.0.0 neatbadger.com
 0.0.0.0 neatrule.com
 0.0.0.0 neatshade.com
-0.0.0.0 neatstats.com
 0.0.0.0 nebula.donnezvotrevoiture.org
 0.0.0.0 nebula.roole.fr
 0.0.0.0 nebulacrescent.com
@@ -68611,7 +68118,6 @@
 0.0.0.0 neogu.wornandhaggard.com
 0.0.0.0 neojge.luxeol.com
 0.0.0.0 neolf.theadventurechallenge.com
-0.0.0.0 neoncsr21.net.anwalt.de
 0.0.0.0 neonsites.com
 0.0.0.0 neos.formuladoraestrella.com
 0.0.0.0 neos.lasentradas.com.ec
@@ -68745,46 +68251,16 @@
 0.0.0.0 net-filter.com
 0.0.0.0 net.bananafingers.com
 0.0.0.0 net.brillen.de
-0.0.0.0 net.carrefour.es
 0.0.0.0 net.chordie.ai
-0.0.0.0 net.contorion.de
 0.0.0.0 net.daraz.com
 0.0.0.0 net.daraz.com.bd
-0.0.0.0 net.daraz.lk
-0.0.0.0 net.daraz.pk
-0.0.0.0 net.deine-arena.de
-0.0.0.0 net.depauli.com
-0.0.0.0 net.elogia.net
 0.0.0.0 net.epictv.com
-0.0.0.0 net.fashionsisters.de
-0.0.0.0 net.gafas.es
-0.0.0.0 net.home24.at
-0.0.0.0 net.home24.be
 0.0.0.0 net.home24.ch
-0.0.0.0 net.home24.com
-0.0.0.0 net.home24.de
 0.0.0.0 net.home24.it
-0.0.0.0 net.home24.nl
 0.0.0.0 net.iberia.com
-0.0.0.0 net.jockey.de
-0.0.0.0 net.jumia.ci
-0.0.0.0 net.jumia.co.ke
 0.0.0.0 net.jumia.com
-0.0.0.0 net.jumia.ma
-0.0.0.0 net.jumia.sn
-0.0.0.0 net.jumia.ug
 0.0.0.0 net.kampus.ro
-0.0.0.0 net.mydays.at
-0.0.0.0 net.mydays.ch
-0.0.0.0 net.rewe.de
 0.0.0.0 net.shop.com.mm
-0.0.0.0 net.steiner-vision.at
-0.0.0.0 net.steiner-vision.de
-0.0.0.0 net.steiner-vision.es
-0.0.0.0 net.tradeers.de
-0.0.0.0 net.voopter.com.br
-0.0.0.0 net.wink.es
-0.0.0.0 net.zooroyal.cz
 0.0.0.0 net.zooroyal.de
 0.0.0.0 net1.netski.com
 0.0.0.0 net4ever.graciaflamenca.es
@@ -68875,7 +68351,6 @@
 0.0.0.0 newcm.newcastlemotors.com
 0.0.0.0 newfreedomst.mywellnessoffer.com
 0.0.0.0 newgtm.cholenkini.com
-0.0.0.0 newhey.net.mydays.de
 0.0.0.0 newjersey.pgaofamericagolf.com
 0.0.0.0 newlog.overwolf.com
 0.0.0.0 newmail.rottne.com
@@ -69067,7 +68542,6 @@
 0.0.0.0 nfnwlxil.elektronikspecialisten.dk
 0.0.0.0 nfptar.giordanoshop.com
 0.0.0.0 nfqeriji.venerafactory.com
-0.0.0.0 nfree.net.mydays.de
 0.0.0.0 nfs.britishseniors.co.uk
 0.0.0.0 nfs.checkmycost.ca
 0.0.0.0 nfs.coverdirect.ca
@@ -69436,7 +68910,6 @@
 0.0.0.0 normandy.spitalulsamaritean.ro
 0.0.0.0 north.aida.dk
 0.0.0.0 north.charityright.org.uk
-0.0.0.0 northamerica.csr21.net.anwalt.de
 0.0.0.0 northbeam.io
 0.0.0.0 northstar.cr
 0.0.0.0 nos.nosepinpalace.com
@@ -69523,6 +68996,7 @@
 0.0.0.0 npfopn.mix.tokyo
 0.0.0.0 npjgm.petersheppard.com.au
 0.0.0.0 nplden.legionathletics.com
+0.0.0.0 npmcache.com
 0.0.0.0 npmeflfn.kelvelo.com
 0.0.0.0 npnyn.lindafinegold.com
 0.0.0.0 npozbs.msccruises.nl
@@ -69687,7 +69161,6 @@
 0.0.0.0 nsngk.vondutch.com
 0.0.0.0 nsnxw.thepaintshed.com
 0.0.0.0 nspcapi.nationalschoolspartnership.com
-0.0.0.0 nsqualification.net.mydays.de
 0.0.0.0 nsr.nekfi.com
 0.0.0.0 nsrhd.familylovetree.com
 0.0.0.0 nss.fazendaresorts.com.br
@@ -69928,11 +69401,8 @@
 0.0.0.0 nxypkw.ecco-verde.at
 0.0.0.0 ny-east.boxncase.com
 0.0.0.0 ny.frontpush.com.br
-0.0.0.0 ny10p01lppmta258.affiliate.logitravel.com
 0.0.0.0 ny11725.boxncase.com
-0.0.0.0 ny6p01lppmta258.affiliate.logitravel.com
 0.0.0.0 ny77jj.washingtonpost.com
-0.0.0.0 ny7p2lpebmd227.affiliate.logitravel.com
 0.0.0.0 nyafsn.ledakcia.sk
 0.0.0.0 nyan.astericy.com
 0.0.0.0 nybfae.face-factory.com
@@ -69966,7 +69436,6 @@
 0.0.0.0 nzaat.foamorder.com
 0.0.0.0 nzbhg.gelblaster.com
 0.0.0.0 nzbnv.colehaan.com
-0.0.0.0 nzchr1fwlco01.net.mydays.de
 0.0.0.0 nzfbv.topline.com
 0.0.0.0 nzhgy.farrow-ball.com
 0.0.0.0 nzhzsh.dickhannahtoyota.com
@@ -70029,7 +69498,6 @@
 0.0.0.0 o5ei2c69bm.centroabb.com
 0.0.0.0 o69cab6a.eulerian.io
 0.0.0.0 o8.hyatt.com
-0.0.0.0 o8qexd.net.mydays.de
 0.0.0.0 o9tt6h08li.execute-api.eu-west-1.amazonaws.com
 0.0.0.0 oa.helenandmary.com
 0.0.0.0 oa.posti.com
@@ -70282,7 +69750,6 @@
 0.0.0.0 ogcsvq.sourcenext.com
 0.0.0.0 ogdez.beauty-heroes.com
 0.0.0.0 oggqq.deposhotlawsuit.com
-0.0.0.0 ogloszenia.net.mydays.de
 0.0.0.0 ognjrx.whosgirl.co.kr
 0.0.0.0 ognunn.chavesnamao.com.br
 0.0.0.0 ogovvy.lisujob.com
@@ -71055,7 +70522,6 @@
 0.0.0.0 operationchicken.com
 0.0.0.0 operationnail.com
 0.0.0.0 operatorclaimassignment.e.epiqnotification.com
-0.0.0.0 operatorspic.net.mydays.de
 0.0.0.0 operawise.com
 0.0.0.0 opfjj.vivobarefoot.com
 0.0.0.0 oph7o.montecarlosbm-corporate.com
@@ -71256,7 +70722,6 @@
 0.0.0.0 origami-web-visitors.com
 0.0.0.0 origin-smetrics.go365.com
 0.0.0.0 origin.dumond.com.br
-0.0.0.0 origin.lucene.net.jumia.com.gh
 0.0.0.0 origin.rottne.com
 0.0.0.0 origin.tst.healthtechproducts.philips.com
 0.0.0.0 origin.www.consumerlifestyle.philips.com
@@ -71269,8 +70734,6 @@
 0.0.0.0 origin.www.tracking.philips.com
 0.0.0.0 origin.www.webinar.healthcare.philips.com
 0.0.0.0 originblocks.com
-0.0.0.0 oriient-prod-sdkconfig-westus2.net.mydays.de
-0.0.0.0 orinet.net.mydays.de
 0.0.0.0 orion.bendingspoons.com
 0.0.0.0 orion.heroacademy.gg
 0.0.0.0 orion.sovrenrx.com
@@ -71335,7 +70798,6 @@
 0.0.0.0 osnksi.czytam.pl
 0.0.0.0 osoblx.ena.travel
 0.0.0.0 osozg.wearkenner.com
-0.0.0.0 osquarulda.net.mydays.de
 0.0.0.0 oss.weread.qq.com
 0.0.0.0 ostrich.getschools.org
 0.0.0.0 ostrich.hegic-tokenizer.co
@@ -71440,7 +70902,6 @@
 0.0.0.0 outdoorthingy.com
 0.0.0.0 outerwords.com
 0.0.0.0 outletpeople.com
-0.0.0.0 outlook.apicsr12.net.easyjet.com
 0.0.0.0 outpro.net
 0.0.0.0 outreach.connectednation.org
 0.0.0.0 outreach.crossref.org
@@ -71456,7 +70917,6 @@
 0.0.0.0 ouvvc.footforward.co.nz
 0.0.0.0 ouzav.essenzshop.rs
 0.0.0.0 ouzoi.shoprumored.com
-0.0.0.0 ov1zodfmda-3.net.mydays.de
 0.0.0.0 ovbxpk.nabytek-bogart.cz
 0.0.0.0 overconfidentfood.com
 0.0.0.0 overkick.com
@@ -71475,7 +70935,6 @@
 0.0.0.0 ovum.intelligence.informa.com
 0.0.0.0 ovvrlo.parfym.se
 0.0.0.0 ovzxhc.meritocracy.is
-0.0.0.0 owa-inside.net.mydays.de
 0.0.0.0 owa.any.run
 0.0.0.0 owa.carhartt.com
 0.0.0.0 owawms.entrereves.co.kr
@@ -71674,7 +71133,6 @@
 0.0.0.0 p123.fansided.com
 0.0.0.0 p123.mentalfloss.com
 0.0.0.0 p123.theplayerstribune.com
-0.0.0.0 p16-tiktokcdn-com.akamaized.net.iberostar.com
 0.0.0.0 p192.eastbaytimes.com
 0.0.0.0 p2.danskebank.co.uk
 0.0.0.0 p2.danskebank.dk
@@ -71687,12 +71145,10 @@
 0.0.0.0 p2xe0.ekukka.fi
 0.0.0.0 p3.dayone.university
 0.0.0.0 p329.si.com
-0.0.0.0 p48-ckcoderouter.net.mydays.de
 0.0.0.0 p543.inquirer.com
 0.0.0.0 p593.seattlepi.com
 0.0.0.0 p5mcwdbu.ginzo-buy.jp
 0.0.0.0 p644.thereporter.com
-0.0.0.0 p71-escrowproxy.net.mydays.de
 0.0.0.0 p769.wgal.com
 0.0.0.0 p7cloud.net
 0.0.0.0 p7h1silo3f.app.cainthus.com
@@ -71972,7 +71428,6 @@
 0.0.0.0 panther.tigil.rs
 0.0.0.0 panther.uchijapan.com
 0.0.0.0 pao.puropedaco.com.br
-0.0.0.0 pap.net.mydays.de
 0.0.0.0 papamug.com
 0.0.0.0 papaya.heykleo.com
 0.0.0.0 papaya.kleokolor.com
@@ -72023,7 +71478,6 @@
 0.0.0.0 partner.aeriumshop.nl
 0.0.0.0 partner.aeriumshop.pl
 0.0.0.0 partner.affilbox.com
-0.0.0.0 partner.affiliate.logitravel.com
 0.0.0.0 partner.affilkit.sk
 0.0.0.0 partner.airbobags.com
 0.0.0.0 partner.alesio.cz
@@ -72271,8 +71725,6 @@
 0.0.0.0 partner.natubea.cz
 0.0.0.0 partner.ne-io.com
 0.0.0.0 partner.nejlepsi-darecky.cz
-0.0.0.0 partner.net.idealo-partner.com
-0.0.0.0 partner.net.performance360.de
 0.0.0.0 partner.neviditelnepradlo.cz
 0.0.0.0 partner.newplace.cz
 0.0.0.0 partner.nextprobio.cz
@@ -72635,7 +72087,6 @@
 0.0.0.0 patriot.cs.pp.cn
 0.0.0.0 patron.heathfield.co.uk
 0.0.0.0 patuv.aroma360.no
-0.0.0.0 paul62.net.mydays.de
 0.0.0.0 paupud.meillandrichardier.com
 0.0.0.0 pausible.flaq.ai
 0.0.0.0 pavlosgtm.stape.qa
@@ -72706,9 +72157,6 @@
 0.0.0.0 pc.personalcreations.com
 0.0.0.0 pc.service.wheelworks.net
 0.0.0.0 pc1.io
-0.0.0.0 pc1456-eureka.net.anwalt.de
-0.0.0.0 pc1456intra.net.anwalt.de
-0.0.0.0 pc1456jenkins.net.anwalt.de
 0.0.0.0 pc3.vanmoof.com
 0.0.0.0 pcapp-data-collect.youku.com
 0.0.0.0 pcb.primecircle-banking.com
@@ -72748,7 +72196,6 @@
 0.0.0.0 pdc.pool-discount.at
 0.0.0.0 pdf.3djake.de
 0.0.0.0 pdfad.closertothesun.com
-0.0.0.0 pdflower.net.mydays.de
 0.0.0.0 pdftfe.thekooples.com
 0.0.0.0 pdg.pauldavidsguitar.com
 0.0.0.0 pdheo.thechocolateworkshop.co.uk
@@ -72843,7 +72290,6 @@
 0.0.0.0 perdp.bitsandpieces.com
 0.0.0.0 peres.naechstenpflege.ch
 0.0.0.0 perf-events.cloud.unity3d.com
-0.0.0.0 perf.af.eficads.com
 0.0.0.0 perf.bblmw.com
 0.0.0.0 perf.hsforms.com
 0.0.0.0 perfalytics.com
@@ -72974,7 +72420,6 @@
 0.0.0.0 pgsgtm.djuronaset.com
 0.0.0.0 pgsgtm.villadjurohall.com
 0.0.0.0 pgt1.voyage-prive.es
-0.0.0.0 pgtest.net.mydays.de
 0.0.0.0 pgtrh.alicelanehome.com
 0.0.0.0 pgugfm.bevilles.com.au
 0.0.0.0 pgvqla.lagerhaus.no
@@ -73044,6 +72489,7 @@
 0.0.0.0 photo.rottne.com
 0.0.0.0 photohints.com
 0.0.0.0 photorank.me
+0.0.0.0 photos.pixlee.co
 0.0.0.0 photosubscribe.com
 0.0.0.0 php.panasiaticsolutions.com
 0.0.0.0 phpf.postfa.st
@@ -73768,6 +73214,7 @@
 0.0.0.0 play.adtonos.com
 0.0.0.0 play.flozix.com
 0.0.0.0 playbook.convio.com
+0.0.0.0 playdynamo.com
 0.0.0.0 player-analytics.mp.lura.live
 0.0.0.0 player-feedback-v1.glomex.com
 0.0.0.0 player-feedback.p7s1video.net
@@ -73896,11 +73343,9 @@
 0.0.0.0 pmrzoo.fruttaebacche.it
 0.0.0.0 pms.planejamento.marketing
 0.0.0.0 pmseimhw.lifevac.net
-0.0.0.0 pmt.net.mydays.de
 0.0.0.0 pmtqp.wyndhamdestinations.com
 0.0.0.0 pmvwva.grandeline.com
 0.0.0.0 pmzfri.fitnessboutique.fr
-0.0.0.0 pn-141-61.net.mydays.de
 0.0.0.0 pn.growaiagency.io
 0.0.0.0 pn.tickets.openroadsrally.com
 0.0.0.0 pn.vg
@@ -73931,7 +73376,6 @@
 0.0.0.0 pnuzyt.akaishionline.com
 0.0.0.0 pnvhv.peachandlily.com
 0.0.0.0 pnvnpy.scullyandscully.com
-0.0.0.0 pny.net.penny.de
 0.0.0.0 po.ponant.com
 0.0.0.0 poa.oralsinpoaprotasioalves.com.br
 0.0.0.0 poas.omegasoft.pl
@@ -74030,7 +73474,6 @@
 0.0.0.0 porsche.euroshop.com.pe
 0.0.0.0 porsche.nabooda-auto.com
 0.0.0.0 porshia.craftorabyporshia.com
-0.0.0.0 port-stagios-stager.net.mydays.de
 0.0.0.0 portaal.vroeg-clubben.nl
 0.0.0.0 portabliss-ss.checkoutera.com
 0.0.0.0 portal-ec.metropolitan-touring.com
@@ -74135,7 +73578,6 @@
 0.0.0.0 ppmakl.oscarcalcados.com.br
 0.0.0.0 ppnat.ivamfg.com
 0.0.0.0 ppp7.destinia.kr
-0.0.0.0 pppcsr21.net.anwalt.de
 0.0.0.0 pppsrd.gastrosteel.nl
 0.0.0.0 ppqim.jimmiswim.com
 0.0.0.0 pprzvs.currentbody.es
@@ -74350,7 +73792,6 @@
 0.0.0.0 prisma-tr.prismamedia.com
 0.0.0.0 pristinecanyon.com
 0.0.0.0 pristinegale.com
-0.0.0.0 priv-csr31.net.anwalt.de
 0.0.0.0 priv.bico.ch
 0.0.0.0 priv.comdesk.de
 0.0.0.0 priv.feine-farben.de
@@ -74452,15 +73893,13 @@
 0.0.0.0 privacymps.merchantprocessorsolutions.com
 0.0.0.0 privacyoptout.zoominformation.com
 0.0.0.0 privat.numberone.fitness
-0.0.0.0 private-chef-sslvpn-m.net.mydays.de
-0.0.0.0 private-csr21.net.easyjet.com
-0.0.0.0 private-zw3hsxtzklstpryj.net.mydays.de
 0.0.0.0 private.cervicalcancer-risk.com
 0.0.0.0 private.internal.amadeus.com
 0.0.0.0 private.roche.com
 0.0.0.0 privateclient.hubinternational.com
 0.0.0.0 privatestats.whatsapp.net
 0.0.0.0 privymktg.com
+0.0.0.0 privyrecords.com
 0.0.0.0 prjjk.braincare-usa.com
 0.0.0.0 prkhda.ezakaz.ru
 0.0.0.0 prktrf.fashionfriends.ch
@@ -74472,7 +73911,6 @@
 0.0.0.0 prnetwork.de
 0.0.0.0 prnx.net
 0.0.0.0 prnzxf.glamira.se
-0.0.0.0 pro-car21.net.mydays.de
 0.0.0.0 pro-testing.mektri.com
 0.0.0.0 pro-web-metrics.alias.s24cloud.net
 0.0.0.0 pro.aiforcompanies.com
@@ -74571,16 +74009,12 @@
 0.0.0.0 prod-collector.bigbasket.com
 0.0.0.0 prod-landing-page-preset.marketing.racq.com.au
 0.0.0.0 prod-mhaa.mhtr.be
-0.0.0.0 prod-stjohnson.net.mydays.de
 0.0.0.0 prod-ue1-metrics.hingeprod.net
-0.0.0.0 prod-westus2-exotic-gazelle.net.mydays.de
-0.0.0.0 prod.csr21.net.jumia.com.gh
 0.0.0.0 prod.eulerian.io
 0.0.0.0 prod.event.mwm-asset-manager.mwmwebapis.com
 0.0.0.0 prod.events.mwm-publishing-platform.mwmwebapis.com
 0.0.0.0 prod.ew.srp.navigacloud.com
 0.0.0.0 prod.fennec.atp.fox
-0.0.0.0 prod.lon3-prexcass-a8.net.mydays.de
 0.0.0.0 prod.nitrosniffer.ottogroup.io
 0.0.0.0 prod.otel.kaizen.nvidia.com
 0.0.0.0 prod.report.nacustomerexperience.citi.com
@@ -74600,10 +74034,8 @@
 0.0.0.0 product.asmodee.nl
 0.0.0.0 product.cel-fi.com
 0.0.0.0 product.waterandplant.com
-0.0.0.0 production.car40.net.anwalt.de
 0.0.0.0 production.gtm.inscale.net
 0.0.0.0 production.rottne.com
-0.0.0.0 production.sdk25-5.net.mydays.de
 0.0.0.0 productionprinting.ricoh.co.uk
 0.0.0.0 productionprinting.ricoh.ie
 0.0.0.0 productivity-s.yale.com
@@ -74737,7 +74169,6 @@
 0.0.0.0 proxy.adiktaty.sk
 0.0.0.0 proxy.dzeio.com
 0.0.0.0 proxy.feed.hellominds.ai
-0.0.0.0 proxy.net.mydays.de
 0.0.0.0 proxy.telemetry.us-ashburn-1.oci.oraclecloud.com
 0.0.0.0 proxy.trysavvy.com
 0.0.0.0 proxy.webpage.sk
@@ -74763,6 +74194,7 @@
 0.0.0.0 prx6.destinia.ch
 0.0.0.0 przucu.elkjop.no
 0.0.0.0 ps-metrics.prosportskw.com
+0.0.0.0 ps.log.rw
 0.0.0.0 ps.parisaint.com
 0.0.0.0 ps.plant-supervision.com
 0.0.0.0 ps.plasticossanpablo.com
@@ -74857,17 +74289,14 @@
 0.0.0.0 pu.pretunique.fr
 0.0.0.0 puadf.spanx.ca
 0.0.0.0 puahg.wanderpackers.com
-0.0.0.0 pub-cfg.secu100.net.iberostar.com
 0.0.0.0 pub.servidoresge.com
 0.0.0.0 pub.sheknows.com
 0.0.0.0 pub.toku-tag.jp
 0.0.0.0 pubbug.com
-0.0.0.0 pubcsr12.confluence.net.easyjet.com
 0.0.0.0 pubexchange.com
 0.0.0.0 pubfs.com
 0.0.0.0 pubimgs.com
 0.0.0.0 public-data-api.miyoushe.com
-0.0.0.0 public-example.net.mydays.de
 0.0.0.0 public.9gtb.com
 0.0.0.0 public.profitwell.com
 0.0.0.0 public.rottne.com
@@ -75285,7 +74714,6 @@
 0.0.0.0 q777.sfchronicle.com
 0.0.0.0 q8gqt.thuysvers.nl
 0.0.0.0 q8m3v7k2.seleneshop.net
-0.0.0.0 qa-connect-advisorsuggestionfuncapp.net.mydays.de
 0.0.0.0 qa-events-schema.viacom.tech
 0.0.0.0 qa-sst.zola.com
 0.0.0.0 qa-track.ssg.com
@@ -75307,7 +74735,6 @@
 0.0.0.0 qaili.kennyflowers.com
 0.0.0.0 qajnn.green-bubble.com
 0.0.0.0 qajxks.unagiscooters.com
-0.0.0.0 qal-alfprocessor.net.mydays.de
 0.0.0.0 qal0.destinia.gr
 0.0.0.0 qamnyl.bever.nl
 0.0.0.0 qapolf.partylights.com
@@ -75561,7 +74988,6 @@
 0.0.0.0 qkhhjm.autoscout24.nl
 0.0.0.0 qkinm.be-clinical.com
 0.0.0.0 qkitfp.voyage-prive.es
-0.0.0.0 qknhp8tc3yweb.net.mydays.de
 0.0.0.0 qkphb.catherines.com
 0.0.0.0 qkpkzb.iace.co.jp
 0.0.0.0 qksbin.nocturne.com.tr
@@ -75588,7 +75014,6 @@
 0.0.0.0 qlbiyu.fratemateclub.com
 0.0.0.0 qldvnj.purepara.com
 0.0.0.0 qleamb.climbing247.se
-0.0.0.0 qlink.net.mydays.de
 0.0.0.0 qlitics.com
 0.0.0.0 qljiop.allabout.co.jp
 0.0.0.0 qljmj.westandwillow.com
@@ -75834,7 +75259,6 @@
 0.0.0.0 qstmn.getevo.ai
 0.0.0.0 qsuper.ecomms.qsuper.qld.gov.au
 0.0.0.0 qswdme.modnakiecka.pl
-0.0.0.0 qt4ltiscl1.net.mydays.de
 0.0.0.0 qtami.thegoodstuffbotanicals.com
 0.0.0.0 qtaocw.shadestation.co.uk
 0.0.0.0 qtbaye.mona.ch
@@ -76091,7 +75515,6 @@
 0.0.0.0 r255.wmtw.com
 0.0.0.0 r2pnq.montecarlovirtualtour.com
 0.0.0.0 r2r.utas.edu.au
-0.0.0.0 r2scft32et-manager.net.mydays.de
 0.0.0.0 r42tag.com
 0.0.0.0 r451.jamanetwork.com
 0.0.0.0 r4nds.absorba.com
@@ -76121,7 +75544,6 @@
 0.0.0.0 racket.metzler.it
 0.0.0.0 rackforstorage.com
 0.0.0.0 racoon.amazingtoys.ch
-0.0.0.0 radar-web2.net.mydays.de
 0.0.0.0 radar.alaimtiaz.com
 0.0.0.0 radar.direitocomprado.com.br
 0.0.0.0 radar.imgsmail.ru
@@ -76501,10 +75923,10 @@
 0.0.0.0 redbricksoap.com
 0.0.0.0 redcounter.net
 0.0.0.0 reddwarf.till-sanders.de
+0.0.0.0 redefinethe.net
 0.0.0.0 redexecs.com
 0.0.0.0 redfastlabs.com
 0.0.0.0 redirect.rottne.com
-0.0.0.0 redirectvirusgoogle.net.mydays.de
 0.0.0.0 redistats.com
 0.0.0.0 redmaceta.com
 0.0.0.0 redmillgroup.com
@@ -76805,7 +76227,6 @@
 0.0.0.0 report.23video.com
 0.0.0.0 report.alhalalcosmetics.de
 0.0.0.0 report.apkpure.net
-0.0.0.0 report.appmetrica.yandex.net.iberostar.com
 0.0.0.0 report.avatar2.app
 0.0.0.0 report.duetapp.net
 0.0.0.0 report.heimstaette-zug.ch
@@ -76887,10 +76308,8 @@
 0.0.0.0 research.velocify.com
 0.0.0.0 researchnow.co.uk
 0.0.0.0 researchnow.com
-0.0.0.0 reset.net.home24.fr
 0.0.0.0 resjscdn.com
 0.0.0.0 resolver.gslb.mi-idc.com
-0.0.0.0 resolver.msg.global.xiaomi.net.iberostar.com
 0.0.0.0 reson8.com
 0.0.0.0 resonantbrush.com
 0.0.0.0 resonantrock.com
@@ -76903,7 +76322,6 @@
 0.0.0.0 resources.att.com
 0.0.0.0 resources.biz-tech-insights.com
 0.0.0.0 resources.blueprintgenetics.com
-0.0.0.0 resources.broadleafresults.com
 0.0.0.0 resources.davey.com
 0.0.0.0 resources.digitcom.ca
 0.0.0.0 resources.ecreativeworks.com
@@ -77015,7 +76433,6 @@
 0.0.0.0 retargetly.com
 0.0.0.0 retcode.taobao.com
 0.0.0.0 retention.ankidecks.com
-0.0.0.0 retire.net.mydays.de
 0.0.0.0 retirement.aonunited.com
 0.0.0.0 retirementliving.actsretirement.org
 0.0.0.0 retirementservices.firstallied.com
@@ -77199,7 +76616,6 @@
 0.0.0.0 rhinoceros.valeriaborgese.it
 0.0.0.0 rhinoseo.com
 0.0.0.0 rhksxx.nencinisport.it
-0.0.0.0 rhl.net.anwalt.de
 0.0.0.0 rhlctb.jjkeller.com
 0.0.0.0 rhmpc.drmartens.com
 0.0.0.0 rhnsd.splendid.com
@@ -77278,7 +76694,6 @@
 0.0.0.0 ritzyveil.com
 0.0.0.0 riueq.pomegranate.com
 0.0.0.0 riundo.bonprix.no
-0.0.0.0 riverworkflowdesigner-integ.net.mydays.de
 0.0.0.0 riwkmo.spacemarket.com
 0.0.0.0 riwnmh.novasol.co.uk
 0.0.0.0 rizdb.briggs-riley.com
@@ -77503,7 +76918,6 @@
 0.0.0.0 rook.flowlens.com
 0.0.0.0 rook.grithix.com
 0.0.0.0 roolv.jewlr.com
-0.0.0.0 roombooktest.net.mydays.de
 0.0.0.0 roop.nettenshop.nl
 0.0.0.0 roosteasy.com
 0.0.0.0 rooster.cashforcolumbushouses.com
@@ -77540,7 +76954,6 @@
 0.0.0.0 route.macromethod.com
 0.0.0.0 routebug.com
 0.0.0.0 router.onofficeom.com
-0.0.0.0 router28.net.anwalt.de
 0.0.0.0 rovememoirs.com
 0.0.0.0 rover.ctrlhealth.io
 0.0.0.0 rover.iqrevealed.com
@@ -79092,7 +78505,6 @@
 0.0.0.0 s232.theintelligencer.com
 0.0.0.0 s24-analytics.com
 0.0.0.0 s2448.sc.origins.en25.com
-0.0.0.0 s2cr.net.mydays.de
 0.0.0.0 s2dudu.b2x.bet.br
 0.0.0.0 s2s.adjust.com
 0.0.0.0 s2s.astoriacounselling.ca
@@ -79613,7 +79025,6 @@
 0.0.0.0 samesticks.com
 0.0.0.0 samestretch.com
 0.0.0.0 sametrics.finn.no
-0.0.0.0 samia.net.anwalt.de
 0.0.0.0 sampa.saidsom.com.br
 0.0.0.0 sampdoria.righttochildhood.org.uk
 0.0.0.0 sampdoria.soschildrensvillages.org.uk
@@ -79990,7 +79401,6 @@
 0.0.0.0 sawin.londonmintoffice.org
 0.0.0.0 sawpih.bambystore.it
 0.0.0.0 say.ac
-0.0.0.0 sayac.kapital.com.tr
 0.0.0.0 sayac.net.tr
 0.0.0.0 sayac.tmgrup.com.tr
 0.0.0.0 sayfur.eliteempresssolutions.com
@@ -80209,7 +79619,6 @@
 0.0.0.0 scatteredstream.com
 0.0.0.0 scc.carouselchecks.com
 0.0.0.0 sccbpw.dress4less.bg
-0.0.0.0 sccdchb.net.mydays.de
 0.0.0.0 scctrkom.creditcards.com
 0.0.0.0 scd.iraniborkahaya.com
 0.0.0.0 scd.zdg.com.br
@@ -80230,7 +79639,6 @@
 0.0.0.0 scfql.marleylilly.com
 0.0.0.0 scgou.littlepassports.com
 0.0.0.0 scha.formbote.de
-0.0.0.0 schema-registry-cloudstation-us-east-2.net.mydays.de
 0.0.0.0 schnee.skiamade.com
 0.0.0.0 scholarloop.com
 0.0.0.0 scholarsark.com
@@ -80317,6 +79725,7 @@
 0.0.0.0 screechingfurniture.com
 0.0.0.0 screechingstocking.com
 0.0.0.0 screechingstove.com
+0.0.0.0 screenandhire.com
 0.0.0.0 screenphotos.com
 0.0.0.0 screenshots.goguardian.com
 0.0.0.0 scribblestring.com
@@ -80749,7 +80158,6 @@
 0.0.0.0 securecookiesdustininfo.dustinhome.nl
 0.0.0.0 securecookiesdustininfo.dustinhome.no
 0.0.0.0 securecookiesdustininfo.dustinhome.se
-0.0.0.0 securecsr21.net.jumia.com.gh
 0.0.0.0 secured.bitcoinira.com
 0.0.0.0 secured.online.avon.com
 0.0.0.0 securedata.aiper.com
@@ -80872,7 +80280,6 @@
 0.0.0.0 securetracking.golfpride.com
 0.0.0.0 securetracking.huntington.com
 0.0.0.0 securityannex.net
-0.0.0.0 securitycsr31.net.jumia.com.gh
 0.0.0.0 securitymetrics.com
 0.0.0.0 securitytrfx.com
 0.0.0.0 sedge.aarp.org
@@ -81045,6 +80452,7 @@
 0.0.0.0 seniorliving.wyndemerelcs.com
 0.0.0.0 seniors.fairportbaptisthomes.org
 0.0.0.0 senlvg.secretsdujeu.com
+0.0.0.0 senscal.com
 0.0.0.0 sense.wearerasa.com
 0.0.0.0 senser.the-wote.com
 0.0.0.0 sensic.net
@@ -81083,7 +80491,6 @@
 0.0.0.0 seo.tkc110.jp
 0.0.0.0 seoab.io
 0.0.0.0 seogift.ru
-0.0.0.0 seologistics.net.mydays.de
 0.0.0.0 seomonitor.ro
 0.0.0.0 seomoz.org
 0.0.0.0 seondnsresolve.com
@@ -81091,7 +80498,6 @@
 0.0.0.0 sep02.hinagiku-life.jp
 0.0.0.0 separatesort.com
 0.0.0.0 sepialine.linkdsg.com
-0.0.0.0 sepidrabbit.net.mydays.de
 0.0.0.0 sepvbm.fromyouflowers.com
 0.0.0.0 ser.cannabisnapratica.com
 0.0.0.0 ser.craftwithmetoday.com
@@ -85107,12 +84513,10 @@
 0.0.0.0 service-ad-image-ga-weighted.prd.pluto.tv
 0.0.0.0 service-ad-impression-proxy-use1-1.prd.pluto.tv
 0.0.0.0 service-api.flarelane.com
-0.0.0.0 service-deschutes.net.anwalt.de
 0.0.0.0 service-umami.di4cpc.easypanel.host
 0.0.0.0 service.arredamentopari.com
 0.0.0.0 service.athlon.com
 0.0.0.0 service.bambus-parkett.de
-0.0.0.0 service.belboon.com
 0.0.0.0 service.charitiesaidfoundation.org.uk
 0.0.0.0 service.ebusinessit.com
 0.0.0.0 service.fastaxol.net
@@ -85143,7 +84547,6 @@
 0.0.0.0 service2.antik-seider.de
 0.0.0.0 service2.master-of-scaling.de
 0.0.0.0 serviceacc.stape.dog
-0.0.0.0 servicemgr-prfws.net.mydays.de
 0.0.0.0 servicenotifications.lseg.com
 0.0.0.0 serviceo.comcast.net
 0.0.0.0 serviceo.xfinity.com
@@ -88685,7 +88088,6 @@
 0.0.0.0 shidazuqiuappwangzhan.com
 0.0.0.0 shield.sitelock.com
 0.0.0.0 shieldlamp-ss.checkoutera.com
-0.0.0.0 shifttoafiles.net.mydays.de
 0.0.0.0 shine.candeohotels.com
 0.0.0.0 shine.mikelahjaydestudio.com.au
 0.0.0.0 shinypond.com
@@ -88912,7 +88314,6 @@
 0.0.0.0 sierrakermit.com
 0.0.0.0 siewif.mechacomi.jp
 0.0.0.0 siewmi.uncommongoods.com
-0.0.0.0 sifhaafifah.net.mydays.de
 0.0.0.0 sifik.muckbootcompany.com
 0.0.0.0 sift.com
 0.0.0.0 siftscience.com
@@ -88959,9 +88360,6 @@
 0.0.0.0 signalszone.com
 0.0.0.0 signaltest-domain.stape.dev
 0.0.0.0 signaturepod.com
-0.0.0.0 signed.csr12.net.anwalt.de
-0.0.0.0 signedcar21.net.jumia.com.gh
-0.0.0.0 signedpc1456.net.anwalt.de
 0.0.0.0 signifyd.com
 0.0.0.0 signin.rottne.com
 0.0.0.0 signin.velpa.pl
@@ -88989,7 +88387,6 @@
 0.0.0.0 silkworm.westwoodmbc.org
 0.0.0.0 silkyslumber.com
 0.0.0.0 sillyscrew.com
-0.0.0.0 silver-cheetah.net.mydays.de
 0.0.0.0 silverfish.djordjevanjek.com
 0.0.0.0 silverpop.com
 0.0.0.0 silverpush.co
@@ -89350,7 +88747,6 @@
 0.0.0.0 sl.scandilume.com
 0.0.0.0 sl.sst.southlandcasino.com
 0.0.0.0 sl4.signelaval.com
-0.0.0.0 slack-5-0-4.net.mydays.de
 0.0.0.0 slackb.com
 0.0.0.0 slackpod.com
 0.0.0.0 slatwall-displays.gogopanels.com
@@ -89393,7 +88789,6 @@
 0.0.0.0 slinksuggestion.com
 0.0.0.0 slipperyslope.mjolner.dk
 0.0.0.0 sljhc.lorex.ca
-0.0.0.0 slkr-development.net.mydays.de
 0.0.0.0 slm1.leministere.ca
 0.0.0.0 slopesoap.com
 0.0.0.0 slos.slobisporemodelers.com
@@ -89449,7 +88844,6 @@
 0.0.0.0 smart-data-systems.com
 0.0.0.0 smart-digital-solutions.com
 0.0.0.0 smart-ip.net
-0.0.0.0 smart-vue-7.net.mydays.de
 0.0.0.0 smart-widget-assets.ekomiapps.de
 0.0.0.0 smart.homemadeliving.dk
 0.0.0.0 smart.idmnet.pl
@@ -94660,7 +94054,6 @@
 0.0.0.0 sogu.tripster.ru
 0.0.0.0 sohan.sodaibari.com
 0.0.0.0 sohiuc.sheego.de
-0.0.0.0 soict.net.mydays.de
 0.0.0.0 soilcontent.com
 0.0.0.0 soilphotos.com
 0.0.0.0 soimnu.nivki-park.com.ua
@@ -95344,7 +94737,6 @@
 0.0.0.0 speaker.paco-benitez.com
 0.0.0.0 special.kvetinyexpres.cz
 0.0.0.0 specialevent.informaengage.com
-0.0.0.0 specialized-support.net.mydays.de
 0.0.0.0 specialreview.net
 0.0.0.0 specialscissors.com
 0.0.0.0 specialstat.com
@@ -95490,7 +94882,6 @@
 0.0.0.0 sport.wingsfit1.com
 0.0.0.0 sportsclubstat.com
 0.0.0.0 sportsnearby.com
-0.0.0.0 sportswebapi.net.mydays.de
 0.0.0.0 sportswidows.com
 0.0.0.0 sportybrains.com
 0.0.0.0 sportyforum.com
@@ -95526,7 +94917,6 @@
 0.0.0.0 sprocket-ping.s3.amazonaws.com
 0.0.0.0 sprout.rootedhomemercantile.com
 0.0.0.0 sproutingbag.com
-0.0.0.0 spruce-goose-bd.net.mydays.de
 0.0.0.0 sprysummit.com
 0.0.0.0 spscah.hitachi-solutions.co.jp
 0.0.0.0 spscas.hitachi-solutions.co.jp
@@ -95541,6 +94931,7 @@
 0.0.0.0 sptga.laduree.com
 0.0.0.0 sptva.cancoq.com.br
 0.0.0.0 sptva.rioestacion.app.br
+0.0.0.0 spudgap.com
 0.0.0.0 spuhsswm.smiletrain.ph
 0.0.0.0 spuriousair.com
 0.0.0.0 spurioussquirrel.com
@@ -100246,7 +99637,6 @@
 0.0.0.0 ssl-zeit.met.vgwort.de
 0.0.0.0 ssl.aafp.org
 0.0.0.0 ssl.aafpfoundation.org
-0.0.0.0 ssl.affiliate.logitravel.com
 0.0.0.0 ssl.appliedclinicaltrialsonline.com
 0.0.0.0 ssl.brandlicensing.eu
 0.0.0.0 ssl.cbinet.com
@@ -103804,6 +103194,7 @@
 0.0.0.0 sst.lepickleclub.com
 0.0.0.0 sst.lepmetsnoges.eu
 0.0.0.0 sst.lernidee.de
+0.0.0.0 sst.leroymerlin.pl
 0.0.0.0 sst.lesfruitsetlegumesfrais.com
 0.0.0.0 sst.lesjardinsdupresbourg.com
 0.0.0.0 sst.leskohelp.com
@@ -107948,7 +107339,6 @@
 0.0.0.0 stage.service.tiresplus.com
 0.0.0.0 stage2.apps.iocnt.de
 0.0.0.0 stage2.lebull.pl
-0.0.0.0 stage5.net.mydays.de
 0.0.0.0 stagesgtm.phonephotoawards.com
 0.0.0.0 stagesms.mcafee.com
 0.0.0.0 stagging.fezzy.at
@@ -107958,12 +107348,10 @@
 0.0.0.0 stagging.rh-match.com
 0.0.0.0 stagging.tokalana.com
 0.0.0.0 staging-api.rottne.com
-0.0.0.0 staging-car40.net.abomix.de
 0.0.0.0 staging-pt.ispot.tv
 0.0.0.0 staging-tneve.fastloanapp.com
 0.0.0.0 staging-tracking.ecics.com
 0.0.0.0 staging-wp.govswift.com
-0.0.0.0 staging.payment.net.easyjet.com
 0.0.0.0 staging.sazed2.embed3d.io
 0.0.0.0 staging.velpa.pl
 0.0.0.0 staging1.velpa.pl
@@ -111550,6 +110938,7 @@
 0.0.0.0 stat24.meta.ua
 0.0.0.0 stat24.ru
 0.0.0.0 statad.ru
+0.0.0.0 statcatch.com
 0.0.0.0 statclick.nate.com
 0.0.0.0 statcollector.sidearmsports.com
 0.0.0.0 statcounter.com
@@ -111563,7 +110952,6 @@
 0.0.0.0 statgw.devtodev.com
 0.0.0.0 stathat.com
 0.0.0.0 stathound.com
-0.0.0.0 static-798c79e.net.mydays.de
 0.0.0.0 static-ads.zaloapp.com
 0.0.0.0 static-assets.vanvast.nl
 0.0.0.0 static-layer.pro
@@ -111617,7 +111005,6 @@
 0.0.0.0 static.user-red.com
 0.0.0.0 static.valetcrown.uk
 0.0.0.0 static.vicibetcasino1.cz
-0.0.0.0 static.whatsapp.net.iberostar.com
 0.0.0.0 static.winefields.com.br
 0.0.0.0 static.yarnies.com
 0.0.0.0 static0.lumier.jp
@@ -112493,7 +111880,6 @@
 0.0.0.0 stats.fusionfal.com
 0.0.0.0 stats.futurdigital.fr
 0.0.0.0 stats.g.doubleclick.net
-0.0.0.0 stats.g.doubleclick.net.iberostar.com
 0.0.0.0 stats.gaba.co.jp
 0.0.0.0 stats.gainbasis.com
 0.0.0.0 stats.galaxyexperte.de
@@ -114174,7 +113560,6 @@
 0.0.0.0 steelmaiden.com
 0.0.0.0 steepsister.com
 0.0.0.0 steepsquirrel.com
-0.0.0.0 stegarev.net.mydays.de
 0.0.0.0 stehly.justfashionnow.com
 0.0.0.0 stehz.bullybunches.ca
 0.0.0.0 stel.telegraaf.nl
@@ -114202,7 +113587,6 @@
 0.0.0.0 stepup.dhakarhaat.com
 0.0.0.0 stepup.sohojghor.com
 0.0.0.0 stepwisevideo.com
-0.0.0.0 stereofixers.net.jumia.com.gh
 0.0.0.0 stereoproxy.com
 0.0.0.0 stereos2.crutchfield.com
 0.0.0.0 stereos2s.crutchfield.ca
@@ -114219,7 +113603,6 @@
 0.0.0.0 steun.variset.fi
 0.0.0.0 stg-apigw.samsungdmroute.com
 0.0.0.0 stg-data-collector.playbuzz.com
-0.0.0.0 stg.beaufix.net.anwalt.de
 0.0.0.0 stg.droctaviogrecco.com.br
 0.0.0.0 stg.hutanwakaf.org
 0.0.0.0 stg.norte-verde.cl
@@ -114282,7 +113665,6 @@
 0.0.0.0 stlkrzlm.movingapt.com
 0.0.0.0 stlog.d.dmkt-sp.jp
 0.0.0.0 stlog.dmarket.docomo.ne.jp
-0.0.0.0 stlsmo09.net.mydays.de
 0.0.0.0 stm.aboutnet.gr
 0.0.0.0 stm.auxis.com
 0.0.0.0 stm.bellavia.gr
@@ -114306,7 +113688,6 @@
 0.0.0.0 stm.sunsetmusicshop.com.br
 0.0.0.0 stm.thechedielgouna.com
 0.0.0.0 stm.vanglaze.uk
-0.0.0.0 stmarys.net.mydays.de
 0.0.0.0 stmetrics.bbva.com.ar
 0.0.0.0 stmetrics.bbva.com.co
 0.0.0.0 stmetrics.bbva.de
@@ -114780,15 +114161,13 @@
 0.0.0.0 sttshub.tipmanager.net
 0.0.0.0 stu.casinojr8.com
 0.0.0.0 student.drphiliptisdall.com
-0.0.0.0 studiesbangladesh-swagger.net.anwalt.de
-0.0.0.0 studiesbangladesh.www.net.anwalt.de
-0.0.0.0 studiesbangladeshsre.net.anwalt.de
 0.0.0.0 studio.impactsoundworks.com
 0.0.0.0 studio.innovativemediagroupllc.com
 0.0.0.0 studio.malufigueiredo.com.br
 0.0.0.0 studio.osstudio.dk
 0.0.0.0 studioalkaline.com
 0.0.0.0 studioibi.ibijus.com
+0.0.0.0 studioportray.com
 0.0.0.0 studiostack.com
 0.0.0.0 study.vu.edu.au
 0.0.0.0 studycooking.com
@@ -115319,7 +114698,6 @@
 0.0.0.0 sw.packat.se
 0.0.0.0 sw.sherwoodkids.com
 0.0.0.0 sw.stilewo.de
-0.0.0.0 sw2.net.mydays.de
 0.0.0.0 sw88.24kitchen.bg
 0.0.0.0 sw88.24kitchen.com.hr
 0.0.0.0 sw88.24kitchen.com.tr
@@ -115601,7 +114979,6 @@
 0.0.0.0 swipechief.com
 0.0.0.0 swirlstop.com
 0.0.0.0 swiss-counter.com
-0.0.0.0 swissinside.easyjet.com.edgekey.net.easyjet.com
 0.0.0.0 swkism.moon-trade.ru
 0.0.0.0 swm.nozemoil.nl
 0.0.0.0 swm.supremacy.nl
@@ -115825,7 +115202,6 @@
 0.0.0.0 system.affiliate-marketing-hamburg.de
 0.0.0.0 system.j5media.de
 0.0.0.0 system.nefiber.com
-0.0.0.0 system.netsalesmedia.pl
 0.0.0.0 systemone.net
 0.0.0.0 systemssummit.com
 0.0.0.0 sytm.ritualdeterra.com
@@ -117007,7 +116383,6 @@
 0.0.0.0 tackytrains.com
 0.0.0.0 taco.wahaca.co.uk
 0.0.0.0 tacojournal.com
-0.0.0.0 tacsc.net.anwalt.de
 0.0.0.0 tad.tygem.com
 0.0.0.0 taduhy.timberland.co.uk
 0.0.0.0 taemhn.zamst-online.jp
@@ -117759,7 +117134,6 @@
 0.0.0.0 takigx.tourneau.com
 0.0.0.0 takin.cors.digital
 0.0.0.0 takqyi.laurenhi.jp
-0.0.0.0 tala.net.anwalt.de
 0.0.0.0 taldpq.francfranc.com
 0.0.0.0 talent-stage.intuit.com
 0.0.0.0 talent.aonunited.com
@@ -117774,7 +117148,6 @@
 0.0.0.0 tam.volkswagen.com
 0.0.0.0 tamal.plasticmartbd.com
 0.0.0.0 tamgrt.com
-0.0.0.0 tamus.net.anwalt.de
 0.0.0.0 tanbfpdi.www.tekowhaiairpark.co.nz
 0.0.0.0 taneyk.into-led.com
 0.0.0.0 tangerine.io
@@ -118736,7 +118109,6 @@
 0.0.0.0 tellystick-ss.checkoutera.com
 0.0.0.0 tellystick-ss.topashopo.com
 0.0.0.0 tellytuner-ss.checkoutera.com
-0.0.0.0 telnet8.net.mydays.de
 0.0.0.0 teltarif.met.vgwort.de
 0.0.0.0 telulr.golfgalaxy.com
 0.0.0.0 temails.productnotice.thomsonreuters.com
@@ -118796,11 +118168,6 @@
 0.0.0.0 test-lp-helloconsumercellularcom.hello.consumercellular.com
 0.0.0.0 test-lp-preset.ssb.test.ajo.adobe.com
 0.0.0.0 test-lp.m2.disneydestinations.com
-0.0.0.0 test-proj-qa-kp8hsy.net.mydays.de
-0.0.0.0 test-proj-qa-m4rpvl.net.mydays.de
-0.0.0.0 test-proj-qa-nh53ir.net.mydays.de
-0.0.0.0 test-proj-qa-qviwo4.net.mydays.de
-0.0.0.0 test-proj-qa-yg7rvw.net.mydays.de
 0.0.0.0 test-ss.wyld.health
 0.0.0.0 test-stape.bootsschule4.de
 0.0.0.0 test-tns-no.tns-cs.net
@@ -118841,7 +118208,6 @@
 0.0.0.0 test.takedwn.ws
 0.0.0.0 test.tdc.dev.cjmadobe.com
 0.0.0.0 test.test.unia.ch
-0.0.0.0 test.testing1.net.easyjet.com
 0.0.0.0 test.thomsonreuters.com
 0.0.0.0 test.torrentfreak.com
 0.0.0.0 test.trk.easyautodiscounts.com
@@ -118878,7 +118244,6 @@
 0.0.0.0 testing.e2e-personalisationche2.e2e.cjmadobe.com
 0.0.0.0 testing.ricoh-europe.com
 0.0.0.0 testing.stape.monster
-0.0.0.0 testing1-csr21.net.abomix.de
 0.0.0.0 testing123.inbound.e2e.cjmadobe.com
 0.0.0.0 testing123.s.pnc.com
 0.0.0.0 testingmetriksbre.ru
@@ -118886,7 +118251,6 @@
 0.0.0.0 testlp.nespressopreprod.dev.cjmadobe.com
 0.0.0.0 testlp.test.superloop.com
 0.0.0.0 testnginxrequest.stape.dev
-0.0.0.0 testsystem.net.easyjet.com
 0.0.0.0 testtarget.jeep.com
 0.0.0.0 testz.ps.test.ajo.adobe.com
 0.0.0.0 tetd.disapo.de
@@ -119096,7 +118460,6 @@
 0.0.0.0 thhesw.tre.it
 0.0.0.0 thhke.mypowerlife.com
 0.0.0.0 thhvhdce.babybeauandbelle.com
-0.0.0.0 thialfi.net.anwalt.de
 0.0.0.0 thieme.met.vgwort.de
 0.0.0.0 thingsafterthought.com
 0.0.0.0 thingstaste.com
@@ -119135,19 +118498,16 @@
 0.0.0.0 thrive.berlowrahman.scot
 0.0.0.0 thrive.metagenics.com
 0.0.0.0 thrivingmarketplace.com
-0.0.0.0 thrombus.net.anwalt.de
 0.0.0.0 thrtle.com
 0.0.0.0 ths.schoenblick.com
 0.0.0.0 thsnvv.hollywoodschaukel-paradies.de
 0.0.0.0 thtel.phlur.com
 0.0.0.0 thtk.temu.com
 0.0.0.0 thu.heli-union.it
-0.0.0.0 thumbs.net.anwalt.de
 0.0.0.0 thwgtm.sporilek.cz
 0.0.0.0 ti3av8k3ikwm.resume.gerardbosch.xyz
 0.0.0.0 tiaianalystinfo.geoworkerz.com
 0.0.0.0 tianji.flowgpt.com
-0.0.0.0 tic.net.anwalt.de
 0.0.0.0 tick.builtnoble.dev
 0.0.0.0 tick.kidfriendly.ai
 0.0.0.0 tick.sculch.app
@@ -119199,7 +118559,6 @@
 0.0.0.0 tim.webtim.si
 0.0.0.0 time-and-attendance.insperity.com
 0.0.0.0 time.metimespain.com
-0.0.0.0 time.net.anwalt.de
 0.0.0.0 timecrossed.com
 0.0.0.0 timejs.game.163.com
 0.0.0.0 timelessyes.com
@@ -119209,7 +118568,6 @@
 0.0.0.0 timo.hotel-winzer.at
 0.0.0.0 timon.zijieapi.com
 0.0.0.0 timsinsider.loyalty.timhortons.ca
-0.0.0.0 timult.net.mydays.de
 0.0.0.0 tingting.zcraftops.com
 0.0.0.0 tinybluewhale.com
 0.0.0.0 tinybodega.com
@@ -119236,7 +118594,6 @@
 0.0.0.0 tiq.monash.edu.au
 0.0.0.0 tiq.sunlife.com
 0.0.0.0 tiq.werkenbijasr.nl
-0.0.0.0 tirandoalmedio.net.anwalt.de
 0.0.0.0 tireinside.com
 0.0.0.0 tiresomethunder.com
 0.0.0.0 tirewheel.bridgestonetire.com
@@ -119248,11 +118605,8 @@
 0.0.0.0 titachef-ss.zavydeals.com
 0.0.0.0 titag.com
 0.0.0.0 titangods.com
-0.0.0.0 titanprod.narvar.com
 0.0.0.0 titmopux.gtmpg138.com
 0.0.0.0 titoboard-ss.zavydeals.com
-0.0.0.0 titomacia.net.anwalt.de
-0.0.0.0 tittendestages.net.anwalt.de
 0.0.0.0 tivan.naver.com
 0.0.0.0 tivan.video.yahoo.com
 0.0.0.0 tivipdd.buscamed.com
@@ -119893,7 +119247,6 @@
 0.0.0.0 todeye.rfshop.com.au
 0.0.0.0 todeye.southernhomes.com.au
 0.0.0.0 todeye2.saqualityhomeimprovements.com.au
-0.0.0.0 todor1.net.mydays.de
 0.0.0.0 toekmm.llud.co.kr
 0.0.0.0 toeopa.doutornature.com
 0.0.0.0 toffeetribe.com
@@ -120019,11 +119372,6 @@
 0.0.0.0 topstat.com
 0.0.0.0 topthrowbacks.com
 0.0.0.0 topu.rangdhonubd.com
-0.0.0.0 tor341-385-gra.net.mydays.de
-0.0.0.0 tor360-489-pda.net.mydays.de
-0.0.0.0 tor45-77-gre.net.mydays.de
-0.0.0.0 tor46-62-pdd.net.mydays.de
-0.0.0.0 tor80-107-pda.net.mydays.de
 0.0.0.0 torbit.com
 0.0.0.0 torhosting.net
 0.0.0.0 toroa.merchnow.com
@@ -120055,7 +119403,6 @@
 0.0.0.0 toxic-writer.xyz
 0.0.0.0 toy.libaasfashionmart.com
 0.0.0.0 toy.log.nexon.io
-0.0.0.0 toyotacf.net.mydays.de
 0.0.0.0 toys.kongessloejd.be
 0.0.0.0 toys.kongessloejd.ch
 0.0.0.0 toys.kongessloejd.com
@@ -120886,7 +120233,6 @@
 0.0.0.0 tr.n2.hk
 0.0.0.0 tr.nespresso.com
 0.0.0.0 tr.nespresso.mailsservices.com
-0.0.0.0 tr.netsalesmedia.pl
 0.0.0.0 tr.networkpropertybuyers.co.uk
 0.0.0.0 tr.new.offres-cartegie.fr
 0.0.0.0 tr.news-abweb.com
@@ -123249,7 +122595,6 @@
 0.0.0.0 tracking.cslesim.com
 0.0.0.0 tracking.csob.cz
 0.0.0.0 tracking.cspire.com
-0.0.0.0 tracking.csr12.net.easyjet.com
 0.0.0.0 tracking.culliganakroncanton.com
 0.0.0.0 tracking.cumaskincare.com
 0.0.0.0 tracking.curosurf.com
@@ -124361,7 +123706,6 @@
 0.0.0.0 trackingssl.vivay.be
 0.0.0.0 trackingssl.yongo.be
 0.0.0.0 trackingsst.der-grashuepfer-shop.de
-0.0.0.0 trackingstaff-cacheeuw-meet-git.net.mydays.de
 0.0.0.0 trackingstape.chicoplay.com.br
 0.0.0.0 trackingstape.lifechill.com.br
 0.0.0.0 trackingtm.usecigadesign.com.br
@@ -124622,6 +123966,7 @@
 0.0.0.0 trail.thomsonreuters.in
 0.0.0.0 trailhead.malt.org
 0.0.0.0 trailheadapp.com
+0.0.0.0 trailsec.com
 0.0.0.0 train.jtryonconsulting.com
 0.0.0.0 training.hager.co.uk
 0.0.0.0 training.hager.com
@@ -124659,7 +124004,6 @@
 0.0.0.0 transport.lp.denkocapital.com.br
 0.0.0.0 transportation.external.xerox.com
 0.0.0.0 transporter.makemytrip.global
-0.0.0.0 trantri.net.mydays.de
 0.0.0.0 trap.skype.com
 0.0.0.0 trappcloudservices.trapptechnology.com
 0.0.0.0 trappush.com
@@ -125884,7 +125228,6 @@
 0.0.0.0 trout.openfpl.com
 0.0.0.0 trovo-tag.com
 0.0.0.0 trozr.bulltru.com
-0.0.0.0 trpkktzakr.easyjet.com.cpanel.net.easyjet.com
 0.0.0.0 trpzjj.hrkgame.com
 0.0.0.0 trr.go.shanedutka.com
 0.0.0.0 trrk.flirtbate.com
@@ -125915,7 +125258,6 @@
 0.0.0.0 truliantfcu.fmservice.com
 0.0.0.0 truoptik.com
 0.0.0.0 trupda.m3automacao.com.br
-0.0.0.0 trust-offline.net.mydays.de
 0.0.0.0 trust.flexpay.io
 0.0.0.0 trust.mitutoyo.com
 0.0.0.0 trust.store.trustyshop.com.bd
@@ -125928,7 +125270,6 @@
 0.0.0.0 trustiseverything.de
 0.0.0.0 trustisimportant.fun
 0.0.0.0 trustmodule.com
-0.0.0.0 truth.net.mydays.de
 0.0.0.0 trv.upperbooking.com
 0.0.0.0 trvi.vivavivafest.it
 0.0.0.0 trvju.servicedogs.com
@@ -126183,7 +125524,6 @@
 0.0.0.0 tsstracking.teachsundayschool.com
 0.0.0.0 tst.reinke-photovoltaik.de
 0.0.0.0 tst.smartdiet.bg
-0.0.0.0 tst39.net.mydays.de
 0.0.0.0 tstmh.eatmezcla.com
 0.0.0.0 tsu.finbeam.ch
 0.0.0.0 tsu.rileygrey.com
@@ -126396,7 +125736,6 @@
 0.0.0.0 turbolion.io
 0.0.0.0 turbotargeting.io
 0.0.0.0 turkey.tella.tv
-0.0.0.0 turkish.net.anwalt.de
 0.0.0.0 turn.com
 0.0.0.0 turnkeygtm.coachinayah.com
 0.0.0.0 turtle.contasemdia.pt
@@ -126477,7 +125816,6 @@
 0.0.0.0 twc.trishwarecoaching.com
 0.0.0.0 twcdgc.opodo.ch
 0.0.0.0 twcount.com
-0.0.0.0 tweetdeck.net.anwalt.de
 0.0.0.0 twelvedawn.com
 0.0.0.0 twentyerr.com
 0.0.0.0 tweurx.baltic.se
@@ -126490,7 +125828,6 @@
 0.0.0.0 twin.staging.goclarity.io
 0.0.0.0 twiowq.trendhim.hu
 0.0.0.0 twirll-stape-int.twirll.com
-0.0.0.0 twistairclub.net.anwalt.de
 0.0.0.0 twistboat.com
 0.0.0.0 twistloss.com
 0.0.0.0 twisty.net
@@ -126520,8 +125857,6 @@
 0.0.0.0 twujydoj.werkenbijwesseling.nl
 0.0.0.0 twxfne.hometner.com
 0.0.0.0 twyfta.ogrodosfera.pl
-0.0.0.0 tx-br-cdn.kwai.net.iberostar.com
-0.0.0.0 tx-pro-pull.kwai.net.iberostar.com
 0.0.0.0 tx.carlosvargas.com
 0.0.0.0 tx.dualfuel.uk
 0.0.0.0 tx.lushpalm.com
@@ -126538,7 +125873,6 @@
 0.0.0.0 txt.ck.circlek.com
 0.0.0.0 txupuq.unyleya.edu.br
 0.0.0.0 txv0.destinia.hu
-0.0.0.0 txv2-br-cdn.kwai.net.iberostar.com
 0.0.0.0 txyqik.jjshouse.fr
 0.0.0.0 txzaza.sputnicks.jp
 0.0.0.0 ty.tayyabhijab.com
@@ -126547,7 +125881,6 @@
 0.0.0.0 tybfxw.puma.com
 0.0.0.0 tycollectproxy.tiyalive.com
 0.0.0.0 tycys.wayfarersd.com
-0.0.0.0 tyger.net.anwalt.de
 0.0.0.0 tygxrhaf.mestreemantepastos.com
 0.0.0.0 tyjspv.bakalavr-magistr.ru
 0.0.0.0 tykecl.niche-a-chien.com
@@ -126565,7 +125898,6 @@
 0.0.0.0 tyrmmz.gruppiac.hu
 0.0.0.0 tytpdz.climamarket.it
 0.0.0.0 tyuakas.tryoutvia.com
-0.0.0.0 tyumen.net.anwalt.de
 0.0.0.0 tyvuwf.lameteoagricole.net
 0.0.0.0 tywda.aelva.com
 0.0.0.0 tyxo.bg
@@ -126690,7 +126022,6 @@
 0.0.0.0 uamhf.livesans.com
 0.0.0.0 uampxb.bronnitsy.com
 0.0.0.0 uamult.biboya.com.tr
-0.0.0.0 uandmyfuture.net.anwalt.de
 0.0.0.0 uanhlb.jacquie.com.au
 0.0.0.0 uanoa.rebelstork.com
 0.0.0.0 uanxss.klingel.cz
@@ -126700,7 +126031,6 @@
 0.0.0.0 uarrdg.landsofamerica.com
 0.0.0.0 uascj.bchurunway.com
 0.0.0.0 uasmdd.icaniwill.no
-0.0.0.0 uat-dub-sc1-green.tc-nonprod.net.easyjet.com
 0.0.0.0 uat-stape.andertons.co.uk
 0.0.0.0 uat.enterprises.proximus.com
 0.0.0.0 uat.rottne.com
@@ -126709,7 +126039,6 @@
 0.0.0.0 uat1-dc.peoplesjewellers.com
 0.0.0.0 uat1-dc.zales.com
 0.0.0.0 uat1-dc.zalesoutlet.com
-0.0.0.0 uauline.net.mydays.de
 0.0.0.0 uauwsp.warentuin.nl
 0.0.0.0 uawefo.guylook.co.kr
 0.0.0.0 uawuau.thejulius.co.kr
@@ -126755,7 +126084,6 @@
 0.0.0.0 ubykct.teufel.ch
 0.0.0.0 ubyutmey.www.idolcam.com
 0.0.0.0 ubzdk.opopop.com
-0.0.0.0 uc-cucm-tftp3-ap.net.mydays.de
 0.0.0.0 uc.ucweb.com
 0.0.0.0 uc.xddi.ru
 0.0.0.0 uc9.ucweb.com
@@ -126767,7 +126095,6 @@
 0.0.0.0 ucgpcx.goodsvine.com
 0.0.0.0 ucguq.shopsaloncity.com
 0.0.0.0 uchai.beprepared.com
-0.0.0.0 uchiyama.net.anwalt.de
 0.0.0.0 uchnm.sugarbabiesinc.com
 0.0.0.0 ucjmncxp.apollofinans.no
 0.0.0.0 ucjmncxp.apollofinans.se
@@ -126985,7 +126312,6 @@
 0.0.0.0 uhmpda.sunlocation.com
 0.0.0.0 uhmzr.andcollar.com
 0.0.0.0 uhn9.up-france.fr
-0.0.0.0 uhnec.net.mydays.de
 0.0.0.0 uhngoc.revolveclothing.es
 0.0.0.0 uhoh.etke.cc
 0.0.0.0 uhpio.activatedyou.com
@@ -126996,7 +126322,6 @@
 0.0.0.0 uhwcuf.qoocobb.com
 0.0.0.0 uhzpb.koolaburra.com
 0.0.0.0 ui.belboon.com
-0.0.0.0 ui.net.idealo-partner.com
 0.0.0.0 ui.rottne.com
 0.0.0.0 uiadz.fajastributo.com
 0.0.0.0 uibmlt.blankclothing.ca
@@ -127333,7 +126658,6 @@
 0.0.0.0 umnoho.bazaarmall.co.kr
 0.0.0.0 umoamghg.thepouchsa.com
 0.0.0.0 umommy.cyou
-0.0.0.0 umrvmb.net.anwalt.de
 0.0.0.0 ums.ro.loccitane.com
 0.0.0.0 umscwgu7fi.laestiba.info
 0.0.0.0 umtoru.cocoheali.com
@@ -127354,7 +126678,6 @@
 0.0.0.0 unami.delt.io
 0.0.0.0 unami.tripinfohub.com
 0.0.0.0 unarmedindustry.com
-0.0.0.0 unauthorized-58.net.mydays.de
 0.0.0.0 unav.mycollegeoptions.org
 0.0.0.0 unbcky.gloeilampgoedkoop.nl
 0.0.0.0 unbecominghall.com
@@ -127368,7 +126691,6 @@
 0.0.0.0 uncn.jp
 0.0.0.0 uncommonalias.com
 0.0.0.0 uncoveredexpert.com
-0.0.0.0 uncoveripn.net.mydays.de
 0.0.0.0 uncrj.organicbasics.com
 0.0.0.0 understanding.mojohomes.com.au
 0.0.0.0 understoodocean.com
@@ -127497,7 +126819,6 @@
 0.0.0.0 upcqgl.idrive.com
 0.0.0.0 update.purina.com
 0.0.0.0 update.taptarget.io
-0.0.0.0 updateaccesssmokeplanet.net.mydays.de
 0.0.0.0 updates.aem.org
 0.0.0.0 updates.conexpoconagg.com
 0.0.0.0 updates.gaylordhotels.com
@@ -127508,7 +126829,6 @@
 0.0.0.0 upeayz.eksisozluk.com
 0.0.0.0 upeoxa.fashionroom.gr
 0.0.0.0 upfmqr.carmensteffens.com.br
-0.0.0.0 upgrade-debugassetsjira-start-clients.net.mydays.de
 0.0.0.0 upgradeyoga.com
 0.0.0.0 upl.daytodate.com
 0.0.0.0 uplift-platform.com
@@ -127618,22 +126938,14 @@
 0.0.0.0 us-marketing.roxtec.com
 0.0.0.0 us-now.experian.com
 0.0.0.0 us-tracking.nextdoor.com
-0.0.0.0 us.appbackupapi.micloud.xiaomi.net.iberostar.com
 0.0.0.0 us.helloskinco.com
-0.0.0.0 us.micardapi.micloud.xiaomi.net.iberostar.com
-0.0.0.0 us.noteapi.micloud.xiaomi.net.iberostar.com
-0.0.0.0 us.pdc.micloud.xiaomi.net.iberostar.com
 0.0.0.0 us.ricoh-usa.com
-0.0.0.0 us.ssh.csr21.net.easyjet.com
 0.0.0.0 us.tags.newscgp.com
 0.0.0.0 us.urbansoccer.fr
 0.0.0.0 us.verlori.com
 0.0.0.0 us.wingsfit1.com
 0.0.0.0 us.wwoous.com
-0.0.0.0 us01siphk0b.net.mydays.de
-0.0.0.0 us01xmpp-ngxsrv13.net.mydays.de
 0.0.0.0 us04logfiles.zoom.us
-0.0.0.0 us15cnst2.net.mydays.de
 0.0.0.0 usa.ltqeducacao.com.br
 0.0.0.0 usa.mypetsensitivity.com
 0.0.0.0 usa.truthtraveler.com
@@ -127696,7 +127008,6 @@
 0.0.0.0 usgzei.vidaxl.ch
 0.0.0.0 usivbt.qoo10.com
 0.0.0.0 usjjt.belfurniture.com
-0.0.0.0 uskeladc01.net.mydays.de
 0.0.0.0 uslandingpage.ajo20us.adls.adobevlab.com
 0.0.0.0 uslandingpage.ajo22us.adls.adobevlab.com
 0.0.0.0 uslandingpage.ajo24us.adls.adobevlab.com
@@ -128462,7 +127773,6 @@
 0.0.0.0 uzsewifq.maatkastenonline.be
 0.0.0.0 uzwfct.botoshop.cz
 0.0.0.0 v-collector.dp.aws.charter.com
-0.0.0.0 v-ecam.net.mydays.de
 0.0.0.0 v.aboutsmile.lt
 0.0.0.0 v.ipinfo.io
 0.0.0.0 v.mappa.ai
@@ -128491,9 +127801,6 @@
 0.0.0.0 v1.vintageanna.store
 0.0.0.0 v1.welinemaia.pt
 0.0.0.0 v13n2rn8qk4zp.10-4.dk
-0.0.0.0 v16m-default.akamaized.net.iberostar.com
-0.0.0.0 v2-dbs-git.net.mydays.de
-0.0.0.0 v2-elasticbeanstalkconfig22.net.mydays.de
 0.0.0.0 v2.diva.sa
 0.0.0.0 v2.rottne.com
 0.0.0.0 v225.ksbw.com
@@ -128518,11 +127825,9 @@
 0.0.0.0 vaieit.seabags.com
 0.0.0.0 vakzsu.gagushow.net
 0.0.0.0 val.valkenstol.de
-0.0.0.0 valdes.net.anwalt.de
 0.0.0.0 vale.valevaleriapottery.com
 0.0.0.0 valencia-beacons.xumo.com
 0.0.0.0 valentin.cool-shoe.com
-0.0.0.0 valet-p1-ksc1b.net.mydays.de
 0.0.0.0 validate.appsflyer.com
 0.0.0.0 validmemo.com
 0.0.0.0 valis-cpx.jp
@@ -128636,7 +127941,6 @@
 0.0.0.0 vcxtkb.myomee.com
 0.0.0.0 vcypfn.readers.com
 0.0.0.0 vcyvh.tapwarehouse.com
-0.0.0.0 vd-test.net.anwalt.de
 0.0.0.0 vdangi.topshelfgolf.com
 0.0.0.0 vdc.zoomph.com
 0.0.0.0 vdcgmp.dynamicstriking.com
@@ -128649,7 +127953,6 @@
 0.0.0.0 vdhzt.bigassluxuries.com
 0.0.0.0 vdijpo.famm.us
 0.0.0.0 vdivrv.gift-shop.jp
-0.0.0.0 vdjhgg.net.mydays.de
 0.0.0.0 vdjkkr.quiksilver.com.br
 0.0.0.0 vdkhv.lacoste.com
 0.0.0.0 vdkjfd.hottopic.com
@@ -128731,10 +128034,8 @@
 0.0.0.0 veqvek.thebeaverton.com
 0.0.0.0 veqvek.theloop.ca
 0.0.0.0 veqvek.tsn.ca
-0.0.0.0 ver-cuevana3-creed3-pelicula-online-y-latino.net.mydays.de
 0.0.0.0 ver.ocontabil.com
 0.0.0.0 veranstaltungen.ligaderroboter.de
-0.0.0.0 veravatar2elsentidodelagua1.net.mydays.de
 0.0.0.0 verbacademy.com
 0.0.0.0 vercel-insights.com
 0.0.0.0 vercel-vitals.axiom.co
@@ -128752,7 +128053,6 @@
 0.0.0.0 verint-cdn.com
 0.0.0.0 verisoul.ai
 0.0.0.0 veritas.invivohealthcare.com
-0.0.0.0 versatrans62.net.mydays.de
 0.0.0.0 verseballs.com
 0.0.0.0 versuswall.com
 0.0.0.0 vertical-leap.co.uk
@@ -129019,7 +128319,6 @@
 0.0.0.0 vipimo.accessbdd.com
 0.0.0.0 vipimo.hohenlohe.de
 0.0.0.0 vipimo.oplayo.com
-0.0.0.0 vipredirectaccept-domain.net.mydays.de
 0.0.0.0 vipsj.zgallerie.com
 0.0.0.0 vipwao.nutrimuscle.com
 0.0.0.0 vipwfa.footway.ch
@@ -129027,7 +128326,6 @@
 0.0.0.0 viralfoodie.net
 0.0.0.0 viralninjas.com
 0.0.0.0 virbe.sokolovelaw.com
-0.0.0.0 virgin1.net.mydays.de
 0.0.0.0 virgul.com
 0.0.0.0 virlji.turtlefur.com
 0.0.0.0 virool.com
@@ -129304,7 +128602,6 @@
 0.0.0.0 vividplume.com
 0.0.0.0 vivistats.com
 0.0.0.0 vivocha.com
-0.0.0.0 vivpic.net.mydays.de
 0.0.0.0 vizisense.net
 0.0.0.0 vizu.com
 0.0.0.0 vizury.com
@@ -129368,7 +128665,6 @@
 0.0.0.0 vkthd.splashblanket.co.uk
 0.0.0.0 vkuwrp.remorques-discount.com
 0.0.0.0 vkxyjj.g2a.com
-0.0.0.0 vl037.net.anwalt.de
 0.0.0.0 vlbppw.keessmit.be
 0.0.0.0 vlccz.cbdforlife.us
 0.0.0.0 vlcpo.reebok.com
@@ -129473,7 +128769,6 @@
 0.0.0.0 vnqtp.ziptowntees.com
 0.0.0.0 vnqwpv.i-nobori.com
 0.0.0.0 vnrcl.axistelaviv.com
-0.0.0.0 vnsd26.net.mydays.de
 0.0.0.0 vnufd.mixedupnutbutter.com
 0.0.0.0 vnuqu.fentybeauty.co.uk
 0.0.0.0 vnuqz.seattlecoffeegear.com
@@ -129494,7 +128789,6 @@
 0.0.0.0 voicewinds.com
 0.0.0.0 voidcolor.com
 0.0.0.0 voidgoo.com
-0.0.0.0 voipytecnologia.net.mydays.de
 0.0.0.0 voiqe.nursinghomeabusecenter.com
 0.0.0.0 vois.vodafone.com
 0.0.0.0 voixsy.stargift.ro
@@ -129515,7 +128809,6 @@
 0.0.0.0 volume.vytalise.eu
 0.0.0.0 volumesystem.com
 0.0.0.0 voluumtlkrnarketing.com
-0.0.0.0 volvotrucks-io.net.mydays.de
 0.0.0.0 von.sexylib.com
 0.0.0.0 vonagebusiness.telesphere.com
 0.0.0.0 vonht.foragehyperfoods.com
@@ -129744,7 +129037,6 @@
 0.0.0.0 vukhnk.parfuemerie-pieper.de
 0.0.0.0 vukqyo.lecoqfuneraire.fr
 0.0.0.0 vulcmk.lapomme.co.kr
-0.0.0.0 vulnerabilitiespic.net.mydays.de
 0.0.0.0 vulture.bettershore.com
 0.0.0.0 vulture.lagosdesaliencia.com
 0.0.0.0 vunem.tentree.ca
@@ -130068,10 +129360,10 @@
 0.0.0.0 wahi.qarabic.net
 0.0.0.0 wahid.elementorit.com
 0.0.0.0 wait.re
-0.0.0.0 waitinglistsale.net.mydays.de
 0.0.0.0 waitingnumber.com
 0.0.0.0 waixpa.supriagora.com.br
 0.0.0.0 walgreens.sc.omtrdc.net
+0.0.0.0 walkingsmiles.com
 0.0.0.0 walkourworld.com
 0.0.0.0 wallaby.cron.help
 0.0.0.0 wallaby.legendkeeper.com
@@ -130111,14 +129403,12 @@
 0.0.0.0 wasghz.lametayel.co.il
 0.0.0.0 washbanana.com
 0.0.0.0 washing.livingstonpressurewashing.com
-0.0.0.0 washio.net.mydays.de
 0.0.0.0 wasiz.com
 0.0.0.0 wasp.dyrynda.dev
 0.0.0.0 wasp.mattjennings.io
 0.0.0.0 wasp.orchestra2020.eu
 0.0.0.0 wass.ihsmarkit.com
 0.0.0.0 wass.spglobal.com
-0.0.0.0 wasteland.net.anwalt.de
 0.0.0.0 wat.gogoinflight.com
 0.0.0.0 wat.k12.com
 0.0.0.0 watch.hiddensecretsusa.com
@@ -130330,7 +129620,6 @@
 0.0.0.0 web-monitor.labor-limbach-lehrte.de
 0.0.0.0 web-perf.booking.com
 0.0.0.0 web-sdk-cdn.singular.net
-0.0.0.0 web-seo05.net.mydays.de
 0.0.0.0 web-stat.com
 0.0.0.0 web-stat.net
 0.0.0.0 web-t.9gag.com
@@ -130625,12 +129914,10 @@
 0.0.0.0 webapp.post.sb1sornorge.no
 0.0.0.0 webapp.post.sr-bank.no
 0.0.0.0 webapp.uat.test.sparebank1.no
-0.0.0.0 webappdnewzoo.net.mydays.de
 0.0.0.0 webaus.dw-shop.de
 0.0.0.0 webaus.test.dw-shop.de
 0.0.0.0 webbyword.net
 0.0.0.0 webc2s.pubgw.yahoo.com
-0.0.0.0 webcast16-normal-probe-useast1a.net.mydays.de
 0.0.0.0 webcasts.de.ni.com
 0.0.0.0 webclarion.com
 0.0.0.0 webclicktracker.com
@@ -130797,7 +130084,6 @@
 0.0.0.0 weblog.kma.go.kr
 0.0.0.0 weblog.woowa.in
 0.0.0.0 weblog.zdnet.co.kr
-0.0.0.0 webmaeurekal.net.mydays.de
 0.0.0.0 webmail.eyecarebeautytips.com
 0.0.0.0 webmail.lplnow.com
 0.0.0.0 webmail.rottne.com
@@ -130832,7 +130118,6 @@
 0.0.0.0 webpushs.com
 0.0.0.0 webpushstat-sgp.engagelab.com
 0.0.0.0 webpushstat.api.engagelab.cc
-0.0.0.0 webrecetasculinarias.net.mydays.de
 0.0.0.0 webreports.nature.org
 0.0.0.0 websdk.admiral.com
 0.0.0.0 websdk.appsflyer.com
@@ -130843,7 +130128,6 @@
 0.0.0.0 websdk.metro.ro
 0.0.0.0 websdk.questrade.com
 0.0.0.0 websdkmetrics.blackrock.com
-0.0.0.0 websecurity.norton.com
 0.0.0.0 webserviceaward.com
 0.0.0.0 webservices.websitepros.com
 0.0.0.0 webservis.gen.tr
@@ -131136,7 +130420,6 @@
 0.0.0.0 wellheater-ss.offeroshop.com
 0.0.0.0 wellheatershop-ss.checkoutera.com
 0.0.0.0 wellscopy.com
-0.0.0.0 welltok.net.mydays.de
 0.0.0.0 welove.craftinglove.com
 0.0.0.0 welove.deiters.de
 0.0.0.0 welove.foto-mundus.de
@@ -131229,7 +130512,6 @@
 0.0.0.0 whatif.se.adobe.com
 0.0.0.0 whatif.uk.adobe.com
 0.0.0.0 whatismyip.win
-0.0.0.0 whatsapp-chatd-msgr-p4-edge-shv-01-frx5.net.mydays.de
 0.0.0.0 whatsinforme.theaclub.de
 0.0.0.0 whcmij.altitude-sports.com
 0.0.0.0 whdccehc.pivari-grada-zagreba.hr
@@ -131265,7 +130547,6 @@
 0.0.0.0 whm.eyecarebeautytips.com
 0.0.0.0 whmdrv.marpple.com
 0.0.0.0 whndizaj.events.eit.edu.au
-0.0.0.0 whoami.akamai.net.iberostar.com
 0.0.0.0 whoaremyfriends.com
 0.0.0.0 whoaremyfriends.net
 0.0.0.0 whoas.xyz
@@ -131299,7 +130580,6 @@
 0.0.0.0 widgets.trustedshops.com
 0.0.0.0 wiebfm.stackedskincare.com
 0.0.0.0 wielen.boldons.nl
-0.0.0.0 wifix-config.net.mydays.de
 0.0.0.0 wiggydogshop-ss.checkoutera.com
 0.0.0.0 wigkxx.jetcost.com
 0.0.0.0 wihejz.nolleys-mall.jp
@@ -131324,7 +130604,6 @@
 0.0.0.0 wimi.brashstudios.com
 0.0.0.0 win.staticstuff.net
 0.0.0.0 win.tanglego.com
-0.0.0.0 win33.affiliate.logitravel.com
 0.0.0.0 windbeetle.com
 0.0.0.0 windflamesky.com
 0.0.0.0 windsurf-telemetry.codeium.com
@@ -131338,7 +130617,6 @@
 0.0.0.0 winstonsalembusinesssettlement.e.epiqnotification.com
 0.0.0.0 winsurbox.com
 0.0.0.0 winter.mebelelite.pl
-0.0.0.0 winter.net.penny.de
 0.0.0.0 wioaavu.enkay.com
 0.0.0.0 wipe.de
 0.0.0.0 wirecomic.com
@@ -131498,7 +130776,6 @@
 0.0.0.0 wokenwords.com
 0.0.0.0 wolf.novel.io
 0.0.0.0 wolf.samarasousa.com
-0.0.0.0 wolfen.net.anwalt.de
 0.0.0.0 wolterskluwer.met.vgwort.de
 0.0.0.0 wolverine.barac.at
 0.0.0.0 wolverine.prsaccreditation.com
@@ -131534,7 +130811,6 @@
 0.0.0.0 wopuqq.auntbetty.com.au
 0.0.0.0 woqcfy.sony.ru
 0.0.0.0 wordchip.com
-0.0.0.0 wordpress.csr21.net.home24.fr
 0.0.0.0 wordsthatfit.com
 0.0.0.0 worek.littleloft.ch
 0.0.0.0 work.officegear.co.za
@@ -131559,7 +130835,6 @@
 0.0.0.0 workplacewellbeingshow.ubm-events.com
 0.0.0.0 workshop.stronde.com
 0.0.0.0 workshop.workshop.adobesandbox.com
-0.0.0.0 workshoprestore.net.mydays.de
 0.0.0.0 workspace.velpa.pl
 0.0.0.0 workspacesolutions.gos1.com
 0.0.0.0 workwithdrones.com
@@ -131573,8 +130848,6 @@
 0.0.0.0 worm.communitytrustproject.org
 0.0.0.0 worriednumber.com
 0.0.0.0 worriedwine.com
-0.0.0.0 wotasia2.login.wargaming.net.iberostar.com
-0.0.0.0 wotasia3.login.wargaming.net.iberostar.com
 0.0.0.0 wotljkde.emsa-metal.com
 0.0.0.0 woutkw.type.jp
 0.0.0.0 wovzcy.meo.pt
@@ -131654,9 +130927,7 @@
 0.0.0.0 wrw.energytipsz.site
 0.0.0.0 wrwqxy.victoriaemerson.com
 0.0.0.0 wrztsf.dasique.co.kr
-0.0.0.0 ws-br-cdn.kwai.net.iberostar.com
 0.0.0.0 ws-goguardian.pusher.com
-0.0.0.0 ws-pro-pull.kwai.net.iberostar.com
 0.0.0.0 ws.agecapsule.com
 0.0.0.0 ws.audioeye.com
 0.0.0.0 ws.filosofiaculturapolitica.com.br
@@ -131802,7 +131073,6 @@
 0.0.0.0 ww0s.airtours.de
 0.0.0.0 ww0s.robinson.com
 0.0.0.0 ww0s.tui.com
-0.0.0.0 ww1.net.home24.fr
 0.0.0.0 ww11.kohls.com
 0.0.0.0 ww2.ads-on-line.com
 0.0.0.0 ww2.businessgrouphealth.org
@@ -131838,10 +131108,7 @@
 0.0.0.0 www-110.aig.com
 0.0.0.0 www-171.aig.com
 0.0.0.0 www-172.aig.com
-0.0.0.0 www-20-3.net.mydays.de
 0.0.0.0 www-adobe.384.co.jp
-0.0.0.0 www-container.net.anwalt.de
-0.0.0.0 www-devops.net.mydays.de
 0.0.0.0 www-ebis.384.co.jp
 0.0.0.0 www-ebis.surpasslog.com
 0.0.0.0 www-google-analytics.l.google.com
@@ -131861,14 +131128,12 @@
 0.0.0.0 www.adgtrk.com
 0.0.0.0 www.adpinfo.com
 0.0.0.0 www.adtrkvc.com
-0.0.0.0 www.affiliate.logitravel.com
 0.0.0.0 www.afternoonmeeting.com
 0.0.0.0 www.aldarcommunications.com
 0.0.0.0 www.allergodil.ua
 0.0.0.0 www.almirallhcp.com
 0.0.0.0 www.anritsu-apsr-response.com
 0.0.0.0 www.aonunited.com
-0.0.0.0 www.appassets.androidplatform.net.iberostar.com
 0.0.0.0 www.apps.iocnt.de
 0.0.0.0 www.armolipid.com.ru
 0.0.0.0 www.as1131.online
@@ -131895,7 +131160,6 @@
 0.0.0.0 www.connect.checkintocash.com
 0.0.0.0 www.creditpromo.com
 0.0.0.0 www.crsese.sbs
-0.0.0.0 www.csr31.net.anwalt.de
 0.0.0.0 www.d.bruhn-lohnbeschichtung.de
 0.0.0.0 www.data.kabirfashions.com
 0.0.0.0 www.datacenterxpert.net
@@ -131913,12 +131177,10 @@
 0.0.0.0 www.eu.viatrisconnect.com
 0.0.0.0 www.eulerian.cloud
 0.0.0.0 www.euleriantechnologies.fr
-0.0.0.0 www.exing.net.jumia.com.gh
 0.0.0.0 www.eyecarebeautytips.com
 0.0.0.0 www.financialfreedomsolutions.us
 0.0.0.0 www.fodgfip.fr
 0.0.0.0 www.formulrr.co.uk
-0.0.0.0 www.front.net.anwalt.de
 0.0.0.0 www.futureofcoffee.com
 0.0.0.0 www.gaylordhotelsnews.com
 0.0.0.0 www.get.ukg.com
@@ -131947,7 +131209,6 @@
 0.0.0.0 www.itouch.marketone.com
 0.0.0.0 www.janz.viatrisconnect.com
 0.0.0.0 www.jeu.heliades.fr
-0.0.0.0 www.kantoneng.com.websitedesignroom.net.mydays.de
 0.0.0.0 www.keyade.fr
 0.0.0.0 www.kings-email.com
 0.0.0.0 www.kingssthparty.com
@@ -131991,7 +131252,6 @@
 0.0.0.0 www.mykingstickets.com
 0.0.0.0 www.mylanpharma.com
 0.0.0.0 www.net.kg
-0.0.0.0 www.net.spanien.de
 0.0.0.0 www.newscatalanaoccidente.com
 0.0.0.0 www.newsgrupocatalanaoccidente.com
 0.0.0.0 www.newsletter.banquepopulaire.fr
@@ -132004,7 +131264,6 @@
 0.0.0.0 www.nx.socialhabitmarketing.com
 0.0.0.0 www.omcservicessales.com
 0.0.0.0 www.on24-webinars.co.uk
-0.0.0.0 www.online.net.anwalt.de
 0.0.0.0 www.orionkeraily.fi
 0.0.0.0 www.page-stats.de
 0.0.0.0 www.partner.hubatacernoska.cz
@@ -132084,8 +131343,6 @@
 0.0.0.0 www.whennotsharingiscaring.com
 0.0.0.0 www.yourplanprovisions.com
 0.0.0.0 www.zakelijk.cz.nl
-0.0.0.0 www0-49.net.mydays.de
-0.0.0.0 www1-6-1.net.mydays.de
 0.0.0.0 www1.3dcent.com
 0.0.0.0 www1.autopartscorner.com
 0.0.0.0 www1.autopartsdeal.com
@@ -132237,12 +131494,10 @@
 0.0.0.0 www91.intel.in
 0.0.0.0 www91.intel.la
 0.0.0.0 www91.intel.pl
-0.0.0.0 wwwgewinnspiel.net.abomix.de
 0.0.0.0 wwwmetricssl.visitflorida.com
 0.0.0.0 wwwstat.rz.uni-leipzig.de
 0.0.0.0 wwww.kickasst.help
 0.0.0.0 wwzdid.adzuna.de
-0.0.0.0 wx.net.anwalt.de
 0.0.0.0 wxaaqr.plusdental.de
 0.0.0.0 wxbaal.ecosa.com.hk
 0.0.0.0 wxebye.aboutyou.hu
@@ -132384,12 +131639,10 @@
 0.0.0.0 xbwpfs.fotocasa.es
 0.0.0.0 xbyovz.button-blue.com
 0.0.0.0 xcedwa.contactsdirect.com
-0.0.0.0 xcelsior.net.anwalt.de
 0.0.0.0 xcenxmcm.qctradgard.se
 0.0.0.0 xcgmuc.autotie.fi
 0.0.0.0 xcgpdf.beautygarage.jp
 0.0.0.0 xcgzme.mnogomebeli.com
-0.0.0.0 xchangehub.net.mydays.de
 0.0.0.0 xchhxn.kitchenaid.com.br
 0.0.0.0 xcjxbn.campingdelocean.fr
 0.0.0.0 xckxrn.endriss.de
@@ -132595,7 +131848,6 @@
 0.0.0.0 xnasldata-63224ea7ba.apps.iocnt.de
 0.0.0.0 xnbjsc.travelwith.jp
 0.0.0.0 xncyme.chungsosin.com
-0.0.0.0 xnectionposs.net.mydays.de
 0.0.0.0 xngjk.bfreeaustralia.com.au
 0.0.0.0 xnkcgu.bussgeldkatalog.de
 0.0.0.0 xnpwt.bibado.co.uk
@@ -132806,7 +132058,6 @@
 0.0.0.0 xxjviddttde.trailerdeleshop.dk
 0.0.0.0 xxkjak.reddoorz.com
 0.0.0.0 xxlcj.dfdancestudio.com
-0.0.0.0 xxljob-csr31.net.jumia.com.gh
 0.0.0.0 xxlrk.discountfilters.com
 0.0.0.0 xxmckl.proidee.co.uk
 0.0.0.0 xxonub.careofcarl.no
@@ -132925,7 +132176,6 @@
 0.0.0.0 y1.arte.tv
 0.0.0.0 y194.asics.com
 0.0.0.0 y197.standardspeaker.com
-0.0.0.0 y35wrujasg-ldap.net.mydays.de
 0.0.0.0 y494.wdsu.com
 0.0.0.0 y4e04gql5o1b.www.nookgaming.com
 0.0.0.0 y5kvsuy8wr7c.com
@@ -133038,7 +132288,6 @@
 0.0.0.0 ydzlen.mebloo.pl
 0.0.0.0 ye.dun.163yun.com
 0.0.0.0 yebvpc.gardengoodsdirect.com
-0.0.0.0 yed.net.mydays.de
 0.0.0.0 yeet.slackmojai.com
 0.0.0.0 yefktd.avito.ru
 0.0.0.0 yegegn.ecareerfa.jp
@@ -133303,7 +132552,6 @@
 0.0.0.0 youboranqs01.com
 0.0.0.0 youcandrawanything.com
 0.0.0.0 yougamma.com
-0.0.0.0 youle55.com
 0.0.0.0 your.choq.com
 0.0.0.0 your.maas.ptvgroup.com
 0.0.0.0 your.mapandguide.ptvgroup.com
@@ -133383,7 +132631,6 @@
 0.0.0.0 yrrudp.inven.co.kr
 0.0.0.0 yrsst.yogaapp.com
 0.0.0.0 yrsst.yogarenewteachertraining.com
-0.0.0.0 yrtace.com
 0.0.0.0 yrvbgr.eduwill.net
 0.0.0.0 yrvrso.nutribio.pt
 0.0.0.0 yrvynn.onurmarket.com
@@ -133425,7 +132672,6 @@
 0.0.0.0 ytrjyn.colgafas.com
 0.0.0.0 ytwtxi.beautybio.com
 0.0.0.0 ytxpnx.shokunosoyokaze.com
-0.0.0.0 ytyzjsxd7qj4.net.mydays.de
 0.0.0.0 ytzjwq.eskcare.com
 0.0.0.0 ytzsc.mermaidoffduty.com
 0.0.0.0 ytzvdp.sc.or.kr
@@ -133434,7 +132680,6 @@
 0.0.0.0 yufnqb.airmauritius.com
 0.0.0.0 yugxerli.ems-dental.com
 0.0.0.0 yujmyt.theiconic.co.nz
-0.0.0.0 yumeu20.net.mydays.de
 0.0.0.0 yummymacaroni.com
 0.0.0.0 yumuhw.cotepro.fr
 0.0.0.0 yun-hl.3g.qq.com
@@ -133445,7 +132690,6 @@
 0.0.0.0 yuno.sordux.com
 0.0.0.0 yuno2.at3na.com
 0.0.0.0 yuno2.kiuvix.com
-0.0.0.0 yunsou.net.mydays.de
 0.0.0.0 yupoyh.fashionforhome.de
 0.0.0.0 yurobl.rw-co.com
 0.0.0.0 yuwvru.careritz.co.jp
@@ -133616,7 +132860,6 @@
 0.0.0.0 yzyzh.milkshakehairpro.com
 0.0.0.0 yzyzh7twaa3j3lg2.undiaenlausj.com
 0.0.0.0 yzzqza.vanillashu.co.kr
-0.0.0.0 z-p3-rupload-ecv.net.mydays.de
 0.0.0.0 z.aigirlfriends.ai
 0.0.0.0 z.auvik.com
 0.0.0.0 z.barkertime.com
@@ -133667,7 +132910,6 @@
 0.0.0.0 zahlen.olereissmann.de
 0.0.0.0 zahlen.tours-finder.com
 0.0.0.0 zahlenbitte.jmwiarda.de
-0.0.0.0 zahn.net.anwalt.de
 0.0.0.0 zahyqcrd.goboat.co.uk
 0.0.0.0 zahyqcrd.goboat.com.au
 0.0.0.0 zahyqcrd.goboat.de
@@ -133685,7 +132927,6 @@
 0.0.0.0 zajio.ionlayer.com
 0.0.0.0 zakelijk.tele2.nl
 0.0.0.0 zakelijkemarkt.vattenfall.nl
-0.0.0.0 zakmario77.net.mydays.de
 0.0.0.0 zaman.skinberrybd.com
 0.0.0.0 zamdwy.alexachung.com
 0.0.0.0 zamkh.mygardyn.com
@@ -133707,7 +132948,6 @@
 0.0.0.0 zarkph.lacotto.jp
 0.0.0.0 zarvsr.carredartistes.com
 0.0.0.0 zasdinbo.ems-urology.com
-0.0.0.0 zatesdizen.net.mydays.de
 0.0.0.0 zatodr.trenbe.com
 0.0.0.0 zatong.icaniwill.se
 0.0.0.0 zazvin.yves-rocher.es
@@ -133787,7 +133027,6 @@
 0.0.0.0 zdrg.besafe.com
 0.0.0.0 zdrg.voksi.com
 0.0.0.0 zdrnv.yummicandles.ca
-0.0.0.0 zds.net.anwalt.de
 0.0.0.0 zdsdt.tusolwellness.com
 0.0.0.0 zduaa.sokolovelaw.com
 0.0.0.0 zdvwuzzv.ag-structure.com
@@ -133801,10 +133040,8 @@
 0.0.0.0 zeabur.hiyai.org
 0.0.0.0 zebestof.com
 0.0.0.0 zebra.derayasjpg.com
-0.0.0.0 zebra.net.home24.fr
 0.0.0.0 zebza.jamcruise.com
 0.0.0.0 zefpks.dealdonkey.com
-0.0.0.0 zego-qa-compare-quotes-refactor.net.mydays.de
 0.0.0.0 zeit.met.vgwort.de
 0.0.0.0 zejzj.yourinvestorleads.com
 0.0.0.0 zekbi.milspin.com
@@ -133814,7 +133051,6 @@
 0.0.0.0 zemwmv.tretti.se
 0.0.0.0 zen.healthcentar.com
 0.0.0.0 zenaps.com
-0.0.0.0 zendesk-integration.net.mydays.de
 0.0.0.0 zenkq.happyhairbrush.co.uk
 0.0.0.0 zenru.1md.org
 0.0.0.0 zenstats.yzhy19.cn
@@ -133952,7 +133188,6 @@
 0.0.0.0 zilag.usburialquotes.com
 0.0.0.0 zilhvf.hesperide.com
 0.0.0.0 zilmwz.gsm55.it
-0.0.0.0 zimadifirenze.net.anwalt.de
 0.0.0.0 zimjmw.hidaily.co.kr
 0.0.0.0 zineone.com
 0.0.0.0 zinim.leftonfriday.com
@@ -134043,10 +133278,8 @@
 0.0.0.0 zlautcso.lucasnagringa.com
 0.0.0.0 zlcukd.tekwind.co.jp
 0.0.0.0 zldqcc.dodenhof.de
-0.0.0.0 zlecdyh4asdnfbc01.net.mydays.de
 0.0.0.0 zlfjbr.florsheim.com
 0.0.0.0 zlgpqh.rikorda.it
-0.0.0.0 zlift.net.mydays.de
 0.0.0.0 zljyvx.ozkiz.com
 0.0.0.0 zlljq.shopcuup.com
 0.0.0.0 zlltfd.saarbruecker-jobanzeiger.de
@@ -134137,18 +133370,7 @@
 0.0.0.0 zonewedgeshaft.com
 0.0.0.0 zononi.com
 0.0.0.0 zoomanalytics.co
-0.0.0.0 zoomdv241sbc.net.mydays.de
-0.0.0.0 zoomdvc214mmr.net.mydays.de
-0.0.0.0 zoomhkn234mmr.net.mydays.de
-0.0.0.0 zoomhkn8mmr.net.mydays.de
 0.0.0.0 zoomino.com
-0.0.0.0 zoommb219mmr.net.mydays.de
-0.0.0.0 zoomnyg240sbc.net.mydays.de
-0.0.0.0 zoomnym84mmr.net.mydays.de
-0.0.0.0 zoomscc97mmr.net.mydays.de
-0.0.0.0 zoomscs198mmr.net.mydays.de
-0.0.0.0 zoomscs81tg.net.mydays.de
-0.0.0.0 zoomtr33mmr.net.mydays.de
 0.0.0.0 zoosnet.net
 0.0.0.0 zoossoft.net
 0.0.0.0 zopqks.kavehome.com
@@ -134168,7 +133390,6 @@
 0.0.0.0 zozwyc.moscot.com
 0.0.0.0 zpashl.amgakuin.co.jp
 0.0.0.0 zpcrc.1md.org
-0.0.0.0 zpft7f2fwnmarket.net.mydays.de
 0.0.0.0 zpfwfd.freiburger-jobanzeiger.de
 0.0.0.0 zpfwkb.polus-kodate.com
 0.0.0.0 zpihe.seintofficial.com

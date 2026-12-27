@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-25T11:17:13Z
+! Version: 2026-12-27T10:55:36Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 767
+! Rules: 771
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -239,6 +239,7 @@ gumtree.com.au##.app-download-wrapper
 hindustantimes.com##.app__link
 hindustantimes.com##.openAppButtonEcho
 iclarified.com##.pushmodal
+ifunny.co##body,html:style(overflow: auto !important; position: initial !important;)
 imgur.com###getAppButton
 imgur.com##.PopUpDownloadApp
 imgur.com##.PopUpMobile-backdrop
@@ -330,6 +331,7 @@ podbean.com##.download-dialog
 post-gazette.com##.pg-notifybox
 qatarairways.com##.appstore
 redbull.com###bottom-notifications
+reddit.com###desktop-dynamic-upsell-dialog
 reddit.com###xpromo-small-header.mr-xs
 reddit.com##+js(aeld, block-body-scrolling)
 reddit.com##+js(rc, scroll-disabled, body, stay)
@@ -338,6 +340,7 @@ reddit.com##+js(remove-class, scroll-is-blocked, body, stay)
 reddit.com##+js(set-local-storage-item, xpromo-consolidation, 1)
 reddit.com##.PreviewDrawer
 reddit.com##[slot="use-app"]
+reddit.com##body.rpl-scroll-lock:style(overflow:auto!important)
 reddit.com##body:style(pointer-events:auto !important;)
 rekhta.org##.rt_AppBtn
 relax-job.com##.js-smartapp-banner
@@ -354,6 +357,7 @@ similarweb.com##.app-header:style(top:0 !important)
 slickdeals.net##body:style(overflow: auto !important; position: initial !important;)
 smocca.jp##+js(set, history.state, undefined)
 soundcloud.com##.l-front-mobile-teaser
+soundcloud.com##.mobileApps
 speedtest.net##.modal-overlay
 speedtest.net##.result-area-ad
 speedtest.net##body:style(overflow: auto !important)

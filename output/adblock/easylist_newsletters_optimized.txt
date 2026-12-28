@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-27T10:55:36Z
+! Version: 2026-12-28T12:45:06Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,010
+! Rules: 1,009
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -164,6 +164,7 @@ arrowheadpride.com,badlefthook.com,barcablaugranes.com,bavarianfootballworks.com
 artnet.com,bandt.com.au,bellhelmets.com,bibleportal.com,boredpanda.com,fermatslibrary.com,insauga.com,lensculture.com,media4growth.com,moneycontrol.com,moroccoworldnews.com,nycgo.com,patch.com,pbsamerica.co.uk,projectcbd.org,thecradle.co,thepostmillennial.com,uinterview.com,vegnews.com,wateronline.com,worlddogfinder.com,zorbabooks.com##body:style(overflow: auto !important;)
 artribune.com##+js(set-cookie, m6e-newsletter, 1)
 as.com##.nwl
+asia.nikkei.com###in-article-newsletter-signup
 askleo.com###block-13
 askleo.com###block-14
 askleo.com###block-16
@@ -451,7 +452,6 @@ ibm.com##.ibm-marketo-form
 ibtimes.co.uk,ibtimes.com,latintimes.com,musictimes.com##.newsletter-in-article
 ifixit.com##.z-dialog
 ifixit.com##html,body:style(overflow: auto !important; position: initial !important;)
-iflscience.com##.subscribeBox
 igeeksblog.com##.quick-tips
 ign.com###pit-below-all-content
 ign.com##.box-wrapper:has(> .promo-card)
@@ -517,7 +517,6 @@ livemint.com##.newsletterRHS
 logicool.co.jp##body[style="overflow: hidden;"]:style(overflow: auto !important;)
 logitech.com##body,html:style(overflow: auto !important; position: initial !important;)
 logitechg.com##.email-subscription
-london.edu##.C270_CtaContainer_cta-container__content___JdA6
 lto.de##.newsletter-layer
 lung.org##.modaal-overlay
 macys.com##.sign-up

@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-27T10:55:36Z
+! Version: 2026-12-28T12:45:06Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -1011,7 +1011,6 @@ kicker.de##.kick__article__social
 kingjamesbibleonline.org#@#.social-sec
 kioskpolis.pl#@#.footer__socials
 knewz.com,politico.eu,revolvermag.com##.social-items
-knowablemagazine.org,leouve.com.br,newskarnataka.com,ric.com.br,securityaffairs.com,ucl.ac.uk##.social-media-links
 koimoi.com##.btn-whatsup
 krone.at##.al__socials
 kuriertczewski.pl#@#.social_header
@@ -1410,6 +1409,7 @@ usps.com##.global-footer--social
 vecernji.hr#@#.share_wrap
 vectorwire.ai##.vw-footer-socials
 vectorwire.ai##.vw-shareinline
+vgtimes.com##body:style(overflow: auto !important; position: initial !important;)
 vice.com##.wp-block-jetpack-sharing-buttons-wrapper
 videocardz.com###vc-index-google-follow
 videocardz.com###welcome-modal

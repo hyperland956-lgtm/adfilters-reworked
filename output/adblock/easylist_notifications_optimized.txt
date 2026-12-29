@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-27T10:55:36Z
+! Version: 2026-12-29T11:57:00Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 771
+! Rules: 768
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -155,7 +155,6 @@ atptour.com##.atp_apps
 atptour.com##[href^="https://www.atptour.com/en/apps"]
 audionetwork.com,carlsenfritzoe.no#@##push-container:not(body):not(html)
 audius.co##+js(rc, scrollLock, , stay)
-autoscout24.it,dailynews24.in,m.calciomercato.com,mygwork.com,newsmaxbalkans.al,newsmaxbalkans.com,newsmaxpolska.pl,prioritypass.com,similarweb.com,spooncast.net,substack.com,whosampled.com##.app-banner
 aviacionline.com###google-follow
 banggood.com##.bottom-app-contain
 behance.net##.PrimaryNav-appLinkContainer-bhx
@@ -228,6 +227,7 @@ gadgets360.com###bnotify
 gamingbible.com,ladbible.com,sportbible.com,tyla.com,unilad.com,uniladtech.com##.soft-notification-modal_modal__8KcpZ
 geeksforgeeks.org###openInApp-modal
 gemini.google.com##.get-app-banner
+gigabaito.com##.app_bottom_banner
 glas-javnosti.rs##.skini
 goo-net.com###app_info_area
 goodreads.com##+js(set-cookie, blocking_sign_in_interstitial, true)
@@ -259,12 +259,10 @@ kamigame.jp##.store-dl-navigation--header
 kogan.com###footer-native-banner
 ktoo.org##+js(set-cookie, modalDismissed, 1)
 lemon8-app.com##.pc-reflow
-levels.fyi##.download-app-promo-module-scss-module__g5Zuta__downloadAppPromoContent
 levels.fyi##.modal-module-scss-module__jIc2SW__overlay
 levels.fyi##body:style(overflow: auto !important; position: initial !important;)
 lightinthebox.com##.top_open_app
 lightnovelworld.com##html:style(overflow: auto !important;)
-linkedin.com##.windows-app-upsell
 linkedin.com##body:style(overflow: auto !important; position: initial !important;)
 livemint.com##.echoOpeninApp
 livescore.com##.android
@@ -307,7 +305,6 @@ news24.com##.footer__app-links
 newsbreak.com##.bottom-0.fixed
 newsbreak.com##body:style(height: auto !important; overflow: auto !important)
 newsmax.com###SMSbanner
-newsmaxbalkans.al,newsmaxbalkans.com,newsmaxpolska.pl##.app-social-box
 newspicks.com##.css-17ht7g0
 nextdoor.com##body:style(overflow: auto !important; position: initial !important;)
 noovo.info##+js(set-cookie, pushNotifications_popup_displayed_v2, true)

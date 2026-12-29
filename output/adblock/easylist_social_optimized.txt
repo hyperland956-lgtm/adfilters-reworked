@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-28T12:45:06Z
+! Version: 2026-12-29T11:57:00Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,622
+! Rules: 1,621
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -552,6 +552,7 @@ advocate.com,comicsands.com#@#.sticky-share
 adweek.com##.aw-social-share-container
 aerztezeitung.de#@#.social-sharer
 aetv.com,wccftech.com##.story-share
+aftermath.site##[data-socials]
 agbi.com#@#.article__socials
 agenziacasaclima.it,anandtech.com,bdonline.co.uk,buzzfil.com,cadenaazul.com,catapult.co,clubic.com,dailymail.co.uk,flightglobal.com,gameranx.com,iexprofs.nl,ifun.de,ilfoglio.it,iphone-ticker.de,lesoir.be,lounge.fm,ludokado.com,mf24.pl,miningjournal.net,peoplesweather.com,programme-tv.net,rfm.fr,richersounds.com,screendaily.com,shortlist.com,teleticino.ch,todomercadoweb.es,trt.net.tr,trueachievements.com,truesteamachievements.com,tuttomercatoweb.com,webnews.it,yoink.com##.twitter
 agrimag.co.za,androidpolice.com,automart.co.za##.btn-facebook
@@ -666,7 +667,6 @@ bmwblog.com##.bmw-search-follow-widget
 bmwblog.com##.google-preferred-mini
 bnnbloomberg.ca,cp24.com,ctvnews.ca,irishnews.com,tsn.ca##.b-share-bar
 bonus-xp.com##.pref
-boredpanda.com,criticalthreats.org,lasexta.com,newsmaxbalkans.al,newsmaxbalkans.com,newsmaxpolska.pl,supermarketnews.co.nz,varesenews.it,vat19.com,wolverine.com##.social-box
 bot.targethunter.ru#@#.fb_sidebar
 boursedirect.fr##.content-social
 boursedirect.fr##.slide-share
@@ -1045,7 +1045,6 @@ m.bilibili.com#@#.video-share
 maariv.co.il##.article-google-button-container
 macrumors.com##.social--159R8SRB
 macrumors.com##.socialMedia--3i9tSnAb
-macys.com##.footer-section:has(> [aria-label="Social Media List"])
 mainichi.jp##.inline-list
 maketecheasier.com,timesofisrael.com,tribune.com.pk,voetbalkrant.com,wielerkrant.be##.footer-social-icons
 malaymail.com##.header-social-menu
@@ -1154,7 +1153,6 @@ news18.com##.phtshare
 newscientist.com##.ArticleHeader__SocialWrapper
 newscientist.com##.social__links
 newsday.com##div[class^="share-tools"]
-newsmaxbalkans.al,newsmaxbalkans.com,newsmaxpolska.pl##.single-news-share
 nfl.com##.nfl-c-article__share-bar
 nhl.com##.nhl-o-sharebar
 nicovideo.jp#@#.FollowButton
@@ -1210,6 +1208,7 @@ pastebin.com##.footer__right
 pastebin.com##.top-footer
 pcgamer.com,tomshardware.com###utility-bar
 pcgameshardware.de##.artSocialLinks
+pcgamesn.com,pockettactics.com,wargamer.com##.sidebar-social-widget
 pcguide.com##.pcg-follow
 people.com.cn##.section-common-share-wrap
 petsmart.com#@#.article-social-sharing

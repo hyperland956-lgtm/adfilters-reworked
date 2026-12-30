@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-29T11:57:00Z
+! Version: 2026-12-30T11:29:40Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -142,7 +142,6 @@ adspecials.us,ajanlatok.hu,akcniletak.cz,catalogosofertas.cl,catalogosofertas.co
 agoda.com##.redirectToAppBar
 airasia.com##.QRPopUp__QRPopUpWrapper-sc-8gx7le-0
 aljazeera.com##.user-accounts-tooltip.closable
-aljazeera.com,aljazeera.net##.nudge
 amazon.com##.sparkle-container
 apkpure.com,apkpure.net##.chrome-install-pop
 app.dealroom.co##.new-app-banner
@@ -250,7 +249,6 @@ instacart.com##body:style(height: auto !important; overflow: auto !important)
 instagram.com##+js(set-session-storage-item, lodum, 1)
 instagram.com##+js(set-session-storage-item, loggedOutCTAIsShown, 1)
 instagram.com##._acc8
-investing.com,waifulabs.com##.bottom-0.fixed
 iwate-np.co.jp###widget-webpush-popup
 izi.travel##.app_message
 joinhandshake.com,online.rsb.ru#@#.notifications-wrapper
@@ -343,6 +341,7 @@ rekhta.org##.rt_AppBtn
 relax-job.com##.js-smartapp-banner
 s.tabelog.com##+js(set-cookie, ignore_language_guide, true)
 safeway.ca#@#.mobile-app-banner
+sale.heyagoto.com##.app-dl
 sammobile.com##+js(set-local-storage-item, request-permission-modal, 1)
 sauna-ikitai.com##.l-headerApp
 search.brave.com###usage-metrics-notice
@@ -371,6 +370,7 @@ thestar.com##+js(rc, kumulos-background-mask-blur, , stay)
 threads.com##+js(set-session-storage-item, barcelona_mobile_upsell_state, 1)
 threads.net##+js(set-session-storage-item, barcelona_mobile_upsell_state, 1)
 tiktok.com##+js(set-session-storage-item, webapp_first_open_cta, 1)
+timesnownews.com###openin-app
 tokubai.co.jp###float_web2app_smart_phone_wrapper
 toy-people.com###notification_alert_container
 trip.com##.m-chromePlugin__pop-wrap

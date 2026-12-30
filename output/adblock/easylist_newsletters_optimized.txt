@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-29T11:57:00Z
+! Version: 2026-12-30T11:29:40Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,010
+! Rules: 1,003
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -152,7 +152,6 @@ androidheadlines.com##.newsletter-modal-button
 androidheadlines.com##.widget-ahsubscribe
 androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hotcars.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.w-promotion-offer:has(.newsletter-promotion-large)
 anthropologie.com,freepeople.com,urbanoutfitters.com##.c-pwa-email-signup--footer
-antithesis.com##.news
 aol.com##.rmp-module__newsletter-signup
 apnews.com,heraldnet.com,inquirer.com,newsnationnow,njbiz.com,parent.com,thehill.com,therecord.com##body,html:style(overflow: auto !important; position: initial !important;)
 apotekfordeg.no##body:style(overflow: auto !important; position: initial !important;)
@@ -181,7 +180,6 @@ avclub.com,jezebel.com,pastemagazine.com##+js(set-cookie, pm_email_popup_status,
 awardsradar.com##+js(set-cookie, g1_popup_disabled, 1)
 babiesrus.ca,toysrus.ca##+js(set-cookie, isNewsletterPopupShown, false, , reload, 1)
 bankinfosecurity.com###section-newsletter-blk
-barchart.com##.bc-news-subscription-tmpl
 barnesandnoble.com##.for-email
 battlefordsnow.com,everythinggp.com,farmnewsnow.com,fraservalleytoday.ca,larongenow.com,lethbridgenewsnow.com,meadowlakenow.com,nanaimonewsnow.com,panow.com,rdnewsnow.com###website_ticker
 bbc.com###zephr-message
@@ -464,7 +462,6 @@ inews.co.uk##.inews__email-signup
 infomoney.com.br##.im-cta
 informationisbeautiful.net##+js(set-cookie, iib_signup_popup, -1)
 insideclimatenews.org##.icn-newsletter-block
-insideevs.com,swissinfo.ch##.infobox
 insider-gaming.com###ig-newsletter-holder
 insider.fitt.co##+js(rc, subscribe-pop-active, body, stay)
 instaread.co##.widget-ad-container
@@ -703,8 +700,6 @@ salon.com##.sub_promo
 samsclub.com##.sc-footer-desktop-sect01
 saucerco.com##+js(set-cookie, newsletter-newsletter-popup, true)
 scaleofuniverse.com##+js(set-local-storage-item, email-subscribe-check-41be04a9, false)
-sciencealert.com##.bg-sciencealert-yellow
-sciencealert.com##.sciencealert-subscribe-form
 sciencefocus.com,trains.com###newsletterContainer
 scientificamerican.com##body,html:style(overflow: auto !important; position: initial !important;)
 scmp.com##div[data-qa="NewsletterWidgetContainer-NewsletterWidget"]
@@ -740,6 +735,7 @@ smithsonianmag.com##.in-article-newsletter
 snexplores.org##.wp-block-newsletter-signup
 snopes.com##+js(set-cookie, newsletter_signup_promo, true)
 snopes.com##+js(set-cookie, newsletter_signup_views, 1)
+snopes.com##body:style(overflow: auto !important; position: initial !important;)
 somu-lier.jp##.popup-mailmaga
 soundandvision.com###sub_pop
 sourceforge.net###get-updates
@@ -761,8 +757,6 @@ supercarblondie.com##.sb-nl
 suzukicycles.com##+js(rc, modal-open, body, stay)
 sweet-shop.si##+js(set-cookie, aonehidepopupnewsletter1727208240, 1)
 sweetwater.com##+js(set-cookie, sws-gwpop, 1)
-swissinfo.ch##.--is-open
-swissinfo.ch##body,html:style(overflow: auto !important; position: initial !important;)
 takealot.com##.Toastify
 takimag.com##.subscription-section
 tarnkappe.info###newsletter-modal-overlay
@@ -849,7 +843,6 @@ tuta.com##.blog-cta
 tweaktown.com###tt-daily-prompt
 tweaktown.com##+js(rc, modal-open, body, stay)
 tweaktown.com##.right_subscribe
-tweaktown.com##.tt-daily-inline
 tweaktown.com##.tt-rail-daily
 twilog.togetter.com##.subscription_banner
 twz.com##.recurrent-sidebar-newsletter-block

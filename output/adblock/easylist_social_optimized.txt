@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-29T11:57:00Z
+! Version: 2026-12-30T11:29:40Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,621
+! Rules: 1,624
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -694,6 +694,7 @@ buzzap.jp##.sbmk_left
 buzzfeed.com##.js-inline-share-bar
 buzzfeed.com##.share-bar_buzzfeed___uZ4R
 calciomercato.com##.cm-share
+californiawaterblog.com,cheknews.ca,comicbook.com,hyperallergic.com,reneweconomy.com.au,vice.com##.wp-block-jetpack-sharing-buttons
 canalnet.tv##.main-video-single__socials
 canalnet.tv##.the-single-body__share
 canaltech.com.br##.mb-8.flex.flex-col.flex-wrap.justify-between.gap-3.tablet\:flex-row
@@ -817,6 +818,7 @@ elcolombiano.com##.contenedor-google-noticias
 elcomercio.com##.single-layout__community-social
 elcomercio.pe,gestion.pe##.s-buttons
 eldebate.com,eleconomista.com.mx,listindiario.com##.c-footer__share
+eldiario.es,eldiarioar.com##.edi-social-buttons
 eldiario.es,eldiarioar.com##.sn-buttons
 eleconomista.com.ar##.redes-share
 elespectador.com##.Button_googleAlert
@@ -871,6 +873,7 @@ flugzeugbilder.de#@#.fb-footer
 flyfrontier.com##.foot-nav__social
 fnn.jp##.--share
 focus.de##.socFbLikeShare
+focus.it##.foc-footer-social
 folha.uol.com.br##.c-follow-social-media
 folha.uol.com.br##.gallery-widget-carousel__info-share
 foodnetwork.com##.o-SocialShare
@@ -1034,6 +1037,7 @@ libero.it,virgilio.it##.iol-share-menu
 lifehacker.com##[data-ga-element="social-link"]
 lifehacker.ru##.share-button__container
 lifestyleasia.com##.pre-footer_instagram
+lifewire.com##.mm-nav-footer__social
 limesonline.com##.lms-socialbar
 listennotes.com###ln-side-share-div
 locals.com##.support-now
@@ -1075,7 +1079,6 @@ metro.co.uk###share-buttons-bottom
 metro.co.uk###share-buttons-top
 metro.co.uk##.follow-promo
 metro.co.uk##.item-share-buttons
-michaelwest.com.au##.et_social_icons_container
 microsoft.com##.section-master:has(.socialfollow)
 middleeastmonitor.com##.memo-footer-social
 middleeastmonitor.com##.memo-top-social
@@ -1209,7 +1212,6 @@ pastebin.com##.top-footer
 pcgamer.com,tomshardware.com###utility-bar
 pcgameshardware.de##.artSocialLinks
 pcgamesn.com,pockettactics.com,wargamer.com##.sidebar-social-widget
-pcguide.com##.pcg-follow
 people.com.cn##.section-common-share-wrap
 petsmart.com#@#.article-social-sharing
 petsmart.com#@#.icon-facebook2
@@ -1286,6 +1288,7 @@ sheknows.com,spy.com##.o-social-list__item
 sibnet.ru###telegram_push
 sicnoticias.pt##.share-toggle-wrapper
 siliconera.com##.site-footer__section:has(.social-list)
+siliconrepublic.com##.social-horizontal-container
 simpleflying.com##.header-preferred-source
 skidrowreloaded.com###communication
 slashdot.org##.nav-social

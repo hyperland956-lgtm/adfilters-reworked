@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2026-12-29T11:57:00Z
+# Version: 2026-12-30T11:29:40Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 135,595
+# Domains: 135,619
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -7482,6 +7482,7 @@
 0.0.0.0 analytics2-meride-tv.akamaized.net
 0.0.0.0 analytics2.awsli.com.br
 0.0.0.0 analytics2.craftsportswear.com
+0.0.0.0 analytics2.truyen-hentai.com
 0.0.0.0 analytics2.tvreport.co.kr
 0.0.0.0 analytics2.wpmudev.com
 0.0.0.0 analytics3.wpmudev.com
@@ -10485,6 +10486,8 @@
 0.0.0.0 auth.be.sec.miui.com
 0.0.0.0 auth.bz
 0.0.0.0 auth.dailyessentials.info
+0.0.0.0 auth.rainbet.com
+0.0.0.0 auth.rbg.gg
 0.0.0.0 auth.rottne.com
 0.0.0.0 auth.stromleser.de
 0.0.0.0 auth.tryalfamen.com
@@ -14108,6 +14111,7 @@
 0.0.0.0 carcheetah.com
 0.0.0.0 carconqueror.com
 0.0.0.0 cardality-ss.checkoutera.com
+0.0.0.0 cardcolleague.com
 0.0.0.0 cardcoyote.com
 0.0.0.0 cardie.cardthartic.com
 0.0.0.0 cardinal.genx.be
@@ -14117,6 +14121,7 @@
 0.0.0.0 cardmanor.com
 0.0.0.0 cardmethod.com
 0.0.0.0 cardproducer.com
+0.0.0.0 cardscouting.com
 0.0.0.0 care.advancedscare.com
 0.0.0.0 care.alaricong.com
 0.0.0.0 care.castletonhomecare.com
@@ -15076,6 +15081,7 @@
 0.0.0.0 cirrus-full-snapshots-track-csv-v1-0-na-prod.s3.amazonaws.com
 0.0.0.0 cis.harris.com
 0.0.0.0 cis.schibsted.com
+0.0.0.0 cispromos.com
 0.0.0.0 citiservi.es
 0.0.0.0 citizensactive.com
 0.0.0.0 citrusad.net
@@ -19497,6 +19503,7 @@
 0.0.0.0 dane.rejtanapark.pl
 0.0.0.0 dane.scortea.pl
 0.0.0.0 dane.tymienieckiego33.pl
+0.0.0.0 dangaholiday.com
 0.0.0.0 dango.cuklink.xyz
 0.0.0.0 daniel.bartenderlab.com
 0.0.0.0 dankjbdw.xelvin.com
@@ -26896,6 +26903,7 @@
 0.0.0.0 disutgh7q0ncc.cloudfront.net
 0.0.0.0 dit.whatsapp.net
 0.0.0.0 diuka.broadwaybeta.com
+0.0.0.0 divadd.com
 0.0.0.0 divolution.com
 0.0.0.0 divorcehelp.marcysegal.com
 0.0.0.0 dixrow.pamono.de
@@ -27744,6 +27752,7 @@
 0.0.0.0 duqqrl.jefchaussures.com
 0.0.0.0 duqxct.fiore-party.com
 0.0.0.0 duqxys.gino-rossi.com
+0.0.0.0 durablepromo.com
 0.0.0.0 durationmedia.net
 0.0.0.0 durchsichtig.xyz
 0.0.0.0 durjoy.dspdigitalmart.com
@@ -30885,6 +30894,7 @@
 0.0.0.0 event.sharjahart.org
 0.0.0.0 event.shl.com
 0.0.0.0 event.springworks.co.kr
+0.0.0.0 event.ssp.taxssp.com
 0.0.0.0 event.standardandpoors.com
 0.0.0.0 event.syftdata.com
 0.0.0.0 event.syndigo.cloud
@@ -34884,6 +34894,7 @@
 0.0.0.0 giddycoat.com
 0.0.0.0 gie.alldent-zahnzentrum-karlsruhe.de
 0.0.0.0 gielzkxk.burrata.bg
+0.0.0.0 gif.mb.softbank.jp
 0.0.0.0 giftclothings.com
 0.0.0.0 giftplanning.westmont.edu
 0.0.0.0 giga-abs.de
@@ -42595,7 +42606,6 @@
 0.0.0.0 hbgcxdsl.sackitshop.de
 0.0.0.0 hbghu.1898leather.com
 0.0.0.0 hbhdi.wiser-reviews.com
-0.0.0.0 hbiq.net
 0.0.0.0 hblcr.plug.tech
 0.0.0.0 hblnqr.blackwidowpro.com
 0.0.0.0 hbmjq.sunbum.com
@@ -42865,6 +42875,7 @@
 0.0.0.0 hevoziguty.edgarsuites.com
 0.0.0.0 hevqaz.submarino.com.br
 0.0.0.0 hexagon-analytics.com
+0.0.0.0 hexcask.com
 0.0.0.0 hey.tanqueo.com
 0.0.0.0 heyaxr.fashiondays.bg
 0.0.0.0 heycomputers.com
@@ -48992,6 +49003,7 @@
 0.0.0.0 kunde.danskespil.dk
 0.0.0.0 kupll.freshcleantees.com
 0.0.0.0 kupona.de
+0.0.0.0 kuronekoyamato.webcas.net
 0.0.0.0 kussens.stoov.com
 0.0.0.0 kuusay.yalispor.com.tr
 0.0.0.0 kuwait.travelest.net
@@ -60681,6 +60693,7 @@
 0.0.0.0 match.homeupgradesolutions.com
 0.0.0.0 match.jimjobs.nl
 0.0.0.0 match.thefootballvibe.com
+0.0.0.0 matelike.com
 0.0.0.0 materialisticmoon.com
 0.0.0.0 materialmilk.com
 0.0.0.0 materialparcel.com
@@ -66439,6 +66452,7 @@
 0.0.0.0 metrics.razorkayaks.us
 0.0.0.0 metrics.rbcgam.com
 0.0.0.0 metrics.rbcgma.com
+0.0.0.0 metrics.rbg.gg
 0.0.0.0 metrics.rbsm.com
 0.0.0.0 metrics.rci.com
 0.0.0.0 metrics.rcn.com
@@ -67840,6 +67854,7 @@
 0.0.0.0 ml42.stablepoint.com
 0.0.0.0 ml42.suempresa.com
 0.0.0.0 ml42.webcentral.au
+0.0.0.0 ml7.baitoru.com
 0.0.0.0 mlb.did.ijinshan.com
 0.0.0.0 mlbihm.priverevaux.com
 0.0.0.0 mlc.martela.se
@@ -74065,6 +74080,7 @@
 0.0.0.0 pitdog.frsperformance.com.br
 0.0.0.0 pitkinvstatefarmgeneralinsurancecompany.e.epiqnotification.com
 0.0.0.0 pitmanmusic.com
+0.0.0.0 pitykitty.com
 0.0.0.0 piu.alldent-zahnzentrum-bremen.de
 0.0.0.0 pivimc.unitrailer.pl
 0.0.0.0 pivotfresh.com
@@ -76085,6 +76101,7 @@
 0.0.0.0 pyowgv.tequipment.net
 0.0.0.0 pypudb.fatalism.co.kr
 0.0.0.0 pyqfjx.medwing.com
+0.0.0.0 pyramidarts.net
 0.0.0.0 pyrkxp.novafotograf.com
 0.0.0.0 pyrzoa.kolonnenull.com
 0.0.0.0 pysamahq.www.laurabond.com
@@ -77884,6 +77901,7 @@
 0.0.0.0 retro.geeklife.fr
 0.0.0.0 retrocrypt.com
 0.0.0.0 retrorays.com
+0.0.0.0 retrorecap.com
 0.0.0.0 retzrtz.wohnmeile.de
 0.0.0.0 reuat.zestypaws.com
 0.0.0.0 reuei.covertecproducts.com
@@ -78537,7 +78555,6 @@
 0.0.0.0 rs.sinajs.cn
 0.0.0.0 rs.smc.tf
 0.0.0.0 rs.v4company.com
-0.0.0.0 rs0.co.uk
 0.0.0.0 rs6.net
 0.0.0.0 rsaard.en-tea.com
 0.0.0.0 rsavc.travelpro.com
@@ -80907,6 +80924,7 @@
 0.0.0.0 sawin.londonmintoffice.org
 0.0.0.0 sawpih.bambystore.it
 0.0.0.0 say.ac
+0.0.0.0 sayac.kapital.com.tr
 0.0.0.0 sayac.net.tr
 0.0.0.0 sayac.tmgrup.com.tr
 0.0.0.0 sayfur.eliteempresssolutions.com
@@ -81990,6 +82008,7 @@
 0.0.0.0 sensorsdata-datasink.stardust-tv.com
 0.0.0.0 sensorsdata.cn
 0.0.0.0 sensorsdata.glowapp.vip
+0.0.0.0 sensorysurvey.com
 0.0.0.0 sensseloshop-sst.dealshopa.com
 0.0.0.0 senssolight-ss.checkoutera.com
 0.0.0.0 senthg.prxperformance.com
@@ -89715,6 +89734,7 @@
 0.0.0.0 shn.technova1.com
 0.0.0.0 shngp.toothpod.co
 0.0.0.0 sho.shopmoda39.com
+0.0.0.0 shoalgames.com
 0.0.0.0 shockinggrass.com
 0.0.0.0 shockingship.com
 0.0.0.0 shoe.gripgalaxybd.com
@@ -89917,6 +89937,7 @@
 0.0.0.0 sidetrades.com
 0.0.0.0 sidjgh.monamenagementjardin.fr
 0.0.0.0 sielimbw.mymense.com
+0.0.0.0 sierraflow.net
 0.0.0.0 sierrakermit.com
 0.0.0.0 siewif.mechacomi.jp
 0.0.0.0 siewmi.uncommongoods.com
@@ -94239,7 +94260,6 @@
 0.0.0.0 smetrics.schindler.rs
 0.0.0.0 smetrics.schindler.sa
 0.0.0.0 smetrics.schindler.sg
-0.0.0.0 smetrics.schindler.vn
 0.0.0.0 smetrics.schooldesigns.com
 0.0.0.0 smetrics.schweinekrankheiten.de
 0.0.0.0 smetrics.science.org
@@ -96879,6 +96899,7 @@
 0.0.0.0 srv.barakah.org.uk
 0.0.0.0 srv.bellumera.com
 0.0.0.0 srv.berndwolf.de
+0.0.0.0 srv.bidgx.com
 0.0.0.0 srv.bjnewlife.org
 0.0.0.0 srv.caixabobdoalemao.com
 0.0.0.0 srv.capsule.audio
@@ -121165,6 +121186,7 @@
 0.0.0.0 topcrazypress.com
 0.0.0.0 topcvf.partners-finances.be
 0.0.0.0 topdepo.com
+0.0.0.0 topfishingadvice.com
 0.0.0.0 topguidance.cortelec-pt.com
 0.0.0.0 topguidance.lumiraliving.net
 0.0.0.0 tophits4u.de
@@ -122716,6 +122738,7 @@
 0.0.0.0 track.beyondmenu.com
 0.0.0.0 track.bfitkw.com
 0.0.0.0 track.biaskin.com
+0.0.0.0 track.bidgx.com
 0.0.0.0 track.bigclicktrakk.com
 0.0.0.0 track.bingoaovivo.net
 0.0.0.0 track.bio-strath.com
@@ -127014,6 +127037,7 @@
 0.0.0.0 trk2.autopolicyguys.com
 0.0.0.0 trk2.avalara.com
 0.0.0.0 trk2.informatech.com
+0.0.0.0 trk2.peatix.com
 0.0.0.0 trk2.pinterest.com
 0.0.0.0 trkapi.impact.com
 0.0.0.0 trkcare.hmhn.org

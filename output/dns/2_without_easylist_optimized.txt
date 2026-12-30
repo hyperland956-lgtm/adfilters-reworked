@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-29T11:57:00Z
+# Version: 2026-12-30T11:29:40Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 15,323
+# Domains: 15,324
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -6788,6 +6788,7 @@
 0.0.0.0 gemtun.ctnewsjunkie.com
 0.0.0.0 generationscareers-livcommunities.go-static.info
 0.0.0.0 generationscience.goasrv.com
+0.0.0.0 geniee.jp
 0.0.0.0 geographiesenmouvement.blogs.goasrv.com
 0.0.0.0 geokansas.goasrv.com
 0.0.0.0 geos.epd.goasrv.com

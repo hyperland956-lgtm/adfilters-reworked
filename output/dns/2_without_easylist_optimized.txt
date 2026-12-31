@@ -1,8 +1,8 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-12-30T11:29:40Z
+# Version: 2026-12-31T11:51:59Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 15,324
+# Domains: 15,325
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -8149,6 +8149,7 @@
 0.0.0.0 landunanquanzaixian.goasrv.com
 0.0.0.0 laokyulechengsongcaijin.goasrv.com
 0.0.0.0 laowojinmumiangongsi.go-static.info
+0.0.0.0 lapax56.online
 0.0.0.0 lapaz.goasrv.com
 0.0.0.0 lapietra.go-static.info
 0.0.0.0 larasub.conxxx.pro

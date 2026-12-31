@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2026-12-30T11:29:40Z
+! Version: 2026-12-31T11:51:59Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,003
+! Rules: 1,002
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -100,9 +100,6 @@
 @@||washingtonpost.com/newsletters/api/v1/newsletters/$~third-party
 aarp.org##.uxdia-c-widget--newsletter
 abhyrama.com,allthings.how,armageddonexpo.com,businesstech.co.za,buttondown.com,channelnews.com.au,dashbit.co,itsfoss.com,jurist.org,nobodyaskedforthis.lol,pandotrip.com,pissdaily.com,reasonstobecheerful.world,rigzone.com,sfist.com##.subscribe-form
-aboutamazon.com###myNewsletterContainer
-aboutamazon.com###notifications-banner
-aboutamazon.com###notifications-banner-wrapper:style(height:0 !important)
 academic.oup.com##.widget-OUPEmailAlerts.widget
 acouplecooks.com,dinneratthezoo.com,eatyourselfskinny.com,gimmedelicious.com,inquiringchef.com,lilluna.com,noracooks.com,simplifylivelove.com,studyfinds.org,tastesbetterfromscratch.com,therecipecritic.com,tutti-dolci.com,veggiekinsblog.com,vindulge.com##.block-email
 acouplecooks.com,eatingbirdfood.com,eatyourselfskinny.com,feelgoodfoodie.net,fitfoodiefinds.com,healthyfitnessmeals.com,iambaker.net,iowagirleats.com,lilluna.com,meaningfuleats.com,runningonrealfood.com,selfproclaimedfoodie.com,thecookierookie.com,thefoodcharlatan.com,tonisrecipes.com,whiskaffair.com##.block-save-recipe
@@ -208,10 +205,10 @@ borsonline.hu,faroutmagazine.co.uk,magyarnemzet.hu,metropol.hu,ripost.hu,thecate
 boston.com##.m-generic-cta--email-signup
 bramptonguardian.com,buzzfeed.com,buzzfeednews.com,petmd.com,sciencenews.org,snexplores.org,zicasso.com##div[class^="newsletter"]
 breachmedia.ca##+js(set-cookie, cp_style_3841, true)
-brighteon.com##.VideoNewsletter
 brighteon.com##body,html:style(overflow: auto !important; position: initial !important;)
 bringatrailer.com##.bat-theme-widget-constant-contact
 britannica.com##.inline-email-capture-placeholder
+broadcastnews.gr,chipsandcheese.com,chipwits.com,consummateathlete.com,etfworld.co.uk,europeantimes.news,exputer.com,firethering.com,hedgenordic.com,logitheque.com,lpeproject.org,mixed-news.com,notionthings.com,phonandroid.com,portalpuentealto.cl,pstribune.com,sardiniapost.it,scienceclock.com,slaynews.com,tech4gamers.com,thedesk.net,theklaxon.com.au,tomshardware.fr##.mailpoet_form
 brookings.edu##.article-newsletter-bottom-toolbar
 browserstack.com##.guide-newsletter
 building-supply.dk,electronic-supply.dk,energy-supply.dk,food-supply.dk,licitationen.dk,metal-supply.dk,motormagasinet.dk,nordiskemedier.dk,plastforum.dk,retailnews.dk,soefart.dk,transportmagasinet.dk###newsletterPopUp
@@ -310,6 +307,8 @@ dicksmith.co.nz,dicksmith.com.au,kogan.com,mattblatt.com.au##._1iiWS
 digitaltrends.com##.b-in-content-shortcode
 digitaltrends.com##.b-newsletter-sign-up
 dilei.it,quifinanza.it###box_newsletter
+dinnerthendessert.com##.block-recipes-signup
+dinnerthendessert.com##.recipe-footer
 disqus.com###email-signup
 dlnews.com,interestingengineering.com,inverse.com,straitstimes.com,todaysparent.com,worldpopulationreview.com,zaui.com##+js(aeld, /^(mouseout|mouseleave)$/)
 doctissimo.fr##.doc-newsletter-banner-wrapper
@@ -337,7 +336,6 @@ elmundo.es##.ue-l-article__newsletter-widget
 elpais.com##.w-cta.w
 elpais.com##.w_tx
 eluniversal.com.mx###newsletterAlDespertar
-emarketer.com###popup-with-sfdc-iframe-wrapper
 empirical.health##+js(set-session-storage-item, emailPopupDismissed, 1)
 en.mercopress.com##.fixed-footer
 entrepreneur.com###hsNewletterFooterSub-container
@@ -530,6 +528,7 @@ mashable.com##body:style(overflow: auto !important; position: initial !important
 masterclass.com###email-capture
 mayoclinic.org##.myc-subscription-form
 medicalnewstoday.com##hl-newsletter-cta
+medicalxpress.com,paloaltonetworks.com,phys.org,techxplore.com##.footer-form
 medium.com##+js(aeld, scroll)
 medium.com##.am.j:has(> .e.bv)
 medizinfuchs.de##.NewsletterInlineContent
@@ -636,6 +635,8 @@ oxygen.com##.insider-exclusive__container
 oxygen.com##.site-footer__insider-promo
 ozbargain.com.au###visitor-notice
 parade.com##.m-flex-nav--right-engagement
+pasqualepillitteri.it##.nl-slidein
+pasqualepillitteri.it##.pp-eng-nl
 patheos.com##.simple-signup
 paulaschoice.com##+js(set-local-storage-item, signUpModalClosed_slot-paulaschoice_us-global-signUpModal-sfmcModal, 1)
 pbs.org##+js(set-cookie, popupIsClosed, 1)
@@ -812,8 +813,6 @@ thenightly.com.au##div[class*="StyledFormContainer"]
 theonion.com##.adp-popup-overlay
 theonion.com##.pat-newsletter-onpage
 therecord.media##.header__cta
-theretailbulletin.com###subs-banner-wrap
-theretailbulletin.com###subscribe-teaser
 thestar.com###modal-dialog-dismiss
 thestreet.com##.m-custom-component
 thestreet.com##.mm-navigation--multiple-menus

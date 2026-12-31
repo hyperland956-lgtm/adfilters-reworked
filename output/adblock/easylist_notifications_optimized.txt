@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-30T11:29:40Z
+! Version: 2026-12-31T11:51:59Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 768
+! Rules: 767
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -144,7 +144,6 @@ airasia.com##.QRPopUp__QRPopUpWrapper-sc-8gx7le-0
 aljazeera.com##.user-accounts-tooltip.closable
 amazon.com##.sparkle-container
 apkpure.com,apkpure.net##.chrome-install-pop
-app.dealroom.co##.new-app-banner
 app.uniswap.org##+js(set-session-storage-item, hideMobileAppPromoBanner, true)
 asbclassic.co.nz,envirowaste.co.nz,harmoney.co.nz,harmoney.com.au,mstream.io,rocketlabusa.com,underconsideration.com#@#.push-wrap:not(body):not(html)
 asia.nikkei.com,businesspost.ie,rappler.com##body:style(height: auto !important; overflow: auto !important)

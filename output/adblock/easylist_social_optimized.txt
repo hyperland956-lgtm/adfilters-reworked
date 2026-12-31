@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-30T11:29:40Z
+! Version: 2026-12-31T11:51:59Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -571,7 +571,6 @@ alchetron.com##.alchetronShareCard
 alfredopedulla.com##.fb-banner
 alfredopedulla.com##.ig-banner
 alfredopedulla.com##.tw-banner
-aljazeera.com,aljazeera.net##.rich-share
 almanar.com.lb,aol.com,bergamonews.it,combinationsmag.com,coursera.org,deraktionaer.de,fantasymagazine.it,heidi.news,inforum.com,letemps.ch,liberta.it,ndmais.com.br,overwolf.com,portswigger.net,tastecooking.com,thetruthaboutcars.com,tirto.id##.share-button
 almayadeen.net,argovia.ch,augustanews.it,autozeitung.de,avolanews.it,bearingarms.com,catanianews.it,eviva.ch,flashbackfm.ch,formel1.de,glasgowtimes.co.uk,heraldscotland.com,hotair.com,ibleinews.it,latimes.com,leontinoinews.it,meridiano.net,motorsport-total.com,notonews.it,pachinonews.it,pjmedia.com,puntal.com.ar,radio24.ch,radio32.ch,radiocentral.ch,radiofm1.ch,radiomelody.ch,radiopilatus.ch,redstate.com,salisburyjournal.co.uk,sicilianews.it,siracusanews.it,sunshine.ch,tag24.de,telem1.ch,telezueri.ch,thecollegefix.com,thenational.scot,townhall.com,virginradio.ch##.social-bar
 alternet.org,audacy.com,bestlifeonline.com,comicsands.com,commondreams.org,gbnews.com,glennbeck.com,physicsworld.com,pride.com,rawstory.com,spectrum.ieee.org,theblaze.com,thefulcrum.us,upworthy.com##.share-panel
@@ -580,7 +579,7 @@ am800cklw.com#@#.share-tools
 amarujala.com##.auw_event_share
 amazon.ae,amazon.ca,amazon.cn,amazon.co.jp,amazon.co.uk,amazon.com,amazon.com.au,amazon.com.be,amazon.com.br,amazon.com.mx,amazon.com.tr,amazon.de,amazon.eg,amazon.es,amazon.fr,amazon.in,amazon.it,amazon.nl,amazon.pl,amazon.sa,amazon.se,amazon.sg###Share
 amazon.jobs##.media-icons
-amoledo.com,astrologyzone.com,consigli.it,damninteresting.com,dreadcentral.com,finanzwende.de,goedgevoel.be,goodnet.org,indiatoday.in,marketingweek.com,metacritic.com,moviemaker.com,numberempire.com,onlineradiobox.com,ornews.it,raiplay.it,screenrant.com,spectator.com.au,thegrio.com,thepointsguy.com,versicherungsbote.de##.sharing
+amoledo.com,astrologyzone.com,consigli.it,damninteresting.com,dreadcentral.com,finanzwende.de,goedgevoel.be,goodnet.org,indiatoday.in,marketingweek.com,metacritic.com,moviemaker.com,numberempire.com,oekotest.de,onlineradiobox.com,ornews.it,raiplay.it,screenrant.com,spectator.com.au,thegrio.com,thepointsguy.com,versicherungsbote.de##.sharing
 andreagaleazzi.com##.mercatino-toggle
 andreagaleazzi.com##.social-bookmarks
 androidheadlines.com##.push-notification
@@ -624,7 +623,6 @@ askubuntu.com,mathoverflow.net,nhl.com,petri.com,serverfault.com,stackexchange.c
 askubuntu.com,mathoverflow.net,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.bottom-share-links
 atlantablackstar.com##.pre-footer
 atlantablackstar.com##.stay-social
-atlanticcouncil.org##.gta-hover-share-container
 atptour.com##.icon-email
 auction.co.kr##.sare-sns
 autoblog.com##.button--secondary
@@ -1023,6 +1021,8 @@ la7.it##.socialBtn
 lacronacadiravenna.it,livesicilia.it,portoravennanews.com,sportoutdoor.tv,ubitennis.com##.condividi
 lalibre.be##.ap-Button
 lanacion.com.ar##.mod-share-container
+laprovence.com##.ContentFooter_social-footer___2tiv
+laprovence.com##.ShareBar_btn__ZO5cC
 lastampa.it#@##shareBar
 latimes.com##.page-actions
 latimes.com##[data-element="google-preferred-sources"]
@@ -1170,6 +1170,8 @@ notebookcheck.net##.socialarea
 nothiefsallowed.com#@#.twitter-timeline
 noticiabrasil.net.br,noticiaslatam.lat,spnfa.ir,sputnik-abkhazia.info,sputnik-georgia.com,sputnik-ossetia.com,sputnik.af,sputnik.by,sputnik.kg,sputnik.kz,sputnik.tj,sputnikglobe.com,sputniknews.africa,sputniknews.cn,sputniknews.in,sputniknews.jp,sputniknews.ru,sputniknews.uz,sputnikportal.rs##.article__news-services-subscribe
 noticias.perfil.com,vaticannews.va##.social-btn
+notiziecalciomercato.eu##.ncm-article-share
+notiziecalciomercato.eu##.ncm-footer-social
 notthebee.com##.take-shareables
 novelpia.com#@#.sns-btns
 nowtoronto.com##.nt-sidebar-social
@@ -1376,8 +1378,6 @@ thenation.com##.sharethis-menu
 thenewstack.io###tns-footer-bar
 thenewstack.io###tns-post-body-sidebar-share
 thenextweb.com##.c-engage
-theretailbulletin.com##.col2socials
-theretailbulletin.com##.socialsfooter
 theroar.com.au##.pm-share-horizontal
 thespectator.com##.article_set_wrap
 thetoc.gr#@#.authorSocial

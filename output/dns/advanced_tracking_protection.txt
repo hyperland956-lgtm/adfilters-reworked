@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (DNS/hosts format)
-# Version: 2026-12-30T11:29:40Z
+# Version: 2026-12-31T11:51:59Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 155,832
+# Domains: 155,850
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -6170,6 +6170,7 @@
 0.0.0.0 adcs.mackspw.com
 0.0.0.0 add.acervodeartes.online
 0.0.0.0 add.ardoreyewear.co.uk
+0.0.0.0 adddiv.com
 0.0.0.0 addecisive.com
 0.0.0.0 addefend-platform.com
 0.0.0.0 addelive.com
@@ -11430,6 +11431,7 @@
 0.0.0.0 ant.prefinery.com
 0.0.0.0 ant.september.digital
 0.0.0.0 antblz.mediaworld.it
+0.0.0.0 antcarter.com
 0.0.0.0 anteater.audioadventuregame.com
 0.0.0.0 anteater.benborgers.com
 0.0.0.0 anteater.slyvon.com
@@ -16246,6 +16248,7 @@
 0.0.0.0 bechc.emperacarpet.ro
 0.0.0.0 bechd.goodnightfox.com
 0.0.0.0 beck.met.vgwort.de
+0.0.0.0 becksted.net
 0.0.0.0 becomemummy.com
 0.0.0.0 becool.everydayindustries.com
 0.0.0.0 bed.bedkingdom.co.uk
@@ -16914,6 +16917,7 @@
 0.0.0.0 bijouxbee.com
 0.0.0.0 bike.turbobd.com
 0.0.0.0 bikeexerciser.com
+0.0.0.0 bikenapped.com
 0.0.0.0 bikeparade.net
 0.0.0.0 bikepaws.com
 0.0.0.0 bikesboard.com
@@ -17594,6 +17598,7 @@
 0.0.0.0 bot.cdn.adeo.cloud
 0.0.0.0 bot.stackbots.com
 0.0.0.0 bot.streaktrivia.com
+0.0.0.0 botanicalray.com
 0.0.0.0 botb.rtl2.de
 0.0.0.0 botdetection.hbrsd.com
 0.0.0.0 botdetector.ru
@@ -18336,6 +18341,7 @@
 0.0.0.0 buydelief-ss.olladeals.com
 0.0.0.0 buyduro-ss.checkoutera.com
 0.0.0.0 buyer.okiela.com
+0.0.0.0 buyerlogy.com
 0.0.0.0 buyhoppsy-ss.checkoutera.com
 0.0.0.0 buyinflatopro-ss.checkoutera.com
 0.0.0.0 buyitagpro-ss.primeshopers.com
@@ -20098,6 +20104,7 @@
 0.0.0.0 cdn.adt567.net
 0.0.0.0 cdn.agdigital.gr
 0.0.0.0 cdn.aimtell.com
+0.0.0.0 cdn.arborai.xyz
 0.0.0.0 cdn.arcstudiopro.com
 0.0.0.0 cdn.aslan-vital.com
 0.0.0.0 cdn.astoriamag.com
@@ -38223,6 +38230,7 @@
 0.0.0.0 esqjac.costakreuzfahrten.de
 0.0.0.0 esqxrp.bonprix-fl.be
 0.0.0.0 esri.nl.actonservice.com
+0.0.0.0 essaychambers.com
 0.0.0.0 essaygiants.com
 0.0.0.0 essayplanet.com
 0.0.0.0 essayspin.com
@@ -40668,6 +40676,7 @@
 0.0.0.0 firstbank.fmservice.com
 0.0.0.0 firstendpoint.com
 0.0.0.0 firstgb.simplysensitivitychecks.com
+0.0.0.0 firsthoodie.com
 0.0.0.0 firsthoughtstudios.com
 0.0.0.0 firstimpression.io
 0.0.0.0 firstpac.actonservice.com
@@ -75285,6 +75294,7 @@
 0.0.0.0 matrk.rockymountainpower.net
 0.0.0.0 mats.medivise.de
 0.0.0.0 matsubun.matsubun.com
+0.0.0.0 matt.mercadolibre.com.mx
 0.0.0.0 matt.mercadolivre.com.br
 0.0.0.0 matterlytics.com
 0.0.0.0 matters.kuiper-koekange.nl
@@ -76187,6 +76197,11 @@
 0.0.0.0 meklo.reis-alusysteme.de
 0.0.0.0 meli.com
 0.0.0.0 melia.com
+0.0.0.0 melidata.mercadolibre.com
+0.0.0.0 melidata.mercadopago.com
+0.0.0.0 melidata.mercadopago.com.mx
+0.0.0.0 melidata.mercadoshops.com.mx
+0.0.0.0 melidata.metroscubicos.com.mx
 0.0.0.0 mellamanjorge.net.anwalt.de
 0.0.0.0 mellodur.net
 0.0.0.0 mellow.tel
@@ -81434,6 +81449,7 @@
 0.0.0.0 mssdk.bytedance.com
 0.0.0.0 mssdk.tiktokw.us
 0.0.0.0 mssdk16-normal-us-ttp.capcutapi.us
+0.0.0.0 mssevents.mercadolibre.com.mx
 0.0.0.0 mst.physiotherapie-mobili.de
 0.0.0.0 mst.rnd.de
 0.0.0.0 mstat.acestream.net
@@ -137787,6 +137803,7 @@
 0.0.0.0 thrive.berlowrahman.scot
 0.0.0.0 thrive.metagenics.com
 0.0.0.0 thrivingmarketplace.com
+0.0.0.0 thrownstone.net
 0.0.0.0 thrtle.com
 0.0.0.0 ths.schoenblick.com
 0.0.0.0 thsnvv.hollywoodschaukel-paradies.de
@@ -146303,6 +146320,7 @@
 0.0.0.0 twcount.com
 0.0.0.0 twcouponcenter.com
 0.0.0.0 twdhec.marioeletro.com
+0.0.0.0 tweetbuddy.com
 0.0.0.0 tweetdeck.net.anwalt.de
 0.0.0.0 tweetmeme.com
 0.0.0.0 twelvedawn.com

@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Cookie List (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Cookie List, preserving all network rules.
-! Version: 2026-12-31T11:51:59Z
+! Version: 2027-01-01T12:05:07Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -1560,6 +1560,7 @@ adresowo.pl,appliednutrition.uk,becleverwithyourcash.com,betplay.com.co,bluebird
 adressa.no,ezviz.com,hikvision.com,ria.com##.gdpr-wrapper
 adventuregamestudio.co.uk,albertonrecord.co.za,app.deriv.com,aptekiplus.ru,araba.nl,artfund.org,asia.nikkei.com,astrum-entertainment.ru,banco.bradesco,barkeepersfriend.com,bedfordviewedenvalenews.co.za,bemyeyes.com,blog.netcraze.ru,bodyscience.com,bookwhen.com,brasscom.org.br,buildpaste.net,bullionbypost.co.uk,burninghut.ru,businesscomparison.com,capitoltrades.com,chayuta.com,citybuzz.co.za,clarksolutions.com.br,codashop.com,coinpaprika.com,comfrt.com,commonwealthfund.org,compguy.co.il,crumb.pet,cumlaudeimmobilia.com,cursos.io,cwi.nl,dagmersellen.ch,davistate.com,deezer.com,deltaco.com,depot.dev,developer.chrome.com,dictum.com,dossier.at,droptime.de,echr.coe.int,edera.dev,erieinsurance.com,etix.com,eyethunews.co.za,fansly.com,fex.plus,finposter.com.ua,ford.co.il,forja.ma,gatlinburg.com,gaultmillau.at,germistoncitynews.co.za,gomibo.hr,gosquared.com,guinyc.com,hck.hr,herning.dk,holidayworld.com,hsbc.com.sg,immigration.govt.nz,inversoro.es,isciii.es,jolyn.com,kathorusmail.co.za,kemptonexpress.co.za,kenmei.co,kinescope.com,kormorant.co.za,ldminstitute.com,lensculture.com,letabaherald.co.za,libertas.software,liemobil.li,lifehacker.ru,liquid.ai,lokmat.com,massey.ac.nz,maxdash.ru,mcc-9.jp,medipolis.de,mega.io,mercadona.es,metroag.de,middelfart.dk,midrandreporter.co.za,mishloha.co.il,mmsports.fi,mmsports.no,mmsportsstore.dk,modworkshop.net,momentumdash.com,movix.ru,mydash.ru,news.nntp4.net,news.ru,niche.com,northeasterntribune.co.za,oaic.gov.au,orb.net,order.humus-eli-yahoo.com,order.plweb.online,orqafpv.com,osthammar.se,overclock3d.net,overleaf.com,payroll.ca,peakstore.ru,pedagog-organizator.ru,pnherald.co.nz,poshmark.com,printful.com,privacy.com,probolezny.ru,prodoctorov.ru,promentesana.ch,protabletky.ru,publicdomainreview.org,raceroster.com,randburgsun.co.za,randfonteinherald.co.za,rawg.io,reseau-sante-haut-leman.ch,reseau-sante-nord-broye.ch,reseau-sante-region-lausanne.ch,rivistacontrasti.it,roodepoortnorthsider.co.za,roodepoortrecord.co.za,sedibengster.com,semanticscholar.org,sentosa.com.sg,signalbloom.ai,silpo.ua,smashingmagazine.com,sowetourban.co.za,sp-ps.ch,spar.co.za,stake.com,stjohneyehospital.org,store.callofdutymobile.com,store.fcm.ea.com,struer.dk,student.com,superbio.es,swissdevjobs.ch,synthient.com,t.co.il,taplink.cc,tc2000.com,thefly.com,thefounderfest.com,thegarage.co.il,tiktok.com,tudogostoso.com.br,tus.ac.jp,unigrande.edu.br,vangemert.dev,vangoghmuseum.nl,wcd.gov.in,weather2day.co.il,welcome.brixen.it,witbanknews.co.za,zabars.com,zenodo.org##.cookie-banner
 adventurespiele.net##+js(set-local-storage-item, dataProtectionInfoAccepted, true)
+advmusic.com,kidmah.co.il,merkaveynoa.co.il,utas.edu.au###privacy-popup
 advocate.com##.gdpr-cookie-wrapper
 aegon.es##+js(set-cookie, AceptacionCookieAnalitica, no)
 aegon.es##+js(set-cookie, AceptacionCookiePersonalizacion, yes)
@@ -2144,7 +2145,6 @@ bracketfights.com,tiermaker.com###agreementMessage
 brandirectory.com##.app-cookie-banner--banner
 brandwatch.com###bw-cookie-sys-active
 brasiltec.ind.br,valuexh.life,xhaccess.com,xham.live,xhamster.com,xhamster.desi,xhamster1.desi,xhamster19.com,xhamster2.com,xhamster3.com,xhamsterlive.com,xhchannel.com,xhchannel2.com,xhdate.world,xhopen.com,xhspot.com,xhtab4.com,xhwebsite5.com##+js(set-cookie, cookie_accept, 1)
-bratsk.ru,doctordle.org,dynacareplus.com,furaffinity.net,globalair.com,kennesaw.edu,reelrapture.com,retailtrends.nl,simhim.com,southwire.com,sysadminsage.com,tourradar.com,verkkokauppa.mikrokulma.fi,xcom-shop.ru###cookie-notification
 brawlstats.com##+js(set-cookie, accept-cookies, 0)
 brazzersnetwork.com,niezawodny.pl##+js(set-cookie, cookieConsent, 0, , reload, 1)
 bremerhaven.de##+js(set-cookie, GDPRp, no)
@@ -2655,7 +2655,6 @@ dropstab.com##.z-gdpr
 droptica.com##+js(set-cookie, gtm-scripts-accepted-cookies-1712054031, required)
 drugdiscoverynews.com##+js(set-cookie, allowsCookies, true)
 drupal.org###drupalorg-crosssite-gdpr
-dsdik.wroc.pl###mpopdw
 dslbank.de##+js(set-cookie, Cookie-Information, false)
 dtksoft.com,ecuavisa.com,exaktacreative.se,goindex.lt##+js(set-cookie, user_cookie_consent, 1)
 dubaro.de###gdpr-cookie-message
@@ -2925,7 +2924,6 @@ firstclasswatches.co.uk,prodyna.com,zutobi.com##+js(set-cookie, cookieyes-functi
 firstclasswatches.co.uk,prodyna.com,zutobi.com##+js(set-cookie, cookieyes-necessary, yes)
 firstclasswatches.co.uk,prodyna.com,zutobi.com##+js(set-cookie, cookieyes-other, no)
 firsttable.co.uk##+js(set-cookie, CookieConsentFT, 1)
-firstvds.ru,libre-media.com,medvestnik.ru,nationalsewingcircle.com,pharmacyclub.net,upad.hr,zonaprop.com.ar###cookies-policy
 fish.shimano.com##+js(set-cookie, cookiePrefAnalytics, 0)
 fish.shimano.com##+js(set-cookie, cookiePrefMarketing, 0)
 fish.shimano.com##+js(set-cookie, cookiePrefThirdPartyApplications, 0)
@@ -3255,7 +3253,6 @@ hitech-gamer.com##+js(set-cookie, htg_consent, 0)
 hitfm.ru,montecarlo.ru,rusradio.ru##.fixed:has([href="/page/license-agreement"])
 hmart.com##.hmartus-store-theme-1-x-cookiesModal__wrapper
 hoesjesdirect.nl,huellendirekt.de##+js(set-cookie, consent, denied)
-hoff.ru##.Toastify__toast-container
 hogastjob.com,leankoala.com,plesk.com##body:style(overflow: auto !important; position: initial !important;)
 hoklartherm.de###Cookie_content
 holiday.by###pop-up-policy
@@ -3608,6 +3605,7 @@ lenta.com##lu-cookie-agree
 lenta.news,lenta.ru##.trusted-sources-notification
 leo-pharma.*##+js(set-cookie, isCookiePolicySet, false)
 lepetitchevrier.ch##+js(set-cookie, le-petit-chevrier-che-cookie-categories, essential)
+lequipe.fr##.Alerts__item--catchupCMP
 lesa.ch##+js(set-cookie, lesa-che-cookie-categories, essential)
 lesschwab.com,tirerack.com###meru-cc--main
 levi.pt##+js(set-cookie, cookie_status, 1, , reload, 1)
@@ -4387,6 +4385,7 @@ rittal.com##+js(set-cookie, rittalCC, 1)
 riverisland.com##html:style(position: static !important; overflow: auto !important; width: auto !important;)
 roadworksscotland.org##+js(set-cookie, cookieConsent, essential)
 robertsspaceindustries.com##.CybotCookiebotDialogActive
+rockstarmag.fr###mcm-banner
 rodekruis.be#@##cookieconsent-banner
 rodrigue-app.ct.ws,sundhed.dk#@#.cookie-box
 rog-forum.asus.com##+js(set-cookie, isReadCookiePolicyDNT, No)
@@ -4498,7 +4497,6 @@ seller.wildberries.ru##+js(set-local-storage-item, cookies-agreed-sellers-extern
 sellercentral.amazon.*###cookie-consent-window
 sellercentral.amazon.co.uk###poly-consent-banner
 semiconductor.samsung.com###cookie_component
-semiconductor.samsung.com###cookie_component_emea
 senda.pl##+js(set-cookie, cookieConsent3, true)
 sendasmile.de##+js(set-cookie, K2Go[consent], required)
 sendgb.com###cookie_disabled
@@ -4609,7 +4607,6 @@ snp.nl#@##cookieLayer
 socialistsanddemocrats.eu#@#div.eu-cookie
 soell.gv.at##+js(set-cookie, ris_cookie_setting, -1)
 soeren-hentzschel.at###storage-notice
-sogaz.ru##.dBEhkt
 solana.com##+js(set-cookie, consent, rejected)
 solana.com##+js(set-local-storage-item, cookie_consent, 1)
 solaxpower.com##.sep-cookies-boxs
@@ -4648,6 +4645,9 @@ sportsmetrics.football##+js(set-cookie, SportsMetrics_Privacy_Police_Cookie, tru
 sportsstation.id##+js(set-cookie, acceptConsent, true)
 sportvision.rs##+js(set-cookie, site_cookie_info, 0)
 spotify.com##.mh-message-bar
+spotlightstores.com##.js-popup-modal
+spotlightstores.com##.modal-backdrop
+spotlightstores.com##body,html:style(overflow: auto !important; position: initial !important;)
 spotlistr.com##.Shell-cookieNotice
 springmerchant.com##+js(set-local-storage-item, modal_cookies, 1)
 sprosivracha.com##.CookieBanner_banner__S3maF
@@ -5158,6 +5158,7 @@ wevolver.com##+js(set-cookie, cookiesConsent, false)
 wewantjusticedao.org##+js(set-cookie, gdpr-analytics-enabled, false)
 whatsapp.com###cookie-policy-banner
 whitepages.com##+js(set-cookie, accepted_tos_via_serp, true)
+wieland-electric.com##wieland-cookie-banner
 wifiman.com##+js(set-local-storage-item, hide-legal, 1)
 wikiwand.com##+js(set-cookie, wikiwand.cookies.consent, true)
 wildberries.ru##+js(set-local-storage-item, wbx__cookieAccepted, true)
@@ -5250,7 +5251,6 @@ zadowolenie.pl##+js(set-cookie, AtomStore[FUNCTIONAL_COOKIES_ACCEPTED], 1)
 zadowolenie.pl##+js(set-cookie, AtomStore[MARKETING_COOKIES_ACCEPTED], 0)
 zagorz.pl##+js(set-cookie, cookies-policy, 1)
 zagorz.pl##+js(set-cookie, cookies-view, 1)
-zahavru.co.il##.consent-zahav
 zapatos.*,zappatos.*##+js(set-cookie, consent_Advertising, 0)
 zapatos.*,zappatos.*##+js(set-cookie, consent_Analytics, 0)
 zapatos.*,zappatos.*##+js(set-cookie, hw_cookie_law, 1)

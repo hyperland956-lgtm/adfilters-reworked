@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2026-12-31T11:51:59Z
+# Version: 2027-01-01T12:05:07Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 156,481
+# Domains: 156,498
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -11607,6 +11607,7 @@
 0.0.0.0 apex.thesmiledesigners.co.uk
 0.0.0.0 apexstats.com
 0.0.0.0 apextag.com
+0.0.0.0 apextheme.com
 0.0.0.0 apextwo.com
 0.0.0.0 apfbrk.butorline.hu
 0.0.0.0 apharponloun.com
@@ -18036,6 +18037,7 @@
 0.0.0.0 brew.wacaco.com
 0.0.0.0 brewing.drinknewbrew.com
 0.0.0.0 brewthing.com
+0.0.0.0 brewtropic.com
 0.0.0.0 brfeneval.eccocar.com
 0.0.0.0 brfree2move.eccocar.com
 0.0.0.0 brgoazen.eccocar.com
@@ -23891,6 +23893,7 @@
 0.0.0.0 course.course.bebshapath.com
 0.0.0.0 course.prothomschool.com
 0.0.0.0 course.taasitacademy.com
+0.0.0.0 coursecolors.com
 0.0.0.0 courses.londonfs.com
 0.0.0.0 couve.oiaki.com
 0.0.0.0 covatic.io
@@ -34285,6 +34288,7 @@
 0.0.0.0 dm.danessamyricksbeauty.eu
 0.0.0.0 dm.pstatp.com
 0.0.0.0 dm.slim01.jp
+0.0.0.0 dm.slim02.jp
 0.0.0.0 dm.smasfleet.jp
 0.0.0.0 dm.smfl.jp
 0.0.0.0 dm.syntelli.com
@@ -41496,6 +41500,7 @@
 0.0.0.0 foxonestop.com
 0.0.0.0 foxpush.com
 0.0.0.0 foxpush.net
+0.0.0.0 foxstacks.net
 0.0.0.0 foxt.actonservice.com
 0.0.0.0 foxtinfo.foxt.com
 0.0.0.0 foysal.desishad.com
@@ -42037,6 +42042,7 @@
 0.0.0.0 froglytics.eventfrog.ch
 0.0.0.0 frogsex.com
 0.0.0.0 fromhttptohttps.atea.fi
+0.0.0.0 fromscratchmag.com
 0.0.0.0 front.optimonk.com
 0.0.0.0 frontend-logger.flippback.com
 0.0.0.0 frontier.capcutw.us
@@ -42219,6 +42225,7 @@
 0.0.0.0 fun.financeadvisors.com
 0.0.0.0 fun.relationshipone.com
 0.0.0.0 fun.tinnedfishclub.com
+0.0.0.0 funbabyshower.com
 0.0.0.0 functionalcrown.com
 0.0.0.0 functionalfeather.com
 0.0.0.0 functions.raabkarcher.de
@@ -43842,6 +43849,7 @@
 0.0.0.0 gl-product-analytics.com
 0.0.0.0 gl.jimahegn.dk
 0.0.0.0 gl5g98t0vfjb.panprices.com
+0.0.0.0 gladiatordab.com
 0.0.0.0 gladly.com
 0.0.0.0 gladysway.com
 0.0.0.0 glam.com
@@ -52030,6 +52038,7 @@
 0.0.0.0 haval.admc-me.com
 0.0.0.0 havasedge.com
 0.0.0.0 haveamint.com
+0.0.0.0 haverooms.com
 0.0.0.0 havjz.accessorize.com
 0.0.0.0 hawk.makroskop.eu
 0.0.0.0 haxddr.crocieraonline.com
@@ -56677,6 +56686,7 @@
 0.0.0.0 instantservice.com
 0.0.0.0 instapagemetrics.com
 0.0.0.0 instaread.co
+0.0.0.0 instassociate.com
 0.0.0.0 instiengage.com
 0.0.0.0 instinctive.io
 0.0.0.0 instinctiveads.com
@@ -59004,6 +59014,7 @@
 0.0.0.0 keyade.ooreka.fr
 0.0.0.0 keyade.uniqlo.com
 0.0.0.0 keycloak.rottne.com
+0.0.0.0 keyclubs.com
 0.0.0.0 keydbc.fabgetaways.com
 0.0.0.0 keyes.myre.io
 0.0.0.0 keymetric.net
@@ -94416,6 +94427,7 @@
 0.0.0.0 rup5.destinia.ru
 0.0.0.0 ruqztnua.datthu.vn
 0.0.0.0 ruralrobin.com
+0.0.0.0 rushkit.net
 0.0.0.0 ruspu.getmyblend.com
 0.0.0.0 russismvarsha.com
 0.0.0.0 rusticfrench.com
@@ -94574,6 +94586,7 @@
 0.0.0.0 rzyucr.triphunters.co.uk
 0.0.0.0 s-adobe.wacoal.jp
 0.0.0.0 s-adobeanalytics.vice.com
+0.0.0.0 s-cdn.anthropic.com
 0.0.0.0 s-data-home360.home360.lt
 0.0.0.0 s-ia.informatoreagrario.it
 0.0.0.0 s-omniture.yell.com
@@ -97814,6 +97827,7 @@
 0.0.0.0 see.dinhda-karsterlyrock.com
 0.0.0.0 see.wasteorshare.com
 0.0.0.0 see.yousoon.com
+0.0.0.0 seecoderun.com
 0.0.0.0 seedscissors.com
 0.0.0.0 seedtag.com
 0.0.0.0 seedv.juiceplus.com
@@ -106955,6 +106969,7 @@
 0.0.0.0 smarthint.co
 0.0.0.0 smartico.ai
 0.0.0.0 smartiwheel.com
+0.0.0.0 smartlifecafe.com
 0.0.0.0 smartlify.com
 0.0.0.0 smartlook.com
 0.0.0.0 smartmetrics.co.uk
@@ -113289,6 +113304,7 @@
 0.0.0.0 specialscissors.com
 0.0.0.0 specialstat.com
 0.0.0.0 specialtypin.com
+0.0.0.0 specialyeti.com
 0.0.0.0 speciesjewelry.com
 0.0.0.0 specificclick.net
 0.0.0.0 specificmedia.co.uk
@@ -133978,6 +133994,7 @@
 0.0.0.0 svc.pharmamarket.fr
 0.0.0.0 svc.pharmamarket.nl
 0.0.0.0 svc.potiongang.fr
+0.0.0.0 svc.trueprofit.io
 0.0.0.0 svc2.sc.com
 0.0.0.0 svc7.santejoias.com.br
 0.0.0.0 svclu.fitnus.com
@@ -146253,7 +146270,6 @@
 0.0.0.0 truejasmine.com
 0.0.0.0 truemfg.actonservice.com
 0.0.0.0 truenat.bid
-0.0.0.0 trueprofit.io
 0.0.0.0 truepush.com
 0.0.0.0 trueroas.io
 0.0.0.0 truescuba.com
@@ -150098,6 +150114,7 @@
 0.0.0.0 visits.iloveuobgold.com
 0.0.0.0 visits.lt
 0.0.0.0 visitstreamer.com
+0.0.0.0 visitthefix.com
 0.0.0.0 visma.e-conomic.dk
 0.0.0.0 vismaturva.visma.fi
 0.0.0.0 visor.sberbank.ru

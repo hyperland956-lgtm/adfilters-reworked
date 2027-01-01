@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social Widgets, preserving all network rules.
-! Version: 2026-12-31T11:51:59Z
+! Version: 2027-01-01T12:05:07Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,624
+! Rules: 1,621
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -647,7 +647,6 @@ bestcarweb.jp,biglobe.ne.jp,hankooktire.com,jiji.com,joins.com,op.gg,theinvestor
 betanews.com##.bn-share__inner
 bfmtv.com##.footer_social_media
 bgr.com,chowhound.com,engadget.com,foodie.com,foodrepublic.com,gardenguides.com,glam.com,grunge.com,healthdigest.com,housedigest.com,hunker.com,islands.com,jalopnik.com,looper.com,nickiswift.com,planetware.com,sciencing.com,slashfilm.com,slashgear.com,thedailymeal.com,thelist.com,thetakeout.com,tvline.com,women.com,wrestlinginc.com##.add-on-google-widget
-bicycling.com,caranddriver.com,cosmopolitan.com,countryliving.com,delish.com,goodhousekeeping.com,nymag.com,roadandtrack.com,thepioneerwoman.com,vulture.com##.pinterest
 bigpara.hurriyet.com.tr##.socialIcons
 bild.de##.sharingbar
 biobiochile.cl##.botones-google-news-wsp
@@ -909,6 +908,7 @@ gamingbible.com,ladbible.com,sportbible.com,tyla.com,unilad.com,uniladtech.com##
 gamingbolt.com##.tag-social-media
 gastrojournal.ch,myanimelist.net##.footer-social-media
 gazetawroclawska.pl##.atomsArticleFoot__socialMedia
+geekwire.com###menu-page-top-menu-1
 geki-cine.jp,heiwa-9inday.jp,hypnosismic-anime.com,idolmaster-official.jp,mamodan-plus.clony.co.jp,monsterhunternow.belugacpn.jp,ranking.sanrio.co.jp,ufret.jp#@#a[href^="https://twitter.com/intent/tweet?"]
 gematsu.com##.gematsu-footer__social
 genius.com##div[class^="ShareButtons_"]
@@ -996,6 +996,7 @@ israelnationalnews.com##.header-nav-addons-link
 it-daily.net##.ns-buttons
 jetbrains.com##[data-test="social-list"]
 jetphotos.com##.social__link--share
+jeuxvideo.com##.articleHeader__googleProfile
 jobdetails.nestle.com,jobs.hatch.com,jobsearch.alstom.com#@#.socialbutton
 jornaldacidadeonline.com.br##.main-nav__social-icon
 journals.aps.org,theintercept.com###share-menu-button
@@ -1018,7 +1019,6 @@ kuriertczewski.pl#@#.social_header
 kyivindependent.com##.c-share__wrapper
 kyivpost.com##.section-soc-icons
 la7.it##.socialBtn
-lacronacadiravenna.it,livesicilia.it,portoravennanews.com,sportoutdoor.tv,ubitennis.com##.condividi
 lalibre.be##.ap-Button
 lanacion.com.ar##.mod-share-container
 laprovence.com##.ContentFooter_social-footer___2tiv
@@ -1321,7 +1321,6 @@ superesportes.com.br###shareitens
 support.microsoft.com##.ocArticleFooterShareContainer
 support.microsoft.com##.ocArticleFooterShareLinksWrapper
 swingliteracy.com#@#.tve_social_items
-synthanatomy.com##.mh_magazine_facebook_page
 tagesspiegel.de##a[data-gtm-class="article-social-link"]
 taiwebs.com##.networking
 tandfonline.com##.a2a_share_target
@@ -1370,14 +1369,13 @@ thehackernews.com##.follow-box
 thehackernews.com##.share-open-modal
 thehackernews.com##.sharebelow-twitter
 thehackernews.com##.top-follow
-thehawk.in##.hk-gnews-box
-thehawk.in##.hk-gnews-pill
-thehawk.in##.hk-sharebar
 theintercept.com###share-menu-top-button
 thenation.com##.sharethis-menu
 thenewstack.io###tns-footer-bar
 thenewstack.io###tns-post-body-sidebar-share
 thenextweb.com##.c-engage
+thenextweb.com##.c-footer__contact
+thenextweb.com##.c-google
 theroar.com.au##.pm-share-horizontal
 thespectator.com##.article_set_wrap
 thetoc.gr#@#.authorSocial
@@ -1399,7 +1397,6 @@ tvi.iol.pt##.social_media_links
 tviplayer.iol.pt##.icon-share
 tweetgen.com#@##tweetContainer
 twitch.tv##.social-media-link
-ubitennis.com##.piede-social
 united24media.com##.gtm-bottom-popup-article
 univ-journal.jp##.snsSpace
 unsw.edu.au##.uds-social-follow

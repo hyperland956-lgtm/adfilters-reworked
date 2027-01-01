@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications, preserving all network rules.
-! Version: 2026-12-31T11:51:59Z
+! Version: 2027-01-01T12:05:07Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
@@ -248,6 +248,7 @@ instacart.com##body:style(height: auto !important; overflow: auto !important)
 instagram.com##+js(set-session-storage-item, lodum, 1)
 instagram.com##+js(set-session-storage-item, loggedOutCTAIsShown, 1)
 instagram.com##._acc8
+iol.pt###popover
 iwate-np.co.jp###widget-webpush-popup
 izi.travel##.app_message
 joinhandshake.com,online.rsb.ru#@#.notifications-wrapper
@@ -313,7 +314,6 @@ opto.sic.pt##.socials-stores
 otvet.mail.ru#@#.js-notifications-button
 patreon.com##+js(aeld, touchmove, preventDefault)
 paypal.com###PPAppDownloadBannerContainer
-pbtech.co.nz##.pb-app
 pdf.wondershare.jp##.b-downloadbox
 people.com##.people-sc-block-featuredlink--people-app-promo
 perplexity.ai##+js(set-session-storage-item, appDownloadBannerDismissed, true)

@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Extended)
 ! Description: Maximum coverage: Complete + DDG Social/Embedded/Badge, Ghostery Social/Customer Interaction, Disconnect FingerprintingGeneral/Social/Email, and lighter Privacy Badger filtering.
-! Version: 2027-01-01T12:05:07Z
+! Version: 2027-01-02T11:03:08Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 223,823
+! Rules: 223,841
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -69683,6 +69683,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bin.richmanssport.com^
 ||binarycrest.com^
 ||binarykite.com^
+||binaryshine.com^
 ||bing-int.com^$third-party,domain=~1drv.com|~1drv.ms|~3plearning.com|~adnxs-simple.com|~adnxs.com|~adnxs.net|~adsymptotic.com|~afx.ms|~ageofempires.com|~aka.ms|~appcenter.ms|~appnexus.com|~asp.net|~aspnetcdn.com|~assets-yammer.com|~atmrum.net|~azure-api.net|~azure-dns.com|~azure-dns.info|~azure-dns.net|~azure-dns.org|~azure.com|~azure.net|~azureedge.net|~azurefd.net|~azurestaticapps.net|~azurewebsites.net|~b2clogin.com|~beam.pro|~bing.at|~bing.ca|~bing.ch|~bing.co.at|~bing.co.id|~bing.co.in|~bing.co.jp|~bing.co.uk|~bing.co.za|~bing.com|~bing.com.ar|~bing.com.au|~bing.com.br|~bing.com.cn|~bing.com.es|~bing.com.hk|~bing.com.mx|~bing.com.my|~bing.com.pl|~bing.com.sa|~bing.com.tr|~bing.de|~bing.es|~bing.fr|~bing.gen.tr|~bing.in|~bing.it|~bing.jp|~bing.net|~bing.nl|~bing.no|~bing.pl|~bing.ru|~bing.se|~bingapis.com|~bingsandbox.com|~bizographics.com|~botframework.com|~buildmypinnedsite.com|~carpoint.ca|~carpoint.com|~ch9.ms|~clarity.ms|~cloud.microsoft|~cloudapp.net|~customsearch.ai|~detelefoonvanbritt.nl|~digitaldemocracy.tv|~digitalwpc.com|~discovermsn.com|~doterracertifiedsite.com|~dynamics.com|~edgesv.net|~footprintdns.com|~forzamotorsport.net|~gamepass.com|~gfx.ms|~gigjam.com|~gpslab.net|~groupme.com|~halocdn.com|~halowaypoint.com|~hockeyapp.net|~hololens.com|~hotmail.com|~hotmail.fr|~hotmail.hu|~hotmail.it|~hotmail.jp|~hotmail.la|~hotmail.nl|~hotmail.no|~hotmail.ph|~hotmail.pt|~hotmail.se|~hotmail.sk|~howzitmsn.com|~iis.net|~imaginecup.pl|~irbi.de|~k-msedge.net|~licdn.com|~liga-tippgemeinschaft.de|~linkedin.com|~linkedinmobileapp.com|~live-int.com|~live.co.uk|~live.com|~live.com.au|~live.fr|~live.jp|~live.net|~live.sg|~livespacevision.com|~livevz.net|~lync.com|~lynda.com|~messenger.fr|~microsoft-falcon.io|~microsoft.az|~microsoft.be|~microsoft.by|~microsoft.ca|~microsoft.cat|~microsoft.ch|~microsoft.cl|~microsoft.com|~microsoft.cz|~microsoft.de|~microsoft.dk|~microsoft.ee|~microsoft.es|~microsoft.eu|~microsoft.fi|~microsoft.fr|~microsoft.ge|~microsoft.hu|~microsoft.is|~microsoft.it|~microsoft.jp|~microsoft.lt|~microsoft.lu|~microsoft.lv|~microsoft.md|~microsoft.pl|~microsoft.pt|~microsoft.ro|~microsoft.rs|~microsoft.ru|~microsoft.se|~microsoft.si|~microsoft.tv|~microsoft.ua|~microsoft.uz|~microsoft.vn|~microsoft365.com|~microsoftadcentre.ca|~microsoftapp.net|~microsoftcloud.com|~microsoftedge.com|~microsoftlinc.com|~microsoftonline-p.com|~microsoftonline.com|~microsoftpartnernetwork.com|~microsoftstore.com|~microsoftstudios.com|~microsofttranslator.com|~mileiq.com|~mixer.com|~mono-project.com|~msauth.net|~msdn.com|~msecnd.net|~msedge.net|~msftauth.net|~msftconnecttest.com|~msn.ae|~msn.at|~msn.be|~msn.ca|~msn.ch|~msn.cn|~msn.co.cr|~msn.co.id|~msn.co.il|~msn.co.in|~msn.co.jp|~msn.co.kr|~msn.co.nz|~msn.co.th|~msn.co.uk|~msn.co.za|~msn.com|~msn.com.au|~msn.com.br|~msn.com.cn|~msn.com.gr|~msn.com.hk|~msn.com.mx|~msn.com.my|~msn.com.sg|~msn.com.tr|~msn.com.tw|~msn.cr|~msn.de|~msn.dk|~msn.es|~msn.fi|~msn.fr|~msn.gr|~msn.hu|~msn.ie|~msn.it|~msn.jp|~msn.kz|~msn.net|~msn.net.ru|~msn.nl|~msn.no|~msn.pl|~msn.pt|~msn.ru|~msn.se|~msn.sg|~msnarabia.com|~msnautos.com|~msncricket.com|~msnlatino.com|~msnnews.com|~msnsports.com|~msnstars.dk|~msntravel.com|~msnweather.com|~msocdn.com|~nuance.com|~nuget.org|~office.com|~office.net|~office365.com|~officeppe.net|~onedrive.com|~onenote.co|~onenote.co.uk|~onenote.com|~onenote.mobi|~onenote.net|~onenote.org|~onestore.ms|~outlook.at|~outlook.be|~outlook.bg|~outlook.bz|~outlook.cl|~outlook.cm|~outlook.co|~outlook.co.cr|~outlook.co.id|~outlook.co.il|~outlook.co.nz|~outlook.co.th|~outlook.com|~outlook.com.ar|~outlook.com.au|~outlook.com.br|~outlook.com.es|~outlook.com.gr|~outlook.com.hr|~outlook.com.pe|~outlook.com.py|~outlook.com.tr|~outlook.com.ua|~outlook.com.vn|~outlook.cz|~outlook.de|~outlook.dk|~outlook.ec|~outlook.fr|~outlook.hn|~outlook.ht|~outlook.hu|~outlook.ie|~outlook.in|~outlook.it|~outlook.jp|~outlook.kr|~outlook.la|~outlook.lv|~outlook.mx|~outlook.my|~outlook.pa|~outlook.ph|~outlook.pk|~outlook.pt|~outlook.ro|~outlookmobile.com|~passport.net|~peer5.com|~playfabapi.com|~powerbi.com|~prodigymsn.com.mx|~revolution-computing.com|~revolutionanalytics.com|~s-microsoft.com|~s-msft.com|~s-msn.com|~seaofthieves.com|~securitymap.de|~sharepoint-df.com|~sharepoint.com|~sharepoint.de|~sharepointonline.com|~sharept.ms|~skype.com|~skypeassets.com|~slideshare.net|~slidesharecdn.com|~spoppe.com|~start.com|~static.microsoft|~surface.com|~svc.ms|~sway-cdn.com|~swiftkey.com|~sysinternals.com|~t1msn.com.mx|~tagdelivery.com|~trafficmanager.net|~trouter.io|~typescriptlang.org|~video2brain.com|~virtualearth.net|~visualstudio.com|~vsassets.io|~wbd.ms|~whiteboard.ms|~windows.com|~windows.de|~windows.net|~windows.nl|~windowslive.be|~windowslive.com.br|~windowslive.it|~windowsmarketplace.com|~windowsphone.com|~windowssearch-exp.com|~windowssearch.com|~windowsupdate.com|~winhec.com|~winhec.net|~wunderlist.com|~xamarin.com|~xbox.com|~xboxab.com|~xboxemea.com|~xboxlive.com|~xboxservices.com|~yupimsn.com
 ||bing.com/action/
 ||bing.com/api/shopping/v1/telemetry
@@ -72134,6 +72135,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||camel.gastro-plan.app^
 ||camel.headfarming.com^
 ||camel.warvik.no^
+||camelean.com^
 ||camelsfestival.com^
 ||camelspark.com^
 ||camgirls.casa/p.php
@@ -74510,7 +74512,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||chat.deepseek.com/api/*/telemetry
 ||chat.deepseek.com/api/v0/events
 ||chat.deepseek.com/api/v0/telemetry
-||chat.deepseek.com/static/fp.min.js
 ||chat.forddirectdealers.com^
 ||chat.freshdesk.com/cookietest
 ||chat.groq.com/global_stats
@@ -75860,6 +75861,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cluster-piwik.locaweb.com.br^
 ||cluster.criare.realizaambientes.com.br^
 ||cluster.gralhaimoveis.com.br^
+||clustershy.com^
 ||clustrmaps.com/counter/
 ||clustrmaps.com/counter/$3p
 ||clustrmaps.com/stats/maps
@@ -80686,6 +80688,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||d2oh4tlt9mrke9.cloudfront.net^
 ||d2pozfvrp52dk4.cloudfront.net^
 ||d2pt12ct4kmq21.cloudfront.net^
+||d2q7q67367cbre.cloudfront.net^
 ||d2qmp7jjpd79k7.cloudfront.net^
 ||d2qxmykuaro8s3.cloudfront.net^
 ||d2r1yp2w7bby2u.cloudfront.net^
@@ -89186,6 +89189,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||discovery.evvnt.com/prd/evvnt_discovery_plugin-latest.min.js
 ||discovery.newspic.kr^
 ||discreetfield.com^
+||discreetmath.com^
 ||discreetquarter.com^
 ||discusfishinfo.com^
 ||dismas.novusordowatch.org^
@@ -95948,6 +95952,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fahmta.xcweather.co.uk^
 ||faibl.org^$3p
 ||fail.adr.ec^
+||faileveryday.com^
 ||fairanalytics.de^$3p
 ||fairdatacenter.de^
 ||fairfax.com.au/js/track/
@@ -97289,6 +97294,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||flaticon.com^$third-party
 ||flatpebble.com^
 ||flattr.com^
+||flauntsocial.com^
 ||flavg.drinkfreespirits.com^
 ||flavorlytics.7flavor.com^
 ||flavors.firmenich.com^
@@ -99649,6 +99655,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gear.clevany.com^
 ||gear.echovisuals.com^
 ||gearbubbles.com^
+||gearhero.net^
 ||gebav.urbanbarn.com^
 ||gebjrr.ironstudios.com.br^
 ||gecfnc.foresight.jp^
@@ -108894,6 +108901,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||guqpe.oceanmosaics.com^
 ||gurgle.pcmag.com^
 ||gurgle.spiceworks.com^
+||guruinsiders.com^
 ||gus.corinnavondermuehlen.de^
 ||gus.gant.co.il^
 ||gus.host^$3p
@@ -110621,6 +110629,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||house27.ch/counter/
 ||houseahoy.com^
 ||housecrm.com.br/track/
+||houseinto.com^
 ||housewheels.com^
 ||houston-content.cresa.com^
 ||houston.advgo.net^
@@ -119891,6 +119900,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||libero.it/search/abin/ajaxtrace?
 ||libero.it^*/counter.php?
 ||liberty.schip.io/liberty-metrics/
+||libertycity.net/js/2fa/fp.min.js
 ||libertyhomeequity.actonservice.com^
 ||libertystmedia.com^$third-party
 ||libhunt.com/api/ahoy/event
@@ -130535,6 +130545,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mango.trade-meister.com^
 ||mango.tripmap.lt^
 ||mango.vitameenat.com^
+||mangopinion.com^
 ||manifest.ru^$third-party
 ||manilazoo.com^
 ||maniteka.com^
@@ -148972,6 +148983,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pbhcaq.nursery.co.jp^
 ||pbhcr.leanmeds.com^
 ||pbjs-stream.bydata.com^
+||pbjs.mobkoi.com/pixeliframe?
 ||pbjs.sskzlabs.com^$3p
 ||pbkila.tonitrus.de^
 ||pbkpf.openfarmpet.ca^
@@ -150915,6 +150927,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||poisedpig.com^
 ||poisonoussnakes.com^
 ||pok.alldent-karriere.de^
+||poketrials.com^
 ||poki.com/observer/
 ||poki.com/rmt/
 ||pokrc.hotelcollection.ca^
@@ -151819,6 +151832,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||prod.fennec.atp.fox^
 ||prod.nitrosniffer.ottogroup.io^
 ||prod.otel.kaizen.nvidia.com^
+||prod.pyxis.atp.fox^
 ||prod.report.nacustomerexperience.citi.com^
 ||prod.roadplast.com^
 ||prod.tahoe-analytics.publishers.advertising.a2z.com^
@@ -152803,6 +152817,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pysfn.benchclearers.com^
 ||python.casuallyprivate.com^
 ||python.jukejuke.app^
+||pythonedge.com^
 ||pytxsn.najlacnejsisport.sk^
 ||pywiia.lfmall.co.kr^
 ||pyxis.atp.fox^
@@ -154568,6 +154583,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||recipefy.net/analytics.js
 ||recipepile.net^
 ||recipepin.com^
+||recklesscoffee.com^
 ||recml.simplynootropics.com^
 ||reco.target2sell.com^
 ||recobell.io/rest/logs?
@@ -157205,7 +157221,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rzyucr.triphunters.co.uk^
 ||s-adobe.wacoal.jp^
 ||s-adobeanalytics.vice.com^
-||s-cdn.anthropic.com/s.js
 ||s-cdn.anthropic.com^
 ||s-cdn.phonearena.com/js/ops/taina.js
 ||s-cdn.sportbox.ru/sites/all/libraries/design/*/js/user-tracking.global.js
@@ -170564,6 +170579,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||smartytech.io^$third-party
 ||smartytouch.co^
 ||smartzonessva.com^$3p
+||smashingants.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -197199,6 +197215,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stockingsneeze.com^
 ||stocks-analytics-events.apple.com^
 ||stocks-analytics-events.news.apple-dns.net^
+||stockspairs.com^
 ||stocktheme.com^
 ||stocktwits.com/addon/widget
 ||stocktwits.com/networkbar
@@ -197640,6 +197657,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stream.neonail.nl^
 ||stream.neonail.pl^
 ||stream.promoviagemjp.com^
+||stream.sociofyme.com^
 ||stream.supersportowy.pl^
 ||streamable.com^$removeparam=src_internal
 ||streamable.com^$removeparam=src_player

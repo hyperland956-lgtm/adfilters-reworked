@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters, preserving all network rules.
-! Version: 2027-01-01T12:05:07Z
+! Version: 2027-01-02T11:03:08Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 1,005
+! Rules: 1,011
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -122,6 +122,7 @@ aif.ru##.overlay
 aif.ru##.subscribe_wid
 aihome.com.my,ipowerqueen.com##body,html:style(overflow: auto !important; position: initial !important;)
 aircargonext.com,baltimoremagazine.com,cargofacts.com,deseret.com,govtech.com,gvwire.com,interlochenpublicradio.org,interrupt.memfault.com,medcitynews.com,sloanreview.mit.edu##.hbspt-form
+airdriecityview.com,cochraneeagle.ca,lakelandtoday.ca,rmoutlook.com,stalbertgazette.com,thealbertan.com,timescolonist.com,westernwheel.ca##.share-mailing
 aiscoop.com,cyberscoop.com,defensescoop.com,edscoop.com,fedscoop.com,statescoop.com##.site-header__subscribe
 alarabiya.net,ambito.com,deutschland.de,intego.com,letrap.com.ar,netwerk24.com,news24.com,ourworldindata.org,phonearena.com,recepty.cz##.newsletter-subscription
 alaraby.co.uk,fbi.gov,newarab.com,puck.news##.sticky-footer
@@ -269,7 +270,6 @@ correiobraziliense.com.br##.revue-embed
 costco.com##[data-testid="emailsignupform--all"]
 cottonon.com###newsletter-entry-footer
 cottonon.com##.subscribe-tab
-crn.com##.ad-imu-sticky
 crucial.com,magazines.com,napacanada.com##.email-signup
 crutchfield.com##.footer-card-email
 cryptobriefing.com##.cb-nl-inline
@@ -289,6 +289,7 @@ dailydot.com,folhape.com.br##.newsletter-button
 dailymail.com##.newsletter-sign-up_f8VahQzx
 dailymemphian.com,thekitchn.com##.EmailSignup
 dbreunig.com,hillelwayne.com,mylesmarino.com##.embeddable-buttondown-form
+deadline.com##.newsletter-cta
 decider.com##.widget__newsletter
 deciem.com,theordinary.com##.page_footer-container_newsletter_sticky
 delish.com,esquire.com,goodhousekeeping.com##body:style(overflow: auto !important; position: initial !important;)
@@ -356,6 +357,7 @@ fitgirl-repacks.site,ianbetteridge.com,vvng.com##.jetpack-subscribe-modal
 flatpanelshd.com##.newslettercontainer
 flaviocopes.com###ebook-cta
 flaviocopes.com##.post-banner
+floodlightnews.org###townhall
 flypgs.com##.act-btns-wrapper__newsletter
 folha.uol.com.br,luxurylondon.co.uk,skyandtelescope.org##.c-newsletter
 follow-it-form-subscribe
@@ -443,7 +445,6 @@ huckmag.com##+js(set-cookie, huck-newsletter-popup, true)
 huffingtonpost.es##.c-newsletter
 hypebae.com###newsletter-popup-fullscreen
 hypebeast.com##.article-email-signup-wrapper
-ibm.com##.ibm-marketo-form
 ibtimes.co.uk,ibtimes.com,latintimes.com,musictimes.com##.newsletter-in-article
 ifixit.com##.z-dialog
 ifixit.com##html,body:style(overflow: auto !important; position: initial !important;)
@@ -650,6 +651,7 @@ pcastuces.com##.inscriptionmail
 pcguide.com##.newsletter-block-wrapper
 pcliquidations.com##.pclHotDeals
 pcmag.com##div[x-init*="initNewsletter"]
+pcworld.com##.TrendingBar__item--subscribe
 penguinrandomhouse.com##.sgnup
 perfil.com##.pw-box
 petri.com##body,html:style(overflow: auto !important; position: initial !important;)
@@ -667,6 +669,7 @@ polygon.com##.w-display-card-vignette:has(.polygon-nl__cta)
 polygon.com##[class]:has(> .duet--cta--newsletter)
 polygon.com,theverge.com##.duet--cta--newsletter
 porndoe.com##.-footer-subscribe
+powerupgaming.co.uk##.pug-newsletter
 press.moviewalker.jp##.un_newsDetail_mailmagazine_wrap
 press.princeton.edu##+js(set-cookie, block-popuproadblock, true)
 pressdemocrat.com##.article-inline-promo
@@ -719,6 +722,8 @@ semafor.com##+js(set-session-storage-item, floating-sign-up-dismissed, true)
 sentinelone.com##.widget_s1_signup
 sfgate.com##[href="https://link.sfgate.com/join/signup-sfgate"]
 sharperimage.com##+js(set-cookie, mystery_popup, true)
+shattered.io##.sh-bar
+shattered.io##.sh-nl
 shein.com##.ft-right-email
 shein.com##.j-quick-register-container
 shein.com##.popup-dialog-quickRegister
@@ -732,7 +737,6 @@ simonandschuster.com##.signup-background
 skil.com##body:style(overflow: auto !important;)
 skil.com##popup-component
 slate.com##.article-cta
-sltrib.com##.slt-popup-overlay
 smashingmagazine.com##.c-garfield__nl
 smithsonianmag.com##.in-article-newsletter
 snexplores.org##.wp-block-newsletter-signup
@@ -819,6 +823,7 @@ therecord.media##.header__cta
 thestar.com###modal-dialog-dismiss
 thestreet.com##.m-custom-component
 thestreet.com##.mm-navigation--multiple-menus
+thesun.co.uk##.wp-block-nypost-editor-newsletter
 thethaiger.com##html:style(overflow: auto !important;)
 theweek.com###blueconic-article-theweek
 thewrap.com##.wp-block-newsletter-builder-signup-form
@@ -826,6 +831,7 @@ thisoldhouse.com##.c-newsletter-signup-box
 thrillist.com##[class^="EmailAcquisitonstyles"]
 timeout.com###popup-newsletter
 timeout.com##div[class^="_inlineNewsletter_"]
+timescolonist.com###body-subscribe
 timesnownews.com##+js(set-local-storage-item, useExitIntent, true)
 timesofisrael.com##.nlsignup
 tirerack.com###footerNewEmail

@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: Advanced Tracking Protection (Optimized)
 ! Description: Compact & low-breakage: AdGuard Tracking (optimized, webmail $image pixels stripped), EasyPrivacy (optimized), AdGuard URL Tracking (optimized), DDG TDS (safe categories, >=1% prevalence). Built for mobile, routers, and DNS.
-! Version: 2027-01-01T12:05:07Z
+! Version: 2027-01-02T11:03:08Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 ! License: MIT
-! Rules: 150,604
+! Rules: 150,609
 !
 $3p,xhr,domain=opensubtitles.org
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
@@ -770,7 +770,6 @@ $removeparam=ysclid
 /analytics-data-collector.min.js
 /analytics-dotcom/*
 /analytics-event-adapter.
-/analytics-gjc-min.js
 /analytics-helper.js
 /analytics-js/*
 /analytics-minimal-v4.js
@@ -997,7 +996,6 @@ $removeparam=ysclid
 /cocoon-master/lib/analytics/access.php?
 /code/e.js|$~3p
 /cohesion-latest.min.js
-/cohesion-tpo.min.js
 /coinhive.min.js
 /collect-*/pageview|
 /collect.gif?
@@ -1023,7 +1021,6 @@ $removeparam=ysclid
 /comscore_pageview
 /conversion_async.js
 /cookies/render?
-/count.do?$domain=~its.busan.go.kr
 /count.php?
 /counter.cgi?
 /counter/?domain=$image,~3p
@@ -9130,6 +9127,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||admba.shadeit.com^
 ||adme.media/metric-collector
 ||admeasure.hh-online.jp^
+||admetrics.events^
 ||admi49236.check-out.shop^
 ||admile.ru^$3p
 ||admin.blog.fc2.com/dctanalyzer.php
@@ -17230,7 +17228,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||avencio.de^$3p
 ||avenseo.com^$3p
 ||averageactivity.com^
-||averoconnector.com^$3p
 ||avhmf.toms.com^
 ||aviakassa.com/api/v*/logger
 ||aviasales.*-analytics.
@@ -18867,6 +18864,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||bin.richmanssport.com^
 ||binarycrest.com^
 ||binarykite.com^
+||binaryshine.com^
 ||bing.com/action/
 ||bing.com/api/shopping/v1/telemetry
 ||bing.com/api/v1/mediation/tracking?
@@ -20495,6 +20493,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||camel.gastro-plan.app^
 ||camel.headfarming.com^
 ||camel.warvik.no^
+||camelean.com^
 ||camelsfestival.com^
 ||camelspark.com^
 ||camp-api.naver.com/*/bulk
@@ -21987,9 +21986,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||cdn.reverso.net/ramjs/
 ||cdn.reverso.net/rumjs/
 ||cdn.rlets.com^
-||cdn.rvohealth.com/cohesion/
 ||cdn.rvohealth.com/preamp/api/*/decisions|
-||cdn.rvohealth.com/preamp/api/v1/decisions
 ||cdn.saintlaurentcasinos.com^
 ||cdn.saltstone.shop^
 ||cdn.sanantonio-lasik.com^
@@ -22405,7 +22402,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||chat.deepseek.com/api/*/telemetry
 ||chat.deepseek.com/api/v0/events
 ||chat.deepseek.com/api/v0/telemetry
-||chat.deepseek.com/static/fp.min.js
 ||chat.forddirectdealers.com^
 ||chat.guaranteedhealthcarehub.com^
 ||chat.hifiexperience.se^
@@ -23291,6 +23287,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||cluster-piwik.locaweb.com.br^
 ||cluster.criare.realizaambientes.com.br^
 ||cluster.gralhaimoveis.com.br^
+||clustershy.com^
 ||clustrmaps.com^$3p
 ||clustrmaps.com^$image,redirect=1x1.gif,3p
 ||clutchcourses.com^
@@ -25089,7 +25086,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||count.rtl.de^
 ||count.shein.com^
 ||count.sibbo.net^
-||count.vidsrc.pro^
 ||count.xorder.com^
 ||count.xxxssk.com^
 ||count.yandeg.ru^
@@ -27237,6 +27233,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||d2oh4tlt9mrke9.cloudfront.net^
 ||d2pozfvrp52dk4.cloudfront.net^
 ||d2pt12ct4kmq21.cloudfront.net^
+||d2q7q67367cbre.cloudfront.net^
 ||d2qmp7jjpd79k7.cloudfront.net^
 ||d2qxmykuaro8s3.cloudfront.net^
 ||d2r1yp2w7bby2u.cloudfront.net^
@@ -34476,6 +34473,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||detect.rayjump.com^
 ||detectdinner.com^
 ||detectdiscovery.com^
+||deteql.net^$3p
 ||detmir-stats.ru^$3p
 ||detnmz.ehow.com^
 ||detnmz.livestrong.com^
@@ -35148,6 +35146,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||discovery-script.newspic.kr^
 ||discovery.newspic.kr^
 ||discreetfield.com^
+||discreetmath.com^
 ||discreetquarter.com^
 ||discusfishinfo.com^
 ||dismas.novusordowatch.org^
@@ -40522,6 +40521,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||fahmta.xcweather.co.uk^
 ||faibl.org^$3p
 ||fail.adr.ec^
+||faileveryday.com^
 ||fairanalytics.de^$3p
 ||fairfaxmedia.sharedcount.com^
 ||fairfeeling.com^
@@ -41644,6 +41644,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||flask.us.nextdoor.com^
 ||flaticon.com/_ga?
 ||flatpebble.com^
+||flauntsocial.com^
 ||flavg.drinkfreespirits.com^
 ||flavorlytics.7flavor.com^
 ||flcirh.kuvings.jp^
@@ -43540,6 +43541,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||gdvup.altrroot.com^
 ||gear.clevany.com^
 ||gearbubbles.com^
+||gearhero.net^
 ||gebav.urbanbarn.com^
 ||gebjrr.ironstudios.com.br^
 ||gecfnc.foresight.jp^
@@ -51697,6 +51699,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||guppy.omana.me^
 ||guq9.vente-unique.it^
 ||guqpe.oceanmosaics.com^
+||guruinsiders.com^
 ||gus.corinnavondermuehlen.de^
 ||gus.gant.co.il^
 ||gus.ihlenfeldt.de^
@@ -53070,6 +53073,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||hotwire.com^*/evaluateexperimentsandlog
 ||hotwirestatic.com/*/comp/gtm/googletaganalytics.js
 ||houseahoy.com^
+||houseinto.com^
 ||housewheels.com^
 ||houston-content.cresa.com^
 ||houston.advgo.net^
@@ -60276,6 +60280,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||liberal.gr/modules/custom/liberal_advertising_tools/
 ||liberation.fr/newsite/js/cmp/
 ||liberty.schip.io/liberty-metrics/
+||libertycity.net/js/2fa/fp.min.js
 ||library.acspubs.org^
 ||library.daptiv.com^
 ||library.westernstatescat.com^
@@ -69497,6 +69502,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||mango.trade-meister.com^
 ||mango.tripmap.lt^
 ||mango.vitameenat.com^
+||mangopinion.com^
 ||manilazoo.com^
 ||maniteka.com^
 ||manoramaonline.com/acd/api/*/authorize/json?brand=*&ev_sid=
@@ -70607,7 +70613,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||marketing.net.elogia.net^
 ||marketing.net.home24.fr^
 ||marketing.net.home24.nl^
-||marketing.net.idealo-partner.com^
 ||marketing.net.idealo-partner.com^$removeparam=amc
 ||marketing.net.idealo-partner.com^$removeparam=etcc_cmp
 ||marketing.net.idealo-partner.com^$removeparam=etcc_med
@@ -80406,7 +80411,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||naver.com/mcollector/
 ||naver.net/wcslog.js
 ||navfja.answear.hu^
-||navi.rvohealth.com/rum?
 ||navigator-analytics.tweakwise.com^
 ||navilytics.com^$3p
 ||navismithapis-cdn.com/js/tracking.js
@@ -85185,6 +85189,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||pbhcaq.nursery.co.jp^
 ||pbhcr.leanmeds.com^
 ||pbjs-stream.bydata.com^
+||pbjs.mobkoi.com/pixeliframe?
 ||pbjs.sskzlabs.com^$3p
 ||pbkila.tonitrus.de^
 ||pbkpf.openfarmpet.ca^
@@ -86661,6 +86666,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||poisedpig.com^
 ||poisonoussnakes.com^
 ||pok.alldent-karriere.de^
+||poketrials.com^
 ||pokrc.hotelcollection.ca^
 ||pol3.cheque-domicile.fr^
 ||polaranalytics.com^$3p
@@ -87361,6 +87367,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||prod.fennec.atp.fox^
 ||prod.nitrosniffer.ottogroup.io^
 ||prod.otel.kaizen.nvidia.com^
+||prod.pyxis.atp.fox^
 ||prod.report.nacustomerexperience.citi.com^
 ||prod.roadplast.com^
 ||prod.tahoe-analytics.publishers.advertising.a2z.com^
@@ -88087,6 +88094,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||pysfn.benchclearers.com^
 ||python.casuallyprivate.com^
 ||python.jukejuke.app^
+||pythonedge.com^
 ||pytxsn.najlacnejsisport.sk^
 ||pywiia.lfmall.co.kr^
 ||pyxis.atp.fox^
@@ -89516,6 +89524,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||recipediner.com^
 ||recipepile.net^
 ||recipepin.com^
+||recklesscoffee.com^
 ||recml.simplynootropics.com^
 ||reco.target2sell.com^
 ||recognified.net^$3p
@@ -91587,7 +91596,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||rzyucr.triphunters.co.uk^
 ||s-adobe.wacoal.jp^
 ||s-adobeanalytics.vice.com^
-||s-cdn.anthropic.com/s.js
 ||s-cdn.anthropic.com^
 ||s-cdn.phonearena.com/js/ops/taina.js
 ||s-cdn.sportbox.ru/sites/all/libraries/design/*/js/user-tracking.global.js
@@ -94446,6 +94454,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||seeip.org^$3p
 ||seek.intel.com^
 ||seek.uwa.edu.au^
+||seekingalpha.com/mone_v2
 ||seekingdreams.com^
 ||seekingquest.com^
 ||seekremote.com^
@@ -102962,7 +102971,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||siteimproveanalytics.com^$third-party,domain=~siteimprove.com|~siteimprove.net|~siteimproveanalytics.io
 ||siteimproveanalytics.io^$3p
 ||siteintercept.allegiancetech.com^
-||siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php
 ||siteintercept.qualtrics.com^
 ||sitejabber.com/set-fingerprint/
 ||sitelabweb.com^$3p
@@ -103218,7 +103226,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||slack.com/downloads/$removeparam=t
 ||slackb.com^
 ||slackpod.com^
-||slashdot.org/images/js.gif
 ||slate.com/analytics?
 ||slatwall-displays.gogopanels.com^
 ||slaunch.shopcanopy.com^
@@ -103383,6 +103390,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||smartrecruiters.com^$removeparam=km_partner
 ||smarttag.rubiconproject.com^
 ||smartytouch.co^
+||smashingants.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -106696,7 +106704,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||smetrics.pneumoblog.cz^
 ||smetrics.pneumocity.fr^
 ||smetrics.podiumpodcast.com^
-||smetrics.pods.com^
 ||smetrics.poesis.de^
 ||smetrics.poker.de^
 ||smetrics.polarres.com^
@@ -107137,7 +107144,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||smetrics.schindler.pt^
 ||smetrics.schindler.ro^
 ||smetrics.schindler.rs^
-||smetrics.schindler.sa^
 ||smetrics.schindler.sg^
 ||smetrics.schooldesigns.com^
 ||smetrics.schweinekrankheiten.de^
@@ -128770,6 +128776,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||stockingsneeze.com^
 ||stocks-analytics-events.apple.com^
 ||stocks-analytics-events.news.apple-dns.net^
+||stockspairs.com^
 ||stocktheme.com^
 ||stoen.solacebands.com^
 ||stolicaonego.ru/ajax/stat/
@@ -129160,6 +129167,7 @@ zoiper.com##+js(remove-class, track-click, a)
 ||stream.neonail.nl^
 ||stream.neonail.pl^
 ||stream.promoviagemjp.com^
+||stream.sociofyme.com^
 ||stream.supersportowy.pl^
 ||streamable.com^$removeparam=src_internal
 ||streamable.com^$removeparam=src_player
@@ -131641,7 +131649,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||ta.trs.cn^
 ||ta.yogadownload.com^
 ||tab.akumai.lt^
-||tab.volces.com/service/2/abtest_config/
 ||tabakhero.de/widgets/cbax/analytics/
 ||tabcarts.com^
 ||tabcp.tryshavest.com^
@@ -147786,7 +147793,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||www.eulerian.cloud^
 ||www.euleriantech.fr^
 ||www.euleriantechnologies.fr^
-||www.eventim.*/orchestra/
 ||www.eyecarebeautytips.com^
 ||www.financialfreedomsolutions.us^
 ||www.fodgfip.fr^
@@ -148699,7 +148705,6 @@ zoiper.com##+js(remove-class, track-click, a)
 ||xtqnus.surfstitch.com^
 ||xtr.tos.sktelecom.com^
 ||xtractor.no^$3p
-||xtremline.com^$3p
 ||xtube.chat^$all
 ||xtxwva.intersport.com.tr^
 ||xtyxcc.provitamin.hu^

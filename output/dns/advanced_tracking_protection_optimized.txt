@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Optimized) (DNS/hosts format)
-# Version: 2027-01-01T12:05:07Z
+# Version: 2027-01-02T11:03:08Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 135,652
+# Domains: 135,666
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -3403,6 +3403,7 @@
 0.0.0.0 admatrix.jp
 0.0.0.0 admba.shadeit.com
 0.0.0.0 admeasure.hh-online.jp
+0.0.0.0 admetrics.events
 0.0.0.0 admi49236.check-out.shop
 0.0.0.0 admile.ru
 0.0.0.0 admin.darnelgroup.com
@@ -10563,7 +10564,6 @@
 0.0.0.0 avencio.de
 0.0.0.0 avenseo.com
 0.0.0.0 averageactivity.com
-0.0.0.0 averoconnector.com
 0.0.0.0 avhmf.toms.com
 0.0.0.0 aviite.freaksstore.com
 0.0.0.0 avjadt.e-look.jp
@@ -11966,6 +11966,7 @@
 0.0.0.0 bin.richmanssport.com
 0.0.0.0 binarycrest.com
 0.0.0.0 binarykite.com
+0.0.0.0 binaryshine.com
 0.0.0.0 binqn.personalcreations.com
 0.0.0.0 binspiredtees.com
 0.0.0.0 bio.poodlewohl.com
@@ -13328,6 +13329,7 @@
 0.0.0.0 camel.gastro-plan.app
 0.0.0.0 camel.headfarming.com
 0.0.0.0 camel.warvik.no
+0.0.0.0 camelean.com
 0.0.0.0 camelsfestival.com
 0.0.0.0 camelspark.com
 0.0.0.0 camp.camping.se
@@ -15628,6 +15630,7 @@
 0.0.0.0 cluster-piwik.locaweb.com.br
 0.0.0.0 cluster.criare.realizaambientes.com.br
 0.0.0.0 cluster.gralhaimoveis.com.br
+0.0.0.0 clustershy.com
 0.0.0.0 clustrmaps.com
 0.0.0.0 clutchcourses.com
 0.0.0.0 clvawo.lapinkids.com
@@ -17218,7 +17221,6 @@
 0.0.0.0 count.rtl.de
 0.0.0.0 count.shein.com
 0.0.0.0 count.sibbo.net
-0.0.0.0 count.vidsrc.pro
 0.0.0.0 count.xorder.com
 0.0.0.0 count.xxxssk.com
 0.0.0.0 count.yandeg.ru
@@ -19197,6 +19199,7 @@
 0.0.0.0 d2oh4tlt9mrke9.cloudfront.net
 0.0.0.0 d2pozfvrp52dk4.cloudfront.net
 0.0.0.0 d2pt12ct4kmq21.cloudfront.net
+0.0.0.0 d2q7q67367cbre.cloudfront.net
 0.0.0.0 d2qmp7jjpd79k7.cloudfront.net
 0.0.0.0 d2qxmykuaro8s3.cloudfront.net
 0.0.0.0 d2r1yp2w7bby2u.cloudfront.net
@@ -26270,6 +26273,7 @@
 0.0.0.0 detect.rayjump.com
 0.0.0.0 detectdinner.com
 0.0.0.0 detectdiscovery.com
+0.0.0.0 deteql.net
 0.0.0.0 detmir-stats.ru
 0.0.0.0 detnmz.ehow.com
 0.0.0.0 detnmz.livestrong.com
@@ -26894,6 +26898,7 @@
 0.0.0.0 discovery-script.newspic.kr
 0.0.0.0 discovery.newspic.kr
 0.0.0.0 discreetfield.com
+0.0.0.0 discreetmath.com
 0.0.0.0 discreetquarter.com
 0.0.0.0 discusfishinfo.com
 0.0.0.0 dismas.novusordowatch.org
@@ -31737,6 +31742,7 @@
 0.0.0.0 fahmta.xcweather.co.uk
 0.0.0.0 faibl.org
 0.0.0.0 fail.adr.ec
+0.0.0.0 faileveryday.com
 0.0.0.0 fairanalytics.de
 0.0.0.0 fairfaxmedia.sharedcount.com
 0.0.0.0 fairfeeling.com
@@ -32741,6 +32747,7 @@
 0.0.0.0 flashtexting.com
 0.0.0.0 flask.us.nextdoor.com
 0.0.0.0 flatpebble.com
+0.0.0.0 flauntsocial.com
 0.0.0.0 flavg.drinkfreespirits.com
 0.0.0.0 flavorlytics.7flavor.com
 0.0.0.0 flcirh.kuvings.jp
@@ -34424,6 +34431,7 @@
 0.0.0.0 gdvup.altrroot.com
 0.0.0.0 gear.clevany.com
 0.0.0.0 gearbubbles.com
+0.0.0.0 gearhero.net
 0.0.0.0 gebav.urbanbarn.com
 0.0.0.0 gebjrr.ironstudios.com.br
 0.0.0.0 gecfnc.foresight.jp
@@ -42216,6 +42224,7 @@
 0.0.0.0 guppy.omana.me
 0.0.0.0 guq9.vente-unique.it
 0.0.0.0 guqpe.oceanmosaics.com
+0.0.0.0 guruinsiders.com
 0.0.0.0 gus.corinnavondermuehlen.de
 0.0.0.0 gus.gant.co.il
 0.0.0.0 gus.ihlenfeldt.de
@@ -43396,6 +43405,7 @@
 0.0.0.0 hotpotato.karmawellnesskitchen.com
 0.0.0.0 hotrank.com.tw
 0.0.0.0 houseahoy.com
+0.0.0.0 houseinto.com
 0.0.0.0 housewheels.com
 0.0.0.0 houston-content.cresa.com
 0.0.0.0 houston.advgo.net
@@ -58821,6 +58831,7 @@
 0.0.0.0 mango.trade-meister.com
 0.0.0.0 mango.tripmap.lt
 0.0.0.0 mango.vitameenat.com
+0.0.0.0 mangopinion.com
 0.0.0.0 manilazoo.com
 0.0.0.0 maniteka.com
 0.0.0.0 manrm.greencompassglobal.com
@@ -59903,7 +59914,6 @@
 0.0.0.0 marketing.net.elogia.net
 0.0.0.0 marketing.net.home24.fr
 0.0.0.0 marketing.net.home24.nl
-0.0.0.0 marketing.net.idealo-partner.com
 0.0.0.0 marketing.net.occhiali24.it
 0.0.0.0 marketing.net3technology.net
 0.0.0.0 marketing.netcel.com
@@ -74871,6 +74881,7 @@
 0.0.0.0 poisedpig.com
 0.0.0.0 poisonoussnakes.com
 0.0.0.0 pok.alldent-karriere.de
+0.0.0.0 poketrials.com
 0.0.0.0 pokrc.hotelcollection.ca
 0.0.0.0 pol3.cheque-domicile.fr
 0.0.0.0 polaranalytics.com
@@ -75489,6 +75500,7 @@
 0.0.0.0 prod.fennec.atp.fox
 0.0.0.0 prod.nitrosniffer.ottogroup.io
 0.0.0.0 prod.otel.kaizen.nvidia.com
+0.0.0.0 prod.pyxis.atp.fox
 0.0.0.0 prod.report.nacustomerexperience.citi.com
 0.0.0.0 prod.roadplast.com
 0.0.0.0 prod.tahoe-analytics.publishers.advertising.a2z.com
@@ -76135,6 +76147,7 @@
 0.0.0.0 pysfn.benchclearers.com
 0.0.0.0 python.casuallyprivate.com
 0.0.0.0 python.jukejuke.app
+0.0.0.0 pythonedge.com
 0.0.0.0 pytxsn.najlacnejsisport.sk
 0.0.0.0 pywiia.lfmall.co.kr
 0.0.0.0 pyxis.atp.fox
@@ -77372,6 +77385,7 @@
 0.0.0.0 recipediner.com
 0.0.0.0 recipepile.net
 0.0.0.0 recipepin.com
+0.0.0.0 recklesscoffee.com
 0.0.0.0 recml.simplynootropics.com
 0.0.0.0 reco.target2sell.com
 0.0.0.0 recognified.net
@@ -90541,6 +90555,7 @@
 0.0.0.0 smartracker.net
 0.0.0.0 smarttag.rubiconproject.com
 0.0.0.0 smartytouch.co
+0.0.0.0 smashingants.com
 0.0.0.0 smashquartz.com
 0.0.0.0 smashshoe.com
 0.0.0.0 smashsurprise.com
@@ -93848,7 +93863,6 @@
 0.0.0.0 smetrics.pneumoblog.cz
 0.0.0.0 smetrics.pneumocity.fr
 0.0.0.0 smetrics.podiumpodcast.com
-0.0.0.0 smetrics.pods.com
 0.0.0.0 smetrics.poesis.de
 0.0.0.0 smetrics.poker.de
 0.0.0.0 smetrics.polarres.com
@@ -94289,7 +94303,6 @@
 0.0.0.0 smetrics.schindler.pt
 0.0.0.0 smetrics.schindler.ro
 0.0.0.0 smetrics.schindler.rs
-0.0.0.0 smetrics.schindler.sa
 0.0.0.0 smetrics.schindler.sg
 0.0.0.0 smetrics.schooldesigns.com
 0.0.0.0 smetrics.schweinekrankheiten.de
@@ -115539,6 +115552,7 @@
 0.0.0.0 stockingsneeze.com
 0.0.0.0 stocks-analytics-events.apple.com
 0.0.0.0 stocks-analytics-events.news.apple-dns.net
+0.0.0.0 stockspairs.com
 0.0.0.0 stocktheme.com
 0.0.0.0 stoen.solacebands.com
 0.0.0.0 stolik.sztuczka.com
@@ -115906,6 +115920,7 @@
 0.0.0.0 stream.neonail.nl
 0.0.0.0 stream.neonail.pl
 0.0.0.0 stream.promoviagemjp.com
+0.0.0.0 stream.sociofyme.com
 0.0.0.0 stream.supersportowy.pl
 0.0.0.0 streams-scores.rbl.ms
 0.0.0.0 streams.cablecar.sph.com.sg
@@ -133985,7 +134000,6 @@
 0.0.0.0 xtqnus.surfstitch.com
 0.0.0.0 xtr.tos.sktelecom.com
 0.0.0.0 xtractor.no
-0.0.0.0 xtremline.com
 0.0.0.0 xtxwva.intersport.com.tr
 0.0.0.0 xtyxcc.provitamin.hu
 0.0.0.0 xtzpot.chatuba.com.br

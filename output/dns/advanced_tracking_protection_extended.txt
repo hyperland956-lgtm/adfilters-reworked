@@ -1,8 +1,8 @@
 # Title: Advanced Tracking Protection (Extended) (DNS/hosts format)
-# Version: 2027-01-01T12:05:07Z
+# Version: 2027-01-02T11:03:08Z
 # Homepage: https://github.com/hyperland956-lgtm/adfilters-reworked
 # License: MIT
-# Domains: 156,498
+# Domains: 156,516
 #
 0.0.0.0 0.avmarket.rs
 0.0.0.0 0.myikas.com
@@ -17026,6 +17026,7 @@
 0.0.0.0 bin.richmanssport.com
 0.0.0.0 binarycrest.com
 0.0.0.0 binarykite.com
+0.0.0.0 binaryshine.com
 0.0.0.0 binlayer.com
 0.0.0.0 binocule21c.merriam-webster.com
 0.0.0.0 binqn.personalcreations.com
@@ -18954,6 +18955,7 @@
 0.0.0.0 camel.gastro-plan.app
 0.0.0.0 camel.headfarming.com
 0.0.0.0 camel.warvik.no
+0.0.0.0 camelean.com
 0.0.0.0 camelsfestival.com
 0.0.0.0 camelspark.com
 0.0.0.0 camisado.actonservice.com
@@ -21773,6 +21775,7 @@
 0.0.0.0 cluster-piwik.locaweb.com.br
 0.0.0.0 cluster.criare.realizaambientes.com.br
 0.0.0.0 cluster.gralhaimoveis.com.br
+0.0.0.0 clustershy.com
 0.0.0.0 clustrmaps.com
 0.0.0.0 clutchcourses.com
 0.0.0.0 clvawo.lapinkids.com
@@ -25956,6 +25959,7 @@
 0.0.0.0 d2oh4tlt9mrke9.cloudfront.net
 0.0.0.0 d2pozfvrp52dk4.cloudfront.net
 0.0.0.0 d2pt12ct4kmq21.cloudfront.net
+0.0.0.0 d2q7q67367cbre.cloudfront.net
 0.0.0.0 d2qmp7jjpd79k7.cloudfront.net
 0.0.0.0 d2qxmykuaro8s3.cloudfront.net
 0.0.0.0 d2r1yp2w7bby2u.cloudfront.net
@@ -34069,6 +34073,7 @@
 0.0.0.0 discovery-script.newspic.kr
 0.0.0.0 discovery.newspic.kr
 0.0.0.0 discreetfield.com
+0.0.0.0 discreetmath.com
 0.0.0.0 discreetquarter.com
 0.0.0.0 discusfishinfo.com
 0.0.0.0 dismas.novusordowatch.org
@@ -39904,6 +39909,7 @@
 0.0.0.0 fahmta.xcweather.co.uk
 0.0.0.0 faibl.org
 0.0.0.0 fail.adr.ec
+0.0.0.0 faileveryday.com
 0.0.0.0 fairanalytics.de
 0.0.0.0 fairdatacenter.de
 0.0.0.0 fairfax.com.au
@@ -41042,6 +41048,7 @@
 0.0.0.0 flaticon.com
 0.0.0.0 flatpebble.com
 0.0.0.0 flattr.com
+0.0.0.0 flauntsocial.com
 0.0.0.0 flavg.drinkfreespirits.com
 0.0.0.0 flavorlytics.7flavor.com
 0.0.0.0 flavors.firmenich.com
@@ -43015,6 +43022,7 @@
 0.0.0.0 gear.clevany.com
 0.0.0.0 gear.echovisuals.com
 0.0.0.0 gearbubbles.com
+0.0.0.0 gearhero.net
 0.0.0.0 gebav.urbanbarn.com
 0.0.0.0 gebjrr.ironstudios.com.br
 0.0.0.0 gecfnc.foresight.jp
@@ -51609,6 +51617,7 @@
 0.0.0.0 guqpe.oceanmosaics.com
 0.0.0.0 gurgle.pcmag.com
 0.0.0.0 gurgle.spiceworks.com
+0.0.0.0 guruinsiders.com
 0.0.0.0 gus.corinnavondermuehlen.de
 0.0.0.0 gus.gant.co.il
 0.0.0.0 gus.host
@@ -53029,6 +53038,7 @@
 0.0.0.0 hotwords.com
 0.0.0.0 hotwords.es
 0.0.0.0 houseahoy.com
+0.0.0.0 houseinto.com
 0.0.0.0 housewheels.com
 0.0.0.0 houston-content.cresa.com
 0.0.0.0 houston.advgo.net
@@ -71073,6 +71083,7 @@
 0.0.0.0 mango.trade-meister.com
 0.0.0.0 mango.tripmap.lt
 0.0.0.0 mango.vitameenat.com
+0.0.0.0 mangopinion.com
 0.0.0.0 manifest.ru
 0.0.0.0 manilazoo.com
 0.0.0.0 maniteka.com
@@ -89338,6 +89349,7 @@
 0.0.0.0 poisedpig.com
 0.0.0.0 poisonoussnakes.com
 0.0.0.0 pok.alldent-karriere.de
+0.0.0.0 poketrials.com
 0.0.0.0 pokrc.hotelcollection.ca
 0.0.0.0 pol3.cheque-domicile.fr
 0.0.0.0 polar.me
@@ -90091,6 +90103,7 @@
 0.0.0.0 prod.fennec.atp.fox
 0.0.0.0 prod.nitrosniffer.ottogroup.io
 0.0.0.0 prod.otel.kaizen.nvidia.com
+0.0.0.0 prod.pyxis.atp.fox
 0.0.0.0 prod.report.nacustomerexperience.citi.com
 0.0.0.0 prod.roadplast.com
 0.0.0.0 prod.tahoe-analytics.publishers.advertising.a2z.com
@@ -90911,6 +90924,7 @@
 0.0.0.0 pysfn.benchclearers.com
 0.0.0.0 python.casuallyprivate.com
 0.0.0.0 python.jukejuke.app
+0.0.0.0 pythonedge.com
 0.0.0.0 pytxsn.najlacnejsisport.sk
 0.0.0.0 pywiia.lfmall.co.kr
 0.0.0.0 pyxis.atp.fox
@@ -92365,6 +92379,7 @@
 0.0.0.0 recipediner.com
 0.0.0.0 recipepile.net
 0.0.0.0 recipepin.com
+0.0.0.0 recklesscoffee.com
 0.0.0.0 recml.simplynootropics.com
 0.0.0.0 reco.target2sell.com
 0.0.0.0 recognified.net
@@ -106991,6 +107006,7 @@
 0.0.0.0 smartytech.io
 0.0.0.0 smartytouch.co
 0.0.0.0 smartzonessva.com
+0.0.0.0 smashingants.com
 0.0.0.0 smashquartz.com
 0.0.0.0 smashshoe.com
 0.0.0.0 smashsurprise.com
@@ -132982,6 +132998,7 @@
 0.0.0.0 stockingsneeze.com
 0.0.0.0 stocks-analytics-events.apple.com
 0.0.0.0 stocks-analytics-events.news.apple-dns.net
+0.0.0.0 stockspairs.com
 0.0.0.0 stocktheme.com
 0.0.0.0 stocktwits.com
 0.0.0.0 stoen.solacebands.com
@@ -133371,6 +133388,7 @@
 0.0.0.0 stream.neonail.nl
 0.0.0.0 stream.neonail.pl
 0.0.0.0 stream.promoviagemjp.com
+0.0.0.0 stream.sociofyme.com
 0.0.0.0 stream.supersportowy.pl
 0.0.0.0 streamray.com
 0.0.0.0 streams-scores.rbl.ms
